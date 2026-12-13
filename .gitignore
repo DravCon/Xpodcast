@@ -8,4 +8,6 @@ site/
 *.mp3
 # personal X data: never commit (this repo may be public)
 data/
-following.js
+/following.js
+/twitter-*.zip
+/x-*.zip
