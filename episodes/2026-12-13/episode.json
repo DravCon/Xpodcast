@@ -1,17 +1,42 @@
 {
   "date": "2026-12-13",
-  "title": "The Hard Drive Ceiling and AI Math Proofs",
-  "summary": "Today we cover Seagate selling out its entire hard drive supply with surging margins, OpenAI's formal math proofs checked by Claude Code, and Simon Willison's new Bluesky auth plugin for Datasette.",
+  "title": "What Did Lean Actually Prove?",
+  "summary": "OpenAI’s math repository led today’s Hacker News slate, and Andrew Sutherland’s checks show why verifying a formal proof and verifying the claim it represents are two different jobs. We also look at Casey Handmer’s low-cost audit of Alzheimer’s papers, Seagate’s booked-up hard drive supply, and what browser installs and retail trials can teach product teams about consent.",
   "stories": [
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "I found re-used images in Alzheimer's papers",
+      "source": "Hacker News",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "source": "Hacker News",
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
-      "headline": "The extended Riemann hypothesis",
+      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/erh/"
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+      "headline": "Installing PWA just became way easier",
+      "source": "Hacker News",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "headline": "Apple Store subscription trial sign-ups",
+      "source": "Hacker News",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
     },
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -24,38 +49,62 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "I found re-used images in Alzheimer's papers",
+      "headline": "Show HN: Building a peer to peer \"internet\"",
       "source": "Hacker News",
-      "url": "https://science.caseyhandmer.com/alzheimers/"
+      "url": "https://github.com/plainprince/pwb"
     },
     {
-      "headline": "Installing PWA just became way easier",
+      "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "Hacker News",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-    },
-    {
-      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "source": "Hacker News",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      "url": "https://github.com/McFredward/TableTop-Beamer"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 7018500,
-  "duration_s": 876.1,
-  "published_at": "2026-12-13T11:42:04.537890+00:00",
-  "writer": "gemini",
-  "tts": "gemini",
+  "bytes": 8646363,
+  "duration_s": 1079.4,
+  "published_at": "2026-12-13T12:24:10.622262+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 22.92,
+      "end_s": 34.84,
       "links": []
     },
     {
-      "title": "Seagate Sells Out Next Year's HDD Supply",
-      "start_s": 22.92,
-      "end_s": 120.58,
+      "title": "What did Lean actually prove?",
+      "start_s": 34.84,
+      "end_s": 132.47,
+      "links": [
+        {
+          "headline": "The abc conjecture [pdf]",
+          "source": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "headline": "The extended Riemann hypothesis",
+          "source": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ]
+    },
+    {
+      "title": "An audit spots recycled images",
+      "start_s": 132.47,
+      "end_s": 260.19,
+      "links": [
+        {
+          "headline": "I found re-used images in Alzheimer's papers",
+          "source": "Hacker News",
+          "url": "https://science.caseyhandmer.com/alzheimers/"
+        }
+      ]
+    },
+    {
+      "title": "Seagate sells out next year",
+      "start_s": 260.19,
+      "end_s": 382.52,
       "links": [
         {
           "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -65,21 +114,45 @@
       ]
     },
     {
-      "title": "Checking the Extended Riemann Hypothesis with AI",
-      "start_s": 120.58,
-      "end_s": 248.52,
+      "title": "A router driver under scrutiny",
+      "start_s": 382.52,
+      "end_s": 496.48,
       "links": [
         {
-          "headline": "The extended Riemann hypothesis",
+          "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
           "source": "Hacker News",
-          "url": "https://math.mit.edu/~drew/erh/"
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
         }
       ]
     },
     {
-      "title": "Datasette Gets Sign in with Bluesky",
-      "start_s": 248.52,
-      "end_s": 371.02,
+      "title": "Web apps get install buttons",
+      "start_s": 496.48,
+      "end_s": 599.75,
+      "links": [
+        {
+          "headline": "Installing PWA just became way easier",
+          "source": "Hacker News",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Who tapped agree at Apple?",
+      "start_s": 599.75,
+      "end_s": 713.27,
+      "links": [
+        {
+          "headline": "Apple Store subscription trial sign-ups",
+          "source": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+        }
+      ]
+    },
+    {
+      "title": "Bluesky sign-in comes to Datasette",
+      "start_s": 713.27,
+      "end_s": 826.37,
       "links": [
         {
           "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -94,45 +167,33 @@
       ]
     },
     {
-      "title": "Finding Reused Images in Alzheimer's Papers",
-      "start_s": 371.02,
-      "end_s": 503.72,
+      "title": "A decentralized web’s front door",
+      "start_s": 826.37,
+      "end_s": 938.32,
       "links": [
         {
-          "headline": "I found re-used images in Alzheimer's papers",
+          "headline": "Show HN: Building a peer to peer \"internet\"",
           "source": "Hacker News",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "url": "https://github.com/plainprince/pwb"
         }
       ]
     },
     {
-      "title": "The New Web Install API for PWAs",
-      "start_s": 503.72,
-      "end_s": 664.63,
+      "title": "A board game gets projection",
+      "start_s": 938.32,
+      "end_s": 1050.73,
       "links": [
         {
-          "headline": "Installing PWA just became way easier",
+          "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
           "source": "Hacker News",
-          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-        }
-      ]
-    },
-    {
-      "title": "MediaTek Wi-Fi Driver Vulnerabilities",
-      "start_s": 664.63,
-      "end_s": 863.53,
-      "links": [
-        {
-          "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "source": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+          "url": "https://github.com/McFredward/TableTop-Beamer"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "start_s": 863.53,
-      "end_s": 876.11,
+      "start_s": 1050.73,
+      "end_s": 1079.36,
       "links": []
     }
   ]
