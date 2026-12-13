@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# generated
+site/
+*.mp3
+# personal X data: never commit (this repo may be public)
+data/
+following.js

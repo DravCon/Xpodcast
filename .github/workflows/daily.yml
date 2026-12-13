@@ -1,0 +1,79 @@
+name: Daily episode
+
+on:
+  schedule:
+    # Every day at 00:17 UTC. Change to suit your morning (cron is always UTC).
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date (YYYY-MM-DD). Leave empty for today."
+        required: false
+
+permissions:
+  contents: write   # commit episodes/ and create releases for the MP3s
+  pages: write      # publish feed.xml to GitHub Pages
+  id-token: write
+
+concurrency:
+  group: daily-episode
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/xpodcast/models
+          key: kokoro-v1.0-int8
+
+      - name: Make episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional overrides without editing config.yaml (Settings → Variables → Actions)
+          XPODCAST_WRITER: ${{ vars.XPODCAST_WRITER }}
+          XPODCAST_TTS: ${{ vars.XPODCAST_TTS }}
+        run: python -m xpodcast run --publish github ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+
+      - name: Save episode notes to the repo
+        if: always()
+        run: |
+          git config user.name "xpodcast-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes/
+          git diff --cached --quiet || git commit -m "Episode $(date -u +%F)"
+          git push
+
+      - name: Build site
+        if: always()
+        run: python -m xpodcast site
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}feed.xml
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

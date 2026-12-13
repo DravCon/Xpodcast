@@ -1,0 +1,75 @@
+# Xpodcast: The Daily Brief
+
+A free, private, daily two-host podcast about AI and tech, built from the people you follow on X.
+
+Every morning a GitHub Action:
+
+1. **Fetches** the last day's posts from the blogs and newsletters of the people you follow (Simon Willison, Karpathy, Import AI, Latent Space, Julia Evans, and others), plus Hacker News stories with 150+ points.
+2. **Picks and de-duplicates** up to 20 stories. People you follow come first, then Hacker News by points, and anything covered in the last 3 days is skipped.
+3. **Writes** a ~12-minute conversation between two hosts. **Maya** is the anchor and **Theo** is the skeptic engineer. The writer is Gemini (free tier) or Claude (optional, paid).
+4. **Voices** it with Kokoro, a free open-source model that runs on the Action's CPU, and saves an MP3.
+5. **Publishes** the MP3 as a GitHub Release asset and updates a podcast feed on GitHub Pages. You subscribe once on your phone.
+
+Running cost: **$0**. GitHub Actions and Pages are free for public repos, Kokoro is open source, and Gemini's free tier covers one script a day.
+
+## One-time setup (about 10 minutes)
+
+1. **Get a free Gemini API key** at <https://aistudio.google.com/apikey>.
+   In this repo go to **Settings → Secrets and variables → Actions → New repository secret**, name it `GEMINI_API_KEY` and paste the key.
+2. **Turn on GitHub Pages:** **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. **Make sure the code is on the default branch** (`main`), because scheduled Actions only run there.
+4. **Run it once by hand:** **Actions → Daily episode → Run workflow**. It takes about 6–8 minutes.
+5. **Subscribe on your phone** with this feed URL:
+   `https://dravcon.github.io/xpodcast/feed.xml`
+   - Apple Podcasts: Library → ⋯ (top right) → *Follow a Show by URL*
+   - Overcast: **+** → *Add URL*
+   - Pocket Casts: Search → paste the URL
+
+After that a new episode appears every morning. The schedule is set in `.github/workflows/daily.yml`, and cron times are in UTC.
+
+## Customize
+
+Everything lives in [`config.yaml`](config.yaml):
+
+| Want to… | Change |
+|---|---|
+| Add or remove sources | `sources.rss` (any RSS/Atom feed) |
+| Longer or shorter episodes | `episode.target_minutes` |
+| Different topics emphasised | `interests` |
+| Host names, personalities or voices | `hosts` (Kokoro voices: `af_heart`, `af_bella`, `am_michael`, `am_adam`, `bf_emma`, `bm_george`, …) |
+| Better voices | `tts.engine: gemini` (uses the same Gemini key; its free tier may be rate-limited) |
+| Claude as the writer | `writer.engine: anthropic` and add an `ANTHROPIC_API_KEY` secret (paid, roughly cents per episode) |
+
+The writing instructions for the hosts are in [`prompts/script_writer.md`](prompts/script_writer.md).
+
+Each day's files are saved in `episodes/<date>/`:
+- `digest.json`: the stories collected
+- `script.json`: the dialogue
+- `episode.json`: audio link and show notes
+
+## Your X following list (free)
+
+1. On x.com: **Settings → Your account → Download an archive of your data**. X emails you when it's ready.
+2. Open `x.com/<your_handle>/following`, scroll to the bottom, then select all, copy and paste into `data/following.txt`.
+3. Run:
+   ```bash
+   python -m xpodcast following --archive data/following.js --paste data/following.txt
+   ```
+   This writes `data/following.csv` with handle, name, topic tags, bio and link.
+
+`data/` is git-ignored. **Never commit your archive**: it contains your DMs, and this repo is public.
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+export GEMINI_API_KEY=...            # free key from aistudio.google.com
+python -m xpodcast check-feeds       # check every RSS feed
+python -m xpodcast run --publish local
+python -m http.server -d site 8000   # open http://localhost:8000
+python -m pytest -q                  # offline tests
+```
+
+## Privacy note
+
+The repo, and therefore the feed URL, is public. It is marked `itunes:block` so it won't appear in podcast directories, but anyone with the link can listen. To keep it fully private, make the repo private and move hosting to a private bucket (for example the Cloudflare R2 free tier). That variant is not built yet.
