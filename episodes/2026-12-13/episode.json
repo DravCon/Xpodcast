@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "title": "The Daily Brief: Sunday, December 13, 2026",
-  "summary": "Today we cover Seagate selling out its entire annual HDD supply as margins surge, a stunning AI science audit uncovering recycled images in Alzheimer's papers, and the new Web Install API making PWAs far easier to ship.",
+  "title": "The Hard Drive Ceiling and AI Math Proofs",
+  "summary": "Today we cover Seagate selling out its entire hard drive supply with surging margins, OpenAI's formal math proofs checked by Claude Code, and Simon Willison's new Bluesky auth plugin for Datasette.",
   "stories": [
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -9,24 +9,9 @@
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
-      "headline": "I found re-used images in Alzheimer's papers",
-      "source": "Hacker News",
-      "url": "https://science.caseyhandmer.com/alzheimers/"
-    },
-    {
-      "headline": "Installing PWA just became way easier",
-      "source": "Hacker News",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-    },
-    {
       "headline": "The extended Riemann hypothesis",
       "source": "Hacker News",
       "url": "https://math.mit.edu/~drew/erh/"
-    },
-    {
-      "headline": "The abc conjecture [pdf]",
-      "source": "Hacker News",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
     },
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -39,25 +24,116 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
+      "headline": "I found re-used images in Alzheimer's papers",
+      "source": "Hacker News",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "headline": "Installing PWA just became way easier",
+      "source": "Hacker News",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
       "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "source": "Hacker News",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
-    },
-    {
-      "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "source": "Hacker News",
-      "url": "https://github.com/McFredward/TableTop-Beamer"
-    },
-    {
-      "headline": "Apple Store subscription trial sign-ups",
-      "source": "Hacker News",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 8552640,
-  "duration_s": 1069.0,
-  "published_at": "2026-12-13T11:22:57.845873+00:00",
+  "bytes": 7018500,
+  "duration_s": 876.1,
+  "published_at": "2026-12-13T11:42:04.537890+00:00",
   "writer": "gemini",
-  "tts": "kokoro"
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 22.92,
+      "links": []
+    },
+    {
+      "title": "Seagate Sells Out Next Year's HDD Supply",
+      "start_s": 22.92,
+      "end_s": 120.58,
+      "links": [
+        {
+          "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+          "source": "Hacker News",
+          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+        }
+      ]
+    },
+    {
+      "title": "Checking the Extended Riemann Hypothesis with AI",
+      "start_s": 120.58,
+      "end_s": 248.52,
+      "links": [
+        {
+          "headline": "The extended Riemann hypothesis",
+          "source": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Gets Sign in with Bluesky",
+      "start_s": 248.52,
+      "end_s": 371.02,
+      "links": [
+        {
+          "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+        },
+        {
+          "headline": "datasette-auth-atproto 0.1",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+        }
+      ]
+    },
+    {
+      "title": "Finding Reused Images in Alzheimer's Papers",
+      "start_s": 371.02,
+      "end_s": 503.72,
+      "links": [
+        {
+          "headline": "I found re-used images in Alzheimer's papers",
+          "source": "Hacker News",
+          "url": "https://science.caseyhandmer.com/alzheimers/"
+        }
+      ]
+    },
+    {
+      "title": "The New Web Install API for PWAs",
+      "start_s": 503.72,
+      "end_s": 664.63,
+      "links": [
+        {
+          "headline": "Installing PWA just became way easier",
+          "source": "Hacker News",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+        }
+      ]
+    },
+    {
+      "title": "MediaTek Wi-Fi Driver Vulnerabilities",
+      "start_s": 664.63,
+      "end_s": 863.53,
+      "links": [
+        {
+          "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "source": "Hacker News",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 863.53,
+      "end_s": 876.11,
+      "links": []
+    }
+  ]
 }
