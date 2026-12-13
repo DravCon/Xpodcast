@@ -1,398 +1,503 @@
 {
-  "title": "The Hard Drive Ceiling and AI Math Proofs",
-  "summary": "Today we cover Seagate selling out its entire hard drive supply with surging margins, OpenAI's formal math proofs checked by Claude Code, and Simon Willison's new Bluesky auth plugin for Datasette.",
+  "title": "What Did Lean Actually Prove?",
+  "summary": "OpenAI’s math repository led today’s Hacker News slate, and Andrew Sutherland’s checks show why verifying a formal proof and verifying the claim it represents are two different jobs. We also look at Casey Handmer’s low-cost audit of Alzheimer’s papers, Seagate’s booked-up hard drive supply, and what browser installs and retail trials can teach product teams about consent.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to The Daily Brief for Sunday, December thirteenth, 2026."
+      "text": "Welcome to The Daily Brief for Sunday, December thirteenth, twenty twenty-six."
+    },
+    {
+      "speaker": "Maya",
+      "text": "OpenAI’s paper on the A B C conjecture led today’s Hacker News slate, and there’s a separate set of proof checks that all passed. Which sounds like the end of the story."
     },
     {
       "speaker": "Theo",
-      "text": "And we have a packed slate today. Seagate has sold out every single hard drive for next year, AI code assistants are verifying millennium math problems, and Simon Willison found a way to bypass OAuth entirely."
+      "text": "Until you ask what, exactly, passed."
     },
     {
       "speaker": "Maya",
-      "text": "Let's dive right in."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Starting right at the top of the board with a story that hit Hacker News hard this weekend: Seagate has officially sold out all of next year's hard disk drive supply."
+      "text": "Then Casey Handmer finds apparent image reuse in Alzheimer’s papers for less than a hundred dollars in tokens. And Seagate says next year’s hard drive production is already spoken for."
     },
     {
       "speaker": "Theo",
-      "text": "All of it. A full year out."
+      "text": "Let’s start with what that green checkmark actually buys you."
     },
     {
       "speaker": "Maya",
-      "text": "Every single drive they can reasonably make, and according to their CFO, they keep raising prices to test demand and haven't even found the ceiling yet."
+      "text": "Okay, two things to put side by side. An abc conjecture preprint in OpenAI’s math repository led the Hacker News slate. And Andrew Sutherland at MIT posted the results of checking OpenAI’s extended Riemann hypothesis files in Lean."
     },
     {
       "speaker": "Theo",
-      "text": "Must be nice. Gross margins surging from twenty percent up to sixty percent amid a fourteen-quarter shortage."
+      "text": "And the checks passed?"
     },
     {
       "speaker": "Maya",
-      "text": "Think about that for a second if you're a product manager or infrastructure planner. We talk so much about flashy AI accelerators and GPUs, but the raw gravity of storing all the data those models generate and ingest is running into a massive physical wall."
+      "text": "Every one he reported. Sutherland ran the checks with Claude Code, and the proof code ran in a sandbox with no network access. Lean’s kernel accepted every module it replayed, including modules from the abc proof that had been built on the same machine."
     },
     {
       "speaker": "Theo",
-      "text": "Well, part of the issue is that spinning rust is undergoing a painful transition. They are ramping up HAMR technology—Heat-Assisted Magnetic Recording—which needs way more factory space and specialized equipment to build."
+      "text": "Okay, that’s not a decorative checkmark."
     },
     {
       "speaker": "Maya",
-      "text": "Right, and their roadmap is pushing toward thirty, forty, even fifty terabyte drives, but the manufacturing bottleneck is real. The cost-per-terabyte improvement has slowed down from the mid-teens to just five or six percent."
+      "text": "No! And you can see what was checked. For the Riemann hypothesis itself, the challenge uses the definition in Lean’s Mathlib library: the nontrivial zeros of the zeta function all have real part one half."
     },
     {
       "speaker": "Theo",
-      "text": "Here is my skeptical takeaway though: when a hardware supplier tells you they haven't found a price ceiling yet, what they actually mean is their enterprise customers have zero negotiating leverage because the alternative is shutting down their data pipelines."
+      "text": "Right. But Lean checks the statement it’s given. It doesn’t read the paper, look back at the code, and go, ‘Yep, same thing.’"
     },
     {
       "speaker": "Maya",
-      "text": "It is classic supply-chain dominance, but it also highlights how fragile our modern cloud infrastructure assumptions are when physical manufacturing can't keep pace with software-driven demand."
+      "text": "And Sutherland says exactly where his checks stop: they verify the statements in OpenAI’s challenge files. Whether those statements match what the papers claim is a separate question."
     },
     {
       "speaker": "Theo",
-      "text": "So if you are budgeting for petabyte-scale storage next year, I hope your finance team is sitting down."
+      "text": "Lean, tragically, cannot attend the product requirements meeting."
     },
     {
       "speaker": "Maya",
-      "text": "Seriously. And speaking of pushing heavy computational limits to solve seemingly impossible scaling problems, guess what researchers are using AI for next."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Math proofs. Specifically, Andrew Sutherland at MIT used Claude Code to check the extended Riemann hypothesis."
+      "text": "Which is where this gets useful if you’re building with agents. Imagine it writes a feature and the tests. All green tells you the feature passed those tests. It doesn’t tell you the tests cover the promise you made to the customer."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, the actual Riemann hypothesis? As in the million-dollar Millennium Prize problem?"
+      "text": "So keep the green check. Just ask for a second sign-off: who compared the thing we checked with the thing we’re claiming?"
     },
     {
       "speaker": "Maya",
-      "text": "Not quite solved in the traditional sense, but checked! He ran a massive formal verification in Lean using OpenAI's math family challenge files."
+      "text": "And that’s a different job from hitting run again."
     },
     {
       "speaker": "Theo",
-      "text": "Ah, okay. That's a crucial distinction. We are talking about formal verification of statements, not someone waking up and finding the holy grail of number theory."
+      "text": "Right. And sometimes the job is checking whether two things that are supposed to be different are actually different."
     },
     {
       "speaker": "Maya",
-      "text": "Still, look at the scale. The solution modules come to 1,081 modules and nearly 200,000 lines of Lean code, all checked on a 192-core AWS machine with zero network access."
+      "text": "That's what Casey Handmer set out to do in Alzheimer's research. He'd been building a tool to audit astrophysics papers, and he pointed it at a different field. His write-up got five hundred sixty-one points on Hacker News."
     },
     {
       "speaker": "Theo",
-      "text": "Right, and that's the real engineering headline here. Claude Code helping generate or structure the proof is neat, but the Lean kernel and lean4lean replayed every single module and accepted them all."
+      "text": "And what did it find?"
     },
     {
       "speaker": "Maya",
-      "text": "Why does that matter for product builders who aren't sitting around dreaming of prime numbers?"
+      "text": "Handmer reports apparent image reuse in papers from seventeen of the two hundred most-cited Alzheimer's research groups. That's on less than a hundred dollars in tokens, plus a few days on one desktop graphics card."
     },
     {
       "speaker": "Theo",
-      "text": "Because it's the ultimate test case for deterministic correctness with AI assistance. If you can use an LLM-driven coding agent to help construct 200,000 lines of mathematically rigorous, machine-checked logic without introducing soundness bugs, that changes how we think about complex system specs."
+      "text": "Huh. That's cheap enough to try. Not cheap enough to skip the checking."
     },
     {
       "speaker": "Maya",
-      "text": "Hold on, what's the catch? Sutherland's notes explicitly mention a caveat about the challenge files, right?"
+      "text": "And the checking is the good part. He names the papers and the specific figure panels, puts them side by side, and reports how closely the pixels match. You can go back to the journal files yourself."
     },
     {
       "speaker": "Theo",
-      "text": "Spot on. He notes that whether the statements in OpenAI's challenge files actually capture what the original papers claim is a completely separate question. The machine checks that the math checks out, but not that the prompt meant what you think it meant."
+      "text": "So you can check whether the same image data shows up under two different descriptions—say, as two different specimens or treatments. You can't look at those pixels and tell who put them there, how it happened, or whether anyone meant to deceive."
     },
     {
       "speaker": "Maya",
-      "text": "Classic semantics gap. The AI can write the rigorous proof, but you still have to verify that you asked the right question."
+      "text": "Right. And it's worth checking because Handmer points to cases where unreliable work in this field was followed by years of research. If you're building a product, imagine finding out two supposedly independent tests in a launch review used the same screenshot."
     },
     {
       "speaker": "Theo",
-      "text": "Exactly. It's like writing a pristine, 100-percent covered test suite for a requirement that completely misunderstands the user's business needs. The compiler is happy, but you might still be building the wrong rocket."
+      "text": "My favorite kind of independent evidence: the kind that travels in pairs."
     },
     {
       "speaker": "Maya",
-      "text": "Even so, watching AI toolchains move into heavy formal systems is wild. And speaking of moving fast on the web architecture side, Simon Willison has been up to some interesting identity work."
+      "text": "Okay, but then Handmer goes bigger. He estimates that around ninety percent of research errors go undiscovered."
     },
     {
       "speaker": "Theo",
-      "text": "Ah yes, Simon and his endless advent calendar. What did he build this time?"
+      "text": "That's not what the side-by-sides measure. That estimate comes from a comparison with existing rates of discovery, correction, and retraction. And seventeen groups with flagged papers doesn't tell you what share of all Alzheimer's papers contain errors."
     },
     {
       "speaker": "Maya",
-      "text": "He released a brand new authentication plugin called datasette-auth-atproto zero point one. It lets users sign in to any Datasette instance using their Bluesky account or any other AT Protocol identifier."
+      "text": "So if I'm the PM building this, what's the feature you'd ship?"
     },
     {
       "speaker": "Theo",
-      "text": "Wait, really?"
+      "text": "Give the reviewer the two original panels, exactly where they came from, and why they matched. Make it easy to verify one flag. Don't turn a pile of flags into a verdict."
     },
     {
       "speaker": "Maya",
-      "text": "Really! And honestly, the killer feature here is zero setup. If you've ever set up OAuth with GitHub or Google, you know the pain of wandering through labyrinthine developer dashboards just to get a client ID and secret."
+      "text": "And those original panels have to live somewhere. Which brings us to a big Hacker News story: Seagate says it’s already sold out of the hard drive volume it expects to produce next year."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, tell me about it. Redirect URIs, callback scopes, tokens expiring—it is genuinely one of the most annoying parts of spinning up a quick internal tool."
+      "text": "Next year. As in, before it starts."
     },
     {
       "speaker": "Maya",
-      "text": "Right? Simon points out that with this plugin, you just install it and it works straight away. No third-party provider configuration needed at all."
+      "text": "Yep. Finance chief Gianluca Romano says Seagate has committed all the volume it thinks it can reasonably make, with quantities, delivery schedules and prices set. If it finds extra capacity during a quarter, it offers that volume at a higher price."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, I'll give him that. Decentralized identity protocols finally doing something practical for local developer tooling is a nice change of pace from crypto whitepapers."
+      "text": "So the emergency aisle has surge pricing."
     },
     {
       "speaker": "Maya",
-      "text": "The UX feels a lot like OpenAI's login, where you type in a URL-like identifier—like your Bluesky handle—to kick off the flow. Simon's handle is simonwillison.net, which acts as his AT Protocol identity."
+      "text": "Pretty much. Romano says they raise the price a bit to see where buyers push back. So far, they haven’t found that point. He says supply has trailed demand for fourteen straight quarters, and Seagate’s gross margin has gone from around twenty percent to sixty percent."
     },
     {
       "speaker": "Theo",
-      "text": "That part is clever. But let's look at the trade-off here as a product manager. You're tying your internal app's auth entirely to the AT Protocol ecosystem and Bluesky's infrastructure availability."
+      "text": "Oof. Though 'we haven’t found the ceiling' isn’t the same as 'there is no ceiling.'"
     },
     {
       "speaker": "Maya",
-      "text": "True, but for internal tools, personal data dashboards, or side projects where you just want to gate access to trusted people without building a user database, it's frictionless."
+      "text": "Right. Now here’s the part I find interesting: Seagate expects drives that use heat-assisted magnetic recording to account for about half the storage capacity it ships to data centers by the end of this quarter. A denser drive means more room in the same slot."
     },
     {
       "speaker": "Theo",
-      "text": "Sure, for a side project, go wild. But if my enterprise team starts asking to authenticate via decentralized microblogging handles, I might have a few questions for security."
+      "text": "But can you actually get the drive? Romano says these take longer to make, which means more equipment and more factory space. More terabytes per drive doesn’t automatically mean more terabytes available to you when you need them."
     },
     {
       "speaker": "Maya",
-      "text": "Fair enough. But you have to admit, skipping the Google OAuth setup wizard is a massive win for indie hacking velocity."
+      "text": "So imagine you’re the PM promising customers they can keep their data around longer. Before you put a date on that feature, ask your storage provider what capacity is already committed to you, when it’ll be available, and at what price."
     },
     {
       "speaker": "Theo",
-      "text": "Can't argue with saving an hour of dashboard clicking. What else is on the docket?"
+      "text": "And price the feature without assuming you’ll get a deal on extra capacity. Romano says Seagate’s cost per terabyte fell only about five to six percent last quarter, versus declines in the mid-teens before. Even the factory math isn’t improving as fast as it was."
     },
     {
       "speaker": "Maya",
-      "text": "Well, staying on the theme of technical investigations, let's talk about scientific integrity and some fascinating detective work happening in Alzheimer's research papers."
+      "text": "Exactly. Plan around what’s booked. Treat anything extra as a bonus, not a launch dependency."
     },
     {
       "speaker": "Theo",
-      "text": "Ah, yes. Casey Handmer pointing his automated science error discovery engine at the medical literature."
+      "text": "And don't put a firmware fix in the 'booked' column until you know it actually shipped for your router."
     },
     {
       "speaker": "Maya",
-      "text": "And for less than one hundred dollars in LLM tokens and a few days on a single desktop GPU, he found pretty obvious image recycling in seventeen of the top two hundred most-cited Alzheimer's research groups."
+      "text": "That's the question behind a report that drew attention on Hacker News. Mohammed al-Ramadany found serious flaws in MediaTek's proprietary Wi-Fi access point driver, including ways to join a password-protected network without the password. He also reported that WPA3 session keys could be recovered."
     },
     {
       "speaker": "Theo",
-      "text": "For the cost of a nice dinner out. Incredible."
+      "text": "On which router?"
     },
     {
       "speaker": "Maya",
-      "text": "Right? He notes that the National Institutes of Health spends about one hundred and twenty-four dollars every single second on Alzheimer's research. This whole audit cost less than one second of their budget."
+      "text": "His own G L.iNet G L-M T six thousand, running stock firmware version four point eleven point four. He tested over the air. He says the same driver ships in stock firmware from several brands, but that's not the same as testing every model or firmware build."
     },
     {
       "speaker": "Theo",
-      "text": "Ouch."
+      "text": "Right. A list of brands isn't an affected-device list."
     },
     {
       "speaker": "Maya",
-      "text": "And remember, this is a field that's already wracked by high-profile scandals, retractions, and decades of stagnant progress on treatments despite staggering resources."
+      "text": "And here's why it matters if you build connected products. Al-Ramadany says MediaTek fixed one of the flaws in a later version of the driver source, but he didn't find that fix in any of the seven point six series firmware images he examined."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, let's keep perspective here. Image duplication can be sloppy lab management, copy-paste errors in figures during crunch time, or straight-up fraud. Handmer is careful to say he's just flagging pixel matches, not proving malicious intent."
+      "text": "The source code got the memo. The routers, apparently, did not."
     },
     {
       "speaker": "Maya",
-      "text": "True, but his point is that ninety percent of research errors remain undiscovered because peer review basically relies on humans squinting at PDFs."
+      "text": "At least not in the images he checked. So if you own one of these routers, start with the exact model and installed firmware. Check the vendor's security advisories and release notes, and if they're vague, ask support which build fixes the reported issues. 'You're on the latest version' doesn't answer that."
     },
     {
       "speaker": "Theo",
-      "text": "Sure, but let's talk about the product angle for a second. If you're building software tools for compliance, legal discovery, or internal audits, this is the exact same pattern. Unstructured data, massive volume, low human verification bandwidth, and high stakes."
+      "text": "And OpenWrt?"
     },
     {
       "speaker": "Maya",
-      "text": "Oh, totally. It's an automated auditing pipeline built by a solo developer using commodity hardware and API calls. That's a massive indie hacker play."
+      "text": "Al-Ramadany points to OpenWrt with the open-source M T seventy-six driver as an alternative for many of these routers. Check that OpenWrt supports your exact model and hardware revision, and confirm which driver it uses before switching."
     },
     {
       "speaker": "Theo",
-      "text": "Except the defensibility is terrifyingly low. If Casey can do this for a hundred bucks on a desktop, why aren't university publishers running these checks continuously before paper acceptance?"
+      "text": "Same question for the product team, really: can support name the build customers should install? If all they can point to is a source patch, there's still work to do."
     },
     {
       "speaker": "Maya",
-      "text": "Because legacy systems move at geologic speeds, Theo. That's always the gap."
+      "text": "And sometimes the customer’s question is even simpler: wait, I can install this? Microsoft announced the Web Install API for Edge and other Chromium-based browsers, and it got traction on Hacker News."
     },
     {
       "speaker": "Theo",
-      "text": "Fair enough. But it does make you wonder how many enterprise codebases or financial compliance reports are running on similarly fragile foundations where nobody checked the underlying pixels, or lines of logic, because everyone assumed someone else already did."
+      "text": "So I can stop telling people to hunt for a tiny icon in the address bar?"
     },
     {
       "speaker": "Maya",
-      "text": "A sobering thought for a Sunday. But speaking of things being installed where they maybe shouldn't be, let's look at how the web is changing how we ship software to desktops."
+      "text": "Yep. A web app can put an install button right in its own interface. Developers can drop in a browser-provided button or use the browser API for more control over how they offer it."
     },
     {
       "speaker": "Theo",
-      "text": "Ah, the eternal quest to make Progressive Web Apps actually feel like real apps instead of just websites you accidentally bookmarked."
+      "text": "Over how they offer it. Not whether I’ve agreed to it."
     },
     {
       "speaker": "Maya",
-      "text": "It is a struggle! But Microsoft and the Chromium team just rolled out something called the Web Install API in Edge and other Chromium browsers, and it might actually fix the discovery problem."
+      "text": "Right. You click, the browser takes over, and the site can’t silently install anything. In Edge, the installed app gets its own window and its own icon in the Start menu and taskbar, but Edge still runs it behind the scenes."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, really? What did they change this time?"
+      "text": "Okay, that’s useful."
     },
     {
       "speaker": "Maya",
-      "text": "Instead of relying on that tiny little install icon hiding in the browser's address bar that nobody ever notices, developers can now put a native install button directly into their own user interfaces."
+      "text": "And here’s the bit I didn’t expect: a catalog can offer to install somebody else’s web app. Microsoft’s demo lets you find an app and start the browser’s install flow without leaving the catalog page."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that is clever. Let developers control the onboarding flow where users are actually looking."
+      "text": "Oh, that’s clever. Discovery and installation in the same place. But now every product team gets to ask, ‘What if we put the button above the fold?’"
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. They added an HTML install element you can just drop in, or a full JavaScript API using navigator.install if you want more control over the custom design."
+      "text": "And you’re about to move it under the floorboards."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, I will give them that. The address bar icon was basically a dark pattern of obscurity. Users shouldn't need a map to install a web app they use every day."
+      "text": "Only if the first thing I see is a pitch to install an app I haven’t used yet."
     },
     {
       "speaker": "Maya",
-      "text": "And it goes beyond just individual sites. The API also lets store websites trigger the installation of other web apps."
+      "text": "Fair. Imagine it’s a dashboard you open every morning. Offering to put it on the taskbar solves a problem you already have. On the first visit, you’re still figuring out whether the dashboard solves anything."
     },
     {
       "speaker": "Theo",
-      "text": "A web-based app store where you can actually click install and have it populate your taskbar without getting redirected or downloading an executable. That sounds useful."
+      "text": "So before you decide where the button goes, finish this sentence: ‘Installing helps you because…’ If the answer is ‘because it helps our install numbers,’ maybe leave it in the browser."
     },
     {
       "speaker": "Maya",
-      "text": "Right? Imagine you run a productivity suite or a SaaS catalog. You can now build your own curated directory page, and users can install items straight from your catalog page without leaving the site."
+      "text": "And leaving it in the browser also leaves the final tap with the person doing the installing. Now imagine the button's on a device held by the person who gets measured on whether you tap it."
     },
     {
       "speaker": "Theo",
-      "text": "Hold on though—does the browser still keep its protective walls up, or are we opening the floodgates to random drive-by installs?"
+      "text": "Oh, that's awkward."
     },
     {
       "speaker": "Maya",
-      "text": "No, Microsoft explicitly notes that the browser remains entirely in control of the flow, and user intent is still mandatory. It won't silently install anything on your machine."
+      "text": "This Apple Store story got traction on Hacker News. MacRumors reported allegations that some employees enrolled customers in auto-renewing trials without their informed consent, in some cases tapping Agree themselves."
     },
     {
       "speaker": "Theo",
-      "text": "Good. Because if any marketing landing page could suddenly pop a native taskbar icon onto my machine without a clear user gesture, I would lose my mind."
+      "text": "Wait, on whose screen?"
     },
     {
       "speaker": "Maya",
-      "text": "Trust me, nobody wants that dystopian web back. But for PMs building SaaS tools, this is a massive win for activation metrics."
+      "text": "The employee's. If a customer opts into Apple's personalized shopping experience, the employee can see which offers they're eligible for. Agree and Decline are on the store device, and the customer's saved payment method is already available."
     },
     {
       "speaker": "Theo",
-      "text": "Why's that?"
+      "text": "So that first yes is for personalized shopping, not for a subscription."
     },
     {
       "speaker": "Maya",
-      "text": "Because desktop retention is always higher than browser-tab retention. If you can get a user to click a nice, prominent in-app button and land an icon right in their Windows Start menu or taskbar, they are way more likely to come back tomorrow."
+      "text": "Exactly. One offer is three months of Apple One. If you don't cancel before the trial ends, Apple charges you. And yes, there's an activation email, but you might not realize it means you've signed up for something that renews."
     },
     {
       "speaker": "Theo",
-      "text": "Fair enough. It bridges that annoying gap where the web app is technically capable of running standalone, but users just leave it buried in a tab graveyard behind fifty other tabs."
+      "text": "An email is a receipt, not a time machine."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. It is available in Edge and Chromium right now, so if you are shipping a web product, it is definitely time to look at updating your manifest and adding a proper install button."
+      "text": "Consumer advocate Louis Rossmann shared unverified accounts from people who said they'd seen this as Apple Store employees. MacRumors later reported that Apple dropped a target in at least some U.S. stores: forty percent of each employee's device buyers signing up for at least one subscription. Apple also reportedly sent a memo reminding staff to get consent."
     },
     {
       "speaker": "Theo",
-      "text": "Just make sure it doesn't blink or scream at users to install it on page load, or they'll bounce immediately."
+      "text": "That doesn't tell us how often it happened. But imagine you're the PM looking at that conversion rate. Can you tell which taps were the customer's?"
     },
     {
       "speaker": "Maya",
-      "text": "A very wise product caveat. Speaking of things lurking where they shouldn't be, let's talk about some serious hardware vulnerabilities that just dropped."
+      "text": "I'd let the employee explain the offer, then ask the customer to confirm it on their own device, with the renewal price right there."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, this one is an absolute horror show. Mohammed al-Ramadany posted a security advisory on oss-security detailing severe vulnerabilities in MediaTek's proprietary mt_wifi access point driver."
+      "text": "And if the rate drops, don't immediately call that friction. Ask whether the old number was measuring demand or just counting taps."
     },
     {
       "speaker": "Maya",
-      "text": "Right, and this hit the top of Hacker News with over three hundred and fifty points. Because it's shipping in the stock firmware of routers people actually buy—like GL.iNet, ASUS, Xiaomi, TP-Link, and Cudy."
+      "text": "Here's some friction I'd happily get rid of: the taps you make in somebody else's dashboard before your users can even sign in."
     },
     {
       "speaker": "Theo",
-      "text": "And the list of flaws is genuinely staggering. We're talking WPA2 and WPA3 authentication bypasses, SAE key recovery, pre-auth denial of service, and unauthenticated frame injection."
+      "text": "Now those taps I won't miss."
     },
     {
       "speaker": "Maya",
-      "text": "Wait, walk me through how bad the bypass is. Can someone just walk up to a router and get on the Wi-Fi?"
+      "text": "Simon Willison released a new authentication plug-in for Datasette. Install it and people can sign in with a Bluesky account, or another compatible AT Protocol identity. They kick off sign-in by entering their handle, which can look like a web address."
     },
     {
       "speaker": "Theo",
-      "text": "Basically, yes. Because mt_wifi runs authentication, the four-way handshake, SAE, and WPS inside the kernel instead of using hostapd, it has custom logic. And that custom logic is broken in multiple creative ways."
+      "text": "Okay, but what's the operator doing before that works?"
     },
     {
       "speaker": "Maya",
-      "text": "Yikes."
+      "text": "That's the good part. With the GitHub plug-in, you'd first go into GitHub's dashboard and configure your OAuth integration. Willison calls those dashboards labyrinthine. With this one, you install the plug-in and sign-in starts working. There's no provider dashboard setup."
     },
     {
       "speaker": "Theo",
-      "text": "For instance, an association request carrying a specific WPS vendor element is accepted without validating its RSN element, on any network with a visible SSID. That lets an attacker start a handshake where the pairwise master key is literally thirty-two zero bytes."
+      "text": "No ceremonial hunt for the settings tab?"
     },
     {
       "speaker": "Maya",
-      "text": "Thirty-two zero bytes. As in, zero security at all."
+      "text": "Not this time."
     },
     {
       "speaker": "Theo",
-      "text": "Zero security. The handshake completes after just thirty-two to forty guesses, followed by a DHCP lease. It works on WPA3-only networks requiring Protected Management Frames, and on WPA2-PSK."
+      "text": "I'll allow it. Though I'd put a big asterisk on 'you're done.' You're done setting up sign-in. You're not done deciding what someone gets to do after they sign in."
     },
     {
       "speaker": "Maya",
-      "text": "That is terrifying. And what about the WPA3 session keys? I saw something in the notes about passive recovery using a linear feedback shift register."
+      "text": "Right. Willison's Advent video introduces Datasette permissions alongside the plug-in. Imagine you're putting a dataset in front of a small group of reviewers. Someone shows up with a perfectly valid Bluesky identity. Do they get to see the data, or were you only trying to let invited reviewers in?"
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that's the kicker. The AP's SAE rand and mask are generated using a thirty-two-bit LFSR seeded once from system ticks. Because of how it's implemented, searching all two to the thirty-two states takes about ten seconds on commodity hardware. That gives you the PMK of a captured WPA3 login completely passively, without ever needing the password."
+      "text": "Exactly. Knowing who showed up doesn't tell you whether they're on the guest list."
     },
     {
       "speaker": "Maya",
-      "text": "Ten seconds. Ten seconds to crack a WPA3 session key because of a predictable pseudo-random number generator."
+      "text": "And that's why I'd split this into two acceptance checks. First, can a reviewer sign in? Second, can a signed-in person who isn't a reviewer see anything they shouldn't? A beautiful demo of the first one tells you nothing about the second."
     },
     {
       "speaker": "Theo",
-      "text": "And let's not forget the predictable group key, where the group master key equals the group nonce—a classic mistake that was documented back in twenty-sixteen, just resurrected here for old time's sake."
+      "text": "I'd make that second check before sharing the link. 'Sign in with Bluesky' is a nice front door. It's not a policy about who gets past it."
     },
     {
       "speaker": "Maya",
-      "text": "So why does this matter for builders and product teams listening right now? Most of us aren't writing Wi-Fi drivers."
+      "text": "And the interesting thing about that front door is that it says Bluesky, but your identity doesn't have to come from Bluesky."
     },
     {
       "speaker": "Theo",
-      "text": "It matters because of proprietary blobs versus open source. The researcher points out that unlike mt_wifi, the open source mt76 driver doesn't have these specific madnesses, and the practical fix for many of these routers is flashing OpenWrt."
+      "text": "That front-door distinction is useful for another project that got attention on Hacker News: PlainWeb. It asks who runs the web once you're inside. I want to know who lets you in."
     },
     {
       "speaker": "Maya",
-      "text": "Right. It's a vivid reminder that when hardware vendors roll their own proprietary crypto or authentication stacks inside the kernel to save overhead or ship fast, they often bypass decades of hard-won security standards like hostapd."
+      "text": "PlainWeb is a peer-to-peer web built in Rust. You can publish a site, claim a name, and search for what other people have published. The network splits up the work of indexing, ranking, and verifying across its nodes instead of sending it all to a central search engine."
     },
     {
       "speaker": "Theo",
-      "text": "Inventing your own crypto or handshake handling is a rite of passage for junior engineers, and apparently also for multi-billion-dollar chipmakers. Except when chipmakers do it, millions of home networks get compromised."
+      "text": "Okay, that's neat."
     },
     {
       "speaker": "Maya",
-      "text": "So our sharp takeaway here: if you're deploying hardware with MediaTek chipsets, or if you build IoT devices that rely on vendor-supplied Wi-Fi blobs, audit how updates are delivered. Because waiting for a vendor firmware patch might mean waiting forever for code that may never actually land."
-    },
-    {
-      "speaker": "Maya",
-      "text": "That is everything we have time for today. One thing to watch this week is how hardware shortages ripple across secondary cloud providers."
+      "text": "Right? Search isn't an add-on somebody has to host. It's part of how the network works. But imagine you're a stranger on the public internet, opening PlainWeb for the first time. How do you find even one other person?"
     },
     {
       "speaker": "Theo",
-      "text": "Check your routers, patch your software, and we'll see you tomorrow."
+      "text": "The default path uses a signed list that currently points to one public seed. You connect to that seed, then peers start sharing information about other peers. The seed gets you introduced. It doesn't have to sit there and chaperone your searches."
+    },
+    {
+      "speaker": "Maya",
+      "text": "A very restrained chaperone."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure, but if that seed goes down, a newcomer relying on the default path can't make that first connection. That's a different failure from the whole network going down."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So add another seed?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "You can run one. But to get it on the default list, a maintainer has to sign the updated list with the release key. A list you sign yourself won't be accepted by clients expecting the current signer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ah, two different bottlenecks."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. A second seed gives newcomers a backup address. It doesn't change who decides which addresses newcomers get by default."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And if you're building something like this, test the experience from a fresh install, not just from a node that's already connected. Can a new user get in when the default seed is down? That's a much more useful question than asking whether the whole thing is decentralized."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same test, different table. What happens when your perfectly tuned demo lands in somebody else's dining room?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, I love this one. TableTop Beamer is a hobby project that uses a ceiling-mounted projector to put animated effects right onto a board game. Say there's a fire in one room. You tap that room on your phone, and the fire appears on the board."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, a reason to look at your phone during game night."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And your phone doesn't have to show what everybody else sees. It's the dashboard. A separate browser on a Raspberry Pi sends just the animations to the projector, warped to fit the board. You can even tweak the speed or sound as you play."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's an optional camera. It can help line up the projection, and in Nemesis and Nemesis Lockdown, a local detector can spot pieces, tokens and track positions so effects respond to what's happening in the game."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Here's the catch. All the current Nemesis training images come from the creator's setup. Same table, camera angle, lighting and projector. Get the projection lined up at your place and the detector can still misread a piece. Those are two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And I wouldn't even call the phone a fallback. If I'm running the game, maybe I want to wait until everybody goes quiet before I set off an alarm."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Remind me never to let you run game night."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But that's the product question I'd ask. If you turn recognition off, do people still want to use the thing? Here, you can run a whole session tapping rooms from your phone. You don't need the camera to get the effect you came for."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So I'd test two things separately. First, is it fun to cue the effects yourself? Then, on a table the detector hasn't seen, does automation save you more attention than it costs you in checking what it got wrong?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: whether mathematicians can connect the statements Andrew Sutherland checked in Lean to the claims in the papers. His checks are done. He’s explicit that this other question is still open."
+    },
+    {
+      "speaker": "Theo",
+      "text": "It’s the same question I’d ask before shipping on a green test suite: do the tests cover the promise we made, or just the thing we wrote down?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s The Daily Brief. Enjoy the rest of your Sunday."
+    },
+    {
+      "speaker": "Theo",
+      "text": "See you tomorrow."
     }
   ],
   "stories": [
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "I found re-used images in Alzheimer's papers",
+      "source": "Hacker News",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "source": "Hacker News",
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
-      "headline": "The extended Riemann hypothesis",
+      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/erh/"
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+      "headline": "Installing PWA just became way easier",
+      "source": "Hacker News",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "headline": "Apple Store subscription trial sign-ups",
+      "source": "Hacker News",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
     },
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -405,19 +510,14 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "I found re-used images in Alzheimer's papers",
+      "headline": "Show HN: Building a peer to peer \"internet\"",
       "source": "Hacker News",
-      "url": "https://science.caseyhandmer.com/alzheimers/"
+      "url": "https://github.com/plainprince/pwb"
     },
     {
-      "headline": "Installing PWA just became way easier",
+      "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "Hacker News",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-    },
-    {
-      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "source": "Hacker News",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      "url": "https://github.com/McFredward/TableTop-Beamer"
     }
   ],
   "chapters": [
@@ -427,8 +527,35 @@
       "links": []
     },
     {
-      "title": "Seagate Sells Out Next Year's HDD Supply",
-      "line": 3,
+      "title": "What did Lean actually prove?",
+      "line": 5,
+      "links": [
+        {
+          "headline": "The abc conjecture [pdf]",
+          "source": "Hacker News",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        },
+        {
+          "headline": "The extended Riemann hypothesis",
+          "source": "Hacker News",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ]
+    },
+    {
+      "title": "An audit spots recycled images",
+      "line": 16,
+      "links": [
+        {
+          "headline": "I found re-used images in Alzheimer's papers",
+          "source": "Hacker News",
+          "url": "https://science.caseyhandmer.com/alzheimers/"
+        }
+      ]
+    },
+    {
+      "title": "Seagate sells out next year",
+      "line": 29,
       "links": [
         {
           "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -438,19 +565,41 @@
       ]
     },
     {
-      "title": "Checking the Extended Riemann Hypothesis with AI",
-      "line": 14,
+      "title": "A router driver under scrutiny",
+      "line": 40,
       "links": [
         {
-          "headline": "The extended Riemann hypothesis",
+          "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
           "source": "Hacker News",
-          "url": "https://math.mit.edu/~drew/erh/"
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
         }
       ]
     },
     {
-      "title": "Datasette Gets Sign in with Bluesky",
-      "line": 27,
+      "title": "Web apps get install buttons",
+      "line": 51,
+      "links": [
+        {
+          "headline": "Installing PWA just became way easier",
+          "source": "Hacker News",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Who tapped agree at Apple?",
+      "line": 63,
+      "links": [
+        {
+          "headline": "Apple Store subscription trial sign-ups",
+          "source": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+        }
+      ]
+    },
+    {
+      "title": "Bluesky sign-in comes to Datasette",
+      "line": 75,
       "links": [
         {
           "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -465,45 +614,34 @@
       ]
     },
     {
-      "title": "Finding Reused Images in Alzheimer's Papers",
-      "line": 41,
+      "title": "A decentralized web’s front door",
+      "line": 88,
       "links": [
         {
-          "headline": "I found re-used images in Alzheimer's papers",
+          "headline": "Show HN: Building a peer to peer \"internet\"",
           "source": "Hacker News",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "url": "https://github.com/plainprince/pwb"
         }
       ]
     },
     {
-      "title": "The New Web Install API for PWAs",
-      "line": 55,
+      "title": "A board game gets projection",
+      "line": 100,
       "links": [
         {
-          "headline": "Installing PWA just became way easier",
+          "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
           "source": "Hacker News",
-          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-        }
-      ]
-    },
-    {
-      "title": "MediaTek Wi-Fi Driver Vulnerabilities",
-      "line": 75,
-      "links": [
-        {
-          "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "source": "Hacker News",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+          "url": "https://github.com/McFredward/TableTop-Beamer"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "line": 93,
+      "line": 111,
       "links": []
     }
   ],
-  "word_count": 2440,
+  "word_count": 2934,
   "date": "2026-12-13",
-  "writer": "gemini"
+  "writer": "openrouter:openai/gpt-6.2-sol"
 }
