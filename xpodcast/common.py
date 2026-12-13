@@ -32,11 +32,18 @@ def gemini_generate(model: str, body: dict[str, Any], timeout: int = 300) -> dic
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY is not set (get a free key at https://aistudio.google.com/apikey)")
-    for _ in range(2):
+    import time
+
+    for attempt in range(6):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         resp = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=timeout)
         if resp.status_code == 200:
             return resp.json()
+        if resp.status_code in (429, 500, 503) and attempt < 5:  # free-tier rate limit / transient
+            wait = 15 * (attempt + 1)
+            log.warning("Gemini %s for %s; retrying in %ss", resp.status_code, model, wait)
+            time.sleep(wait)
+            continue
         suggested = re.search(r"use (?:models/)?([\w.\-]+) for", resp.text) if resp.status_code == 404 else None
         if suggested and suggested.group(1) != model:
             log.warning("Gemini model %s retired; retrying with %s (update config.yaml)", model, suggested.group(1))

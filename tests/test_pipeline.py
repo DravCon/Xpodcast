@@ -162,29 +162,45 @@ def test_gemini_retired_model_fallback(monkeypatch):
     assert "new-model-lite:generateContent" in calls[-1]
 
 
-def test_short_draft_triggers_one_longer_retry(cfg, monkeypatch):
-    def lines(n):
-        return [{"speaker": "Maya" if i % 2 else "Theo", "text": "word " * 20} for i in range(n)]
+def _fake_writer(seg_words: int, n_segments: int = 7):
+    """Fake model: first call returns a plan, later calls return segments of `seg_words` words."""
+    calls = []
 
-    drafts = iter([{"title": "t", "summary": "s", "lines": lines(10), "stories": []},
-                   {"title": "t", "summary": "s", "lines": lines(80), "stories": []}])
-    seen = []
-    monkeypatch.setattr(write, "write_with_gemini", lambda s, m, sc, mo: seen.append(m) or next(drafts))
+    def fake(system, user, schema, model):
+        calls.append(user)
+        if "segments" in schema["properties"]:
+            return {
+                "title": "T", "summary": "S",
+                "segments": [{"items": [1 + (i % 2), 99], "headline": f"Story {i}", "angle": "a"}
+                             for i in range(n_segments)],
+                "intro_lines": [{"speaker": "Maya", "text": "word " * 90}],
+                "outro_lines": [{"speaker": "Theo", "text": "word " * 80}],
+            }
+        n = seg_words // 20
+        return {"lines": [{"speaker": "Maya" if i % 2 else "Theo", "text": "word " * 20} for i in range(n)]}
+    return fake, calls
+
+
+def _digest():
+    return {"items": [Item("Simon Willison", "A", "https://a", "2026-12-13T00:00:00+00:00", handle="simonw").to_dict(),
+                      Item("Hacker News", "B", "https://b", "2026-12-13T00:00:00+00:00", points=300).to_dict()]}
+
+
+def test_segmented_script_lands_in_range(cfg, monkeypatch):
+    fake, calls = _fake_writer(seg_words=320)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
     monkeypatch.setenv("XPODCAST_WRITER", "gemini")
-    digest = {"items": [Item("S", "T", "https://u", "2026-12-13T00:00:00+00:00").to_dict()]}
-    script = write.run_write(cfg, digest, date(2026, 12, 13))
-    assert script["word_count"] == 1600 and len(seen) == 2 and "far too short" in seen[1]
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    assert len(calls) == 1 + 7                     # plan + one call per segment
+    assert 2100 <= script["word_count"] <= 2800    # 15-20 minutes
+    assert "segment 3 of 7" in calls[3] and "Story 2" in calls[3]
+    assert "Item 99" not in calls[1]               # bad item numbers are ignored
+    assert [s["url"] for s in script["stories"]] == ["https://a", "https://b"]
 
 
-def test_long_draft_asks_to_cut(cfg, monkeypatch):
-    def lines(n):
-        return [{"speaker": "Maya" if i % 2 else "Theo", "text": "word " * 20} for i in range(n)]
-
-    drafts = iter([{"title": "t", "summary": "s", "lines": lines(200), "stories": []},
-                   {"title": "t", "summary": "s", "lines": lines(125), "stories": []}])
-    seen = []
-    monkeypatch.setattr(write, "write_with_gemini", lambda s, m, sc, mo: seen.append(m) or next(drafts))
+def test_overlong_script_drops_last_segments(cfg, monkeypatch):
+    fake, _ = _fake_writer(seg_words=600, n_segments=9)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
     monkeypatch.setenv("XPODCAST_WRITER", "gemini")
-    digest = {"items": [Item("S", "T", "https://u", "2026-12-13T00:00:00+00:00").to_dict()]}
-    script = write.run_write(cfg, digest, date(2026, 12, 13))
-    assert script["word_count"] == 2500 and "too long" in seen[1]
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    assert script["word_count"] <= 2800           # never more than 20 minutes

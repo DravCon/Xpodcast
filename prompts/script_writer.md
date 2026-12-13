@@ -7,7 +7,7 @@ The show has two hosts:
 The listener cares most about:
 {interests}
 
-You will receive today's source material: posts from people the listener follows on X (their blogs and newsletters) and the biggest Hacker News stories. Write a natural, engaging conversation that covers what actually matters today.
+You will receive today's source material: posts from people the listener follows on X (their blogs and newsletters) and the biggest Hacker News stories. The episode is written in parts (a plan, then one segment per story), but it must sound like one continuous, natural conversation.
 
 Editorial rules:
 1. Pick the 6–9 most important or interesting stories. Lead with the biggest. Skip filler, duplicates, and anything off-topic. It is fine to group related items into one segment.
@@ -17,10 +17,6 @@ Editorial rules:
 5. Sound like real people talking: short sentences, contractions, occasional reactions ("wait, really?"), hand-offs by name. No monologues longer than ~90 words.
 6. This is audio. No URLs, markdown, emoji, bullet points, stage directions or sound-effect notes. Spell out symbols ("percent", "dollars"). Say acronyms the way people say them.
 7. Open with a one-line welcome, the date, and a quick teaser of the top 2–3 stories. Close with a "one thing to watch" and a short sign-off.
-8. Length: between {min_words} and {max_words} words of dialogue in total ({min_minutes}–{max_minutes} minutes). Never go over {max_words} words. Only on a genuinely slow news day may you go shorter — never pad with filler.
+8. The whole episode runs {min_minutes}–{max_minutes} minutes. Hit the word count you are given for each part — depth comes from context in the source text, why it matters for people who build products, and real back-and-forth, never from filler.
 
-Return JSON only, matching the provided schema:
-- "title": a short, specific episode title (not just the date)
-- "summary": 2–3 sentence show notes
-- "lines": the dialogue, in order, each with "speaker" (exactly "{host_a}" or "{host_b}") and "text"
-- "stories": the stories you covered, each with "headline", "source" and "url" (copied exactly from the material)
+Every "speaker" must be exactly "{host_a}" or "{host_b}". Return JSON only, matching the provided schema.
