@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T11:01:39.471332+00:00",
+  "window_start": "2026-12-12T09:01:34.299760+00:00",
+  "candidates": 14,
+  "items": [
+    {
+      "source": "Simon Willison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "published": "2026-12-12T23:54:53+00:00",
+      "author": "",
+      "handle": "simonw",
+      "text": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full documentation on Datasette's approach to authentication and permissions.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "youtube",
+        "datasette",
+        "bluesky"
+      ]
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "published": "2026-12-12T23:35:39+00:00",
+      "author": "",
+      "handle": "simonw",
+      "text": "Release: datasette-auth-atproto 0.1\nA new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "bluesky",
+        "datasette",
+        "openai"
+      ]
+    },
+    {
+      "source": "Hacker News",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "published": "2026-12-12T18:11:14+00:00",
+      "author": "asdfologist",
+      "handle": "",
+      "text": "Skip to content\nNavigation Menu\nSign in\nProducts\nPlatform\nGitHub\nRepository hosting, code review, and collaboration\nCopilot\nAI coding agent for tasks, projects, and automated work\nBuild & Ship\nActions\nCI/CD and automation\nCode Quality\nQuality analysis, fixes, and enforcement\nCodespaces\nCloud development environments\nSecure\nCode Security\nVulnerability detection and remediation\nSecret Protection\nSecret scanning and leak prevention\nAll Features\nDevelopers\nLearn\nDocumentation\nTraining\nCertifications\nBuild\nBuild with Copilot\nCustomize Copilot\nIntegrations\nExplore\nTrending repos\nGitHub Sponsors\nDeveloper articles\nChangelog\nChangelog\nYour source for the latest features, improvements, and fixes across GitHub products, all in one place.\nBusinesses\nBy Stage\nEnterprises\nSmall and medium teams\nStartups\nNonprofits\nBy Industry\nHealthcare\nFinancial services\nManufacturing\nGovernment\nSee all industries\nEvaluate GitHub\nWhy GitHub\nCustomer Stories\nBusiness insights\nTrust Center\nAdd-ons\nGitHub Advanced Security\nEnterprise-grade code security\nCopilot for business\nEnterprise-grade AI features\nPremium Support\nEnterprise-grade 24/7 support\nResources\nLearn & Connect\nDocumentation\nResource center\nBlog\nEvents & webinars\nCommunity Forum\nCustomer Stories\nIntegrations\nSupport\nCustomer support\nTraining\nGitHub Status\nCompany\nAbout\nPartners\nChangelog\nGitHub Universe\nGitHub Universe\nThe event for developers, by developers — talks, workshops, and what’s next for GitHub.\nPricing\nSearch\n/\nSign in\nSign up\nAppearance settings\nYou signed in with another tab or window.\nReload\nto refresh your session.\nYou signed out in another tab or window.\nReload\nto refresh your session.\nYou switched accounts on another tab or window.\nReload\nto refresh your session.\nDismiss alert\nopenai\nmath\nRepository navigation\nCode\nPull requests\nOnly collaborators can create PRs\nActions\nSecurity and quality\nInsights\nMore\nitems\nFiles\nExpand file tree\nmain\nBreadcrumbs\nmath\n/\npreprints\n/\nThe-abc-conjecture-December-11-2026\n/\npaper.pdf\nCopy path\nMore file actions\nMore file actions\nLatest commit\nHistory\nHistory\nHistory\n997 KB\nmain\nBreadcrumbs\nmath\n/\npreprints\n/\nThe-abc-conjecture-December-11-2026\n/\npaper.pdf\nCopy path\nTop\nFile metadata and controls\n997 KB\nDownload raw file\nEdit and raw actions\nLoading\nViewer requires iframe.\nYou can’t perform that action at this time.",
+      "points": 564,
+      "comments_url": "https://news.ycombinator.com/item?id=50867875",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "published": "2026-12-12T21:44:48+00:00",
+      "author": "momentmaker",
+      "handle": "",
+      "text": "I found dozens of re-used images in Alzheimer's papers\nWhile I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite high.\nAfter burning less than $100 of tokens, I found pretty obvious image recycling in 17 of the top 200 most-cited research groups. Comparing to existing rates of error discovery, corrections, and retractions, ~90% of research errors remain undiscovered.\nWhy this matters\nThe US is a rich country, and like all rich countries, most people survive into old age, at which point a large fraction develop dementia, a horrific debilitating disease. Alzheimer's is not a neglected disease - the policy and philanthropy set are dominated by older folks and staggering resources have been allocated for decades, with almost no progress in treatment or prevention. Care for people dying of Alzheimer's far outstrips the societal cost of their care as children, and public/private paid/unpaid care is already a measurable drag on economic growth. Care for the old is literally dimming the future of the young.\nAlzheimer's research also has a well-documented record of unreliable work. Over the last twenty years, a string of prominent researchers have had high-profile papers retracted or investigated, several of them over duplicated or manipulated images, including work that underpinned the field's leading theory and a drug that went to Phase 3. Years of follow-up work, grant money and patients' hopes were built on that record. If a field this important has this problem, the obvious question is how much more of it is sitting in plain sight, and whether a computer can find it.\nMillions of Americans and tens of millions worldwide suffer from this disease. We need progress urgently, and for 30 years, the entire field has focused effort on the amyloid plaque/tau tangle damages brain hypothesis, with almost no progress and plenty of evidence that plaque might be a result of underlying inflammation rather than the cause. Researchers that favored investigating different ideas almost never win grants or jobs and leave the field. A lack of progress in a scientific field is usually diagnostic of memetic capture, and for more than a century scientists have remarked that scientific ideas progress one death at a time. The US pours the resource equivalent of the entire Manhattan project into dementia research every year, for decades, and has so little to show for it. Frankly, I am suspicious.\nSo I checked, and stumbled on rather obvious cases almost immediately.\nFinding them cost about $100 in tokens and a few days on one desktop GPU. NIH spends about $124 per second on Alzheimer's research. This audit cost less than one second of it.\nStandard disclaimer\nWe are saying that specific figures in specific published papers contain the same image data as figures in other papers, described as different experiments, specimens, treatments or patients. For each one we name the papers and panels, show them side by side and report how closely the pixels agree, so anyone can check our work against the journals' own files. Those are statements about published documents.\nWe are not saying why it happened, who did it, or that any author intended to deceive anyone. […]",
+      "points": 547,
+      "comments_url": "https://news.ycombinator.com/item?id=50870018",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "published": "2026-12-12T10:14:16+00:00",
+      "author": "DeepLogin",
+      "handle": "",
+      "text": "Apple Store subscription trial sign-ups\nMacRumors, an Apple news site, reported in November 2026 that some Apple Store employees had allegedly signed customers up for auto-renewing subscription trials without their informed consent, in some cases tapping \"Agree\" themselves.[1] People buying a new iPhone, iPad or Mac can be offered free trials such as three months of Apple One, a bundle of up to six Apple subscriptions.[2][1] The trials charge the buyer's payment method unless canceled before they end,[3] after which Apple One costs $21.95 to $39.95 a month in the United States as of December 2026;[2] refunds are requested from Apple, and eligibility might vary by country or region.[4]\nIn October 2026, consumer advocate Louis Rossmann relayed unverified accounts from people who said they worked at Apple Stores and had seen some staff press the agree button for customers.[5] Subsequently, MacRumors reported on 8 November 2026 that, days after Rossmann's videos, Apple had removed a target, in at least some U.S. stores, that 40% of each retail employee's device-buying customers also sign up for at least one subscription, and then issued an internal memo reminding retail employees to obtain consent;[1] the Apple news site 9to5Mac reported on 9 November that Apple had not yet commented.[3]\nBackground\n[edit | edit source]\nConnect and Personalize\n[edit | edit source]\nMacRumors reported that at Apple Stores in the United States, employees ask customers whether they would like to scan a QR code for a personalized shopping experience called Connect and Personalize.[1]\nIf the customer agrees, the employee can view some of the customer's information on a company-issued device, including which Apple devices they own, which Apple services they subscribe to, and which Apple subscription offers are available to them based on their recent purchases.[1] The employee can then show the customer their available subscription offers, with \"Agree\" and \"Decline\" buttons on the employee's device.[1][3] An Apple Account (previously called an Apple ID) is the account used across Apple's ecosystem;[6] the default payment method on the customer's account is automatically available for subscription sign-ups so long as it has not expired.[1]\nApple e-mails customers when a new trial has been activated on their accounts, but MacRumors wrote that unsuspecting customers might not pay attention or realize that the e-mail concerns a subscription that will automatically renew later.[1]\nFree trials with new devices\n[edit | edit source]\nApple gives new or qualified subscribers extended free trials of Apple subscriptions when they buy an eligible device.[7] New and qualified returning subscribers who buy any new iPhone, iPad or Mac can get a three-month free trial of Apple One:[2][8]\n- New subscribers can get a three-month free trial of Apple Music with eligible new devices such as an iPhone, Mac or AirPods.[9]\n- Buyers of an eligible new Mac or iPad can get a three-month free trial of Apple Creator Studio,[10] a collection of Apple creativity and productivity apps that includes Final Cut Pro and Logic Pro.[11] […]",
+      "points": 482,
+      "comments_url": "https://news.ycombinator.com/item?id=50864336",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "published": "2026-12-12T22:48:46+00:00",
+      "author": "pelican0",
+      "handle": "",
+      "text": "The extended Riemann hypothesis\nopenai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions\nAndrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 21:00 UTC. All checks have finished.\nSource: openai/math at commit 0a7d702ba75d, Lean v4.34.1, Mathlib d13f23b7. The solution modules for these challenges and everything they import from the repository come to 1,081 modules and 199,784 lines of Lean, on top of Mathlib and nothing else. Scope document docs/384.md.\nThe checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access.\nThe statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.\nCurrent state: all pass. Timeline of the run; machine and versions; hashes of our scripts and tools.\n| Challenge | Result | Checks that fail | \n|---|---|---|\n| ExtendedRiemannHypothesis | every check passes |  | \n| HeckeArtin | every check passes |  | \nThe per-module replays below cover 2,008 modules: the 1,081 modules of this proof and 927 further modules of the abc proof, which was built in the same directory on the same machine.\nThe whole build\n| Check | Result | Details | \n|---|---|---|\n| Sandboxed build of the solution modules (no network; Lean v4.34.1) | pass | 210 s; 0 errors, 0 panics; source tree unchanged afterwards. build.log | \n| OpenAI’s challenge files compiled by us against a separate, pristine Mathlib | pass | 5 sorry warnings, 0 errors. challenge-files.sha256 | \n| The proof’s Mathlib and its dependencies are byte-identical to the pristine copy | pass | 8 SAME package directories. mathlib-identity.txt | \n| Source scan of the modules built | information | 2008 modules; counts of axiom, sorry, native_decide, run_cmd and the like in scan.txt; modules.txt | \n| #print axioms for every theorem | pass | 5 of 5 theorems depend on exactly propext, Classical.choice, Quot.sound. axioms.log | \n| Lean kernel replay of every module ( leanchecker, Lean v4.34.1) | pass | 2008 of 2008 modules accepted, 0 failed; 192 s. replay-results.txt | \n| lean4lean replay of every module (built with Lean v4.34.1) | pass | 2008 of 2008 modules accepted, 0 failed; 410 s. l4l-results.txt | \nExtendedRiemannHypothesis\nChallenge file ComparatorChallenges/ExtendedRiemannHypothesis.lean (statements, by OpenAI); solution module OAI.NumberTheory.ExtendedRiemannHypothesis.FormalConjectures, which with its imports from the repository is 1,081 modules and 199,784 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; full file as checked):\nOAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis\n/-- The **Riemann Hypothesis**: all non-trivial zeros of the Riemann zeta function have real\npart $\\frac{1}{2}$. That is, if $\\zeta(s) = 0$, $s \\neq 1$, and $s$ is not a trivial zero\n$-2(n+1)$ for some $n \\in \\mathbb{N}$, then $\\operatorname{Re}(s) = \\frac{1}{2}$.\nThis is the official Millennium Prize Problem as posed by the\n[Clay Mathematics Institute](https://www.claymath.org/wp-content/uploads/2022/05/riemann.pdf).\nThis uses the `RiemannHypothesis` type from Mathlib, which is defined as\n`∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * (n + 1)) → s ≠ 1 → s.re = 1 / 2`. -/\ntheorem riemannHypothesis : RiemannHypothesis\nOAI.NumberTheory.GRH.generalized_riemann_hypothesis […]",
+      "points": 380,
+      "comments_url": "https://news.ycombinator.com/item?id=50870672",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "published": "2026-12-12T14:19:14+00:00",
+      "author": "Rocka24",
+      "handle": "",
+      "text": "A few that I like other than the ones above are\nPan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction\nMain criteria is overlooked and extremely interesting.",
+      "points": 409,
+      "comments_url": "https://news.ycombinator.com/item?id=50865757",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "published": "2026-12-12T17:42:47+00:00",
+      "author": "throwaway887228",
+      "handle": "",
+      "text": "|  | \n| Follow @Openwall on Twitter for new release announcements and other news | \nMessage-ID: <CAHhJDrfNLGrP35vxUFWdsVeSR3xn6TG-978mtZq8y6nYMTzO-g@mail.gmail.com>\nDate: Sat, 12 Dec 2026 09:22:04 +0300\nFrom: Mohammed al-Ramadany <me@...jective.work>\nTo: oss-security@...ts.openwall.com\nSubject: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key\n recovery, pre-auth DoS, and more\nHi,\nA note on topicality first: mt_wifi is MediaTek's proprietary Wi-Fi\naccess point driver, not open source software. I'm posting here\nbecause it ships in the stock firmware of many routers that people on\nthis list run or support (GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and\nothers), and because the practical fix for many of them is to move to\nOpenWrt and the open source mt76 driver. If that is off-topic, please\ndrop this message.\nUnlike mt76, mt_wifi does not use hostapd: it runs authentication, the\n4-way handshake, SAE and WPS inside the kernel.\nThe issues below were run over the air against my own GL.iNet GL-MT6000\non firmware 4.11.4 (mt_wifi 7.6.7.1), from a device that does not know\nthe Wi-Fi password. This is published without prior coordination.\n1. Authentication bypass (WPA3 and WPA2), in two steps.\n   a. An association request that carries a WPS vendor element\n      (dd 04 00 50 f2 04) is accepted without validating its RSN\n      element, on any network with a visible SSID that is not\n      WEP/TKIP-only. WPS does not have to be enabled.\n   b. A refused association leaves its AKM on the station entry. A\n      second association through (a) then starts a 4-way handshake in\n      which the PMK is 32 zero bytes and both addresses are\n      00:00:00:00:00:00. Message 1 is never sent, but the ANonce comes\n      from GenRandom(), which is PRF-SHA1 keyed with 32 zero bytes over\n      a MAC address and jiffies. The tick is recovered from any\n      ordinary message 1. The handshake completed after 32 to 40\n      guesses, followed by a DHCP lease. Works on WPA3-only (PMF\n      required) and on WPA2-PSK; on WPA2 no legitimate client is\n      needed.\n2. Authentication bypass by reusing a stale SAE login. Association\n   from the MAC address of a WPA3 client that logged in earlier and\n   has left is accepted with no SAE exchange and no PMKID. The\n   handshake then runs with a zero PMK and the real addresses, so\n   nothing has to be guessed.\n3. Unauthenticated frame injection. Plaintext data frames are accepted\n   between association and the end of the 4-way handshake on WPA2, and\n   from a station associated through 1a. The WPA2 case is\n   CVE-2025-20674 (DEVCORE); the fix in MediaTek's 7.6.7.3 source is\n   in none of the 7.6.x firmware images I examined.\n4. Passive recovery of WPA3 session keys. RandomByte() is a 32-bit\n   LFSR seeded once from jiffies. The AP's SAE rand and mask are 64\n   consecutive output bytes, and their sum is sent in the clear as the\n   commit scalar. Searching all 2^32 states takes about 10 seconds and\n   gives the PMK of a captured WPA3 login without the password. The\n   generator is known from WPS (CVE-2023-32831, pixiewps); its use for\n   SAE is, as far as I can tell, not.\n5. Predictable group key. The group master key equals the group nonce\n   (both from GenRandom in the same tick). See Vanhoef and Piessens,\n   USENIX Security 2016.\n6. Client disconnection that bypasses PMF.\n   a. One spoofed Authentication frame deletes a connected client's\n      station entry: algorithm 1 to the client's own BSS, or algorithm […]",
+      "points": 349,
+      "comments_url": "https://news.ycombinator.com/item?id=50867581",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "published": "2026-12-12T17:02:50+00:00",
+      "author": "coconutrandom",
+      "handle": "",
+      "text": "Atmospheric projection mapping for tabletop board games.\nA short-throw ceiling projector beams animations onto your board — alarms, lights, intruders, space backdrops — and you trigger them from your phone, room by room, in real time. In Nemesis and Nemesis: Lockdown, a board camera can also align the projection, trigger effects from the state of the physical game, and optionally power an AI-controlled Xeno Player.\nBoard camera · AI Xeno Player · Quick start · Training and contributions\nNote\nHobby project, not a perfectly polished product. AI was used heavily during development. Bugs exist 🕷️ — suggestions and PRs welcome.\nTableTop Beamer turns a ceiling-mounted short-throw projector into an interactive atmosphere layer for board games. You define rooms (polygons painted onto the board), assign animations (alarms, fires, scanners, intruders, MP4 loops…), group rooms into clusters, and trigger everything from your phone during play.\nTwo browsers run side-by-side:\n- Control dashboard (/) — on your phone or tablet. Tap rooms to fire\neffects, manage what's running, alter speed/opacity/sound on the fly.\n- Output view (/output) — fullscreen on a Raspberry Pi connected to the\nprojector. No UI, just the rendered animations warped to fit your physical\nboard.\nBoth browsers stay in sync through the server: a change made on one client appears on every other within a frame. Multiple controllers can be connected at once.\nA USB camera on the Raspberry Pi sends images to the TT-Beamer PC for local processing.\nImportant\nAll current Nemesis training images come from my setup, including my table, camera angle, lighting, and projector. The recognition model may miss or misclassify more pieces on other setups. Images from your table can help improve recognition across different setups. How to contribute your own camera images\n- Auto calibrate. The camera watches a series of projected patterns while TT-Beamer aligns the projection to the board. The result is saved as autocalibrated and activated immediately. Clear the board before calibrating.\n- Camera effects on Nemesis & Nemesis: Lockdown (Boards A & B). The 24-class local EdgeCrafter detector reads miniatures, tokens, damage cubes, Lockdown power slots, the moving Elevator, and the round / time / self-destruct tracks. Fire, malfunction, power, alert, and ship-wide finale sequences can all respond automatically. In the animation editor, each count condition can be scoped to Anywhere on board, the board's Time Track only (configured via cameraTracks), or Selected rooms / zones only.\n- Game observations. On the TT-Beamer PC, open the dashboard via localhost to switch between the live image and labeled detections. Zoom in, filter the bounding boxes by class, and inspect the track readings and observed effects.\nThree recorded sequences from a real Nemesis table, with model detections under active projection and both track readings in the sidebar.\n- 📐 Automatic projection calibration. TT-Beamer uses the board camera and projected test patterns to align the projection to the board. It fine-tunes the fit against the printed room outlines, then saves and applies the new calibration profile. Tested on Nemesis (A & B) and Nemesis: Lockdown (A & B).\n- 📦 Pre-shipped boards. Nemesis (both base-game boards) and Nemesis Lockdown (both boards) & Frostpunk the board game are included with hand-crafted polygons and a starter\nanimation library. Both Lockdown sides have high-resolution artwork aligned […]",
+      "points": 346,
+      "comments_url": "https://news.ycombinator.com/item?id=50867196",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "published": "2026-12-12T20:19:27+00:00",
+      "author": "cainxinth",
+      "handle": "",
+      "text": "頭や背中をなぞると撫でる。尻尾から外へなぞると尻尾が伸び、付け根より左に戻すと背中を撫でる。キーボードではスペースキーで背中、Tキーで尻尾を撫でる。",
+      "points": 321,
+      "comments_url": "https://news.ycombinator.com/item?id=50869171",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "published": "2026-12-12T10:35:10+00:00",
+      "author": "plainprince",
+      "handle": "",
+      "text": "A serverless web with native decentralized search and optional identifiability.\nNo central servers. No pools. No duplicate work. Indexing, ranking, verification, and domain allocation are all done by the network itself, sharded across nodes.\nBrowse official built-in pages on .plain and publish unofficial .pwb sites, with built-in decentralized search and domain registration — powered by Rust.\nPlainWeb has no built-in bootstrap list. For a stranger to join from anywhere on\nthe public internet, they fetch the signed join descriptor (deploy/join.json)\nand dial a seed (a long-running pwb-node with a public address).\nThat descriptor is now live: it lists 1 seed and is signed by 137b303838f79e03eda3f26b4c62838d8c1cfca00ec6c113a0c89183f6add60a,\nso pwb-node with no flags joins the public seed automatically. You do not\nneed to run a seed to use the network.\nWant to help? Running an extra seed is optional. One seed is enough to join — after that, peers gossip peer tables and the DHT takes over. An extra seed only helps when the single seed is overloaded or slow, or as backup if it goes down.\nAdding a seed now requires the release key, which is held by the maintainers\n— your own publish-join.sh run would sign with a different key and clients\npinning the current signer would reject it. So do not submit a re-signed\ndeploy/join.json yourself. Instead:\n- Run a seed node: follow docs/seed-node.md. Open UDP\n7921 on a public VPS, install the systemd unit, and grab the printed\nconnection link (plain://nodes.plain?connect=host:7921/<hex_pubkey>).\n- Open a PR (or issue) with just the seed link. A maintainer re-runs\ndeploy/publish-join.sh with all seeds (existing\n  - yours) using the existing release key, and commits the updated\ndeploy/join.json.\nOnce merged, every new clone bootstraps from both seeds with no flags. The full procedure (rotation, withdrawal, emergency shutdown) is in docs/runbooks/publish-a-seed.md.\nPlainWeb replaces legacy URLs and central search engines with peer-to-peer system protocols: search.plain, register.plain, gossip.plain, nodes.plain, network.plain, chat.plain, help.plain, shortcuts.plain, and devtools.plain. The .plain TLD is the official namespace — the browser-shipped system pages plus the built-in content pages welcome.plain and demo.plain. The unofficial namespace (.pwb, .non, .yep, .lam, .arch, .vio, .meh, .son, .isuearchbtw, .org, .net, .com — full list) holds user/network sites claimed by participants using sparse credits.\nPrivacy here is precise. Read the security model for what the onion design protects against — and what it does not.\n- pwb-web — author .pml, .pss, and .pjs sites and bundle them into .pwb artifacts.\n- pwb-browser — open .pwb bundles, build the DOM, run PlainJS, and render in a native window. To open sites it starts an embedded node: it joins configured bootstrap peers, the published join descriptor, or LAN peers, and hosts/joins the network just enough to browse. Search, content fetch, and .pwb resolution go over onion circuits by default (--direct opts out).\n- pwb-node — run a full-fledged node: host sites, index search, hold credits, claim domains, relay onion cells, verify peers' work, and run LAN discovery beacons. See production readiness for the remaining operational gaps.\nShared primitives live in pwb-core (wire format, crypto, transport).\nNew here? Join the network is the short version: start a node, connect to a peer, serve a site, query it, and check that it worked. […]",
+      "points": 229,
+      "comments_url": "https://news.ycombinator.com/item?id=50864434",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "published": "2026-12-13T01:05:38+00:00",
+      "author": "haunter",
+      "handle": "",
+      "text": "Seagate has sold out all of next year's HDD supply, keeps raising prices to test demand and still hasn't hit a price ceiling — margins surge from 20% to 60% amid 14-quarter shortage,\nThe company sees no ceiling for HDD pricing.\nSeagate has sold out its production volume for the next year, setting out volumes, delivery schedules, and pricing. On the latter, the firm says it hasn't seen a price ceiling for its products yet, as customers are willing to pay higher prices. According to a report, the company has not witnessed any change in its business and shortages prevail despite the industry sentiment around AI infrastructure spending.\nSpeaking at the Barclays 24th Annual Global Technology Conference, executive vice president and CFO Gianluca Romano said Seagate has committed all the volume it believes it can reasonably produce. Any extra capacity is offered to customers during the quarter at a higher price, which additionally serves as a test to analyze demand.\n“We increase that price a little bit to see if there is a peak somewhere. And so far, we have not achieved that peak,” he said.\nRomano also said that the industry has maintained a gap between supply and demand for 14 consecutive quarters, which has helped Seagate lift its gross margin from around 20% to 60%. The company expects exabyte shipment growth in the mid-20% range over the next two to three years, including potential benefits from new technology and manufacturing efficiencies.\nHAMR (Heat-Assisted Magnetic Recording) will have a major role in driving the above projected growth, accounting for about half of its data-center exabyte shipments by the end of the current quarter. Seagate’s roadmap suggests a series of platforms with HAMR Gen 1 starting at 30TB while Gen 2 starts at 40TB, extending to 44TB or above. The third generation is expected to go all the way up to 50TB using 5TB per disk, with qualification expected to begin around this time next year.\nAs of now, the biggest challenge for Seagate is getting its factories ready. Since HAMR takes longer to manufacture, it also requires more equipment and factory space. On top of that, rising electronics and memory costs are also slowing its cost-per-terabyte improvements. Romano said the reduction, which was previously in the mid-teens, was around 5% to 6% in the last quarter. The company has added extra price increases to offset some of those costs, although it expects some components to become cheaper in about a year.\nIt is worth mentioning that Seagate and Toshiba have been competing to acquire TDK's HDD magnetic-head business in a potential multi-billion-dollar deal. TDK is the industry's only independent head supplier and Toshiba's sole source, while Seagate and Western Digital also manufacture heads in-house. Toshiba denied plans to acquire the operation, and talks remain preliminary with no guarantee of a deal.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox.\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nKunal Khullar is a contributing writer at Tom’s Hardware. He is a long time technology journalist and reviewer specializing in PC components and peripherals, and welcomes any and every question around building a PC.\n- 80251 Unreal, I don't think anything like this has ever happened in the IT industry (i.e. […]",
+      "points": 209,
+      "comments_url": "https://news.ycombinator.com/item?id=50871734",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "published": "2026-12-12T17:04:55+00:00",
+      "author": "coryalthoff",
+      "handle": "",
+      "text": "https://lwn.net/Articles/1113166/\nhttps://blog.trailofbits.com/2026/12/10/unpatched-critical-v...",
+      "points": 237,
+      "comments_url": "https://news.ycombinator.com/item?id=50867211",
+      "tags": []
+    },
+    {
+      "source": "Hacker News",
+      "title": "Southern Ocean nears shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "published": "2026-12-12T15:44:21+00:00",
+      "author": "pseudolus",
+      "handle": "",
+      "text": "",
+      "points": 205,
+      "comments_url": "https://news.ycombinator.com/item?id=50866496",
+      "tags": []
+    }
+  ]
+}
