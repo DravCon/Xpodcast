@@ -1,27 +1,12 @@
 {
   "date": "2026-12-13",
   "title": "The Daily Brief: Sunday, December 13, 2026",
-  "summary": "Today, we cover OpenAI's math preprints verified with Lean, Simon Willison's new Bluesky auth plugin for Datasette, Casey Handmer's AI audit of Alzheimer's research, and the new Chromium Web Install API.",
+  "summary": "Today we cover Seagate selling out its entire annual HDD supply as margins surge, a stunning AI science audit uncovering recycled images in Alzheimer's papers, and the new Web Install API making PWAs far easier to ship.",
   "stories": [
     {
-      "headline": "The abc conjecture [pdf]",
+      "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "source": "Hacker News",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-    },
-    {
-      "headline": "The extended Riemann hypothesis",
-      "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/erh/"
-    },
-    {
-      "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-    },
-    {
-      "headline": "datasette-auth-atproto 0.1",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
       "headline": "I found re-used images in Alzheimer's papers",
@@ -34,25 +19,45 @@
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
     },
     {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+    },
+    {
+      "headline": "datasette-auth-atproto 0.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+    },
+    {
       "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "source": "Hacker News",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
     },
     {
-      "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "source": "Hacker News",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-    },
-    {
       "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "Hacker News",
       "url": "https://github.com/McFredward/TableTop-Beamer"
+    },
+    {
+      "headline": "Apple Store subscription trial sign-ups",
+      "source": "Hacker News",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 5756352,
-  "duration_s": 719.5,
-  "published_at": "2026-12-13T11:17:43.664537+00:00",
+  "bytes": 8552640,
+  "duration_s": 1069.0,
+  "published_at": "2026-12-13T11:22:57.845873+00:00",
   "writer": "gemini",
   "tts": "kokoro"
 }
