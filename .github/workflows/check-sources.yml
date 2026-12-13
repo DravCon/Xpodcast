@@ -1,0 +1,20 @@
+name: Check sources
+
+# Tests every feed in config.yaml (and arXiv papers) from GitHub's servers.
+# Open the run to see which sources work. A ✗ source is simply skipped by the daily episode.
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check sources
+        run: |
+          { echo "## Source check"; echo; echo '```'; python -m xpodcast check-feeds || true; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"

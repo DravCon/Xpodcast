@@ -1,4 +1,4 @@
-"""Stage 1: collect the last day's posts from RSS/Atom feeds and Hacker News."""
+"""Stage 1: collect the last day's posts from RSS/Atom feeds, Hacker News and arXiv."""
 
 from __future__ import annotations
 
@@ -17,6 +17,13 @@ from .common import EPISODES_DIR, Item, log, read_json, utcnow, write_json
 
 USER_AGENT = "Mozilla/5.0 (compatible; xpodcast/0.1; personal podcast feed reader)"
 HN_SEARCH = "https://hn.algolia.com/api/v1/search"
+HF_PAPERS = "https://huggingface.co/api/daily_papers"
+
+# Default ranking weights (override per source with `boost:` in config.yaml).
+# Hacker News stories score their points (150+), so these place each kind relative to HN.
+BOOST_FOLLOWED = 1000   # blogs of people you follow on X: always considered first
+BOOST_SOURCE = 300      # other blogs, newsletters and news sites
+BOOST_PAPER = 250       # arXiv papers, plus their Hugging Face upvotes
 TIMEOUT = 20
 
 
@@ -106,6 +113,8 @@ def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Ite
             handle=src.get("handle", ""),
             text=trim(html_to_text(_entry_html(entry)), max_chars),
             tags=[t.get("term", "") for t in entry.get("tags", []) if t.get("term")][:6],
+            kind=src.get("kind", "blog"),
+            boost=int(src.get("boost", BOOST_FOLLOWED if src.get("handle") else BOOST_SOURCE)),
         ))
     log.info("feed %-40s %d new", name, len(items))
     return items
@@ -151,6 +160,7 @@ def fetch_hackernews(cfg: dict[str, Any], since: datetime, max_chars: int) -> li
             points=int(h.get("points") or 0),
             comments_url=hn_url,
             text=trim(html_to_text(h.get("story_text") or ""), max_chars),
+            kind="hn",
         ))
     if cfg.get("fetch_articles", True):
         need = [it for it in items if not it.text and it.url != it.comments_url]
@@ -158,6 +168,53 @@ def fetch_hackernews(cfg: dict[str, Any], since: datetime, max_chars: int) -> li
             for it, text in zip(need, pool.map(lambda i: fetch_article_text(i.url, max_chars), need)):
                 it.text = text
     log.info("Hacker News: %d stories >= %s points", len(items), cfg.get("min_points"))
+    return items
+
+
+def _iso(value: str) -> datetime | None:
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, ValueError):
+        return None
+
+
+def fetch_papers(cfg: dict[str, Any], since: datetime, max_chars: int) -> list[Item]:
+    """Notable new arXiv papers, as upvoted by the community on Hugging Face Daily Papers.
+
+    Raw arXiv lists hundreds of AI papers a day; Daily Papers is a curated, upvoted shortlist.
+    """
+    try:
+        resp = requests.get(HF_PAPERS, params={"limit": 100}, headers={"User-Agent": USER_AGENT},
+                            timeout=TIMEOUT)
+        resp.raise_for_status()
+        rows = resp.json()
+    except Exception as exc:
+        log.warning("arXiv papers (Hugging Face Daily Papers) failed: %s", exc)
+        return []
+    items = []
+    for row in rows if isinstance(rows, list) else []:
+        paper = row.get("paper") or {}
+        pid = paper.get("id")
+        when = _iso(row.get("publishedAt") or "") or _iso(paper.get("publishedAt") or "")
+        upvotes = int(paper.get("upvotes") or 0)
+        if not pid or not when or when < since or upvotes < cfg.get("min_upvotes", 10):
+            continue
+        names = [a.get("name", "") for a in paper.get("authors", []) if a.get("name")]
+        authors = ", ".join(names[:3]) + (" et al." if len(names) > 3 else "")
+        items.append(Item(
+            source="arXiv",
+            title=" ".join((paper.get("title") or row.get("title") or "").split()),
+            url=f"https://arxiv.org/abs/{pid}",
+            published=when.isoformat(),
+            author=authors,
+            text=trim(" ".join((paper.get("summary") or "").split()), max_chars),
+            kind="paper",
+            boost=int(cfg.get("boost", BOOST_PAPER)) + upvotes,
+            upvotes=upvotes,
+        ))
+    items.sort(key=lambda i: i.upvotes, reverse=True)
+    items = items[: cfg.get("max_items", 3)]
+    log.info("arXiv papers: %d with >= %s upvotes", len(items), cfg.get("min_upvotes", 10))
     return items
 
 
@@ -173,8 +230,12 @@ def recently_used_urls(day: date, days: int) -> set[str]:
     return seen
 
 
-def select(items: list[Item], seen: set[str], max_items: int) -> list[Item]:
-    """De-duplicate and rank. People you follow come first, then HN by points."""
+def select(items: list[Item], seen: set[str], max_items: int, max_per_source: int = 4) -> list[Item]:
+    """De-duplicate and rank: people you follow first, then newsletters, papers and HN by weight.
+
+    No single source (other than Hacker News) gets more than `max_per_source` slots,
+    so one prolific blog can't crowd everything else out.
+    """
     merged: dict[str, Item] = {}
     for it in items:
         key = normalize_url(it.url)
@@ -182,7 +243,7 @@ def select(items: list[Item], seen: set[str], max_items: int) -> list[Item]:
             continue
         if key in merged:  # same link from a blog and from HN: credit the person you follow, keep HN points
             cur = merged[key]
-            if it.handle and not cur.handle:
+            if (it.handle and not cur.handle) or (it.boost > cur.boost and not cur.handle):
                 merged[key], cur, it = it, it, cur
             cur.points = max(cur.points, it.points)
             cur.comments_url = cur.comments_url or it.comments_url
@@ -192,11 +253,19 @@ def select(items: list[Item], seen: set[str], max_items: int) -> list[Item]:
         merged[key] = it
 
     def score(it: Item) -> float:
-        followed = 1000 if it.handle else 0
-        return followed + it.points + (50 if len(it.text) > 500 else 0)
+        boost = it.boost or (BOOST_FOLLOWED if it.handle else 0)
+        return boost + it.points + (50 if len(it.text) > 500 else 0)
 
-    ranked = sorted(merged.values(), key=score, reverse=True)
-    return ranked[:max_items]
+    chosen: list[Item] = []
+    per_source: dict[str, int] = {}
+    for it in sorted(merged.values(), key=score, reverse=True):
+        if it.source != "Hacker News" and per_source.get(it.source, 0) >= max_per_source:
+            continue
+        per_source[it.source] = per_source.get(it.source, 0) + 1
+        chosen.append(it)
+        if len(chosen) == max_items:
+            break
+    return chosen
 
 
 def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
@@ -211,8 +280,12 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     hn = sources.get("hackernews", {})
     if hn.get("enabled"):
         items += fetch_hackernews(hn, since, max_chars)
+    papers = sources.get("arxiv", {})
+    if papers.get("enabled"):
+        items += fetch_papers(papers, since, max_chars)
 
-    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3)), ep.get("max_items", 20))
+    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3)), ep.get("max_items", 20),
+                    ep.get("max_per_source", 4))
     digest = {
         "date": day.isoformat(),
         "generated_at": utcnow().isoformat(),
@@ -242,4 +315,15 @@ def check_feeds(config: dict[str, Any]) -> list[tuple[str, str, str]]:
         except Exception as exc:
             status = f"ERROR {type(exc).__name__}: {exc}"
         results.append((src["name"], src["url"], status))
+    if config.get("sources", {}).get("arxiv", {}).get("enabled"):
+        try:
+            resp = requests.get(HF_PAPERS, params={"limit": 100}, headers={"User-Agent": USER_AGENT},
+                                timeout=TIMEOUT)
+            rows = resp.json() if resp.status_code == 200 else []
+            status = (f"OK, {len(rows)} papers, top upvotes "
+                      f"{max((int((r.get('paper') or {}).get('upvotes') or 0) for r in rows), default=0)}"
+                      if rows else f"HTTP {resp.status_code}")
+        except Exception as exc:
+            status = f"ERROR {type(exc).__name__}: {exc}"
+        results.append(("arXiv (Hugging Face Daily Papers)", HF_PAPERS, status))
     return results

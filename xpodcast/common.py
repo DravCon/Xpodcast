@@ -92,6 +92,9 @@ class Item:
     points: int = 0             # Hacker News points, 0 for RSS
     comments_url: str = ""
     tags: list[str] = field(default_factory=list)
+    kind: str = ""              # blog | newsletter | news | paper | hn
+    boost: int = 0              # ranking weight from config (see fetch.select)
+    upvotes: int = 0            # Hugging Face Daily Papers upvotes (papers only)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

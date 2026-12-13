@@ -19,6 +19,7 @@ episode:
   max_minutes: 20
   lookback_hours: 26        # how far back to look for new items each day
   max_items: 20             # max stories handed to the script writer
+  max_per_source: 4         # no blog/newsletter takes more than 4 of those (Hacker News exempt)
   max_chars_per_item: 3500  # article text kept per story
   skip_days_seen: 3         # don't re-cover a URL used in the last N episodes
 
@@ -82,8 +83,31 @@ sources:
     - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml" }
     - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml" }
 
+    # Respected AI newsletters (people you don't follow yet). They rank above most Hacker News
+    # stories but below the people you follow; raise or lower `boost` to change that.
+    - { name: "Interconnects (Nathan Lambert)",     kind: newsletter, url: "https://www.interconnects.ai/feed" }
+    - { name: "Ahead of AI (Sebastian Raschka)",    kind: newsletter, url: "https://magazine.sebastianraschka.com/feed" }
+    - { name: "One Useful Thing (Ethan Mollick)",   kind: newsletter, url: "https://www.oneusefulthing.org/feed" }
+    - { name: "Last Week in AI",                    kind: newsletter, url: "https://lastweekin.ai/feed" }
+    - { name: "AI as Normal Technology (Narayanan & Kapoor)", kind: newsletter, url: "https://www.normaltech.ai/feed" }
+    - { name: "AI Snake Oil (Narayanan & Kapoor)",  kind: newsletter, url: "https://www.aisnakeoil.com/feed" }
+    - { name: "Exponential View (Azeem Azhar)",     kind: newsletter, url: "https://www.exponentialview.co/feed" }
+    - { name: "Marcus on AI (Gary Marcus)",         kind: newsletter, url: "https://garymarcus.substack.com/feed" }
+    - { name: "The Batch (DeepLearning.AI)",        kind: newsletter, url: "https://www.deeplearning.ai/the-batch/feed/" }
+    - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai" }
+    - { name: "Chip Huyen",                         kind: newsletter, url: "https://huyenchip.com/feed.xml" }
+    - { name: "Lil'Log (Lilian Weng)",              kind: newsletter, url: "https://lilianweng.github.io/index.xml" }
+    - { name: "MIT Technology Review: AI",          kind: news,       url: "https://www.technologyreview.com/topic/artificial-intelligence/feed" }
+
   hackernews:
     enabled: true
     min_points: 150     # only stories that clearly broke through
     max_items: 12
     fetch_articles: true
+
+  arxiv:
+    # Notable new arXiv papers, picked by community upvotes on Hugging Face Daily Papers
+    # (raw arXiv lists hundreds of AI papers a day, so it needs a filter like this).
+    enabled: true
+    min_upvotes: 15
+    max_items: 3

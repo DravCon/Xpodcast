@@ -394,3 +394,49 @@ def test_custom_cover_is_squared(cfg, tmp_repo, monkeypatch, tmp_path):
     cfg["show"]["cover_image"] = "me.jpg"
     site = publish.build_site(cfg)
     assert Image.open(site / "cover.png").size == (1500, 1500)
+
+
+def test_papers_from_hugging_face(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from xpodcast import fetch
+
+    now = datetime.now(timezone.utc)
+    rows = [
+        {"publishedAt": now.isoformat(), "paper": {"id": "2612.00001", "title": "Small  Models\nThink", "upvotes": 80,
+         "summary": "We show small models can reason.", "authors": [{"name": n} for n in "ABCD"]}},
+        {"publishedAt": now.isoformat(), "paper": {"id": "2612.00002", "title": "Low votes", "upvotes": 3}},
+        {"publishedAt": (now - timedelta(days=3)).isoformat(), "paper": {"id": "2612.00003", "title": "Old", "upvotes": 99}},
+    ]
+
+    class Resp:
+        status_code = 200
+        def raise_for_status(self): pass
+        def json(self): return rows
+
+    monkeypatch.setattr(fetch.requests, "get", lambda *a, **k: Resp())
+    items = fetch.fetch_papers({"min_upvotes": 15, "max_items": 3}, now - timedelta(hours=26), 3500)
+    assert [i.url for i in items] == ["https://arxiv.org/abs/2612.00001"]
+    p = items[0]
+    assert p.title == "Small Models Think" and p.author == "A, B, C et al." and p.kind == "paper"
+    assert p.boost == fetch.BOOST_PAPER + 80
+
+
+def test_select_ranks_by_weight_and_caps_each_source():
+    from xpodcast.common import Item
+    from xpodcast.fetch import select
+
+    def it(src, n, **kw):
+        return Item(source=src, title=f"{src} {n}", url=f"https://{src.replace(' ', '')}.com/{n}",
+                    published="2026-12-13T00:00:00+00:00", **kw)
+
+    items = ([it("Simon", n, handle="simonw") for n in range(6)]
+             + [it("Interconnects", 1, kind="newsletter", boost=300)]
+             + [it("Hacker News", n, points=200 + n, kind="hn") for n in range(3)]
+             + [it("arXiv", 1, kind="paper", boost=250 + 20)])
+    chosen = select(items, set(), max_items=20, max_per_source=4)
+    sources = [c.source for c in chosen]
+    assert sources.count("Simon") == 4                       # capped
+    assert sources[:4] == ["Simon"] * 4                       # followed people first
+    assert sources[4] == "Interconnects"                      # newsletter above HN 200-202
+    assert sources[5] == "arXiv"                              # 250 + 20 upvotes beats HN at 200-202 points
+    assert sources[6:] == ["Hacker News"] * 3

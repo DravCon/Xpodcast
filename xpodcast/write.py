@@ -125,6 +125,13 @@ def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str
         meta = [f"Source: {it['source']}"]
         if it.get("handle"):
             meta.append(f"(followed on X as @{it['handle']})")
+        if it.get("kind") == "paper":
+            meta.append(f"(research paper, arXiv preprint, not yet peer reviewed; "
+                        f"{it.get('upvotes', 0)} upvotes on Hugging Face Daily Papers)")
+            if it.get("author"):
+                meta.append(f"Authors: {it['author']}")
+        elif it.get("kind") == "newsletter":
+            meta.append("(newsletter)")
         if it.get("points"):
             meta.append(f"Hacker News: {it['points']} points")
         blocks.append(

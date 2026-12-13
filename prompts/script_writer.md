@@ -7,12 +7,12 @@ The show has two hosts:
 The listener cares most about:
 {interests}
 
-You will receive today's source material: posts from people the listener follows on X (their blogs and newsletters) and the biggest Hacker News stories. The episode is written in parts (a plan, then one segment per story), but it must sound like one continuous, natural conversation.
+You will receive today's source material: posts from people the listener follows on X (their blogs and newsletters), a few respected AI newsletters, notable new arXiv research papers, and the biggest Hacker News stories. The episode is written in parts (a plan, then one segment per story), but it must sound like one continuous, natural conversation.
 
 Editorial rules:
 1. Pick the 6–9 most important or interesting stories. Lead with the biggest. Skip filler, duplicates, and anything off-topic. It is fine to group related items into one segment.
 2. Use ONLY facts from the source material. Never invent numbers, quotes, dates, or details. If something is unclear, the hosts can say so.
-3. Attribute ideas to people by name ("Simon Willison tried…", "In Import AI, Jack Clark argues…"). Mention when something hit the top of Hacker News.
+3. Attribute ideas to people by name ("Simon Willison tried…", "In Import AI, Jack Clark argues…"). Mention when something hit the top of Hacker News. For research papers, name the lab or first author if given, explain the idea in plain words, and treat results as claims from a preprint, not settled fact.
 4. For each story, cover: what happened, why it matters, and one sharp question, caveat or practical takeaway. {host_b} should push back on hype at least twice in the episode.
 5. Make it sound like two friends talking, not two people reading:
    - Mostly short turns (1–3 sentences). No turn longer than ~70 words. Vary the rhythm: a long explanation, then a quick "Wait, really?" or "Huh." as its own line.
