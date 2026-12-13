@@ -1,82 +1,102 @@
 {
-  "title": "The Daily Brief: Storage Shortages, Bluesky Auth, and AI Math Proofs",
-  "summary": "Today we cover Seagate selling out its entire hard drive supply for next year with soaring margins, Simon Willison's new Bluesky authentication plugin for Datasette, OpenAI and MIT's massive formal math verification breakthroughs, and the new Web Install API for PWAs.",
+  "title": "Decoupled Auth, Sharded P2P, and the HDD Crunch",
+  "summary": "Maya and Theo break down Simon Willison's new Bluesky auth plugin for Datasette, a massive P2P web experiment hitting Hacker News, Seagate selling out next year's HDDs, and OpenAI's formal math verifications.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to The Daily Brief. It is Sunday, December 13, 2026. Let's get you sharp on what matters in tech without scrolling social media. Today, we are looking at Seagate's historic hard drive supply crunch, Simon Willison bringing Bluesky sign-ins to Datasette, massive formal math proofs verified by AI, and a brand new Web Install API for browsers. Theo, let's start with the storage market because the numbers out of Seagate right now are staggering."
+      "text": "Welcome to The Daily Brief for Sunday, December thirteenth, 2026. I am Maya."
     },
     {
       "speaker": "Theo",
-      "text": "Yeah, this hit Hacker News and it's wild. Seagate announced that they have completely sold out all of next year's HDD supply. Speaking at the Barclays tech conference, their CFO Gianluca Romano said they haven't even hit a price ceiling yet. They've been raising prices to test demand, and gross margins have surged from twenty percent up to sixty percent amid a fourteen quarter shortage."
+      "text": "And I am Theo. Let us dive straight into the tech."
     },
     {
       "speaker": "Maya",
-      "text": "Sixty percent margins on mechanical hard drives in an AI era where everyone assumes everything is flash and GPUs. Why is demand still outstripping supply like this?"
+      "text": "We are looking at Simon Willison shipping a new authentication plugin, OpenAI's latest formal verification wins, a sharded peer-to-peer web framework, and Seagate experiencing a massive, unprecedented enterprise storage crunch."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Let us start with Simon Willison and his latest advent project. Simon released datasette-auth-atproto version zero point one. It lets users sign in to any Datasette instance using a Bluesky account or another AT Protocol identifier, which was also the subject of his Day twelve advent video."
     },
     {
       "speaker": "Theo",
-      "text": "Massive data center scaling and the sheer volume of training data. They are heavily betting on HAMR, or Heat-Assisted Magnetic Recording, to drive growth, with Gen 1 starting at 30 terabytes and moving toward 50 terabytes. But manufacturing them is tough and takes more factory space. My question is, at what point do cloud providers rewrite their architectures to avoid these insane hardware bottlenecks?"
+      "text": "And the key win here is eliminating third-party OAuth provider configuration headaches. Normally, if you want GitHub or Google login, you have to wade through labyrinthine provider dashboards just to set up redirect URIs and secrets. With AT Protocol, you just install the plugin and it works."
     },
     {
       "speaker": "Maya",
-      "text": "Speaking of developer tooling and indie stacks, Simon Willison published his Advent calendar day 12 update introducing the datasette-auth-atproto plugin. It lets users sign in to any Datasette instance using a Bluesky account or any AT Protocol identifier."
+      "text": "Simon notes the experience feels a lot like OpenAI's login flow, using a URL-like identifier, like his handle simonwillison.net, to kick off the sign-in process. Why does this matter for developers building internal tools?"
     },
     {
       "speaker": "Theo",
-      "text": "I actually love this approach. Unlike setting up OAuth with GitHub or Google where you have to trudge through labyrinthine third-party dashboard setups, with AT Protocol you just install the plugin and it works instantly, using a URL-like handle as your identity. It feels a lot like how OpenAI handles authentication."
+      "text": "It proves that portable, decentralized identity protocols can actually make local dev and internal dashboards easier, not harder. But let us be real: adoption outside the fediverse is still tiny. If your users do not have a Bluesky or ATProto handle, you are right back to square one."
     },
     {
       "speaker": "Maya",
-      "text": "What's the catch, Theo? Is there a hidden security trade-off?"
+      "text": "Next up, let us talk about formal verification, which had a massive showing on Hacker News. Andrew Sutherland from MIT, running checks with Claude Code, published the results for the extended Riemann hypothesis using OpenAI's math repository and Lean version four point thirty-four point one."
     },
     {
       "speaker": "Theo",
-      "text": "Well, you're tying your identity infrastructure to the availability and federation model of the AT Protocol and Bluesky's identity resolution. But for simple indie apps and tools like Datasette, the zero-config developer experience is hard to beat."
+      "text": "This was built on a one hundred ninety-two-core AWS machine running AMD Epyc processors. They verified two thousand and eight total modules, including nineteen thousand seven hundred eighty-four lines of Lean code for the conjecture alone, all running in a sandboxed environment with zero network access."
     },
     {
       "speaker": "Maya",
-      "text": "Let's move to some massive frontier math and AI updates that hit the top of Hacker News. Andrew Sutherland at MIT, working with Claude Code and OpenAI's math repository, successfully verified the extended Riemann hypothesis and other complex L-functions using the Lean theorem prover."
+      "text": "Every single step passed, including kernel replays with leanchecker and lean4lean. Why should a product engineer care about math proofs on a Sunday?"
     },
     {
       "speaker": "Theo",
-      "text": "This is a monumental check. We are talking about nearly two thousand Lean modules and hundreds of thousands of lines of code run in a sandboxed 192-core AWS machine. Every single theorem was checked and verified down to the kernel level with zero errors."
+      "text": "Because it demonstrates the scaling frontier of AI-assisted engineering on ultra-complex, zero-error systems. Using an agent like Claude Code to navigate and verify massive formal proof repositories means automated correctness checking is moving out of pure academia and closer to mainstream software engineering pipelines."
     },
     {
       "speaker": "Maya",
-      "text": "Does this mean the Riemann hypothesis is solved?"
+      "text": "Speaking of ambitious architecture, a project called PlainWeb hit the top of Hacker News with a pitch for building a peer-to-peer internet. It is a serverless web featuring native decentralized search, optional identifiability, and custom domains sharded across nodes, all written in Rust."
     },
     {
       "speaker": "Theo",
-      "text": "Hold on, let's not get ahead of ourselves with the hype. As the documentation explicitly notes, the checks prove that the formal statements match what was written in the challenge files and that the Lean proofs are logically valid. Whether those statements fully capture the deep mathematical claims of the original papers is a separate question entirely. It's an incredible engineering feat for automated proof assistants, but it's not a silver bullet for human mathematical insight."
+      "text": "Let us pump the brakes here. The project has no built-in bootstrap list by default, relying on a signed join descriptor pointing to a single seed node run by the maintainers. If that seed goes down, new nodes need a manual connection link."
     },
     {
       "speaker": "Maya",
-      "text": "Fair enough. Let's talk about the web platform. Microsoft Edge and the Chromium community announced the rollout of the Web Install API."
+      "text": "True, but once you join, peers gossip peer tables and the Distributed Hash Table takes over. It uses custom tools like pwb-browser, which embeds a node to resolve onion-routed traffic by default unless you pass a direct flag."
     },
     {
       "speaker": "Theo",
-      "text": "This is a long-overdue fix for Progressive Web Apps. Until now, installing a PWA was hidden behind browser menus or required custom developer prompts. With the new HTML install element or the navigator.install API, web apps can now feature an installation button directly inside their own user interface."
+      "text": "It is a fascinating exercise in systems programming and Rust, but calling it an internet replacement is pure hype. The operational friction of bootstrapping, credit management for domain claims, and manual seed coordination make it a hard sell for general users."
     },
     {
       "speaker": "Maya",
-      "text": "And it lets store websites trigger the installation of other web apps too, right? Like a custom web-based app catalog."
+      "text": "Let us shift to enterprise hardware reality. Tom's Hardware reported that Seagate has sold out all of next year's hard disk drive supply, raising prices continuously to test demand and still failing to find a price ceiling. Their gross margins have surged from twenty percent to sixty percent amid a fourteen-quarter industry shortage."
     },
     {
       "speaker": "Theo",
-      "text": "Right, but the browser still maintains control of the actual install flow to protect user intent—websites can't just silently install things on your machine. It finally gives PWAs a native app-store-like discovery loop on the open web."
+      "text": "Think about that number: sixty percent gross margins on mechanical hard drives in the era of high-end AI chips. CFO Gianluca Romano noted that any extra manufacturing capacity is auctioned off during the quarter at higher prices just to find out where the peak is, and they have not found it yet."
     },
     {
       "speaker": "Maya",
-      "text": "Before we wrap up, one quick security note: Home Assistant pushed a critical security update in version 2026.12.2, so if you are running a smart home server, make sure to patch that immediately."
+      "text": "The growth is being driven by Heat-Assisted Magnetic Recording, or HAMR technology, which will account for about half of their data-center exabyte shipments by the end of this quarter. They are looking at Gen one platforms starting at thirty terabytes, scaling up to forty terabytes and eventually fifty terabytes."
     },
     {
       "speaker": "Theo",
-      "text": "Always fun when your smart lights have critical path vulnerabilities."
+      "text": "The takeaway for software and infrastructure planners is brutal: cloud storage costs are not going down anytime soon. If your architecture relies on cheap bulk cold storage scaling linearly, you need to re-forecast your unit economics right now."
     },
     {
       "speaker": "Maya",
-      "text": "That is our one thing to watch today: keep an eye on how storage constraints impact cloud expansion through 2026. Thanks for listening to The Daily Brief. We'll be back tomorrow."
+      "text": "Let us close out with a quick look at developer experience on the web. Microsoft Edge announced the new Web Install API, letting web apps present installation buttons directly inside their user interfaces via a new HTML install element or the navigator.install browser API."
+    },
+    {
+      "speaker": "Theo",
+      "text": "This solves a huge discoverability problem for Progressive Web Apps. Instead of hunting for a hidden menu item in the browser chrome, developers can now build native-feeling install flows directly into their app landing pages, while the browser still maintains control of the security and trust prompts."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That is our show for today. What is our one thing to watch, Theo?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Watch how fast Chromium browsers roll out the Web Install API broadly. If it gains momentum outside Edge, it could finally give PWAs the frictionless distribution channel they have needed for years."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Thanks for listening, and we will be back tomorrow with more tech briefs."
     }
   ],
   "stories": [
@@ -91,14 +111,14 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "The abc conjecture [pdf]",
-      "source": "Hacker News",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-    },
-    {
       "headline": "The extended Riemann hypothesis",
       "source": "Hacker News",
       "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "Show HN: Building a peer to peer \"internet\"",
+      "source": "Hacker News",
+      "url": "https://github.com/plainprince/pwb"
     },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -109,14 +129,9 @@
       "headline": "Installing PWA just became way easier",
       "source": "Hacker News",
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-    },
-    {
-      "headline": "Critical security update in Home Assistant 2026.12.2",
-      "source": "Hacker News",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
     }
   ],
-  "word_count": 740,
+  "word_count": 895,
   "date": "2026-12-13",
   "writer": "gemini"
 }
