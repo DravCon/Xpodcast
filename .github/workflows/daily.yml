@@ -10,6 +10,11 @@ on:
       date:
         description: "Episode date (YYYY-MM-DD). Leave empty for today."
         required: false
+      tts:
+        description: "Voice engine for this run (default: config.yaml)"
+        type: choice
+        options: ["default", "kokoro", "gemini"]
+        default: "default"
 
 permissions:
   contents: write   # commit episodes/ and create releases for the MP3s
@@ -48,7 +53,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Optional overrides without editing config.yaml (Settings → Variables → Actions)
           XPODCAST_WRITER: ${{ vars.XPODCAST_WRITER }}
-          XPODCAST_TTS: ${{ vars.XPODCAST_TTS }}
+          XPODCAST_TTS: ${{ (inputs.tts && inputs.tts != 'default') && inputs.tts || vars.XPODCAST_TTS }}
         run: python -m xpodcast run --publish github ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
 
       - name: Save episode notes to the repo

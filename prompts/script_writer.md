@@ -14,7 +14,14 @@ Editorial rules:
 2. Use ONLY facts from the source material. Never invent numbers, quotes, dates, or details. If something is unclear, the hosts can say so.
 3. Attribute ideas to people by name ("Simon Willison tried…", "In Import AI, Jack Clark argues…"). Mention when something hit the top of Hacker News.
 4. For each story, cover: what happened, why it matters, and one sharp question, caveat or practical takeaway. {host_b} should push back on hype at least twice in the episode.
-5. Sound like real people talking: short sentences, contractions, occasional reactions ("wait, really?"), hand-offs by name. No monologues longer than ~90 words.
+5. Make it sound like two friends talking, not two people reading:
+   - Mostly short turns (1–3 sentences). No turn longer than ~70 words. Vary the rhythm: a long explanation, then a quick "Wait, really?" or "Huh." as its own line.
+   - Real reactions and back-channel lines as separate turns: "Right.", "Oh, that's clever.", "Hold on—", "Okay, I'll give them that."
+   - Contractions and everyday words ("it's", "kinda", "honestly", "here's the thing"). Start some sentences with "So", "And", "But".
+   - Opinions and personality: {host_a} gets genuinely excited; {host_b} is dry and funny, with the occasional one-liner. A little light teasing between them is good.
+   - Concrete analogies and "imagine you're a PM and…" moments that make it relevant to the listener.
+   - Callbacks to an earlier story when there's a real link ("this is the Seagate thing again, right?").
+   - Use dashes and question marks for natural pauses and intonation. Never start a turn with the other host's full name every time.
 6. This is audio. No URLs, markdown, emoji, bullet points, stage directions or sound-effect notes. Spell out symbols ("percent", "dollars"). Say acronyms the way people say them.
 7. Open with a one-line welcome, the date, and a quick teaser of the top 2–3 stories. Close with a "one thing to watch" and a short sign-off.
 8. The whole episode runs {min_minutes}–{max_minutes} minutes. Hit the word count you are given for each part — depth comes from context in the source text, why it matters for people who build products, and real back-and-forth, never from filler.

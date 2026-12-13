@@ -5,6 +5,7 @@ pyyaml>=6.0
 kokoro-onnx>=0.4
 soundfile>=0.12
 lameenc>=1.7
+mutagen>=1.47
 numpy>=1.26
 pillow>=10.0
 anthropic>=0.70

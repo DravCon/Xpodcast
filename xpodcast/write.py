@@ -70,7 +70,7 @@ PLAN_TASK = """
 ---
 
 TASK (part 1 of the episode): plan today's show.
-- "segments": the 6 to 9 stories to cover, most important first (fewer only if the material is thin). Each has "items" (the Item numbers it draws on), a spoken-style "headline", and an "angle": one sentence on what the hosts should dig into.
+- "segments": the 6 to 9 stories to cover, most important first (fewer only if the material is thin). Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), and an "angle": one sentence on what the hosts should dig into.
 - "intro_lines": the opening, about {intro_words} words: welcome, the date, and a teaser of the top 2-3 segments.
 - "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off.
 - "title": a short, specific episode title. "summary": 2-3 sentence show notes.
@@ -84,7 +84,7 @@ TASK: write segment {num} of {total} of today's episode, about this story only:
 Headline: {headline}
 Angle: {angle}
 
-Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened, why it matters for people who build products, and one sharp question, caveat or takeaway, with real back-and-forth between the hosts.
+Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened, why it matters for people who build products, and one sharp question, caveat or takeaway. Make it a lively back-and-forth: mostly short turns, at least two quick reaction lines, and one moment of humor or friendly disagreement.
 The previous line of the show was ({prev_speaker}): "{prev_text}"
 Start with a natural hand-off from that line into this story.{next_hint} Do not welcome listeners, recap other stories, or sign off. Return only "lines".
 """
@@ -277,16 +277,29 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
 
     items = digest["items"]
     stories = []
-    for seg in segments:
+    all_lines: list[dict] = list(intro)
+    # Chapters: where each part of the show starts (line index), so the audio step can timestamp them.
+    chapters = [{"title": "Intro", "line": 0, "links": []}] if intro else []
+    for seg, lines in zip(segments, seg_lines):
+        links = []
         for i in seg["items"]:
             it = items[i - 1]
+            link = {"headline": it["title"], "source": it["source"], "url": it["url"]}
+            links.append(link)
             if not any(s["url"] == it["url"] for s in stories):
-                stories.append({"headline": it["title"], "source": it["source"], "url": it["url"]})
+                stories.append(link)
+        if lines:
+            chapters.append({"title": seg["headline"], "line": len(all_lines), "links": links})
+            all_lines += lines
+    if outro:
+        chapters.append({"title": "One thing to watch", "line": len(all_lines), "links": []})
+    all_lines += outro
     script = {
         "title": plan.get("title", "The Daily Brief"),
         "summary": plan.get("summary", ""),
-        "lines": intro + [ln for lines in seg_lines for ln in lines] + outro,
+        "lines": all_lines,
         "stories": stories,
+        "chapters": chapters,
     }
     script = validate_script(script, host_names)
     if script["word_count"] < min_words:

@@ -225,3 +225,59 @@ def test_overlong_script_drops_last_segments(cfg, monkeypatch):
     monkeypatch.setenv("XPODCAST_WRITER", "gemini")
     script = write.run_write(cfg, _digest(), date(2026, 12, 13))
     assert script["word_count"] <= 2960           # never more than 20 minutes
+
+
+def test_script_has_chapters_at_segment_starts(cfg, monkeypatch):
+    fake, _ = _fake_writer(seg_words=320, n_segments=6)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    ch = script["chapters"]
+    assert ch[0] == {"title": "Intro", "line": 0, "links": []}
+    assert [c["title"] for c in ch[1:-1]] == [f"Story {i}" for i in range(6)]
+    assert ch[-1]["title"] == "One thing to watch" and ch[-1]["line"] == len(script["lines"]) - 1
+    assert ch[1]["line"] == 1 and ch[1]["links"][0]["url"] == "https://a"
+
+
+def test_chapter_times_and_id3_tags(tmp_path):
+    from mutagen.id3 import ID3
+
+    from xpodcast import synth
+
+    script = {"chapters": [{"title": "Intro", "line": 0}, {"title": "Story", "line": 2, "links": []},
+                           {"title": "Outro", "line": 4}]}
+    times = synth.chapter_times(script, [0.0, 3.0, 10.5, 20.0, 31.0], 40.0)
+    assert [(c["start_s"], c["end_s"]) for c in times] == [(0.0, 10.5), (10.5, 31.0), (31.0, 40.0)]
+    mp3 = tmp_path / "x.mp3"
+    synth.to_mp3(synth.chapter_chime(), mp3)
+    synth.tag_mp3(mp3, "Ep", "Show", times)
+    tags = ID3(mp3)
+    chaps = sorted(tags.getall("CHAP"), key=lambda c: c.start_time)
+    assert [c.sub_frames["TIT2"].text[0] for c in chaps] == ["Intro", "Story", "Outro"]
+    assert chaps[1].start_time == 10500 and tags.getall("CTOC")[0].child_element_ids == ["chp0", "chp1", "chp2"]
+
+
+def test_feed_has_chapters_and_timestamps(cfg, tmp_repo, monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "DravCon/Xpodcast")
+    ep = {"date": "2026-12-14", "title": "T", "summary": "S", "stories": [],
+          "audio_url": "https://x/a.mp3", "bytes": 1, "duration_s": 900, "published_at": "2026-12-14T00:30:00+00:00",
+          "chapters": [{"title": "Intro", "start_s": 0, "end_s": 40, "links": []},
+                       {"title": "Seagate sells out", "start_s": 40.2, "end_s": 900,
+                        "links": [{"headline": "h", "source": "Hacker News", "url": "https://s.com"}]}]}
+    common.write_json(tmp_repo / "episodes" / "2026-12-14" / "episode.json", ep)
+    site = publish.build_site(cfg)
+    feed = (site / "feed.xml").read_text()
+    root = ET.fromstring(feed)
+    ns = {"podcast": "https://podcastindex.org/namespace/1.0"}
+    assert root.find("channel/item/podcast:chapters", ns).get("url").endswith("/chapters/2026-12-14.json")
+    assert "00:40 Seagate sells out" in feed and 'href="https://s.com"' in feed
+    chapters = json.loads((site / "chapters" / "2026-12-14.json").read_text())
+    assert chapters["chapters"][1] == {"startTime": 40.2, "title": "Seagate sells out", "url": "https://s.com"}
+
+
+def test_contractions_make_speech_natural():
+    from xpodcast.synth import contract
+
+    assert contract("I am Maya. Let us start. That is a fair caveat.") == "I'm Maya. Let's start. That's a fair caveat."
+    assert contract("And that is what it is.") == "And that's what it is."   # sentence-final "it is" untouched
+    assert contract("It is not cheap, we do not know.") == "It's not cheap, we don't know."

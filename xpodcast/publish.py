@@ -86,6 +86,7 @@ def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], m
         "published_at": utcnow().isoformat(),
         "writer": script.get("writer"),
         "tts": audio.get("tts"),
+        "chapters": audio.get("chapters", []),
     }
     write_json(EPISODES_DIR / day.isoformat() / "episode.json", episode)
     log.info("published %s -> %s", day, audio_url)
@@ -104,13 +105,37 @@ def _duration(seconds: float) -> str:
     return f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
 
 
+def _clock(seconds: float) -> str:
+    s = int(seconds)
+    return f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60:02d}:{s % 60:02d}"
+
+
 def _notes_html(ep: dict[str, Any]) -> str:
-    stories = "".join(
-        f'<li><a href="{html.escape(s["url"], quote=True)}">{html.escape(s["headline"])}</a>'
-        f' — {html.escape(s.get("source", ""))}</li>'
-        for s in ep.get("stories", [])
-    )
-    return f"<p>{html.escape(ep['summary'])}</p>" + (f"<ul>{stories}</ul>" if stories else "")
+    """Show notes. With chapters: a timestamped topic list (tappable in most podcast apps) with source links."""
+    parts = [f"<p>{html.escape(ep['summary'])}</p>"]
+    if ep.get("chapters"):
+        rows = []
+        for ch in ep["chapters"]:
+            links = ", ".join(
+                f'<a href="{html.escape(l["url"], quote=True)}">{html.escape(l.get("source") or l["headline"])}</a>'
+                for l in ch.get("links", [])
+            )
+            rows.append(f"{_clock(ch['start_s'])} {html.escape(ch['title'])}" + (f" ({links})" if links else ""))
+        parts.append("<p>" + "<br>\n".join(rows) + "</p>")
+    elif ep.get("stories"):
+        parts.append("<ul>" + "".join(
+            f'<li><a href="{html.escape(s["url"], quote=True)}">{html.escape(s["headline"])}</a>'
+            f' — {html.escape(s.get("source", ""))}</li>' for s in ep["stories"]) + "</ul>")
+    return "\n".join(parts)
+
+
+def chapters_json(ep: dict[str, Any]) -> dict[str, Any]:
+    """Podcasting 2.0 JSON chapters (podcastindex.org namespace), read by newer apps."""
+    return {"version": "1.2.0", "chapters": [
+        {"startTime": ch["start_s"], "title": ch["title"],
+         **({"url": ch["links"][0]["url"]} if ch.get("links") else {})}
+        for ch in ep.get("chapters", [])
+    ]}
 
 
 def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
@@ -119,6 +144,8 @@ def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
     for ep in episodes:
         pub = datetime.fromisoformat(ep["published_at"]).astimezone(timezone.utc)
         notes = _notes_html(ep).replace("]]>", "]]&gt;")
+        chapters_tag = (f'\n      <podcast:chapters url="{escape(site)}/chapters/{ep["date"]}.json" '
+                        f'type="application/json+chapters"/>' if ep.get("chapters") else "")
         items.append(f"""    <item>
       <title>{escape(ep["title"])}</title>
       <description><![CDATA[{notes}]]></description>
@@ -127,12 +154,13 @@ def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
       <guid isPermaLink="false">xpodcast-{ep["date"]}</guid>
       <enclosure url="{escape(ep["audio_url"])}" length="{ep["bytes"]}" type="audio/mpeg"/>
       <itunes:duration>{_duration(ep["duration_s"])}</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episodeType>full</itunes:episodeType>{chapters_tag}
     </item>""")
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{escape(show["title"])}</title>
     <link>{escape(site)}/</link>
@@ -212,6 +240,9 @@ def build_site(config: dict[str, Any]) -> Path:
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     episodes = load_episodes()
     (SITE_DIR / "feed.xml").write_text(render_feed(config, episodes), encoding="utf-8")
+    for ep in episodes:
+        if ep.get("chapters"):
+            write_json(SITE_DIR / "chapters" / f"{ep['date']}.json", chapters_json(ep))
     (SITE_DIR / "index.html").write_text(render_index(config, episodes), encoding="utf-8")
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
     cover = SITE_DIR / "cover.png"

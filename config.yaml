@@ -28,12 +28,14 @@ interests:
 
 hosts:
   - name: "Maya"
-    persona: "The anchor. Clear, curious, explains why a story matters and gives context."
+    persona: "The anchor. Warm, curious and easily excited; explains why a story matters and gives context."
     kokoro_voice: "af_heart"
+    kokoro_speed: 1.08
     gemini_voice: "Kore"
   - name: "Theo"
-    persona: "The skeptic engineer. Asks the hard follow-up, points out hype, trade-offs and what's actually new."
+    persona: "The skeptic engineer. Dry, witty, asks the hard follow-up, points out hype, trade-offs and what's actually new."
     kokoro_voice: "am_michael"
+    kokoro_speed: 1.0
     gemini_voice: "Puck"
 
 writer:
@@ -45,7 +47,8 @@ writer:
 
 tts:
   # kokoro -> free open-source voices, runs on the GitHub Actions CPU, no key needed
-  # gemini -> Google multi-speaker TTS (GEMINI_API_KEY), more expressive
+  # gemini -> Google multi-speaker TTS (GEMINI_API_KEY): much more expressive and human.
+  #           Falls back to kokoro automatically if Gemini fails (e.g. free-tier limits).
   engine: "kokoro"
   gemini_model: "gemini-2.5-flash-preview-tts"
   speed: 1.05
