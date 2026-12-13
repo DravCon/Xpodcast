@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "title": "The Daily Brief: Storage Shortages, Bluesky Auth, and AI Math Proofs",
-  "summary": "Today we cover Seagate selling out its entire hard drive supply for next year with soaring margins, Simon Willison's new Bluesky authentication plugin for Datasette, OpenAI and MIT's massive formal math verification breakthroughs, and the new Web Install API for PWAs.",
+  "title": "Decoupled Auth, Sharded P2P, and the HDD Crunch",
+  "summary": "Maya and Theo break down Simon Willison's new Bluesky auth plugin for Datasette, a massive P2P web experiment hitting Hacker News, Seagate selling out next year's HDDs, and OpenAI's formal math verifications.",
   "stories": [
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -14,14 +14,14 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "The abc conjecture [pdf]",
-      "source": "Hacker News",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-    },
-    {
       "headline": "The extended Riemann hypothesis",
       "source": "Hacker News",
       "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "Show HN: Building a peer to peer \"internet\"",
+      "source": "Hacker News",
+      "url": "https://github.com/plainprince/pwb"
     },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -32,17 +32,12 @@
       "headline": "Installing PWA just became way easier",
       "source": "Hacker News",
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-    },
-    {
-      "headline": "Critical security update in Home Assistant 2026.12.2",
-      "source": "Hacker News",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 2472960,
-  "duration_s": 309.1,
-  "published_at": "2026-12-13T11:06:55.529179+00:00",
+  "bytes": 3015360,
+  "duration_s": 376.9,
+  "published_at": "2026-12-13T11:10:58.924096+00:00",
   "writer": "gemini",
   "tts": "kokoro"
 }
