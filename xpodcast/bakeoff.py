@@ -37,7 +37,7 @@ def run_bakeoff(config: dict[str, Any], digest: dict[str, Any], day: date, specs
         before = dict(write.USAGE)
         t0 = time.time()
         try:
-            script = write.run_write(config, digest, day)
+            script = write.run_write(config, digest, day, allow_fallback=False)
         except Exception as exc:
             log.warning("bake-off: %s failed: %s", spec, exc)
             rows.append(f"| `{spec}` | ✗ failed | | | | {str(exc)[:80]} |")

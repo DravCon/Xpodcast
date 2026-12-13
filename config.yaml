@@ -44,11 +44,12 @@ writer:
   # openrouter -> any model on OpenRouter (OPENROUTER_API_KEY). Switch models by editing
   #               openrouter_model, or per run from the Actions "Run workflow" form.
   #               See prices: Actions -> "OpenRouter models" -> Run workflow.
-  engine: "gemini"
+  engine: "openrouter"
+  fallback_engine: "gemini"                # used automatically if the main writer fails on a given day
   gemini_model: "gemini-3.5-flash-lite"   # free tier; Google retires models often
   anthropic_model: "claude-opus-5-5"
-  openrouter_model: ""                     # e.g. set after reviewing the model list
-  openrouter_fallbacks: []                 # tried in order if the main model is down
+  openrouter_model: "openai/gpt-6.2-sol"   # won the 2026-12-13 bake-off: sharpest writing, ~$0.12/episode
+  openrouter_fallbacks: ["openai/gpt-6.1-sol"]   # tried by OpenRouter if the main model is down
 
 tts:
   # kokoro -> free open-source voices, runs on the GitHub Actions CPU, no key needed

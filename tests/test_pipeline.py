@@ -366,3 +366,20 @@ def test_bakeoff_compares_models(cfg, monkeypatch, tmp_path):
     assert "| `gemini` |" in report and "| `openai/gpt-x` |" in report and "$0.070" in report
     assert "✗ failed" in report and (tmp_path / "openai_gpt-x.json").exists()
     assert "XPODCAST_WRITER" not in os.environ
+
+
+def test_writer_falls_back_to_gemini_when_openrouter_fails(cfg, monkeypatch):
+    fake, _ = _fake_writer(seg_words=320, n_segments=6)
+
+    def broken(*a, **k):
+        raise RuntimeError("OpenRouter refused the request (HTTP 402: out of credit)")
+
+    monkeypatch.setattr(write, "write_with_openrouter", broken)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.delenv("XPODCAST_WRITER", raising=False)
+    monkeypatch.delenv("XPODCAST_WRITER_MODEL", raising=False)
+    assert cfg["writer"]["engine"] == "openrouter"
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    assert script["writer"] == "gemini" and "402" in script["writer_fallback_reason"]
+    with pytest.raises(RuntimeError):
+        write.run_write(cfg, _digest(), date(2026, 12, 13), allow_fallback=False)

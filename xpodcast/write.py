@@ -301,15 +301,32 @@ def _words(lines: list[dict]) -> int:
     return sum(len(ln["text"].split()) for ln in lines)
 
 
-def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict[str, Any]:
-    """Plan the show, then write each story segment to a word budget so the episode lands in range."""
-    host_names = [h["name"] for h in config["hosts"][:2]]
+def run_write(config: dict[str, Any], digest: dict[str, Any], day: date,
+              allow_fallback: bool = True) -> dict[str, Any]:
+    """Write the script with the configured writer. If that writer fails outright (service down,
+    out of credit), retry once with writer.fallback_engine so the day's episode isn't skipped."""
     if not digest["items"]:
         raise RuntimeError("Nothing new in the last day — no episode today.")
     wcfg = config.get("writer", {})
     engine = os.environ.get("XPODCAST_WRITER") or wcfg.get("engine", "gemini")
-
     model_override = os.environ.get("XPODCAST_WRITER_MODEL") or None
+    fallback = wcfg.get("fallback_engine")
+    try:
+        return _write_once(config, digest, day, engine, model_override)
+    except Exception as exc:
+        if not allow_fallback or not fallback or fallback == engine:
+            raise
+        log.warning("writer %s failed (%s); falling back to %s for today's episode", engine, exc, fallback)
+        script = _write_once(config, digest, day, fallback, None)
+        script["writer_fallback_reason"] = str(exc)[:300]
+        return script
+
+
+def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engine: str,
+                model_override: str | None) -> dict[str, Any]:
+    """Plan the show, then write each story segment to a word budget so the episode lands in range."""
+    host_names = [h["name"] for h in config["hosts"][:2]]
+    wcfg = config.get("writer", {})
 
     def call(user: str, schema: dict[str, Any]) -> dict[str, Any]:
         if engine == "gemini":
@@ -409,7 +426,8 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
         log.warning("episode is %d words (< %d): slow news day, keeping it short rather than padding",
                     script["word_count"], min_words)
     script["date"] = day.isoformat()
-    script["writer"] = engine + (f":{model_override}" if model_override else "")
+    model_used = model_override or (wcfg.get("openrouter_model") if engine == "openrouter" else None)
+    script["writer"] = engine + (f":{model_used}" if model_used else "")
     log.info("script: %d lines, %d words (~%.0f min), %d segments",
              len(script["lines"]), script["word_count"], script["word_count"] / wpm, len(segments))
     return script
