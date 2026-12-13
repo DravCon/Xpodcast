@@ -107,3 +107,4 @@ sources:
     enabled: true
     min_upvotes: 15
     max_items: 3
+    lookback_hours: 72   # papers trend for a few days, and none are featured at weekends

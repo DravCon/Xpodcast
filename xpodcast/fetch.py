@@ -128,11 +128,12 @@ def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Ite
         when = _entry_time(entry)
         if not when and entry.get("link") in fresh:
             when = utcnow()  # first time we've seen this undated post: treat it as new today
-        if not when or when < since or not entry.get("link"):
+        title = html.unescape(entry.get("title") or "").strip()
+        if not when or when < since or not entry.get("link") or not title:
             continue
         items.append(Item(
             source=name,
-            title=html.unescape(entry.get("title", "(untitled)")).strip(),
+            title=title,
             url=entry["link"],
             published=when.isoformat(),
             author=entry.get("author", ""),
@@ -204,24 +205,42 @@ def _iso(value: str) -> datetime | None:
         return None
 
 
+def _paper_time(row: dict[str, Any]) -> datetime | None:
+    """When the paper was featured on Daily Papers (falls back to its arXiv date)."""
+    paper = row.get("paper") or {}
+    for value in (paper.get("submittedOnDailyAt"), row.get("submittedOnDailyAt"),
+                  row.get("publishedAt"), paper.get("publishedAt")):
+        when = _iso(value or "")
+        if when:
+            return when
+    return None
+
+
+def _get_papers() -> list[dict[str, Any]]:
+    resp = requests.get(HF_PAPERS, params={"limit": 100}, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    rows = resp.json()
+    return rows if isinstance(rows, list) else []
+
+
 def fetch_papers(cfg: dict[str, Any], since: datetime, max_chars: int) -> list[Item]:
     """Notable new arXiv papers, as upvoted by the community on Hugging Face Daily Papers.
 
     Raw arXiv lists hundreds of AI papers a day; Daily Papers is a curated, upvoted shortlist.
     """
+    # Papers trend for a day or two after they're featured, and none are featured at weekends,
+    # so look further back than for blogs (repeats are still skipped via skip_days_seen).
+    since = min(since, utcnow() - timedelta(hours=cfg.get("lookback_hours", 72)))
     try:
-        resp = requests.get(HF_PAPERS, params={"limit": 100}, headers={"User-Agent": USER_AGENT},
-                            timeout=TIMEOUT)
-        resp.raise_for_status()
-        rows = resp.json()
+        rows = _get_papers()
     except Exception as exc:
         log.warning("arXiv papers (Hugging Face Daily Papers) failed: %s", exc)
         return []
     items = []
-    for row in rows if isinstance(rows, list) else []:
+    for row in rows:
         paper = row.get("paper") or {}
         pid = paper.get("id")
-        when = _iso(row.get("publishedAt") or "") or _iso(paper.get("publishedAt") or "")
+        when = _paper_time(row)
         upvotes = int(paper.get("upvotes") or 0)
         if not pid or not when or when < since or upvotes < cfg.get("min_upvotes", 10):
             continue
@@ -343,12 +362,11 @@ def check_feeds(config: dict[str, Any]) -> list[tuple[str, str, str]]:
         results.append((src["name"], src["url"], status))
     if config.get("sources", {}).get("arxiv", {}).get("enabled"):
         try:
-            resp = requests.get(HF_PAPERS, params={"limit": 100}, headers={"User-Agent": USER_AGENT},
-                                timeout=TIMEOUT)
-            rows = resp.json() if resp.status_code == 200 else []
+            rows = _get_papers()
+            times = [t for t in map(_paper_time, rows) if t]
             status = (f"OK, {len(rows)} papers, top upvotes "
-                      f"{max((int((r.get('paper') or {}).get('upvotes') or 0) for r in rows), default=0)}"
-                      if rows else f"HTTP {resp.status_code}")
+                      f"{max((int((r.get('paper') or {}).get('upvotes') or 0) for r in rows), default=0)}, "
+                      f"newest featured {max(times):%Y-%m-%d %H:%M} UTC" if rows and times else "no papers")
         except Exception as exc:
             status = f"ERROR {type(exc).__name__}: {exc}"
         results.append(("arXiv (Hugging Face Daily Papers)", HF_PAPERS, status))
