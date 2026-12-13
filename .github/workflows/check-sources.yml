@@ -18,3 +18,16 @@ jobs:
       - name: Check sources
         run: |
           { echo "## Source check"; echo; echo '```'; python -m xpodcast check-feeds || true; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Preview today's picks
+        run: |
+          d=$(date -u +%F)
+          python -m xpodcast fetch --date "$d" --config config.yaml >/dev/null 2>&1 || true
+          python - "$d" <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, sys
+          d = json.load(open(f"episodes/{sys.argv[1]}/digest.json"))
+          print(f"## Today's picks ({len(d['items'])} of {d['candidates']} candidates, best first)\n")
+          print("| # | Source | Kind | Title |\n|---|---|---|---|")
+          for n, it in enumerate(d["items"], 1):
+              extra = f" ({it['points']} pts)" if it.get("points") else f" ({it['upvotes']} upvotes)" if it.get("upvotes") else ""
+              print(f"| {n} | {it['source']} | {it.get('kind') or ''}{extra} | {it['title'][:90]} |")
+          PY
