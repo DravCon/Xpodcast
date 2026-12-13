@@ -281,3 +281,10 @@ def test_contractions_make_speech_natural():
     assert contract("I am Maya. Let us start. That is a fair caveat.") == "I'm Maya. Let's start. That's a fair caveat."
     assert contract("And that is what it is.") == "And that's what it is."   # sentence-final "it is" untouched
     assert contract("It is not cheap, we do not know.") == "It's not cheap, we don't know."
+
+
+def test_length_target_follows_voice_speed(cfg, monkeypatch):
+    monkeypatch.setenv("XPODCAST_TTS", "gemini")
+    assert write.words_per_minute(cfg) == 167
+    monkeypatch.setenv("XPODCAST_TTS", "kokoro")
+    assert write.words_per_minute(cfg) == 148

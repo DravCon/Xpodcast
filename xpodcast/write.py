@@ -11,7 +11,13 @@ from typing import Any
 
 from .common import PROMPTS_DIR, gemini_generate, log
 
-WORDS_PER_MINUTE = 148  # measured: Kokoro at speed 1.05, including pauses
+WORDS_PER_MINUTE = 148  # measured: Kokoro voices, including pauses
+SPEAKING_RATE = {"kokoro": 148, "gemini": 167}  # measured words per minute for each voice engine
+
+
+def words_per_minute(config: dict[str, Any]) -> int:
+    engine = os.environ.get("XPODCAST_TTS") or config.get("tts", {}).get("engine", "kokoro")
+    return SPEAKING_RATE.get(engine, WORDS_PER_MINUTE)
 
 
 def _lines_prop(host_names: list[str]) -> dict[str, Any]:
@@ -225,7 +231,8 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
 
     system = build_system_prompt(config, day)
     lo, hi = length_range(config)
-    min_words, max_words = lo * WORDS_PER_MINUTE, hi * WORDS_PER_MINUTE
+    wpm = words_per_minute(config)
+    min_words, max_words = lo * wpm, hi * wpm
     target = (min_words + max_words) // 2
     log.info("writing with %s from %d items (aim %d words, range %d-%d)",
              engine, len(digest["items"]), target, min_words, max_words)
@@ -308,5 +315,5 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     script["date"] = day.isoformat()
     script["writer"] = engine
     log.info("script: %d lines, %d words (~%.0f min), %d segments",
-             len(script["lines"]), script["word_count"], script["word_count"] / WORDS_PER_MINUTE, len(segments))
+             len(script["lines"]), script["word_count"], script["word_count"] / wpm, len(segments))
     return script
