@@ -10,6 +10,14 @@ on:
       date:
         description: "Episode date (YYYY-MM-DD). Leave empty for today."
         required: false
+      writer:
+        description: "Script writer for this run (default: config.yaml)"
+        type: choice
+        options: ["default", "gemini", "openrouter", "anthropic"]
+        default: "default"
+      writer_model:
+        description: "Model id for this run, e.g. an OpenRouter model id (optional)"
+        required: false
       tts:
         description: "Voice engine for this run (default: config.yaml)"
         type: choice
@@ -52,7 +60,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # Optional overrides without editing config.yaml (Settings → Variables → Actions)
-          XPODCAST_WRITER: ${{ vars.XPODCAST_WRITER }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          XPODCAST_WRITER: ${{ (inputs.writer && inputs.writer != 'default') && inputs.writer || vars.XPODCAST_WRITER }}
+          XPODCAST_WRITER_MODEL: ${{ inputs.writer_model || vars.XPODCAST_WRITER_MODEL }}
           XPODCAST_TTS: ${{ (inputs.tts && inputs.tts != 'default') && inputs.tts || vars.XPODCAST_TTS }}
         run: python -m xpodcast run --publish github ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
 

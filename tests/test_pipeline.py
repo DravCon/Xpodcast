@@ -288,3 +288,60 @@ def test_length_target_follows_voice_speed(cfg, monkeypatch):
     assert write.words_per_minute(cfg) == 167
     monkeypatch.setenv("XPODCAST_TTS", "kokoro")
     assert write.words_per_minute(cfg) == 148
+
+
+class _ORResp:
+    def __init__(self, code, data):
+        self.status_code, self._d, self.text = code, data, json.dumps(data)
+
+    def json(self):
+        return self._d
+
+
+def test_openrouter_writer_parses_and_falls_back(monkeypatch):
+    import requests
+
+    sent = []
+    replies = iter([
+        _ORResp(400, {"error": {"message": "This model does not support response_format json_schema"}}),
+        _ORResp(200, {"model": "x/y", "choices": [{"message": {"content": 'Sure! {"lines": []} Hope that helps.'}}]}),
+    ])
+
+    def fake_post(url, json=None, headers=None, timeout=None):
+        sent.append(dict(json))
+        return next(replies)
+
+    monkeypatch.setenv("OPENROUTER_API_KEY", "k")
+    monkeypatch.setattr(requests, "post", fake_post)
+    out = write.write_with_openrouter("sys", "user", {"type": "object"}, "a/main", ["b/backup"])
+    assert out == {"lines": []}
+    assert sent[0]["models"] == ["a/main", "b/backup"] and "response_format" in sent[0]
+    assert "response_format" not in sent[1]                      # retried without structured output
+    assert "JSON Schema" in sent[0]["messages"][1]["content"]    # schema also given in the prompt
+
+
+def test_openrouter_bad_key_fails_fast(monkeypatch):
+    import requests
+
+    monkeypatch.setenv("OPENROUTER_API_KEY", "k")
+    monkeypatch.setattr(requests, "post", lambda *a, **k: _ORResp(401, {"error": {"message": "No auth"}}))
+    with pytest.raises(RuntimeError, match="key"):
+        write.write_with_openrouter("s", "u", {}, "a/b")
+
+
+def test_normalize_lines_fixes_speaker_drift():
+    lines = [{"speaker": "maya", "text": "Hi"}, {"speaker": "Theo (host)", "text": "Hey"},
+             {"speaker": "Narrator", "text": "So"}, {"speaker": "Maya", "text": "  "}]
+    assert write.normalize_lines(lines, ["Maya", "Theo"]) == [
+        {"speaker": "Maya", "text": "Hi"}, {"speaker": "Theo", "text": "Hey"}, {"speaker": "Maya", "text": "So"}]
+
+
+def test_openrouter_engine_uses_model_override(cfg, monkeypatch):
+    fake, _ = _fake_writer(seg_words=320, n_segments=6)
+    used = []
+    monkeypatch.setattr(write, "write_with_openrouter",
+                        lambda s, u, sc, model, fb: used.append(model) or fake(s, u, sc, model))
+    monkeypatch.setenv("XPODCAST_WRITER", "openrouter")
+    monkeypatch.setenv("XPODCAST_WRITER_MODEL", "some/model")
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    assert set(used) == {"some/model"} and script["writer"] == "openrouter:some/model"

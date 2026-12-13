@@ -186,12 +186,76 @@ def write_with_anthropic(system: str, material: str, schema: dict, model: str) -
     return json.loads(text)
 
 
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+
+
+def write_with_openrouter(system: str, material: str, schema: dict, model: str,
+                          fallbacks: list[str] | None = None) -> dict[str, Any]:
+    """Any model on OpenRouter (one key, many providers). `fallbacks` are tried by OpenRouter
+    in order if the main model is down or rate-limited."""
+    import time
+
+    import requests
+
+    key = os.environ.get("OPENROUTER_API_KEY")
+    if not key:
+        raise RuntimeError("OPENROUTER_API_KEY is not set (create one at https://openrouter.ai/keys)")
+    # Not every model supports structured output, so the schema also goes in the prompt.
+    hint = "\n\nReturn ONLY a JSON object (no prose, no code fences) matching this JSON Schema:\n" + json.dumps(schema)
+    body: dict[str, Any] = {
+        "model": model,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": material + hint}],
+        "temperature": 0.8,
+        "max_tokens": 8000,
+        "response_format": {"type": "json_schema", "json_schema": {"name": "xpodcast", "strict": True, "schema": schema}},
+    }
+    if fallbacks:
+        body["models"] = [model, *[m for m in fallbacks if m != model]]
+    headers = {"Authorization": f"Bearer {key}", "X-Title": "Xpodcast"}
+    last = ""
+    for attempt in range(6):
+        resp = requests.post(OPENROUTER_URL, json=body, headers=headers, timeout=300)
+        data: dict[str, Any] = {}
+        try:
+            data = resp.json()
+        except ValueError:
+            pass
+        err = data.get("error") if isinstance(data, dict) else None
+        if resp.status_code == 200 and not err and data.get("choices"):
+            content = (data["choices"][0].get("message") or {}).get("content") or ""
+            try:
+                out = parse_json(content)
+                log.debug("openrouter served by %s", data.get("model"))
+                return out
+            except ValueError as exc:
+                last = f"unparseable JSON from {data.get('model')}: {exc}; starts {content[:120]!r}"
+        else:
+            last = f"HTTP {resp.status_code}: {json.dumps(err) if err else resp.text[:300]}"
+            if resp.status_code == 400 and "response_format" in body and any(
+                    k in last.lower() for k in ("response_format", "json_schema", "structured")):
+                body.pop("response_format")  # model can't do structured output: rely on the prompt
+                continue
+            if resp.status_code in (401, 402, 403):
+                raise RuntimeError(f"OpenRouter refused the request ({last}). Check the key / credits.")
+        wait = 10 * (attempt + 1)
+        log.warning("OpenRouter attempt %d failed (%s); retrying in %ss", attempt + 1, last, wait)
+        time.sleep(wait)
+    raise RuntimeError(f"OpenRouter failed after retries: {last}")
+
+
 def parse_json(text: str) -> dict[str, Any]:
+    """Parse model output as JSON, tolerating code fences or a sentence before/after the object."""
     text = text.strip()
     fence = re.match(r"^```(?:json)?\s*(.*?)\s*```$", text, flags=re.S)
     if fence:
         text = fence.group(1)
-    return json.loads(text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start, end = text.find("{"), text.rfind("}")
+        if start != -1 and end > start:
+            return json.loads(text[start:end + 1])
+        raise
 
 
 def validate_script(script: dict[str, Any], host_names: list[str]) -> dict[str, Any]:
@@ -210,6 +274,23 @@ def validate_script(script: dict[str, Any], host_names: list[str]) -> dict[str, 
     return script
 
 
+def normalize_lines(lines: list[dict], host_names: list[str]) -> list[dict]:
+    """Keep non-empty lines and map speaker names to the hosts (case/extra words tolerated);
+    an unrecognised speaker is assumed to be the other host from the previous line."""
+    out: list[dict] = []
+    for ln in lines or []:
+        text = str(ln.get("text", "")).strip()
+        if not text:
+            continue
+        raw = str(ln.get("speaker", "")).strip().lower()
+        speaker = next((h for h in host_names if raw == h.lower() or raw.startswith(h.lower())), None)
+        if speaker is None:
+            prev = out[-1]["speaker"] if out else host_names[1]
+            speaker = host_names[1] if prev == host_names[0] else host_names[0]
+        out.append({"speaker": speaker, "text": text})
+    return out
+
+
 def _words(lines: list[dict]) -> int:
     return sum(len(ln["text"].split()) for ln in lines)
 
@@ -222,11 +303,20 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     wcfg = config.get("writer", {})
     engine = os.environ.get("XPODCAST_WRITER") or wcfg.get("engine", "gemini")
 
+    model_override = os.environ.get("XPODCAST_WRITER_MODEL") or None
+
     def call(user: str, schema: dict[str, Any]) -> dict[str, Any]:
         if engine == "gemini":
-            return write_with_gemini(system, user, schema, wcfg.get("gemini_model", "gemini-3.5-flash-lite"))
+            return write_with_gemini(system, user, schema,
+                                     model_override or wcfg.get("gemini_model", "gemini-3.5-flash-lite"))
         if engine == "anthropic":
-            return write_with_anthropic(system, user, schema, wcfg.get("anthropic_model", "claude-opus-5-5"))
+            return write_with_anthropic(system, user, schema,
+                                        model_override or wcfg.get("anthropic_model", "claude-opus-5-5"))
+        if engine == "openrouter":
+            model = model_override or wcfg.get("openrouter_model")
+            if not model:
+                raise RuntimeError("Set writer.openrouter_model in config.yaml (see `python -m xpodcast openrouter-models`)")
+            return write_with_openrouter(system, user, schema, model, wcfg.get("openrouter_fallbacks") or [])
         raise ValueError(f"Unknown writer engine: {engine}")
 
     system = build_system_prompt(config, day)
@@ -234,21 +324,21 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     wpm = words_per_minute(config)
     min_words, max_words = lo * wpm, hi * wpm
     target = (min_words + max_words) // 2
-    log.info("writing with %s from %d items (aim %d words, range %d-%d)",
-             engine, len(digest["items"]), target, min_words, max_words)
+    log.info("writing with %s%s from %d items (aim %d words, range %d-%d)", engine,
+             f" ({model_override})" if model_override else "", len(digest["items"]), target, min_words, max_words)
 
     # Part 1: plan + intro/outro
     plan = call(build_material(digest) + PLAN_TASK.format(intro_words=90, outro_words=80), plan_schema(host_names))
     n_items = len(digest["items"])
     segments = []
     for seg in plan.get("segments", [])[:9]:
-        nums = [i for i in seg.get("items", []) if 1 <= i <= n_items]
+        nums = [int(i) for i in seg.get("items", []) if str(i).isdigit() and 1 <= int(i) <= n_items]
         if nums:
             segments.append({**seg, "items": nums})
     if not segments:
         raise RuntimeError("The plan picked no usable stories")
-    intro = [ln for ln in plan.get("intro_lines", []) if ln.get("text", "").strip()]
-    outro = [ln for ln in plan.get("outro_lines", []) if ln.get("text", "").strip()]
+    intro = normalize_lines(plan.get("intro_lines", []), host_names)
+    outro = normalize_lines(plan.get("outro_lines", []), host_names)
 
     # Part 2: one call per segment. Models rarely hit a word count exactly, so after each segment
     # we measure how much of the request it delivered and scale the next request to stay on target.
@@ -267,7 +357,7 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
             prev_speaker=prev["speaker"], prev_text=prev["text"][-300:],
             next_hint=f" The next segment is about: {nxt}. You may end with a light lead-in to it." if nxt else "",
         )
-        lines = [ln for ln in call(user, segment_schema(host_names)).get("lines", []) if ln.get("text", "").strip()]
+        lines = normalize_lines(call(user, segment_schema(host_names)).get("lines", []), host_names)
         got = _words(lines)
         asked_total += ask
         got_total += got
@@ -313,7 +403,36 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
         log.warning("episode is %d words (< %d): slow news day, keeping it short rather than padding",
                     script["word_count"], min_words)
     script["date"] = day.isoformat()
-    script["writer"] = engine
+    script["writer"] = engine + (f":{model_override}" if model_override else "")
     log.info("script: %d lines, %d words (~%.0f min), %d segments",
              len(script["lines"]), script["word_count"], script["word_count"] / wpm, len(segments))
     return script
+
+
+def list_openrouter_models(free_only: bool = False) -> list[dict[str, Any]]:
+    """Public model catalogue from OpenRouter (no key needed), with prices per million tokens."""
+    import requests
+
+    data = requests.get("https://openrouter.ai/api/v1/models", timeout=60).json()["data"]
+    rows = []
+    for m in data:
+        p = m.get("pricing") or {}
+        try:
+            pin, pout = float(p.get("prompt", 0)) * 1e6, float(p.get("completion", 0)) * 1e6
+        except (TypeError, ValueError):
+            continue
+        if pin < 0 or pout < 0 or (free_only and (pin or pout)):
+            continue
+        params = m.get("supported_parameters") or []
+        rows.append({
+            "id": m["id"], "name": m.get("name", ""), "context": m.get("context_length") or 0,
+            "in_per_m": round(pin, 3), "out_per_m": round(pout, 3),
+            "structured": "structured_outputs" in params or "response_format" in params,
+            "created": m.get("created") or 0,
+        })
+    return rows
+
+
+def episode_cost(row: dict[str, Any], calls: int = 9, in_tokens: int = 6000, out_tokens: int = 700) -> float:
+    """Rough dollars per episode: ~9 calls (plan + segments) of ~6k tokens in, ~700 out."""
+    return calls * (in_tokens * row["in_per_m"] + out_tokens * row["out_per_m"]) / 1e6

@@ -7,6 +7,7 @@
   site         rebuild site/feed.xml + index.html from episodes/*/episode.json
   check-feeds  test every RSS feed in config.yaml
   following    turn your X archive / copied following page into a CSV
+  openrouter-models  list OpenRouter models with price per episode (--free for free ones)
 """
 
 from __future__ import annotations
@@ -69,7 +70,8 @@ def cmd_run(cfg, day, publish: str, out_dir: Path):
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="xpodcast", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("command", choices=["run", "fetch", "write", "synth", "site", "check-feeds", "following"])
+    p.add_argument("command", choices=["run", "fetch", "write", "synth", "site", "check-feeds", "following",
+                                       "openrouter-models"])
     p.add_argument("--date", help="episode date YYYY-MM-DD (default: today)")
     p.add_argument("--config", help="path to config.yaml")
     p.add_argument("--publish", choices=["github", "local", "none"], default="local",
@@ -78,6 +80,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--archive", help="following: path to following.js from your X archive")
     p.add_argument("--paste", help="following: text file copied from x.com/<you>/following")
     p.add_argument("--csv", default=str(ROOT / "data" / "following.csv"), help="following: output CSV")
+    p.add_argument("--free", action="store_true", help="openrouter-models: only free models")
+    p.add_argument("--match", help="openrouter-models: only ids containing this text (comma-separated)")
     p.add_argument("-v", "--verbose", action="store_true")
     a = p.parse_args(argv)
 
@@ -108,6 +112,18 @@ def main(argv: list[str] | None = None) -> int:
             bad += not ok
             print(f"{'✓' if ok else '✗'} {name:42s} {status}\n    {url}")
         return 1 if bad else 0
+    elif a.command == "openrouter-models":
+        from .write import episode_cost, list_openrouter_models
+
+        rows = list_openrouter_models(free_only=a.free)
+        if a.match:
+            keys = [k.strip().lower() for k in a.match.split(",") if k.strip()]
+            rows = [r for r in rows if any(k in r["id"].lower() for k in keys)]
+        rows.sort(key=lambda r: -r["created"])
+        print("| model id | $/episode | in $/M | out $/M | context | JSON mode |\n|---|---|---|---|---|---|")
+        for r in rows:
+            print(f"| `{r['id']}` | {episode_cost(r):.3f} | {r['in_per_m']} | {r['out_per_m']} | "
+                  f"{r['context']:,} | {'yes' if r['structured'] else ''} |")
     elif a.command == "following":
         from .following import build_csv
 

@@ -1,0 +1,33 @@
+name: OpenRouter models
+
+# Lists OpenRouter models with an estimated cost per episode. Open the run to see the table.
+on:
+  workflow_dispatch:
+    inputs:
+      match:
+        description: "Only model ids containing (comma-separated, e.g. anthropic,openai,google). Empty = all"
+        required: false
+      free:
+        description: "Only free models"
+        type: boolean
+        default: false
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: List models
+        env:
+          MATCH: ${{ inputs.match }}
+          FREE: ${{ inputs.free }}
+        run: |
+          args=()
+          [ -n "$MATCH" ] && args+=(--match "$MATCH")
+          [ "$FREE" = "true" ] && args+=(--free)
+          { echo "## OpenRouter models (est. cost per ~17 min episode)"; echo; python -m xpodcast openrouter-models "${args[@]}"; } | tee -a "$GITHUB_STEP_SUMMARY"
