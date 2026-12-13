@@ -20,7 +20,7 @@ Running cost: **$0**. GitHub Actions and Pages are free for public repos, Kokoro
 3. **Make sure the code is on the default branch** (`main`), because scheduled Actions only run there.
 4. **Run it once by hand:** **Actions → Daily episode → Run workflow**. It takes about 6–8 minutes.
 5. **Subscribe on your phone** with this feed URL:
-   `https://dravcon.github.io/xpodcast/feed.xml`
+   `https://dravcon.github.io/Xpodcast/feed.xml`
    - Apple Podcasts: Library → ⋯ (top right) → *Follow a Show by URL*
    - Overcast: **+** → *Add URL*
    - Pocket Casts: Search → paste the URL

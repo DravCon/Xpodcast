@@ -167,14 +167,30 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     schema = script_schema(host_names)
     wcfg = config.get("writer", {})
     engine = os.environ.get("XPODCAST_WRITER") or wcfg.get("engine", "gemini")
-    log.info("writing script with %s from %d items", engine, len(digest["items"]))
-    if engine == "gemini":
-        script = write_with_gemini(system, material, schema, wcfg.get("gemini_model", "gemini-2.5-flash"))
-    elif engine == "anthropic":
-        script = write_with_anthropic(system, material, schema, wcfg.get("anthropic_model", "claude-opus-5-5"))
-    else:
-        raise ValueError(f"Unknown writer engine: {engine}")
-    script = validate_script(script, host_names)
+    target = config["episode"].get("target_minutes", 12) * WORDS_PER_MINUTE
+    log.info("writing script with %s from %d items (target ~%d words)", engine, len(digest["items"]), target)
+
+    def draft(extra: str = "") -> dict[str, Any]:
+        if engine == "gemini":
+            out = write_with_gemini(system, material + extra, schema, wcfg.get("gemini_model", "gemini-3.5-flash-lite"))
+        elif engine == "anthropic":
+            out = write_with_anthropic(system, material + extra, schema, wcfg.get("anthropic_model", "claude-opus-5-5"))
+        else:
+            raise ValueError(f"Unknown writer engine: {engine}")
+        return validate_script(out, host_names)
+
+    script = draft()
+    # Smaller models tend to write short. If the draft is well under target, ask once for a fuller version.
+    if script["word_count"] < 0.75 * target:
+        log.info("draft was %d words; asking for a fuller version", script["word_count"])
+        longer = draft(
+            f"\n\n---\n\nIMPORTANT: a previous draft was only {script['word_count']} words, far too short. "
+            f"Write the full episode at {target}–{int(target * 1.15)} words. Give each story more depth: "
+            "context from the source text, why it matters for people who build products, a real back-and-forth "
+            "between the hosts, and a concrete takeaway. Do not pad with filler or invent facts."
+        )
+        if longer["word_count"] > script["word_count"]:
+            script = longer
     script["date"] = day.isoformat()
     script["writer"] = engine
     log.info("script: %d lines, %d words, %d stories",
