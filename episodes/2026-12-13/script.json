@@ -1,30 +1,26 @@
 {
-  "title": "What Did Lean Actually Prove?",
-  "summary": "OpenAI’s math repository led today’s Hacker News slate, and Andrew Sutherland’s checks show why verifying a formal proof and verifying the claim it represents are two different jobs. We also look at Casey Handmer’s low-cost audit of Alzheimer’s papers, Seagate’s booked-up hard drive supply, and what browser installs and retail trials can teach product teams about consent.",
+  "title": "What the OpenAI Math Checks Prove",
+  "summary": "OpenAI’s math preprints drew attention on Hacker News, and Andrew Sutherland’s Lean checks show why verifying a formal proof isn’t the same as verifying the headline claim. We also look at Casey Handmer’s audit of reused images in Alzheimer’s papers, Seagate’s booked-up hard-drive supply, and what’s changing in web app installs and sign-in.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to The Daily Brief for Sunday, December thirteenth, twenty twenty-six."
-    },
-    {
-      "speaker": "Maya",
-      "text": "OpenAI’s paper on the A B C conjecture led today’s Hacker News slate, and there’s a separate set of proof checks that all passed. Which sounds like the end of the story."
+      "text": "Welcome to Kotwal’s Daily Podcast for Sunday, December thirteenth, twenty twenty-six. Today, OpenAI’s math work hits the top of Hacker News, and we’ll sort out what a passing proof check actually tells us."
     },
     {
       "speaker": "Theo",
-      "text": "Until you ask what, exactly, passed."
+      "text": "Because a green check mark is very good at making you forget to ask what got checked."
     },
     {
       "speaker": "Maya",
-      "text": "Then Casey Handmer finds apparent image reuse in Alzheimer’s papers for less than a hundred dollars in tokens. And Seagate says next year’s hard drive production is already spoken for."
+      "text": "Then Casey Handmer spots reused images in Alzheimer’s papers for less than a hundred dollars in tokens. And Seagate says next year’s hard-drive supply is already spoken for."
     },
     {
       "speaker": "Theo",
-      "text": "Let’s start with what that green checkmark actually buys you."
+      "text": "So if storage is a line item you usually copy from last year’s plan, maybe don’t."
     },
     {
       "speaker": "Maya",
-      "text": "Okay, two things to put side by side. An abc conjecture preprint in OpenAI’s math repository led the Hacker News slate. And Andrew Sutherland at MIT posted the results of checking OpenAI’s extended Riemann hypothesis files in Lean."
+      "text": "And here's another thing not to carry over without checking: the claim in the headline. An abc conjecture preprint in OpenAI's math repository led our Hacker News roundup. Then Andrew Sutherland at MIT posted the results of checking OpenAI's extended Riemann hypothesis challenge files."
     },
     {
       "speaker": "Theo",
@@ -32,435 +28,379 @@
     },
     {
       "speaker": "Maya",
-      "text": "Every one he reported. Sutherland ran the checks with Claude Code, and the proof code ran in a sandbox with no network access. Lean’s kernel accepted every module it replayed, including modules from the abc proof that had been built on the same machine."
+      "text": "Every one he reports. Sutherland used Claude Code to run the checks. The proof built in a sandbox with no network access, and two Lean checkers accepted every module they replayed. That replay also covered hundreds of modules from the abc proof."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, that’s not a decorative checkmark."
+      "text": "Okay, that's substantial."
     },
     {
       "speaker": "Maya",
-      "text": "No! And you can see what was checked. For the Riemann hypothesis itself, the challenge uses the definition in Lean’s Mathlib library: the nontrivial zeros of the zeta function all have real part one half."
+      "text": "And for the Riemann hypothesis itself, the challenge uses the statement already defined in Mathlib, Lean's math library. It's the one about all the nontrivial zeros of the Riemann zeta function having a real part of one half."
     },
     {
       "speaker": "Theo",
-      "text": "Right. But Lean checks the statement it’s given. It doesn’t read the paper, look back at the code, and go, ‘Yep, same thing.’"
+      "text": "Which gives reviewers something concrete to compare. But Sutherland draws a line: his checks establish that the proofs work for the statements in the challenge files. They don't establish that those statements say everything the papers claim."
     },
     {
       "speaker": "Maya",
-      "text": "And Sutherland says exactly where his checks stop: they verify the statements in OpenAI’s challenge files. Whether those statements match what the papers claim is a separate question."
+      "text": "So if I'm the PM looking at a green dashboard, what's my next question?"
     },
     {
       "speaker": "Theo",
-      "text": "Lean, tragically, cannot attend the product requirements meeting."
+      "text": "What exactly went green? The dashboard isn't lying. It just didn't read your launch copy."
     },
     {
       "speaker": "Maya",
-      "text": "Which is where this gets useful if you’re building with agents. Imagine it writes a feature and the tests. All green tells you the feature passed those tests. It doesn’t tell you the tests cover the promise you made to the customer."
+      "text": "I'd want someone to take each claim we'd actually repeat and point to the exact checked statement that supports it. Not just a theorem with the same name."
     },
     {
       "speaker": "Theo",
-      "text": "So keep the green check. Just ask for a second sign-off: who compared the thing we checked with the thing we’re claiming?"
+      "text": "Right. Compare the definitions, the assumptions, and what the theorem actually concludes. That's a different job from replaying a proof. And it's worth doing precisely because a passing check is such good evidence for the thing it really checked."
     },
     {
       "speaker": "Maya",
-      "text": "And that’s a different job from hitting run again."
+      "text": "Keep the green check. Just read the label."
     },
     {
       "speaker": "Theo",
-      "text": "Right. And sometimes the job is checking whether two things that are supposed to be different are actually different."
+      "text": "And if the label says 'these pixels match,' don't read it as 'we caught somebody cheating.'"
     },
     {
       "speaker": "Maya",
-      "text": "That's what Casey Handmer set out to do in Alzheimer's research. He'd been building a tool to audit astrophysics papers, and he pointed it at a different field. His write-up got five hundred sixty-one points on Hacker News."
+      "text": "That's the distinction in Casey Handmer's report that got big on Hacker News. He pointed a tool he'd been using to audit astrophysics papers at Alzheimer's research. He says it found apparent image reuse in papers from seventeen of the two hundred most-cited research groups he checked."
     },
     {
       "speaker": "Theo",
-      "text": "And what did it find?"
+      "text": "Seventeen groups?"
     },
     {
       "speaker": "Maya",
-      "text": "Handmer reports apparent image reuse in papers from seventeen of the two hundred most-cited Alzheimer's research groups. That's on less than a hundred dollars in tokens, plus a few days on one desktop graphics card."
+      "text": "Yeah. And under a hundred dollars in tokens. He also reports a few days on one desktop graphics processor, so that's the token bill, not the price of a finished investigation."
     },
     {
       "speaker": "Theo",
-      "text": "Huh. That's cheap enough to try. Not cheap enough to skip the checking."
+      "text": "There goes my pitch for Fraud Detector Pro."
     },
     {
       "speaker": "Maya",
-      "text": "And the checking is the good part. He names the papers and the specific figure panels, puts them side by side, and reports how closely the pixels match. You can go back to the journal files yourself."
+      "text": "Good. What I like is that he names the papers and the specific panels, puts them side by side, and reports how closely the pixels agree. You can go back to the journals' own files and check."
     },
     {
       "speaker": "Theo",
-      "text": "So you can check whether the same image data shows up under two different descriptions—say, as two different specimens or treatments. You can't look at those pixels and tell who put them there, how it happened, or whether anyone meant to deceive."
+      "text": "Oh, that's useful."
     },
     {
       "speaker": "Maya",
-      "text": "Right. And it's worth checking because Handmer points to cases where unreliable work in this field was followed by years of research. If you're building a product, imagine finding out two supposedly independent tests in a launch review used the same screenshot."
+      "text": "Especially when the images are described as showing different experiments or different patients. If another lab is deciding what to follow up on, that's a discrepancy worth getting to the bottom of."
     },
     {
       "speaker": "Theo",
-      "text": "My favorite kind of independent evidence: the kind that travels in pairs."
+      "text": "But the match can't tell you who put the image there, why it's there, or whether anyone meant to mislead. Those are three different questions, and none of them is answered by turning up the confidence score."
     },
     {
       "speaker": "Maya",
-      "text": "Okay, but then Handmer goes bigger. He estimates that around ninety percent of research errors go undiscovered."
+      "text": "So imagine you're the product manager building that review tool. I'd put the two panels and their captions right in front of the reviewer. Don't make them hunt through two papers just to figure out what the alert means."
     },
     {
       "speaker": "Theo",
-      "text": "That's not what the side-by-sides measure. That estimate comes from a comparison with existing rates of discovery, correction, and retraction. And seventeen groups with flagged papers doesn't tell you what share of all Alzheimer's papers contain errors."
+      "text": "And I'd ask how much reviewer time it takes to find one discrepancy worth following up. Cheap tokens don't help much if the queue is full of junk."
     },
     {
       "speaker": "Maya",
-      "text": "So if I'm the PM building this, what's the feature you'd ship?"
+      "text": "Right. The win is getting a human to the right two images faster. The tool doesn't have to tell them what to think."
     },
     {
       "speaker": "Theo",
-      "text": "Give the reviewer the two original panels, exactly where they came from, and why they matched. Make it easy to verify one flag. Don't turn a pile of flags into a verdict."
+      "text": "Right. Though first you have to keep those images somewhere. And if you're counting on buying more hard drives next year, Seagate has some news."
     },
     {
       "speaker": "Maya",
-      "text": "And those original panels have to live somewhere. Which brings us to a big Hacker News story: Seagate says it’s already sold out of the hard drive volume it expects to produce next year."
+      "text": "This one was big on Hacker News. Seagate's finance chief, Gianluca Romano, says the company has already committed all the hard drive volume it thinks it can reasonably produce next year. That's volumes, delivery schedules, and prices agreed with customers."
     },
     {
       "speaker": "Theo",
-      "text": "Next year. As in, before it starts."
+      "text": "The whole year?"
     },
     {
       "speaker": "Maya",
-      "text": "Yep. Finance chief Gianluca Romano says Seagate has committed all the volume it thinks it can reasonably make, with quantities, delivery schedules and prices set. If it finds extra capacity during a quarter, it offers that volume at a higher price."
+      "text": "That's what he's saying. If Seagate finds extra capacity during a quarter, it offers that output at a higher price. It's nudging that price up to see where customers stop buying, and Romano says they haven't found that point yet."
     },
     {
       "speaker": "Theo",
-      "text": "So the emergency aisle has surge pricing."
+      "text": "A pricing experiment where the control group already bought all the drives."
     },
     {
       "speaker": "Maya",
-      "text": "Pretty much. Romano says they raise the price a bit to see where buyers push back. So far, they haven’t found that point. He says supply has trailed demand for fourteen straight quarters, and Seagate’s gross margin has gone from around twenty percent to sixty percent."
+      "text": "He says supply has lagged demand for fourteen quarters, and Seagate's gross margin has gone from around twenty percent to sixty percent. So I'm not sure I'd put 'we'll grab some drives later' in the launch plan."
     },
     {
       "speaker": "Theo",
-      "text": "Oof. Though 'we haven’t found the ceiling' isn’t the same as 'there is no ceiling.'"
+      "text": "I'd push back on going straight from that to 'buy everything now,' though. Imagine you're launching a feature that keeps customer data around longer. What capacity do you need by launch, and what only becomes necessary if adoption takes off?"
     },
     {
       "speaker": "Maya",
-      "text": "Right. Now here’s the part I find interesting: Seagate expects drives that use heat-assisted magnetic recording to account for about half the storage capacity it ships to data centers by the end of this quarter. A denser drive means more room in the same slot."
+      "text": "Right. Those are two different purchases."
     },
     {
       "speaker": "Theo",
-      "text": "But can you actually get the drive? Romano says these take longer to make, which means more equipment and more factory space. More terabytes per drive doesn’t automatically mean more terabytes available to you when you need them."
+      "text": "And don't bet the launch on a denser drive arriving just in time. Seagate's higher-capacity drives use heat-assisted magnetic recording. They take longer to make, and scaling production takes more equipment and factory space."
     },
     {
       "speaker": "Maya",
-      "text": "So imagine you’re the PM promising customers they can keep their data around longer. Before you put a date on that feature, ask your storage provider what capacity is already committed to you, when it’ll be available, and at what price."
+      "text": "So even if the higher-capacity drive looks better on your spreadsheet, ask for a delivery date. And if the fallback is smaller drives, actually check whether you've got room for them."
     },
     {
       "speaker": "Theo",
-      "text": "And price the feature without assuming you’ll get a deal on extra capacity. Romano says Seagate’s cost per terabyte fell only about five to six percent last quarter, versus declines in the mid-teens before. Even the factory math isn’t improving as fast as it was."
+      "text": "That's what I'd lock in: the minimum capacity you can't launch without, with delivery dates attached. Then price the upside separately. If your plan needs whatever Seagate happens to have left over, you're volunteering for Romano's experiment."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. Plan around what’s booked. Treat anything extra as a bonus, not a launch dependency."
+      "text": "And once the hardware does show up, there's another question: what software did it ship with? Mohammed al-Ramadany disclosed serious flaws in MediaTek's proprietary Wi-Fi access point driver, and the report drew attention on Hacker News."
     },
     {
       "speaker": "Theo",
-      "text": "And don't put a firmware fix in the 'booked' column until you know it actually shipped for your router."
+      "text": "How serious?"
     },
     {
       "speaker": "Maya",
-      "text": "That's the question behind a report that drew attention on Hacker News. Mohammed al-Ramadany found serious flaws in MediaTek's proprietary Wi-Fi access point driver, including ways to join a password-protected network without the password. He also reported that WPA3 session keys could be recovered."
+      "text": "He tested his own GL.iNet router from a device that didn't know the Wi-Fi password. He reported bypassing authentication on both WPA2 and WPA3, and separately recovering WPA3 session keys. The driver ships in stock firmware from multiple router brands, but that's not the same as saying every model is affected."
     },
     {
       "speaker": "Theo",
-      "text": "On which router?"
+      "text": "Right. The logo on the box is not a firmware inventory. I know, there goes my entire audit process."
     },
     {
       "speaker": "Maya",
-      "text": "His own G L.iNet G L-M T six thousand, running stock firmware version four point eleven point four. He tested over the air. He says the same driver ships in stock firmware from several brands, but that's not the same as testing every model or firmware build."
+      "text": "Here's the part I'd flag for a product team. For one of the reported issues, al-Ramadany found a fix in MediaTek's driver source, but not in any of the firmware images he examined from that version family."
     },
     {
       "speaker": "Theo",
-      "text": "Right. A list of brands isn't an affected-device list."
+      "text": "Oh, that's a nasty gap."
     },
     {
       "speaker": "Maya",
-      "text": "And here's why it matters if you build connected products. Al-Ramadany says MediaTek fixed one of the flaws in a later version of the driver source, but he didn't find that fix in any of the seven point six series firmware images he examined."
+      "text": "Imagine you own the rollout for a product that comes with a router. You hear there's a fix and mark the ticket done. But what you need to know is whether the image on the router in the field actually contains it."
     },
     {
       "speaker": "Theo",
-      "text": "The source code got the memo. The routers, apparently, did not."
+      "text": "And ask that about each issue. They aren't one bug, and a fix for one isn't evidence that the others are gone."
     },
     {
       "speaker": "Maya",
-      "text": "At least not in the images he checked. So if you own one of these routers, start with the exact model and installed firmware. Check the vendor's security advisories and release notes, and if they're vague, ask support which build fixes the reported issues. 'You're on the latest version' doesn't answer that."
+      "text": "Al-Ramadany points to OpenWrt and its open-source driver as a practical alternative for many routers. I'd still check whether that's a supported path for the exact hardware you've got, rather than treating it as a blanket recommendation."
     },
     {
       "speaker": "Theo",
-      "text": "And OpenWrt?"
+      "text": "So start with the exact model and installed firmware. Then ask the vendor or whoever supports your fleet: which update addresses these findings on this device? If there isn't a supported update or migration path, what's the supported replacement?"
     },
     {
       "speaker": "Maya",
-      "text": "Al-Ramadany points to OpenWrt with the open-source M T seventy-six driver as an alternative for many of these routers. Check that OpenWrt supports your exact model and hardware revision, and confirm which driver it uses before switching."
+      "text": "And once you've rolled it out, check what actually got installed. That's when I'd close the ticket."
     },
     {
       "speaker": "Theo",
-      "text": "Same question for the product team, really: can support name the build customers should install? If all they can point to is a source patch, there's still work to do."
+      "text": "Before you close it, can we make the install button somewhere a human would actually look?"
     },
     {
       "speaker": "Maya",
-      "text": "And sometimes the customer’s question is even simpler: wait, I can install this? Microsoft announced the Web Install API for Edge and other Chromium-based browsers, and it got traction on Hacker News."
+      "text": "Microsoft has something for you. Its Web Install API announcement hit Hacker News: in Edge and other Chromium-based browsers, a web app can put an install button right in its own interface. No more relying on people to notice an icon in the browser."
     },
     {
       "speaker": "Theo",
-      "text": "So I can stop telling people to hunt for a tiny icon in the address bar?"
+      "text": "Okay, that's overdue."
     },
     {
       "speaker": "Maya",
-      "text": "Yep. A web app can put an install button right in its own interface. Developers can drop in a browser-provided button or use the browser API for more control over how they offer it."
+      "text": "And the app gets to pick where it offers installation, not whether it happens. You click the button, the browser takes over, and you still get to decide. A website can't silently install itself."
     },
     {
       "speaker": "Theo",
-      "text": "Over how they offer it. Not whether I’ve agreed to it."
+      "text": "Good. My taskbar is not a mailing list."
     },
     {
       "speaker": "Maya",
-      "text": "Right. You click, the browser takes over, and the site can’t silently install anything. In Edge, the installed app gets its own window and its own icon in the Start menu and taskbar, but Edge still runs it behind the scenes."
+      "text": "The bit I really like is that the button doesn't even have to be on the app's own site. Microsoft has a demo catalog where you can find a web app and start installing it without leaving the catalog page."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, that’s useful."
+      "text": "Oh, that's clever."
     },
     {
       "speaker": "Maya",
-      "text": "And here’s the bit I didn’t expect: a catalog can offer to install somebody else’s web app. Microsoft’s demo lets you find an app and start the browser’s install flow without leaving the catalog page."
+      "text": "Right? A curated list can go from 'here's a link' to 'you can put this on your machine.' In Edge, the installed app gets its own window and its own Start menu and taskbar icon. Edge still runs it behind the scenes and respects your organization's policies."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that’s clever. Discovery and installation in the same place. But now every product team gets to ask, ‘What if we put the button above the fold?’"
+      "text": "And developers can drop in a browser-provided HTML install button or use the API directly for more control. Neither option tells you when you should ask."
     },
     {
       "speaker": "Maya",
-      "text": "And you’re about to move it under the floorboards."
+      "text": "I'd try it right after someone finishes their first useful task. That's when they know what the app does."
     },
     {
       "speaker": "Theo",
-      "text": "Only if the first thing I see is a pitch to install an app I haven’t used yet."
+      "text": "I'd wait for them to come back. Finishing a task tells me they needed the app once. Coming back tells me a shortcut might actually save them time."
     },
     {
       "speaker": "Maya",
-      "text": "Fair. Imagine it’s a dashboard you open every morning. Offering to put it on the taskbar solves a problem you already have. On the first visit, you’re still figuring out whether the dashboard solves anything."
+      "text": "Fair. And if you're testing where that button goes, don't stop at how many people install. See whether they actually open the app again."
     },
     {
       "speaker": "Theo",
-      "text": "So before you decide where the button goes, finish this sentence: ‘Installing helps you because…’ If the answer is ‘because it helps our install numbers,’ maybe leave it in the browser."
+      "text": "Exactly. If the button gets clicks but nobody uses the shortcut, maybe all you've shipped is a very successful interruption."
     },
     {
       "speaker": "Maya",
-      "text": "And leaving it in the browser also leaves the final tap with the person doing the installing. Now imagine the button's on a device held by the person who gets measured on whether you tap it."
+      "text": "Speaking of making a shortcut worth clicking, Simon Willison just shipped one where the work he removed is on the builder's side."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that's awkward."
+      "text": "My favorite side to remove work from."
     },
     {
       "speaker": "Maya",
-      "text": "This Apple Store story got traction on Hacker News. MacRumors reported allegations that some employees enrolled customers in auto-renewing trials without their informed consent, in some cases tapping Agree themselves."
+      "text": "It's a new Datasette plugin that lets people sign in with Bluesky or another compatible A T Protocol identity. Simon demos it in his Advent video, and the bit he's most excited about is that you install the plugin and sign-in starts working."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, on whose screen?"
+      "text": "Wait, no provider dashboard?"
     },
     {
       "speaker": "Maya",
-      "text": "The employee's. If a customer opts into Apple's personalized shopping experience, the employee can see which offers they're eligible for. Agree and Decline are on the store device, and the customer's saved payment method is already available."
+      "text": "Right. With the GitHub sign-in plugin, you'd first go to GitHub and configure the integration there. This one doesn't need that separate setup. And on the user's side, they kick off sign-in with a handle that can look like a web address. Simon's is simonwillison dot net."
     },
     {
       "speaker": "Theo",
-      "text": "So that first yes is for personalized shopping, not for a subscription."
+      "text": "I'll take one fewer dashboard. I was dangerously close to learning where the settings were."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. One offer is three months of Apple One. If you don't cancel before the trial ends, Apple charges you. And yes, there's an activation email, but you might not realize it means you've signed up for something that renews."
+      "text": "Imagine you're a PM trying out a Datasette project with a small group, and they already have compatible accounts. You can try that sign-in experience without making provider setup its own task. But I'd be careful about what goes on the ticket."
     },
     {
       "speaker": "Theo",
-      "text": "An email is a receipt, not a time machine."
+      "text": "'Sign-in works' is not 'access is sorted.'"
     },
     {
       "speaker": "Maya",
-      "text": "Consumer advocate Louis Rossmann shared unverified accounts from people who said they'd seen this as Apple Store employees. MacRumors later reported that Apple dropped a target in at least some U.S. stores: forty percent of each employee's device buyers signing up for at least one subscription. Apple also reportedly sent a memo reminding staff to get consent."
+      "text": "Exactly. The video also introduces Datasette permissions. Sign-in answers, 'Who are you?' Permissions answer, 'What are you allowed to do here?' Say you've got one dataset you want to share with the group and another you want to keep private. Recognizing someone's handle doesn't tell you which one they should see."
     },
     {
       "speaker": "Theo",
-      "text": "That doesn't tell us how often it happened. But imagine you're the PM looking at that conversion rate. Can you tell which taps were the customer's?"
+      "text": "So when I test it, I don't just use the account that's supposed to get in. I sign in as someone who shouldn't see the private data. Does the app recognize me and still tell me no?"
     },
     {
       "speaker": "Maya",
-      "text": "I'd let the employee explain the offer, then ask the customer to confirm it on their own device, with the renewal price right there."
+      "text": "Oh, that's a good test."
     },
     {
       "speaker": "Theo",
-      "text": "And if the rate drops, don't immediately call that friction. Ask whether the old number was measuring demand or just counting taps."
+      "text": "And it's the distinction I'd keep in the launch checklist. The plugin saves you a setup chore. It doesn't make the access decision for you."
     },
     {
       "speaker": "Maya",
-      "text": "Here's some friction I'd happily get rid of: the taps you make in somebody else's dashboard before your users can even sign in."
+      "text": "And speaking of access, here's one for the launch checklist: can a stranger get in at all? PlainWeb showed up on Hacker News with a pitch I love—a peer-to-peer web where you can publish a site, claim a domain, and search without a central search engine."
     },
     {
       "speaker": "Theo",
-      "text": "Now those taps I won't miss."
+      "text": "Okay, I'm listening."
     },
     {
       "speaker": "Maya",
-      "text": "Simon Willison released a new authentication plug-in for Datasette. Install it and people can sign in with a Bluesky account, or another compatible AT Protocol identity. They kick off sign-in by entering their handle, which can look like a web address."
+      "text": "The peers split up the work of indexing, ranking, verifying, and allocating domains. The browser even runs its own node so it can join the network. But on the default route in, there's currently one public seed."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, but what's the operator doing before that works?"
+      "text": "One?"
     },
     {
       "speaker": "Maya",
-      "text": "That's the good part. With the GitHub plug-in, you'd first go into GitHub's dashboard and configure your OAuth integration. Willison calls those dashboards labyrinthine. With this one, you install the plug-in and sign-in starts working. There's no provider dashboard setup."
+      "text": "One. A fresh client can fetch a signed join descriptor and automatically connect to the seed it lists. After that first hello, peers tell each other who's around. The seed doesn't have to carry your searches or decide what you can publish."
     },
     {
       "speaker": "Theo",
-      "text": "No ceremonial hunt for the settings tab?"
+      "text": "So it's not the whole party. It's just the one person who knows where the party is."
     },
     {
       "speaker": "Maya",
-      "text": "Not this time."
+      "text": "On the default path, yeah. The browser can also join peers you configure or discover on your local network. But imagine you're a PM trying this cold. You probably don't count 'already know somebody inside' as onboarding."
     },
     {
       "speaker": "Theo",
-      "text": "I'll allow it. Though I'd put a big asterisk on 'you're done.' You're done setting up sign-in. You're not done deciding what someone gets to do after they sign in."
+      "text": "And if that seed's down, people already connected can still find one another. A newcomer using the default path might never get far enough to see what works."
     },
     {
       "speaker": "Maya",
-      "text": "Right. Willison's Advent video introduces Datasette permissions alongside the plug-in. Imagine you're putting a dataset in front of a small group of reviewers. Someone shows up with a perfectly valid Bluesky identity. Do they get to see the data, or were you only trying to let invited reviewers in?"
+      "text": "People can volunteer to run another seed. But getting it into the default list takes a maintainer, because the client trusts the release key that signs that list."
     },
     {
       "speaker": "Theo",
-      "text": "Exactly. Knowing who showed up doesn't tell you whether they're on the guest list."
+      "text": "Which is a reasonable way to keep random people from rewriting the front door. It also means adding a backup isn't something the network does for itself."
     },
     {
       "speaker": "Maya",
-      "text": "And that's why I'd split this into two acceptance checks. First, can a reviewer sign in? Second, can a signed-in person who isn't a reviewer see anything they shouldn't? A beautiful demo of the first one tells you nothing about the second."
+      "text": "So I'd test two things separately: does search still work for people already inside, and can someone on a fresh install join while that seed is offline?"
     },
     {
       "speaker": "Theo",
-      "text": "I'd make that second check before sharing the link. 'Sign in with Bluesky' is a nice front door. It's not a policy about who gets past it."
+      "text": "Exactly. The first tells you whether the network holds up. The second tells you whether anyone new gets to find out."
     },
     {
       "speaker": "Maya",
-      "text": "And the interesting thing about that front door is that it says Bluesky, but your identity doesn't have to come from Bluesky."
+      "text": "And sometimes the test is whether the thing works on anybody else's kitchen table. TableTop Beamer made it to the top of Hacker News, and it's basically mood lighting for a board game that knows which room is on fire."
     },
     {
       "speaker": "Theo",
-      "text": "That front-door distinction is useful for another project that got attention on Hacker News: PlainWeb. It asks who runs the web once you're inside. I want to know who lets you in."
+      "text": "Already more useful than my mood lighting."
     },
     {
       "speaker": "Maya",
-      "text": "PlainWeb is a peer-to-peer web built in Rust. You can publish a site, claim a name, and search for what other people have published. The network splits up the work of indexing, ranking, and verifying across its nodes instead of sending it all to a central search engine."
+      "text": "It starts simple. A short-throw projector on the ceiling beams effects onto the physical board. You tap a room on your phone, and an alarm or a fire animation plays inside that room's outline."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, that's neat."
+      "text": "So you're the special effects department."
     },
     {
       "speaker": "Maya",
-      "text": "Right? Search isn't an add-on somebody has to host. It's part of how the network works. But imagine you're a stranger on the public internet, opening PlainWeb for the first time. How do you find even one other person?"
+      "text": "Until you add the camera. It watches projected test patterns to line up the image with the printed rooms. Then, in Nemesis and Nemesis: Lockdown, a model running locally can spot things like miniatures and damage cubes and read the game's tracks."
     },
     {
       "speaker": "Theo",
-      "text": "The default path uses a signed list that currently points to one public seed. You connect to that seed, then peers start sharing information about other peers. The seed gets you introduced. It doesn't have to sit there and chaperone your searches."
+      "text": "Oh, that's clever."
     },
     {
       "speaker": "Maya",
-      "text": "A very restrained chaperone."
+      "text": "Right? Now the board state can trigger effects without someone reaching for their phone. I love the idea that the person who set all this up actually gets to look at the board."
     },
     {
       "speaker": "Theo",
-      "text": "Sure, but if that seed goes down, a newcomer relying on the default path can't make that first connection. That's a different failure from the whole network going down."
+      "text": "Here's the catch: the creator says all the current Nemesis training images came from one setup. Same table, same camera angle, same lighting, same projector. Getting the picture to fit your board doesn't mean the model can read your pieces."
     },
     {
       "speaker": "Maya",
-      "text": "So add another seed?"
+      "text": "And that's the product question. If I'm trying this on a friend's table, can we tell whether the camera got confused, or are we just wondering why that room didn't light up?"
     },
     {
       "speaker": "Theo",
-      "text": "You can run one. But to get it on the default list, a maintainer has to sign the updated list with the release key. A list you sign yourself won't be accepted by clients expecting the current signer."
+      "text": "There's a dashboard view for inspecting what the camera detected, and the creator is asking for images from other tables. I'd keep the phone controls handy while you find out what travels."
     },
     {
       "speaker": "Maya",
-      "text": "Ah, two different bottlenecks."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Exactly. A second seed gives newcomers a backup address. It doesn't change who decides which addresses newcomers get by default."
+      "text": "Which is a pretty good design lesson. The manual version is already fun. If the smart bit misses a cue, you can still play special effects department instead of spending game night debugging the ceiling."
     },
     {
       "speaker": "Maya",
-      "text": "And if you're building something like this, test the experience from a fresh install, not just from a node that's already connected. Can a new user get in when the default seed is down? That's a much more useful question than asking whether the whole thing is decentralized."
+      "text": "One thing to watch: whether mathematicians reviewing OpenAI’s work can confirm that the statements Lean checked match what the papers claim. Andrew Sutherland was explicit that his checks don’t settle that."
     },
     {
       "speaker": "Theo",
-      "text": "Same test, different table. What happens when your perfectly tuned demo lands in somebody else's dining room?"
+      "text": "And that’s not a knock on the checks. It’s the difference between saying the test passed and saying you wrote the right test. If you’ve ever shipped software, you know which conversation takes longer."
     },
     {
       "speaker": "Maya",
-      "text": "Oh, I love this one. TableTop Beamer is a hobby project that uses a ceiling-mounted projector to put animated effects right onto a board game. Say there's a fire in one room. You tap that room on your phone, and the fire appears on the board."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Finally, a reason to look at your phone during game night."
-    },
-    {
-      "speaker": "Maya",
-      "text": "And your phone doesn't have to show what everybody else sees. It's the dashboard. A separate browser on a Raspberry Pi sends just the animations to the projector, warped to fit the board. You can even tweak the speed or sound as you play."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Okay, that's clever."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Then there's an optional camera. It can help line up the projection, and in Nemesis and Nemesis Lockdown, a local detector can spot pieces, tokens and track positions so effects respond to what's happening in the game."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Here's the catch. All the current Nemesis training images come from the creator's setup. Same table, camera angle, lighting and projector. Get the projection lined up at your place and the detector can still misread a piece. Those are two different jobs."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Right. And I wouldn't even call the phone a fallback. If I'm running the game, maybe I want to wait until everybody goes quiet before I set off an alarm."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Remind me never to let you run game night."
-    },
-    {
-      "speaker": "Maya",
-      "text": "But that's the product question I'd ask. If you turn recognition off, do people still want to use the thing? Here, you can run a whole session tapping rooms from your phone. You don't need the camera to get the effect you came for."
-    },
-    {
-      "speaker": "Theo",
-      "text": "So I'd test two things separately. First, is it fun to cue the effects yourself? Then, on a table the detector hasn't seen, does automation save you more attention than it costs you in checking what it got wrong?"
-    },
-    {
-      "speaker": "Maya",
-      "text": "One thing to watch: whether mathematicians can connect the statements Andrew Sutherland checked in Lean to the claims in the papers. His checks are done. He’s explicit that this other question is still open."
-    },
-    {
-      "speaker": "Theo",
-      "text": "It’s the same question I’d ask before shipping on a green test suite: do the tests cover the promise we made, or just the thing we wrote down?"
-    },
-    {
-      "speaker": "Maya",
-      "text": "That’s The Daily Brief. Enjoy the rest of your Sunday."
-    },
-    {
-      "speaker": "Theo",
-      "text": "See you tomorrow."
+      "text": "That’s it for today’s Kotwal’s Daily Podcast. Enjoy your Sunday, and we’ll catch you tomorrow."
     }
   ],
   "stories": [
@@ -495,11 +435,6 @@
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
     },
     {
-      "headline": "Apple Store subscription trial sign-ups",
-      "source": "Hacker News",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-    },
-    {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "source": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
@@ -527,8 +462,8 @@
       "links": []
     },
     {
-      "title": "What did Lean actually prove?",
-      "line": 5,
+      "title": "What the Math Checks Prove",
+      "line": 4,
       "links": [
         {
           "headline": "The abc conjecture [pdf]",
@@ -543,8 +478,8 @@
       ]
     },
     {
-      "title": "An audit spots recycled images",
-      "line": 16,
+      "title": "Spotting Reused Images in Papers",
+      "line": 15,
       "links": [
         {
           "headline": "I found re-used images in Alzheimer's papers",
@@ -554,8 +489,8 @@
       ]
     },
     {
-      "title": "Seagate sells out next year",
-      "line": 29,
+      "title": "Seagate Sells Out Next Year",
+      "line": 27,
       "links": [
         {
           "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -565,8 +500,8 @@
       ]
     },
     {
-      "title": "A router driver under scrutiny",
-      "line": 40,
+      "title": "A Router Firmware Reality Check",
+      "line": 38,
       "links": [
         {
           "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
@@ -576,8 +511,8 @@
       ]
     },
     {
-      "title": "Web apps get install buttons",
-      "line": 51,
+      "title": "Web Apps Get Install Buttons",
+      "line": 49,
       "links": [
         {
           "headline": "Installing PWA just became way easier",
@@ -587,19 +522,8 @@
       ]
     },
     {
-      "title": "Who tapped agree at Apple?",
-      "line": 63,
-      "links": [
-        {
-          "headline": "Apple Store subscription trial sign-ups",
-          "source": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-        }
-      ]
-    },
-    {
-      "title": "Bluesky sign-in comes to Datasette",
-      "line": 75,
+      "title": "Bluesky Sign-In Comes to Datasette",
+      "line": 62,
       "links": [
         {
           "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -614,8 +538,8 @@
       ]
     },
     {
-      "title": "A decentralized web’s front door",
-      "line": 88,
+      "title": "PlainWeb and Its One Seed",
+      "line": 74,
       "links": [
         {
           "headline": "Show HN: Building a peer to peer \"internet\"",
@@ -625,8 +549,8 @@
       ]
     },
     {
-      "title": "A board game gets projection",
-      "line": 100,
+      "title": "A Projector Reads the Board",
+      "line": 86,
       "links": [
         {
           "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
@@ -637,11 +561,11 @@
     },
     {
       "title": "One thing to watch",
-      "line": 111,
+      "line": 97,
       "links": []
     }
   ],
-  "word_count": 2934,
+  "word_count": 2596,
   "date": "2026-12-13",
   "writer": "openrouter:openai/gpt-6.2-sol"
 }

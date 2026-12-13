@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
-  "title": "What Did Lean Actually Prove?",
-  "summary": "OpenAI’s math repository led today’s Hacker News slate, and Andrew Sutherland’s checks show why verifying a formal proof and verifying the claim it represents are two different jobs. We also look at Casey Handmer’s low-cost audit of Alzheimer’s papers, Seagate’s booked-up hard drive supply, and what browser installs and retail trials can teach product teams about consent.",
+  "title": "What the OpenAI Math Checks Prove",
+  "summary": "OpenAI’s math preprints drew attention on Hacker News, and Andrew Sutherland’s Lean checks show why verifying a formal proof isn’t the same as verifying the headline claim. We also look at Casey Handmer’s audit of reused images in Alzheimer’s papers, Seagate’s booked-up hard-drive supply, and what’s changing in web app installs and sign-in.",
   "stories": [
     {
       "headline": "The abc conjecture [pdf]",
@@ -34,11 +34,6 @@
       "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
     },
     {
-      "headline": "Apple Store subscription trial sign-ups",
-      "source": "Hacker News",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-    },
-    {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "source": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
@@ -60,22 +55,22 @@
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 8646363,
-  "duration_s": 1079.4,
-  "published_at": "2026-12-13T12:24:10.622262+00:00",
+  "bytes": 7603046,
+  "duration_s": 949.1,
+  "published_at": "2026-12-13T12:32:02.814211+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
   "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 34.84,
+      "end_s": 37.92,
       "links": []
     },
     {
-      "title": "What did Lean actually prove?",
-      "start_s": 34.84,
-      "end_s": 132.47,
+      "title": "What the Math Checks Prove",
+      "start_s": 37.92,
+      "end_s": 144.46,
       "links": [
         {
           "headline": "The abc conjecture [pdf]",
@@ -90,9 +85,9 @@
       ]
     },
     {
-      "title": "An audit spots recycled images",
-      "start_s": 132.47,
-      "end_s": 260.19,
+      "title": "Spotting Reused Images in Papers",
+      "start_s": 144.46,
+      "end_s": 248.81,
       "links": [
         {
           "headline": "I found re-used images in Alzheimer's papers",
@@ -102,9 +97,9 @@
       ]
     },
     {
-      "title": "Seagate sells out next year",
-      "start_s": 260.19,
-      "end_s": 382.52,
+      "title": "Seagate Sells Out Next Year",
+      "start_s": 248.81,
+      "end_s": 365.99,
       "links": [
         {
           "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -114,9 +109,9 @@
       ]
     },
     {
-      "title": "A router driver under scrutiny",
-      "start_s": 382.52,
-      "end_s": 496.48,
+      "title": "A Router Firmware Reality Check",
+      "start_s": 365.99,
+      "end_s": 481.71,
       "links": [
         {
           "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
@@ -126,9 +121,9 @@
       ]
     },
     {
-      "title": "Web apps get install buttons",
-      "start_s": 496.48,
-      "end_s": 599.75,
+      "title": "Web Apps Get Install Buttons",
+      "start_s": 481.71,
+      "end_s": 591.67,
       "links": [
         {
           "headline": "Installing PWA just became way easier",
@@ -138,21 +133,9 @@
       ]
     },
     {
-      "title": "Who tapped agree at Apple?",
-      "start_s": 599.75,
-      "end_s": 713.27,
-      "links": [
-        {
-          "headline": "Apple Store subscription trial sign-ups",
-          "source": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-        }
-      ]
-    },
-    {
-      "title": "Bluesky sign-in comes to Datasette",
-      "start_s": 713.27,
-      "end_s": 826.37,
+      "title": "Bluesky Sign-In Comes to Datasette",
+      "start_s": 591.67,
+      "end_s": 698.24,
       "links": [
         {
           "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -167,9 +150,9 @@
       ]
     },
     {
-      "title": "A decentralized web’s front door",
-      "start_s": 826.37,
-      "end_s": 938.32,
+      "title": "PlainWeb and Its One Seed",
+      "start_s": 698.24,
+      "end_s": 809.35,
       "links": [
         {
           "headline": "Show HN: Building a peer to peer \"internet\"",
@@ -179,9 +162,9 @@
       ]
     },
     {
-      "title": "A board game gets projection",
-      "start_s": 938.32,
-      "end_s": 1050.73,
+      "title": "A Projector Reads the Board",
+      "start_s": 809.35,
+      "end_s": 916.8,
       "links": [
         {
           "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
@@ -192,8 +175,8 @@
     },
     {
       "title": "One thing to watch",
-      "start_s": 1050.73,
-      "end_s": 1079.36,
+      "start_s": 916.8,
+      "end_s": 949.08,
       "links": []
     }
   ]
