@@ -187,6 +187,7 @@ def write_with_anthropic(system: str, material: str, schema: dict, model: str) -
 
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
+USAGE = {"prompt_tokens": 0, "completion_tokens": 0, "cost": 0.0}  # running totals for OpenRouter calls
 
 
 def write_with_openrouter(system: str, material: str, schema: dict, model: str,
@@ -207,6 +208,7 @@ def write_with_openrouter(system: str, material: str, schema: dict, model: str,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": material + hint}],
         "temperature": 0.8,
         "max_tokens": 8000,
+        "usage": {"include": True},  # ask OpenRouter to report the real cost of each call
         "response_format": {"type": "json_schema", "json_schema": {"name": "xpodcast", "strict": True, "schema": schema}},
     }
     if fallbacks:
@@ -223,6 +225,10 @@ def write_with_openrouter(system: str, material: str, schema: dict, model: str,
         err = data.get("error") if isinstance(data, dict) else None
         if resp.status_code == 200 and not err and data.get("choices"):
             content = (data["choices"][0].get("message") or {}).get("content") or ""
+            u = data.get("usage") or {}
+            USAGE["prompt_tokens"] += int(u.get("prompt_tokens") or 0)
+            USAGE["completion_tokens"] += int(u.get("completion_tokens") or 0)
+            USAGE["cost"] += float(u.get("cost") or 0)
             try:
                 out = parse_json(content)
                 log.debug("openrouter served by %s", data.get("model"))

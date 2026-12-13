@@ -47,6 +47,16 @@ Each day's files are saved in `episodes/<date>/`:
 - `script.json`: the dialogue
 - `episode.json`: audio link and show notes
 
+## Switching the AI writer (OpenRouter)
+
+[OpenRouter](https://openrouter.ai) gives you one API key for hundreds of models, so you can swap the script writer without code changes.
+
+1. Create a key at <https://openrouter.ai/keys>, add a few dollars of credit, and save it as the repository secret `OPENROUTER_API_KEY`.
+2. **See models and prices:** Actions → **OpenRouter models** → Run workflow. The run summary lists each model with its estimated cost per episode (typically $0.01–$0.70).
+3. **Compare writers on the same stories:** Actions → **Writer bake-off** → Run workflow, and list the models to try (for example `gemini,openai/gpt-6.2-sol,google/gemini-4-neon`). The run summary shows length, real cost, time and an excerpt for each. The full scripts are attached as a download. Nothing is published.
+4. **Use the winner every day:** in `config.yaml`, set `writer.engine: openrouter` and `writer.openrouter_model: <model id>`. Optionally add backups in `openrouter_fallbacks`.
+5. **Try a model for one episode only:** Actions → **Daily episode** → Run workflow → set *writer* to `openrouter` and *writer_model* to the model id.
+
 ## Your X following list (free)
 
 1. On x.com: **Settings → Your account → Download an archive of your data**. X emails you when it's ready.

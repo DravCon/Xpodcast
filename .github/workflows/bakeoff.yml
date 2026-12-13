@@ -1,0 +1,37 @@
+name: Writer bake-off
+
+# Same stories, several script writers, one side-by-side report. Nothing is published.
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: "Comma-separated: 'gemini', OpenRouter ids (vendor/model), or 'anthropic:model'"
+        required: true
+        default: "gemini,openai/gpt-6.2-sol,google/gemini-4-neon,moonshotai/kimi-k3.1-pro"
+
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Write scripts with each model
+        env:
+          MODELS: ${{ inputs.models }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python -m xpodcast bakeoff --models "$MODELS" --out out
+      - name: Report
+        if: always()
+        run: cat out/bakeoff/REPORT.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bakeoff-scripts
+          path: out/bakeoff/

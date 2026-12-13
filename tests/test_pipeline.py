@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -345,3 +346,23 @@ def test_openrouter_engine_uses_model_override(cfg, monkeypatch):
     monkeypatch.setenv("XPODCAST_WRITER_MODEL", "some/model")
     script = write.run_write(cfg, _digest(), date(2026, 12, 13))
     assert set(used) == {"some/model"} and script["writer"] == "openrouter:some/model"
+
+
+def test_bakeoff_compares_models(cfg, monkeypatch, tmp_path):
+    from xpodcast import bakeoff
+
+    fake, _ = _fake_writer(seg_words=320, n_segments=6)
+
+    def fake_or(s, u, sc, model, fb):
+        if model == "bad/model":
+            raise RuntimeError("model not found")
+        write.USAGE["cost"] += 0.01
+        return fake(s, u, sc, model)
+
+    monkeypatch.setattr(write, "write_with_openrouter", fake_or)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    report = bakeoff.run_bakeoff(cfg, _digest(), date(2026, 12, 13),
+                                 ["gemini", "openai/gpt-x", "bad/model"], tmp_path)
+    assert "| `gemini` |" in report and "| `openai/gpt-x` |" in report and "$0.070" in report
+    assert "✗ failed" in report and (tmp_path / "openai_gpt-x.json").exists()
+    assert "XPODCAST_WRITER" not in os.environ

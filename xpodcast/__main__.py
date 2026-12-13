@@ -8,6 +8,7 @@
   check-feeds  test every RSS feed in config.yaml
   following    turn your X archive / copied following page into a CSV
   openrouter-models  list OpenRouter models with price per episode (--free for free ones)
+  bakeoff      write today's script with several models and compare (--models a,b,c)
 """
 
 from __future__ import annotations
@@ -71,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="xpodcast", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("command", choices=["run", "fetch", "write", "synth", "site", "check-feeds", "following",
-                                       "openrouter-models"])
+                                       "openrouter-models", "bakeoff"])
     p.add_argument("--date", help="episode date YYYY-MM-DD (default: today)")
     p.add_argument("--config", help="path to config.yaml")
     p.add_argument("--publish", choices=["github", "local", "none"], default="local",
@@ -80,6 +81,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--archive", help="following: path to following.js from your X archive")
     p.add_argument("--paste", help="following: text file copied from x.com/<you>/following")
     p.add_argument("--csv", default=str(ROOT / "data" / "following.csv"), help="following: output CSV")
+    p.add_argument("--models", help="bakeoff: comma-separated writers, e.g. gemini,openai/gpt-6.2-sol")
     p.add_argument("--free", action="store_true", help="openrouter-models: only free models")
     p.add_argument("--match", help="openrouter-models: only ids containing this text (comma-separated)")
     p.add_argument("-v", "--verbose", action="store_true")
@@ -112,6 +114,15 @@ def main(argv: list[str] | None = None) -> int:
             bad += not ok
             print(f"{'✓' if ok else '✗'} {name:42s} {status}\n    {url}")
         return 1 if bad else 0
+    elif a.command == "bakeoff":
+        from .bakeoff import run_bakeoff
+
+        if not a.models:
+            p.error("bakeoff needs --models")
+        d = episode_dir(day)
+        digest = read_json(d / "digest.json") if (d / "digest.json").exists() else cmd_fetch(cfg, day)
+        print(run_bakeoff(cfg, digest, day, [m.strip() for m in a.models.split(",") if m.strip()],
+                          Path(a.out) / "bakeoff"))
     elif a.command == "openrouter-models":
         from .write import episode_cost, list_openrouter_models
 
