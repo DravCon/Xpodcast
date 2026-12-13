@@ -1,0 +1,122 @@
+{
+  "title": "The Daily Brief: Storage Shortages, Bluesky Auth, and AI Math Proofs",
+  "summary": "Today we cover Seagate selling out its entire hard drive supply for next year with soaring margins, Simon Willison's new Bluesky authentication plugin for Datasette, OpenAI and MIT's massive formal math verification breakthroughs, and the new Web Install API for PWAs.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to The Daily Brief. It is Sunday, December 13, 2026. Let's get you sharp on what matters in tech without scrolling social media. Today, we are looking at Seagate's historic hard drive supply crunch, Simon Willison bringing Bluesky sign-ins to Datasette, massive formal math proofs verified by AI, and a brand new Web Install API for browsers. Theo, let's start with the storage market because the numbers out of Seagate right now are staggering."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah, this hit Hacker News and it's wild. Seagate announced that they have completely sold out all of next year's HDD supply. Speaking at the Barclays tech conference, their CFO Gianluca Romano said they haven't even hit a price ceiling yet. They've been raising prices to test demand, and gross margins have surged from twenty percent up to sixty percent amid a fourteen quarter shortage."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sixty percent margins on mechanical hard drives in an AI era where everyone assumes everything is flash and GPUs. Why is demand still outstripping supply like this?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Massive data center scaling and the sheer volume of training data. They are heavily betting on HAMR, or Heat-Assisted Magnetic Recording, to drive growth, with Gen 1 starting at 30 terabytes and moving toward 50 terabytes. But manufacturing them is tough and takes more factory space. My question is, at what point do cloud providers rewrite their architectures to avoid these insane hardware bottlenecks?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Speaking of developer tooling and indie stacks, Simon Willison published his Advent calendar day 12 update introducing the datasette-auth-atproto plugin. It lets users sign in to any Datasette instance using a Bluesky account or any AT Protocol identifier."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I actually love this approach. Unlike setting up OAuth with GitHub or Google where you have to trudge through labyrinthine third-party dashboard setups, with AT Protocol you just install the plugin and it works instantly, using a URL-like handle as your identity. It feels a lot like how OpenAI handles authentication."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What's the catch, Theo? Is there a hidden security trade-off?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Well, you're tying your identity infrastructure to the availability and federation model of the AT Protocol and Bluesky's identity resolution. But for simple indie apps and tools like Datasette, the zero-config developer experience is hard to beat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Let's move to some massive frontier math and AI updates that hit the top of Hacker News. Andrew Sutherland at MIT, working with Claude Code and OpenAI's math repository, successfully verified the extended Riemann hypothesis and other complex L-functions using the Lean theorem prover."
+    },
+    {
+      "speaker": "Theo",
+      "text": "This is a monumental check. We are talking about nearly two thousand Lean modules and hundreds of thousands of lines of code run in a sandboxed 192-core AWS machine. Every single theorem was checked and verified down to the kernel level with zero errors."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Does this mean the Riemann hypothesis is solved?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on, let's not get ahead of ourselves with the hype. As the documentation explicitly notes, the checks prove that the formal statements match what was written in the challenge files and that the Lean proofs are logically valid. Whether those statements fully capture the deep mathematical claims of the original papers is a separate question entirely. It's an incredible engineering feat for automated proof assistants, but it's not a silver bullet for human mathematical insight."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair enough. Let's talk about the web platform. Microsoft Edge and the Chromium community announced the rollout of the Web Install API."
+    },
+    {
+      "speaker": "Theo",
+      "text": "This is a long-overdue fix for Progressive Web Apps. Until now, installing a PWA was hidden behind browser menus or required custom developer prompts. With the new HTML install element or the navigator.install API, web apps can now feature an installation button directly inside their own user interface."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it lets store websites trigger the installation of other web apps too, right? Like a custom web-based app catalog."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right, but the browser still maintains control of the actual install flow to protect user intent—websites can't just silently install things on your machine. It finally gives PWAs a native app-store-like discovery loop on the open web."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Before we wrap up, one quick security note: Home Assistant pushed a critical security update in version 2026.12.2, so if you are running a smart home server, make sure to patch that immediately."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Always fun when your smart lights have critical path vulnerabilities."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That is our one thing to watch today: keep an eye on how storage constraints impact cloud expansion through 2026. Thanks for listening to The Daily Brief. We'll be back tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+    },
+    {
+      "headline": "datasette-auth-atproto 0.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+    },
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "source": "Hacker News",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+    },
+    {
+      "headline": "Installing PWA just became way easier",
+      "source": "Hacker News",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "headline": "Critical security update in Home Assistant 2026.12.2",
+      "source": "Hacker News",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+    }
+  ],
+  "word_count": 740,
+  "date": "2026-12-13",
+  "writer": "gemini"
+}
