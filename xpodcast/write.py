@@ -11,7 +11,7 @@ from typing import Any
 
 from .common import PROMPTS_DIR, gemini_generate, log
 
-WORDS_PER_MINUTE = 150
+WORDS_PER_MINUTE = 140  # measured: Kokoro at speed 1.05, including pauses
 
 
 def script_schema(host_names: list[str]) -> dict[str, Any]:
@@ -51,9 +51,14 @@ def script_schema(host_names: list[str]) -> dict[str, Any]:
     }
 
 
+def length_range(config: dict[str, Any]) -> tuple[int, int]:
+    ep = config["episode"]
+    return ep.get("min_minutes", 15), ep.get("max_minutes", 20)
+
+
 def build_system_prompt(config: dict[str, Any], day: date) -> str:
     hosts = config["hosts"]
-    minutes = config["episode"].get("target_minutes", 12)
+    lo, hi = length_range(config)
     template = (PROMPTS_DIR / "script_writer.md").read_text(encoding="utf-8")
     return template.format(
         show_title=config["show"]["title"],
@@ -61,8 +66,10 @@ def build_system_prompt(config: dict[str, Any], day: date) -> str:
         host_a=hosts[0]["name"], persona_a=hosts[0]["persona"],
         host_b=hosts[1]["name"], persona_b=hosts[1]["persona"],
         interests="\n".join(f"- {i}" for i in config.get("interests", [])),
-        target_words=minutes * WORDS_PER_MINUTE,
-        target_minutes=minutes,
+        min_words=lo * WORDS_PER_MINUTE,
+        max_words=hi * WORDS_PER_MINUTE,
+        min_minutes=lo,
+        max_minutes=hi,
     )
 
 
@@ -167,8 +174,9 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     schema = script_schema(host_names)
     wcfg = config.get("writer", {})
     engine = os.environ.get("XPODCAST_WRITER") or wcfg.get("engine", "gemini")
-    target = config["episode"].get("target_minutes", 12) * WORDS_PER_MINUTE
-    log.info("writing script with %s from %d items (target ~%d words)", engine, len(digest["items"]), target)
+    lo, hi = length_range(config)
+    min_words, max_words = lo * WORDS_PER_MINUTE, hi * WORDS_PER_MINUTE
+    log.info("writing script with %s from %d items (%d-%d words)", engine, len(digest["items"]), min_words, max_words)
 
     def draft(extra: str = "") -> dict[str, Any]:
         if engine == "gemini":
@@ -179,18 +187,24 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
             raise ValueError(f"Unknown writer engine: {engine}")
         return validate_script(out, host_names)
 
+    def fits(s: dict[str, Any]) -> bool:
+        return 0.9 * min_words <= s["word_count"] <= max_words
+
     script = draft()
-    # Smaller models tend to write short. If the draft is well under target, ask once for a fuller version.
-    if script["word_count"] < 0.75 * target:
-        log.info("draft was %d words; asking for a fuller version", script["word_count"])
-        longer = draft(
-            f"\n\n---\n\nIMPORTANT: a previous draft was only {script['word_count']} words, far too short. "
-            f"Write the full episode at {target}–{int(target * 1.15)} words. Give each story more depth: "
-            "context from the source text, why it matters for people who build products, a real back-and-forth "
-            "between the hosts, and a concrete takeaway. Do not pad with filler or invent facts."
-        )
-        if longer["word_count"] > script["word_count"]:
-            script = longer
+    # Models often miss the length. If the first draft is off, ask once for a corrected version.
+    if not fits(script):
+        n = script["word_count"]
+        if n < min_words:
+            fix = ("far too short. Give each story more depth: context from the source text, why it matters "
+                   "for people who build products, real back-and-forth between the hosts, and a concrete takeaway. "
+                   "Do not pad with filler or invent facts.")
+        else:
+            fix = "too long. Cut the weakest story and tighten the rest; keep the best back-and-forth."
+        log.info("draft was %d words (wanted %d-%d); asking for a revision", n, min_words, max_words)
+        revised = draft(f"\n\n---\n\nIMPORTANT: a previous draft was {n} words, {fix} "
+                        f"The episode must be between {min_words} and {max_words} words.")
+        if fits(revised) or abs(revised["word_count"] - (min_words + max_words) / 2) < abs(n - (min_words + max_words) / 2):
+            script = revised
     script["date"] = day.isoformat()
     script["writer"] = engine
     log.info("script: %d lines, %d words, %d stories",

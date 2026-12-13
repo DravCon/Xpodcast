@@ -174,3 +174,17 @@ def test_short_draft_triggers_one_longer_retry(cfg, monkeypatch):
     digest = {"items": [Item("S", "T", "https://u", "2026-12-13T00:00:00+00:00").to_dict()]}
     script = write.run_write(cfg, digest, date(2026, 12, 13))
     assert script["word_count"] == 1600 and len(seen) == 2 and "far too short" in seen[1]
+
+
+def test_long_draft_asks_to_cut(cfg, monkeypatch):
+    def lines(n):
+        return [{"speaker": "Maya" if i % 2 else "Theo", "text": "word " * 20} for i in range(n)]
+
+    drafts = iter([{"title": "t", "summary": "s", "lines": lines(200), "stories": []},
+                   {"title": "t", "summary": "s", "lines": lines(125), "stories": []}])
+    seen = []
+    monkeypatch.setattr(write, "write_with_gemini", lambda s, m, sc, mo: seen.append(m) or next(drafts))
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    digest = {"items": [Item("S", "T", "https://u", "2026-12-13T00:00:00+00:00").to_dict()]}
+    script = write.run_write(cfg, digest, date(2026, 12, 13))
+    assert script["word_count"] == 2500 and "too long" in seen[1]

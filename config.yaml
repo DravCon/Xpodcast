@@ -12,7 +12,8 @@ show:
   base_url: ""
 
 episode:
-  target_minutes: 12        # ~150 spoken words per minute
+  min_minutes: 15           # episode length range (~140 spoken words per minute)
+  max_minutes: 20
   lookback_hours: 26        # how far back to look for new items each day
   max_items: 20             # max stories handed to the script writer
   max_chars_per_item: 3500  # article text kept per story
