@@ -102,7 +102,7 @@ def chapter_chime() -> np.ndarray:
 
 
 def synth_kokoro(lines: list[dict], voices: dict[str, str], speeds: dict[str, float],
-                 breaks: set[int] = frozenset()) -> tuple[np.ndarray, list[float]]:
+                 breaks: set[int] = frozenset(), langs: dict[str, str] | None = None) -> tuple[np.ndarray, list[float]]:
     """Return the audio and the start time (seconds) of every line.
     A chime is played before every line index in `breaks` (new chapter); that line's start is the chime."""
     from kokoro_onnx import Kokoro
@@ -125,7 +125,8 @@ def synth_kokoro(lines: list[dict], voices: dict[str, str], speeds: dict[str, fl
             if i not in breaks:
                 starts.append(pos / SAMPLE_RATE)
             continue
-        audio, sr = kokoro.create(text, voice=voices[line["speaker"]], speed=speeds[line["speaker"]], lang="en-us")
+        audio, sr = kokoro.create(text, voice=voices[line["speaker"]], speed=speeds[line["speaker"]],
+                                  lang=(langs or {}).get(line["speaker"], "en-us"))
         assert sr == SAMPLE_RATE, sr
         # short replies follow quickly; a change of speaker gets a slightly longer, natural beat
         short = len(text.split()) <= 4
@@ -264,7 +265,8 @@ def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) ->
 
     def kokoro():
         speeds = {h["name"]: h.get("kokoro_speed", tcfg.get("speed", 1.0)) for h in hosts}
-        return synth_kokoro(script["lines"], {h["name"]: h["kokoro_voice"] for h in hosts}, speeds, breaks)
+        langs = {h["name"]: h.get("kokoro_lang", "en-us") for h in hosts}  # en-gb for the British (bf_/bm_) voices
+        return synth_kokoro(script["lines"], {h["name"]: h["kokoro_voice"] for h in hosts}, speeds, breaks, langs)
 
     if engine == "kokoro":
         audio, starts = kokoro()

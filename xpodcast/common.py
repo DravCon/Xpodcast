@@ -59,8 +59,15 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
         return yaml.safe_load(fh)
 
 
-def episode_dir(day: date) -> Path:
-    d = EPISODES_DIR / day.isoformat()
+def episodes_root(config: dict[str, Any] | None = None, default: Path | None = None) -> Path:
+    """Where a show keeps its daily folders. A second show sets `paths.episodes` in its config
+    (relative to the repo root); without it this is the main show's episodes/ folder."""
+    sub = ((config or {}).get("paths") or {}).get("episodes")
+    return ROOT / sub if sub else (default or EPISODES_DIR)
+
+
+def episode_dir(day: date, config: dict[str, Any] | None = None) -> Path:
+    d = episodes_root(config) / day.isoformat()
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -95,6 +102,9 @@ class Item:
     kind: str = ""              # blog | newsletter | news | paper | hn
     boost: int = 0              # ranking weight from config (see fetch.select)
     upvotes: int = 0            # Hugging Face Daily Papers upvotes (papers only)
+    coverage: list[str] = field(default_factory=list)       # outlets that reported the same story
+    related: list[dict[str, str]] = field(default_factory=list)  # their articles: source, title, url
+    score: float = 0.0          # ranking score (Breaking Tech show)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

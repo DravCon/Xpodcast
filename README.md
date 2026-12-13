@@ -16,6 +16,11 @@ Every morning a GitHub Action:
 
 Running cost: **$0**. GitHub Actions and Pages are free for public repos, Kokoro is open source, and Gemini's free tier covers one script a day.
 
+## Second show: Breaking Tech
+
+[`breaking/`](breaking/) is a separate daily show about only the tech and AI news that broke in the last 24 hours, ranked by how widely it was reported (Techmeme, major news sites, official announcements, Hacker News and Bluesky). It uses this repo's setup and keys, and has its own feed:
+`https://dravcon.github.io/Xpodcast/breaking/feed.xml`. See [`breaking/README.md`](breaking/README.md).
+
 ## One-time setup (about 10 minutes)
 
 1. **Get a free Gemini API key** at <https://aistudio.google.com/apikey>.

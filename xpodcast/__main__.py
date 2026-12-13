@@ -29,13 +29,13 @@ def _day(s: str | None) -> date:
 def cmd_fetch(cfg, day):
     from .fetch import run_fetch
 
-    return run_fetch(cfg, day, episode_dir(day) / "digest.json")
+    return run_fetch(cfg, day, episode_dir(day, cfg) / "digest.json")
 
 
 def cmd_write(cfg, day):
     from .write import run_write
 
-    d = episode_dir(day)
+    d = episode_dir(day, cfg)
     script = run_write(cfg, read_json(d / "digest.json"), day)
     write_json(d / "script.json", script)
     return script
@@ -44,7 +44,7 @@ def cmd_write(cfg, day):
 def cmd_synth(cfg, day, out_dir: Path):
     from .synth import run_synth
 
-    script = read_json(episode_dir(day) / "script.json")
+    script = read_json(episode_dir(day, cfg) / "script.json")
     out_dir.mkdir(parents=True, exist_ok=True)
     mp3 = out_dir / f"daily-brief-{day.isoformat()}.mp3"
     info = run_synth(cfg, script, mp3)
@@ -119,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
 
         if not a.models:
             p.error("bakeoff needs --models")
-        d = episode_dir(day)
+        d = episode_dir(day, cfg)
         digest = read_json(d / "digest.json") if (d / "digest.json").exists() else cmd_fetch(cfg, day)
         print(run_bakeoff(cfg, digest, day, [m.strip() for m in a.models.split(",") if m.strip()],
                           Path(a.out) / "bakeoff"))

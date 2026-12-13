@@ -13,20 +13,33 @@ from xml.sax.saxutils import escape
 
 import requests
 
-from .common import EPISODES_DIR, ROOT, SITE_DIR, log, read_json, utcnow, write_json
+from .common import EPISODES_DIR, ROOT, SITE_DIR, episodes_root, log, read_json, utcnow, write_json
 
 GITHUB_API = "https://api.github.com"
 
 
 def base_url(config: dict[str, Any]) -> str:
+    """Public URL of this show's folder on the site. A second show lives in a subfolder (`show.site_subdir`)."""
     url = (config["show"].get("base_url") or "").rstrip("/")
-    if url:
-        return url
-    repo = os.environ.get("GITHUB_REPOSITORY")
-    if repo:
-        owner, name = repo.split("/", 1)
-        return f"https://{owner.lower()}.github.io/{name}"
-    return "http://localhost:8000"
+    if not url:
+        repo = os.environ.get("GITHUB_REPOSITORY")
+        if repo:
+            owner, name = repo.split("/", 1)
+            url = f"https://{owner.lower()}.github.io/{name}"
+        else:
+            url = "http://localhost:8000"
+    sub = (config["show"].get("site_subdir") or "").strip("/")
+    return f"{url}/{sub}" if sub else url
+
+
+def site_dir(config: dict[str, Any]) -> Path:
+    sub = (config["show"].get("site_subdir") or "").strip("/")
+    return SITE_DIR / sub if sub else SITE_DIR
+
+
+def show_id(config: dict[str, Any]) -> str:
+    """Short id for a second show (`show.id`): used in release tags and episode GUIDs. Empty for the main show."""
+    return (config["show"].get("id") or "").strip()
 
 
 # ---------------------------------------------------------------- audio hosting
@@ -38,11 +51,11 @@ def _gh_headers() -> dict[str, str]:
     return {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
 
 
-def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podcast") -> str:
-    """Attach the MP3 to a release tagged ep-YYYY-MM-DD and return its public download URL."""
+def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podcast", tag_prefix: str = "ep") -> str:
+    """Attach the MP3 to a release tagged <tag_prefix>-YYYY-MM-DD and return its public download URL."""
     repo = os.environ["GITHUB_REPOSITORY"]
     headers = _gh_headers()
-    tag = f"ep-{day.isoformat()}"
+    tag = f"{tag_prefix}-{day.isoformat()}"
     r = requests.get(f"{GITHUB_API}/repos/{repo}/releases/tags/{tag}", headers=headers, timeout=30)
     if r.status_code == 200:
         release = r.json()
@@ -67,9 +80,10 @@ def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podc
 def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], mp3: Path,
                     audio: dict[str, Any], target: str) -> dict[str, Any]:
     if target == "github":
-        audio_url = upload_to_github_release(day, mp3, script["title"], config["show"]["title"])
+        audio_url = upload_to_github_release(day, mp3, script["title"], config["show"]["title"],
+                                             show_id(config) or "ep")
     elif target == "local":
-        dest = SITE_DIR / "audio" / mp3.name
+        dest = site_dir(config) / "audio" / mp3.name
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(mp3, dest)
         audio_url = f"{base_url(config)}/audio/{mp3.name}"
@@ -88,15 +102,15 @@ def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], m
         "tts": audio.get("tts"),
         "chapters": audio.get("chapters", []),
     }
-    write_json(EPISODES_DIR / day.isoformat() / "episode.json", episode)
+    write_json(episodes_root(config, EPISODES_DIR) / day.isoformat() / "episode.json", episode)
     log.info("published %s -> %s", day, audio_url)
     return episode
 
 
 # ---------------------------------------------------------------- feed + site
 
-def load_episodes(limit: int = 90) -> list[dict[str, Any]]:
-    eps = [read_json(p) for p in sorted(EPISODES_DIR.glob("*/episode.json"), reverse=True)]
+def load_episodes(limit: int = 90, root: Path | None = None) -> list[dict[str, Any]]:
+    eps = [read_json(p) for p in sorted((root or EPISODES_DIR).glob("*/episode.json"), reverse=True)]
     return eps[:limit]
 
 
@@ -140,6 +154,7 @@ def chapters_json(ep: dict[str, Any]) -> dict[str, Any]:
 
 def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
     show, site = config["show"], base_url(config)
+    guid_prefix = show_id(config) or "xpodcast"
     items = []
     for ep in episodes:
         pub = datetime.fromisoformat(ep["published_at"]).astimezone(timezone.utc)
@@ -151,7 +166,7 @@ def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
       <description><![CDATA[{notes}]]></description>
       <itunes:summary>{escape(ep["summary"])}</itunes:summary>
       <pubDate>{format_datetime(pub)}</pubDate>
-      <guid isPermaLink="false">xpodcast-{ep["date"]}</guid>
+      <guid isPermaLink="false">{escape(guid_prefix)}-{ep["date"]}</guid>
       <enclosure url="{escape(ep["audio_url"])}" length="{ep["bytes"]}" type="audio/mpeg"/>
       <itunes:duration>{_duration(ep["duration_s"])}</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>{chapters_tag}
@@ -208,11 +223,11 @@ def render_index(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
 """
 
 
-def make_cover(path: Path, title: str) -> None:
+def make_cover(path: Path, title: str, tagline: str = "AI · tech · daily", background: str = "#111827") -> None:
     """Generate simple 1400x1400 cover art (podcast apps require a square image)."""
     from PIL import Image, ImageDraw, ImageFont
 
-    img = Image.new("RGB", (1400, 1400), (17, 24, 39))
+    img = Image.new("RGB", (1400, 1400), background)
     draw = ImageDraw.Draw(img)
     for i, color in enumerate([(99, 102, 241), (236, 72, 153), (34, 197, 94)]):
         draw.ellipse((880 - i * 140, 160 + i * 90, 1240 - i * 140, 520 + i * 90), outline=color, width=18)
@@ -234,7 +249,7 @@ def make_cover(path: Path, title: str) -> None:
     for ln in lines:
         draw.text((110, y), ln, font=big, fill=(255, 255, 255))
         y += step
-    draw.text((115, 1240), "AI · tech · daily", font=small, fill=(156, 163, 175))
+    draw.text((115, 1240), tagline, font=small, fill=(156, 163, 175))
     img.save(path, "PNG")
 
 
@@ -250,19 +265,22 @@ def prepare_cover(src: Path, dest: Path, size: int = 3000) -> None:
 
 
 def build_site(config: dict[str, Any]) -> Path:
-    SITE_DIR.mkdir(parents=True, exist_ok=True)
-    episodes = load_episodes()
-    (SITE_DIR / "feed.xml").write_text(render_feed(config, episodes), encoding="utf-8")
+    out = site_dir(config)
+    out.mkdir(parents=True, exist_ok=True)
+    episodes = load_episodes(root=episodes_root(config, EPISODES_DIR))
+    (out / "feed.xml").write_text(render_feed(config, episodes), encoding="utf-8")
     for ep in episodes:
         if ep.get("chapters"):
-            write_json(SITE_DIR / "chapters" / f"{ep['date']}.json", chapters_json(ep))
-    (SITE_DIR / "index.html").write_text(render_index(config, episodes), encoding="utf-8")
+            write_json(out / "chapters" / f"{ep['date']}.json", chapters_json(ep))
+    (out / "index.html").write_text(render_index(config, episodes), encoding="utf-8")
+    SITE_DIR.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
-    cover = SITE_DIR / "cover.png"
+    cover = out / "cover.png"
     custom = config["show"].get("cover_image")
     if custom and (ROOT / custom).exists():
         prepare_cover(ROOT / custom, cover)
     else:
-        make_cover(cover, config["show"]["title"])
+        make_cover(cover, config["show"]["title"], config["show"].get("tagline") or "AI · tech · daily",
+                   config["show"].get("cover_background") or "#111827")
     log.info("site: %d episodes -> %s/feed.xml", len(episodes), base_url(config))
-    return SITE_DIR
+    return out

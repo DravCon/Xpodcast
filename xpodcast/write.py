@@ -9,7 +9,7 @@ from datetime import date
 from typing import Any
 
 
-from .common import PROMPTS_DIR, gemini_generate, log
+from .common import PROMPTS_DIR, ROOT, gemini_generate, log
 
 WORDS_PER_MINUTE = 148  # measured: Kokoro voices, including pauses
 SPEAKING_RATE = {"kokoro": 148, "gemini": 167}  # measured words per minute for each voice engine
@@ -76,7 +76,7 @@ PLAN_TASK = """
 ---
 
 TASK (part 1 of the episode): plan today's show.
-- "segments": the 6 to 9 stories to cover, most important first (fewer only if the material is thin). Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), and an "angle": one sentence on what the hosts should dig into.
+- "segments": the {seg_lo} to {seg_hi} stories to cover, most important first (fewer only if the material is thin). Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), and an "angle": one sentence on what the hosts should dig into.
 - "intro_lines": the opening, about {intro_words} words: welcome, the date, and a teaser of the top 2-3 segments.
 - "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off.
 - "title": a short, specific episode title. "summary": 2-3 sentence show notes.
@@ -101,10 +101,22 @@ def length_range(config: dict[str, Any]) -> tuple[int, int]:
     return ep.get("min_minutes", 15), ep.get("max_minutes", 20)
 
 
+def segment_range(config: dict[str, Any]) -> tuple[int, int]:
+    """How many stories an episode covers (episode.min_segments / max_segments; default 6-9)."""
+    ep = config["episode"]
+    return ep.get("min_segments", 6), ep.get("max_segments", 9)
+
+
+def prompt_file(config: dict[str, Any]):
+    """The writer's instructions: `paths.prompt` (relative to the repo root) or prompts/script_writer.md."""
+    custom = (config.get("paths") or {}).get("prompt")
+    return ROOT / custom if custom else PROMPTS_DIR / "script_writer.md"
+
+
 def build_system_prompt(config: dict[str, Any], day: date) -> str:
     hosts = config["hosts"]
     lo, hi = length_range(config)
-    template = (PROMPTS_DIR / "script_writer.md").read_text(encoding="utf-8")
+    template = prompt_file(config).read_text(encoding="utf-8")
     return template.format(
         show_title=config["show"]["title"],
         date_long=day.strftime("%A, %B %-d, %Y"),
@@ -132,14 +144,26 @@ def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str
                 meta.append(f"Authors: {it['author']}")
         elif it.get("kind") == "newsletter":
             meta.append("(newsletter)")
+        elif it.get("kind") == "official":
+            meta.append("(official announcement from the company itself)")
         if it.get("points"):
             meta.append(f"Hacker News: {it['points']} points")
+        if it.get("coverage"):
+            meta.append(f"\nWho's covering it ({len(it['coverage'])}): {', '.join(it['coverage'][:10])}")
+        if it.get("related"):
+            meta.append("\nOther headlines on this story: " + " | ".join(
+                f"{r.get('source', '')}: {r.get('title', '')}" for r in it["related"][:5]))
         blocks.append(
             f"### Item {n}: {it['title']}\n"
             f"{' '.join(meta)}\nPublished: {it['published']}\nURL: {it['url']}\n\n"
             f"{it.get('text') or '(no article text available — use the title only, do not guess details)'}"
         )
-    return "Today's source material:\n\n" + "\n\n---\n\n".join(blocks)
+    text = "Today's source material:\n\n" + "\n\n---\n\n".join(blocks)
+    if only is None and digest.get("recently_covered"):
+        text += ("\n\n---\n\nAlready covered in the last few episodes (skip these unless the material above has a "
+                 "genuinely new development, and then present it as an update):\n"
+                 + "\n".join(f"- {t}" for t in digest["recently_covered"]))
+    return text
 
 
 # ---------------------------------------------------------------- backends
@@ -358,10 +382,12 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
              f" ({model_override})" if model_override else "", len(digest["items"]), target, min_words, max_words)
 
     # Part 1: plan + intro/outro
-    plan = call(build_material(digest) + PLAN_TASK.format(intro_words=90, outro_words=80), plan_schema(host_names))
+    seg_lo, seg_hi = segment_range(config)
+    plan = call(build_material(digest) + PLAN_TASK.format(intro_words=90, outro_words=80, seg_lo=seg_lo, seg_hi=seg_hi),
+                plan_schema(host_names))
     n_items = len(digest["items"])
     segments = []
-    for seg in plan.get("segments", [])[:9]:
+    for seg in plan.get("segments", [])[:seg_hi]:
         nums = [int(i) for i in seg.get("items", []) if str(i).isdigit() and 1 <= int(i) <= n_items]
         if nums:
             segments.append({**seg, "items": nums})

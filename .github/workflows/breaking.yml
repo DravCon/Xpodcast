@@ -1,0 +1,100 @@
+name: Breaking Tech episode
+
+on:
+  schedule:
+    # 00:41 UTC = 6:11 AM India time (IST is UTC+5:30), after the main show's 00:23 UTC run.
+    # Both workflows share one queue (concurrency group below), so they never publish at once.
+    # A run takes ~8 minutes; GitHub can delay scheduled runs, so allow until about 7 AM IST.
+    - cron: "41 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date (YYYY-MM-DD). Leave empty for today."
+        required: false
+      writer:
+        description: "Script writer for this run (default: config.yaml)"
+        type: choice
+        options: ["default", "gemini", "openrouter", "anthropic"]
+        default: "default"
+      writer_model:
+        description: "Model id for this run, e.g. an OpenRouter model id (optional)"
+        required: false
+      tts:
+        description: "Voice engine for this run (default: config.yaml)"
+        type: choice
+        options: ["default", "kokoro", "gemini"]
+        default: "default"
+
+permissions:
+  contents: write   # commit breaking/episodes/ and create releases for the MP3s
+  pages: write      # publish feed.xml to GitHub Pages
+  id-token: write
+
+concurrency:
+  group: daily-episode
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/xpodcast/models
+          key: kokoro-v1.0-int8
+
+      - name: Make episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional overrides without editing config.yaml (Settings → Variables → Actions)
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          XPODCAST_WRITER: ${{ (inputs.writer && inputs.writer != 'default') && inputs.writer || vars.XPODCAST_WRITER }}
+          XPODCAST_WRITER_MODEL: ${{ inputs.writer_model || vars.XPODCAST_WRITER_MODEL }}
+          XPODCAST_TTS: ${{ (inputs.tts && inputs.tts != 'default') && inputs.tts || vars.XPODCAST_TTS }}
+        run: python -m breaking run --publish github ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+
+      - name: Save episode notes to the repo
+        if: always()
+        run: |
+          git config user.name "xpodcast-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add breaking/episodes/
+          git diff --cached --quiet || git commit -m "Breaking Tech $(date -u +%F)"
+          git pull --rebase --autostash
+          git push
+
+      # One Pages site holds both shows, and each deploy replaces the whole site: build both feeds.
+      - name: Build site (both shows)
+        if: always()
+        run: |
+          python -m xpodcast site
+          python -m breaking site
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}feed.xml
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

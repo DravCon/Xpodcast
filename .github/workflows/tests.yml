@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    paths-ignore: ["episodes/**"]
+    paths-ignore: ["episodes/**", "breaking/episodes/**"]
   pull_request:
 
 jobs:

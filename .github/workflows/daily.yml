@@ -75,9 +75,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Episode $(date -u +%F)"
           git push
 
+      # One Pages site holds both shows, and each deploy replaces the whole site: build both feeds.
       - name: Build site
         if: always()
-        run: python -m xpodcast site
+        run: |
+          python -m xpodcast site
+          python -m breaking site || echo "::warning::Breaking Tech feed was not rebuilt"
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

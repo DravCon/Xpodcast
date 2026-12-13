@@ -13,7 +13,7 @@ from urllib.parse import urlsplit, urlunsplit
 import feedparser
 import requests
 
-from .common import EPISODES_DIR, Item, log, read_json, utcnow, write_json
+from .common import EPISODES_DIR, Item, episodes_root, log, read_json, utcnow, write_json
 
 USER_AGENT = "Mozilla/5.0 (compatible; xpodcast/0.1; personal podcast feed reader)"
 HN_SEARCH = "https://hn.algolia.com/api/v1/search"
@@ -111,8 +111,10 @@ def undated_new(feed: str, links: list[str], store_path=None) -> list[str]:
 
 # ---------------------------------------------------------------- sources
 
-def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Item]:
-    """Return items newer than `since` from one RSS/Atom feed. Never raises."""
+def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int, store_path=None) -> list[Item]:
+    """Return items newer than `since` from one RSS/Atom feed. Never raises.
+
+    `store_path` is where undated feeds remember what they've seen (default: episodes/undated_seen.json)."""
     name, url = src["name"], src["url"]
     try:
         resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
@@ -123,7 +125,7 @@ def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Ite
         return []
     items: list[Item] = []
     undated = [e["link"] for e in parsed.entries if e.get("link") and not _entry_time(e)]
-    fresh = set(undated_new(name, undated)) if undated else set()
+    fresh = set(undated_new(name, undated, store_path)) if undated else set()
     for entry in parsed.entries:
         when = _entry_time(entry)
         if not when and entry.get("link") in fresh:
@@ -265,11 +267,11 @@ def fetch_papers(cfg: dict[str, Any], since: datetime, max_chars: int) -> list[I
 
 # ---------------------------------------------------------------- selection
 
-def recently_used_urls(day: date, days: int) -> set[str]:
+def recently_used_urls(day: date, days: int, root=None) -> set[str]:
     """URLs already covered in the previous `days` episodes, so we don't repeat ourselves."""
     seen: set[str] = set()
     for i in range(1, days + 1):
-        p = EPISODES_DIR / (day - timedelta(days=i)).isoformat() / "digest.json"
+        p = (root or EPISODES_DIR) / (day - timedelta(days=i)).isoformat() / "digest.json"
         if p.exists():
             seen.update(normalize_url(it["url"]) for it in read_json(p).get("items", []))
     return seen
@@ -319,8 +321,10 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     max_chars = ep.get("max_chars_per_item", 3500)
     sources = config.get("sources", {})
 
+    root = episodes_root(config, EPISODES_DIR)
+    store = root / "undated_seen.json"
     with ThreadPoolExecutor(max_workers=8) as pool:
-        batches = list(pool.map(lambda s: fetch_feed(s, since, max_chars), sources.get("rss", [])))
+        batches = list(pool.map(lambda s: fetch_feed(s, since, max_chars, store), sources.get("rss", [])))
     items = [it for batch in batches for it in batch]
     hn = sources.get("hackernews", {})
     if hn.get("enabled"):
@@ -329,7 +333,7 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     if papers.get("enabled"):
         items += fetch_papers(papers, since, max_chars)
 
-    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3)), ep.get("max_items", 20),
+    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3), root), ep.get("max_items", 20),
                     ep.get("max_per_source", 4))
     digest = {
         "date": day.isoformat(),

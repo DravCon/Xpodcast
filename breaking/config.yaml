@@ -1,0 +1,140 @@
+# Breaking Tech — edit this file to change sources, hosts, voices and length.
+# (The main show, Kotwal's Daily Podcast, is configured in the repo's top-level config.yaml.)
+
+show:
+  title: "Breaking Tech"
+  id: "breaking"              # used in release tags (breaking-YYYY-MM-DD) and episode IDs
+  site_subdir: "breaking"     # feed: https://dravcon.github.io/Xpodcast/breaking/feed.xml
+  tagline: "breaking · AI · tech"
+  cover_image: ""             # optional square PNG/JPG committed to the repo; empty = generated cover
+  cover_background: "#991b1b" # generated cover colour (news red, so it stands apart from the main show)
+  description: >-
+    A private daily briefing on the tech and AI news that broke in the last 24 hours:
+    what happened, who's reporting it, and why it matters.
+  author: "Xpodcast"
+  language: "en-us"
+  base_url: ""                # empty = https://<owner>.github.io/<repo> (the subfolder is added)
+
+paths:
+  episodes: "breaking/episodes"
+  prompt: "breaking/prompt.md"
+
+episode:
+  min_minutes: 10
+  max_minutes: 14
+  min_segments: 7             # stories per episode
+  max_segments: 10
+  lookback_hours: 24          # only news from the last 24 hours
+  max_items: 16               # stories handed to the writer, best first
+  max_per_source: 3           # no outlet leads more than 3 of them
+  max_chars_per_item: 3000
+  skip_days_seen: 2           # don't repeat a story from the last 2 episodes (unless there's news)
+
+# What the listener cares most about (shown to the writer).
+interests:
+  - AI model and product launches, AI labs and the business of AI
+  - big tech companies' moves, regulation and lawsuits
+  - developer tools, chips and infrastructure
+  - security incidents and outages that affect many people
+
+# Headlines containing any of these get a small ranking boost.
+interest_keywords: [AI, OpenAI, Anthropic, Claude, Gemini, Google, DeepMind, Meta, Llama, Microsoft, Copilot,
+                    Apple, Nvidia, xAI, Grok, Mistral, DeepSeek, Qwen, LLM, model, agent, chip, GPU, Adobe]
+
+# Extra headline patterns (regex, case-insensitive) to always skip, on top of the built-in ones
+# (deals, how-tos, puzzle hints, Ask HN, podcasts, newsletters).
+exclude_titles: []
+
+hosts:
+  - name: "Ava"
+    persona: "The anchor. Crisp newsroom energy: leads with the facts, keeps the pace up, and says clearly who is reporting what."
+    kokoro_voice: "af_bella"
+    kokoro_speed: 1.05
+    gemini_voice: "Aoede"
+  - name: "Leo"
+    persona: "The analyst. Calm and sharp: explains why it matters and what happens next, separates confirmed facts from rumours, and spots the hype."
+    kokoro_voice: "bm_george"   # British English voice
+    kokoro_lang: "en-gb"
+    kokoro_speed: 1.0
+    gemini_voice: "Charon"
+
+writer:
+  # Same writers as the main show (they share the repository's API keys).
+  engine: "openrouter"
+  fallback_engine: "gemini"
+  gemini_model: "gemini-3.5-flash-lite"
+  anthropic_model: "claude-opus-5-5"
+  openrouter_model: "openai/gpt-6.2-sol"
+  openrouter_fallbacks: ["openai/gpt-6.1-sol"]
+
+tts:
+  engine: "kokoro"
+  gemini_model: "gemini-2.5-flash-preview-tts"
+  speed: 1.05
+  mp3_bitrate_kbps: 64
+
+sources:
+  # Techmeme: its editors pick the day's top tech stories, and its front page shows how many
+  # outlets and people are covering each one. The strongest signal for "what mattered today".
+  techmeme:
+    enabled: true
+    weight: 3
+
+  # News sites and official company/lab blogs. `weight` = how much one report from them counts
+  # (official announcements 3, major outlets 2, others 1–1.5). Failing feeds are skipped.
+  rss:
+    - { name: "The Verge",             kind: news, weight: 2,   url: "https://www.theverge.com/rss/index.xml" }
+    - { name: "TechCrunch",            kind: news, weight: 2,   url: "https://techcrunch.com/feed/" }
+    - { name: "Ars Technica",          kind: news, weight: 2,   url: "https://feeds.arstechnica.com/arstechnica/index" }
+    - { name: "Bloomberg",             kind: news, weight: 2,   url: "https://feeds.bloomberg.com/technology/news.rss" }
+    - { name: "New York Times",        kind: news, weight: 2,   url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" }
+    - { name: "Wired",                 kind: news, weight: 1.5, url: "https://www.wired.com/feed/rss" }
+    - { name: "BBC",                   kind: news, weight: 1.5, url: "https://feeds.bbci.co.uk/news/technology/rss.xml" }
+    - { name: "MIT Technology Review", kind: news, weight: 1.5, url: "https://www.technologyreview.com/feed/" }
+    - { name: "The Decoder",           kind: news, weight: 1.5, url: "https://the-decoder.com/feed/" }
+    - { name: "404 Media",             kind: news, weight: 1.5, url: "https://www.404media.co/rss/" }
+    - { name: "The Register",          kind: news, weight: 1,   url: "https://www.theregister.com/headlines.atom" }
+    - { name: "Engadget",              kind: news, weight: 1,   url: "https://www.engadget.com/rss.xml" }
+    - { name: "9to5Mac",               kind: news, weight: 1,   url: "https://9to5mac.com/feed/" }
+    - { name: "9to5Google",            kind: news, weight: 1,   url: "https://9to5google.com/feed/" }
+    - { name: "SiliconANGLE",          kind: news, weight: 1,   url: "https://siliconangle.com/category/ai/feed/" }
+    - { name: "ET Tech (India)",       kind: news, weight: 1,   url: "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms" }
+
+    # Official announcements, straight from the source.
+    - { name: "OpenAI",                kind: official, weight: 3, url: "https://openai.com/news/rss.xml" }
+    - { name: "Anthropic",             kind: official, weight: 3, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml" }  # unofficial mirror of anthropic.com/news
+    - { name: "Google DeepMind",       kind: official, weight: 3, url: "https://deepmind.google/blog/rss.xml" }
+    - { name: "Google AI",             kind: official, weight: 3, url: "https://blog.google/technology/ai/rss/" }
+    - { name: "Mistral AI",            kind: official, weight: 2, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_mistral.xml" }  # unofficial mirror
+    - { name: "Hugging Face",          kind: official, weight: 2, url: "https://huggingface.co/blog/feed.xml" }
+    - { name: "Microsoft",             kind: official, weight: 2, url: "https://blogs.microsoft.com/feed/" }
+    - { name: "NVIDIA",                kind: official, weight: 2, url: "https://nvidianews.nvidia.com/releases.xml" }
+    - { name: "Apple Newsroom",        kind: official, weight: 2, url: "https://www.apple.com/newsroom/rss-feed.rss" }
+    - { name: "Meta",                  kind: official, weight: 2, url: "https://about.fb.com/feed/" }
+    - { name: "GitHub",                kind: official, weight: 2, url: "https://github.blog/feed/" }
+
+  hackernews:
+    enabled: true
+    min_points: 100
+    max_items: 15
+    fetch_articles: true
+
+  # Links shared by credible tech journalists and researchers on Bluesky (free, no key).
+  # A link counts as news once an outlet reports it or two of these people share it.
+  bluesky:
+    enabled: true
+    accounts:
+      - simonwillison.net          # Simon Willison
+      - caseynewton.bsky.social    # Casey Newton, Platformer
+      - karaswisher.bsky.social    # Kara Swisher
+      - kevinroose.com             # Kevin Roose, NYT
+      - tomwarren.co.uk            # Tom Warren, The Verge
+      - tcarmody.bsky.social       # Tim Carmody
+      - anildash.com               # Anil Dash
+      - emollick.bsky.social       # Ethan Mollick
+      - natolambert.bsky.social    # Nathan Lambert
+      - garymarcus.bsky.social     # Gary Marcus
+      - mmitchell.bsky.social      # Margaret Mitchell
+      - emilymbender.bsky.social   # Emily M. Bender
+      - willknight.bsky.social     # Will Knight, Wired
+      - swyx.io                    # swyx, Latent Space

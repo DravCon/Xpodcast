@@ -1,6 +1,6 @@
 name: Check sources
 
-# Tests every feed in config.yaml (and arXiv papers) from GitHub's servers.
+# Tests every source of both shows from GitHub's servers (config.yaml and breaking/config.yaml).
 # Open the run to see which sources work. A ✗ source is simply skipped by the daily episode.
 on:
   workflow_dispatch:
@@ -30,4 +30,30 @@ jobs:
           for n, it in enumerate(d["items"], 1):
               extra = f" ({it['points']} pts)" if it.get("points") else f" ({it['upvotes']} upvotes)" if it.get("upvotes") else ""
               print(f"| {n} | {it['source']} | {it.get('kind') or ''}{extra} | {it['title'][:90]} |")
+          PY
+
+  breaking:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check Breaking Tech sources
+        run: |
+          { echo "## Breaking Tech: source check"; echo; echo '```'; python -m breaking check-sources || true; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Preview today's Breaking Tech stories
+        run: |
+          d=$(date -u +%F)
+          python -m breaking fetch --date "$d" >/dev/null 2>&1 || true
+          python - "$d" <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, sys
+          d = json.load(open(f"breaking/episodes/{sys.argv[1]}/digest.json"))
+          print(f"## Breaking Tech: today's stories ({len(d['items'])} of {d['stories_considered']} stories, "
+                f"from {d['candidates']} headlines, best first)\n")
+          print("| # | Score | Lead source | Coverage | Title |\n|---|---|---|---|---|")
+          for n, it in enumerate(d["items"], 1):
+              print(f"| {n} | {it['score']} | {it['source']} | {len(it.get('coverage') or [])} | {it['title'][:90]} |")
           PY
