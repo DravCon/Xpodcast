@@ -1,8 +1,18 @@
 {
   "date": "2026-12-13",
-  "title": "Decoupled Auth, Sharded P2P, and the HDD Crunch",
-  "summary": "Maya and Theo break down Simon Willison's new Bluesky auth plugin for Datasette, a massive P2P web experiment hitting Hacker News, Seagate selling out next year's HDDs, and OpenAI's formal math verifications.",
+  "title": "The Daily Brief: Sunday, December 13, 2026",
+  "summary": "Today, we cover OpenAI's math preprints verified with Lean, Simon Willison's new Bluesky auth plugin for Datasette, Casey Handmer's AI audit of Alzheimer's research, and the new Chromium Web Install API.",
   "stories": [
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "source": "Simon Willison",
@@ -14,14 +24,19 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "The extended Riemann hypothesis",
+      "headline": "I found re-used images in Alzheimer's papers",
       "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/erh/"
+      "url": "https://science.caseyhandmer.com/alzheimers/"
     },
     {
-      "headline": "Show HN: Building a peer to peer \"internet\"",
+      "headline": "Installing PWA just became way easier",
       "source": "Hacker News",
-      "url": "https://github.com/plainprince/pwb"
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "source": "Hacker News",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
     },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -29,15 +44,15 @@
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
-      "headline": "Installing PWA just became way easier",
+      "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "Hacker News",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+      "url": "https://github.com/McFredward/TableTop-Beamer"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-13/daily-brief-2026-12-13.mp3",
-  "bytes": 3015360,
-  "duration_s": 376.9,
-  "published_at": "2026-12-13T11:10:58.924096+00:00",
+  "bytes": 5756352,
+  "duration_s": 719.5,
+  "published_at": "2026-12-13T11:17:43.664537+00:00",
   "writer": "gemini",
   "tts": "kokoro"
 }

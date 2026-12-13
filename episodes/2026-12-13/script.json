@@ -1,105 +1,199 @@
 {
-  "title": "Decoupled Auth, Sharded P2P, and the HDD Crunch",
-  "summary": "Maya and Theo break down Simon Willison's new Bluesky auth plugin for Datasette, a massive P2P web experiment hitting Hacker News, Seagate selling out next year's HDDs, and OpenAI's formal math verifications.",
+  "title": "The Daily Brief: Sunday, December 13, 2026",
+  "summary": "Today, we cover OpenAI's math preprints verified with Lean, Simon Willison's new Bluesky auth plugin for Datasette, Casey Handmer's AI audit of Alzheimer's research, and the new Chromium Web Install API.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to The Daily Brief for Sunday, December thirteenth, 2026. I am Maya."
+      "text": "Welcome to The Daily Brief for Sunday, December 13, 2026. I am Maya."
     },
     {
       "speaker": "Theo",
-      "text": "And I am Theo. Let us dive straight into the tech."
+      "text": "And I am Theo. No social media scrolling needed today. We are diving straight into the technical deep end."
     },
     {
       "speaker": "Maya",
-      "text": "We are looking at Simon Willison shipping a new authentication plugin, OpenAI's latest formal verification wins, a sharded peer-to-peer web framework, and Seagate experiencing a massive, unprecedented enterprise storage crunch."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Let us start with Simon Willison and his latest advent project. Simon released datasette-auth-atproto version zero point one. It lets users sign in to any Datasette instance using a Bluesky account or another AT Protocol identifier, which was also the subject of his Day twelve advent video."
+      "text": "On the docket: OpenAI drops massive math preprints verified in Lean, Simon Willison introduces zero-config Bluesky auth for Datasette, and Casey Handmer finds recycled images in Alzheimer's papers for under a hundred bucks."
     },
     {
       "speaker": "Theo",
-      "text": "And the key win here is eliminating third-party OAuth provider configuration headaches. Normally, if you want GitHub or Google login, you have to wade through labyrinthine provider dashboards just to set up redirect URIs and secrets. With AT Protocol, you just install the plugin and it works."
+      "text": "Plus, the new Web Install API lands in Chromium. Let's get into it."
     },
     {
       "speaker": "Maya",
-      "text": "Simon notes the experience feels a lot like OpenAI's login flow, using a URL-like identifier, like his handle simonwillison.net, to kick off the sign-in process. Why does this matter for developers building internal tools?"
+      "text": "Let us kick things off with a massive release on GitHub and MIT. OpenAI just dropped heavy duty math preprints, including a formal proof of the abc conjecture and the extended Riemann hypothesis. Andrew Sutherland at MIT ran the checks using Lean four and Claude Code on a one hundred ninety two core AWS machine."
     },
     {
       "speaker": "Theo",
-      "text": "It proves that portable, decentralized identity protocols can actually make local dev and internal dashboards easier, not harder. But let us be real: adoption outside the fediverse is still tiny. If your users do not have a Bluesky or ATProto handle, you are right back to square one."
+      "text": "Wait, let us pump the brakes a second. The report itself notes a crucial catch. The checks verified that OpenAI is challenge files compiled, but whether those formal statements actually capture what the original mathematical papers claim is an entirely separate question. It is a brilliant engineering feat, but it is not a proven breakthrough on the conjecture itself."
     },
     {
       "speaker": "Maya",
-      "text": "Next up, let us talk about formal verification, which had a massive showing on Hacker News. Andrew Sutherland from MIT, running checks with Claude Code, published the results for the extended Riemann hypothesis using OpenAI's math repository and Lean version four point thirty-four point one."
+      "text": "That is a fair pushback, but for people building software, the takeaway is about formal verification scaling up. We are looking at nearly two thousand modules and nearly two hundred thousand lines of Lean code checked in minutes, with zero kernel errors. It shows how AI agents like Claude Code are changing the loop for heavy programmatic verification."
     },
     {
       "speaker": "Theo",
-      "text": "This was built on a one hundred ninety-two-core AWS machine running AMD Epyc processors. They verified two thousand and eight total modules, including nineteen thousand seven hundred eighty-four lines of Lean code for the conjecture alone, all running in a sandboxed environment with zero network access."
+      "text": "True. If you are building complex systems where correctness is non negotiable, watching automated theorem proving scale to this level is fascinating. Even if the math world still has to verify the definitions, the tooling pipeline is maturing fast. Speaking of tools getting new login options, Simon Willison just posted about something much more practical for indie devs."
     },
     {
       "speaker": "Maya",
-      "text": "Every single step passed, including kernel replays with leanchecker and lean4lean. Why should a product engineer care about math proofs on a Sunday?"
+      "text": "That is a smooth segue, Theo. Simon Willison released version zero point one of datasette-auth-atproto. It is a new authentication plugin that lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The best part is that there is zero setup required. You just install the plugin and it works."
     },
     {
       "speaker": "Theo",
-      "text": "Because it demonstrates the scaling frontier of AI-assisted engineering on ultra-complex, zero-error systems. Using an agent like Claude Code to navigate and verify massive formal proof repositories means automated correctness checking is moving out of pure academia and closer to mainstream software engineering pipelines."
+      "text": "Thank goodness. OAuth dashboards on GitHub and Google are an absolute labyrinth. Setting up client IDs and callback URLs for a side project is a chore we should have left behind years ago. If AT Protocol lets you skip all that configuration just by using a URL-like handle, I am all for it."
     },
     {
       "speaker": "Maya",
-      "text": "Speaking of ambitious architecture, a project called PlainWeb hit the top of Hacker News with a pitch for building a peer-to-peer internet. It is a serverless web featuring native decentralized search, optional identifiability, and custom domains sharded across nodes, all written in Rust."
+      "text": "Simon notes it actually feels a lot like logging into OpenAI with your handle. But here is the catch for product builders: you are tying your application's identity layer to the AT Protocol ecosystem. What happens if a user's decentralized handle provider goes down or changes?"
     },
     {
       "speaker": "Theo",
-      "text": "Let us pump the brakes here. The project has no built-in bootstrap list by default, relying on a signed join descriptor pointing to a single seed node run by the maintainers. If that seed goes down, new nodes need a manual connection link."
+      "text": "Right. That is the classic tradeoff of federated identity. You trade corporate developer portals for federation dependencies. Still, for internal tools and indie data projects running on Datasette, the zero-config win massively outweighs the risk. It is a great example of where open protocols actually solve a daily developer papercut."
     },
     {
       "speaker": "Maya",
-      "text": "True, but once you join, peers gossip peer tables and the Distributed Hash Table takes over. It uses custom tools like pwb-browser, which embeds a node to resolve onion-routed traffic by default unless you pass a direct flag."
+      "text": "Agreed. Speaking of cleaning up messy data and old artifacts, our next story looks at how researchers are using cheap tokens to flag re-used images in Alzheimer's papers."
     },
     {
       "speaker": "Theo",
-      "text": "It is a fascinating exercise in systems programming and Rust, but calling it an internet replacement is pure hype. The operational friction of bootstrapping, credit management for domain claims, and manual seed coordination make it a hard sell for general users."
+      "text": "This one is wild. Casey Handmer pointed his science error discovery engine at Alzheimer's research, and for less than one hundred dollars in tokens, found obvious image recycling in seventeen of the top two hundred most-cited research groups."
     },
     {
       "speaker": "Maya",
-      "text": "Let us shift to enterprise hardware reality. Tom's Hardware reported that Seagate has sold out all of next year's hard disk drive supply, raising prices continuously to test demand and still failing to find a price ceiling. Their gross margins have surged from twenty percent to sixty percent amid a fourteen-quarter industry shortage."
+      "text": "Seventeen out of two hundred. Given how much money flows into Alzheimer's work and how little clinical progress we have seen over decades, that is a staggering hit rate for a desktop GPU and some API calls."
     },
     {
       "speaker": "Theo",
-      "text": "Think about that number: sixty percent gross margins on mechanical hard drives in the era of high-end AI chips. CFO Gianluca Romano noted that any extra manufacturing capacity is auctioned off during the quarter at higher prices just to find out where the peak is, and they have not found it yet."
+      "text": "It really highlights the absolute state of peer review. Handmer notes that the NIH spends about one hundred and twenty-four dollars every single second on Alzheimer's research, yet a script costing less than one second of that budget instantly flagged duplicated figures sitting right there in plain sight."
     },
     {
       "speaker": "Maya",
-      "text": "The growth is being driven by Heat-Assisted Magnetic Recording, or HAMR technology, which will account for about half of their data-center exabyte shipments by the end of this quarter. They are looking at Gen one platforms starting at thirty terabytes, scaling up to forty terabytes and eventually fifty terabytes."
+      "text": "For product builders and engineers, the takeaway is about the leverage of automated audit tools. We talk endlessly about LLMs generating content, but using vision models and embeddings to systematically check the integrity of massive corpuses is an incredible vertical application."
     },
     {
       "speaker": "Theo",
-      "text": "The takeaway for software and infrastructure planners is brutal: cloud storage costs are not going down anytime soon. If your architecture relies on cheap bulk cold storage scaling linearly, you need to re-forecast your unit economics right now."
+      "text": "True, but let us keep the hype in check. Finding pixel-level duplicates is great, but as Handmer points out, the script is only flagging matching data. It does not prove intent, fraud, or why it happened, and the hard part is still getting institutional gatekeepers to actually care and retract bad work."
     },
     {
       "speaker": "Maya",
-      "text": "Let us close out with a quick look at developer experience on the web. Microsoft Edge announced the new Web Install API, letting web apps present installation buttons directly inside their user interfaces via a new HTML install element or the navigator.install browser API."
+      "text": "Fair point. Still, if cheap tokens can crack open memetic capture in a multi-billion dollar research field, imagine what automated code audits or dependency verification could do for software ecosystems. Speaking of installing software cleanly, let us look at the new Web Install API and why it might finally fix PWA distribution."
     },
     {
       "speaker": "Theo",
-      "text": "This solves a huge discoverability problem for Progressive Web Apps. Instead of hunting for a hidden menu item in the browser chrome, developers can now build native-feeling install flows directly into their app landing pages, while the browser still maintains control of the security and trust prompts."
+      "text": "Oh man, PWAs have been stuck in this awkward limbo for years. Users never know they can install them because the install button is buried in the browser address bar."
     },
     {
       "speaker": "Maya",
-      "text": "That is our show for today. What is our one thing to watch, Theo?"
+      "text": "Exactly, and Microsoft just dropped a fix that hit the top of Hacker News with two hundred and seven points. Chromium-based browsers are rolling out the Web Install API."
     },
     {
       "speaker": "Theo",
-      "text": "Watch how fast Chromium browsers roll out the Web Install API broadly. If it gains momentum outside Edge, it could finally give PWAs the frictionless distribution channel they have needed for years."
+      "text": "What does it actually change for developers?"
     },
     {
       "speaker": "Maya",
-      "text": "Thanks for listening, and we will be back tomorrow with more tech briefs."
+      "text": "It gives you a brand new HTML install element, or a JavaScript navigator dot install method. Websites can finally put an install button right in their own user interface, and app stores on the web can trigger installations for other apps without making the user jump through hoops."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, a native declarative install button is nice. But let us be real: does this suddenly solve the lack of push notification support or platform friction on iOS?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It definitely does not solve Apple isms. This is Chromium-focused for now, working in Edge and other Chromium browsers. But for desktop and Android workflows, removing that friction is huge. If you are building productivity tools, your conversion rate for desktop app installs is about to jump."
+    },
+    {
+      "speaker": "Theo",
+      "text": "True. As long as users do not get spammed by shady sites trying to force fake desktop apps on them, browser guardrails are still doing the heavy lifting there. Speaking of security guardrails getting tested, let us look at what just hit MediaTek routers."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Over on Hacker News, security researcher Mohammed al-Ramadany dropped a massive vulnerability disclosure regarding MediaTek's proprietary mt_wifi access point driver. It hits stock firmware on routers from brands like ASUS, Xiaomi, TP-Link, and GL-iNet."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the flaws are severe. We are talking unauthenticated WPA2 and WPA3 authentication bypasses, SAE session key recovery in about ten seconds, and pre-auth denial of service. Because mt_wifi runs the 4-way handshake directly inside the kernel instead of using hostapd, it completely breaks standard assumptions."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Why this matters for builders is the supply chain reality of embedded software. Many companies ship these proprietary blobs without realizing how far behind their upstream kernel patches lag. In this case, the practical fix for users is literally ditching the stock firmware for OpenWrt and the open source mt76 driver."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My question is how long these bugs were sitting there quietly before someone decided to publish without prior coordination. If you are shipping hardware or managing edge devices with MediaTek chips, relying on vendor firmware maintenance is a massive operational risk."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Completely agree. Speaking of hardware and supply chains running at full capacity, let us look at what is happening over at Seagate."
+    },
+    {
+      "speaker": "Theo",
+      "text": "It is wild, Maya. Seagate announced they have completely sold out all of next year's hard drive supply. Their gross margins have jumped from twenty percent all the way up to sixty percent."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And CFO Gianluca Romano said they are actively raising prices to test demand and still haven't hit a ceiling. This is after fourteen consecutive quarters of supply shortages."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A sixty percent gross margin on commodity hardware? That is software company territory. They are attributing part of the growth to their transition to HAMR technology, with thirty to fifty terabyte drives on the roadmap."
+    },
+    {
+      "speaker": "Maya",
+      "text": "For product builders, why this matters is clear. If you are architecting a storage-heavy backend, cold data tiering, or large AI training pipelines, cheap bulk storage is not coming back anytime soon. You have to factor these inflated infrastructure costs straight into your unit economics."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My skeptical question is simple: are enterprise buyers actually happy paying these prices, or is this just a temporary panic driven by broader AI data center buildouts that will eventually leave everyone over-provisioned? When the music stops, someone is going to be holding very expensive disks."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Time will tell. But speaking of physical games and tactile hardware, let us look at something a bit more fun, like the TableTop Beamer bringing projection mapping straight to board games."
+    },
+    {
+      "speaker": "Theo",
+      "text": "This is definitely a labor of love. It is a hobby project called TableTop Beamer that hit Hacker News with three hundred forty six points. You mount a short throw projector on the ceiling, point a USB camera at your board, and run a Raspberry Pi to overlay real time animations onto games like Nemesis."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It handles automatic projection calibration, and uses a local twenty four class EdgeCrafter detector to track miniatures, tokens, and damage cubes. So the game state can actually trigger lighting effects, alarms, or space backdrops automatically."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The builder notes that AI was used heavily during development, and since all current training images come from their specific setup, your mileage will definitely vary on lighting and camera angles. But as a systems mashup of local computer vision, web sockets, and physical play, it is a great indie hack."
+    },
+    {
+      "speaker": "Maya",
+      "text": "For product builders, it is a brilliant reminder of how accessible spatial computing has become. You do not need an expensive headset to augment the physical world when a cheap projector and a webcam can turn a cardboard board into a dynamic interface."
+    },
+    {
+      "speaker": "Theo",
+      "text": "True, though my skeptical engineering question is calibration drift. Anyone who has dealt with ceiling mounted projectors knows that a slight bump or temperature shift throws off the alignment completely. Automated calibration helps, but how much time are you spending tweaking code versus actually rolling dice?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair point, but tinkering is half the fun of an indie project like this. And that is a wrap for today's stories. Thank you for listening to The Daily Brief, and we will be back tomorrow with more tech and AI breakdowns."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch this week is how quickly developers adopt the new Web Install API and whether it actually drives PWA adoption on desktop."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And keep an eye on your router firmware if you are running MediaTek chips. Thanks for listening, and we will see you tomorrow."
     }
   ],
   "stories": [
+    {
+      "headline": "The abc conjecture [pdf]",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "headline": "The extended Riemann hypothesis",
+      "source": "Hacker News",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
     {
       "headline": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "source": "Simon Willison",
@@ -111,14 +205,19 @@
       "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     {
-      "headline": "The extended Riemann hypothesis",
+      "headline": "I found re-used images in Alzheimer's papers",
       "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/erh/"
+      "url": "https://science.caseyhandmer.com/alzheimers/"
     },
     {
-      "headline": "Show HN: Building a peer to peer \"internet\"",
+      "headline": "Installing PWA just became way easier",
       "source": "Hacker News",
-      "url": "https://github.com/plainprince/pwb"
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+    },
+    {
+      "headline": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "source": "Hacker News",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
     },
     {
       "headline": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
@@ -126,12 +225,12 @@
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
     },
     {
-      "headline": "Installing PWA just became way easier",
+      "headline": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "source": "Hacker News",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+      "url": "https://github.com/McFredward/TableTop-Beamer"
     }
   ],
-  "word_count": 895,
+  "word_count": 1776,
   "date": "2026-12-13",
   "writer": "gemini"
 }
