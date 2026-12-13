@@ -2,8 +2,9 @@ name: Daily episode
 
 on:
   schedule:
-    # Every day at 00:17 UTC. Change to suit your morning (cron is always UTC).
-    - cron: "17 0 * * *"
+    # 00:23 UTC = 5:53 AM India time (IST is UTC+5:30). A run takes ~8 minutes, and GitHub
+    # can delay scheduled runs at busy times, so this leaves an hour of buffer before 7 AM IST.
+    - cron: "23 0 * * *"
   workflow_dispatch:
     inputs:
       date:

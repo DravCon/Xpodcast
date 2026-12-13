@@ -25,7 +25,7 @@ Running cost: **$0**. GitHub Actions and Pages are free for public repos, Kokoro
    - Overcast: **+** → *Add URL*
    - Pocket Casts: Search → paste the URL
 
-After that a new episode appears every morning. The schedule is set in `.github/workflows/daily.yml`, and cron times are in UTC.
+After that a new episode is ready by **7 AM India time** every morning. The run starts at 5:53 AM IST (00:23 UTC). To change it, edit the `cron` line in `.github/workflows/daily.yml`; cron times are in UTC, which is IST minus 5:30.
 
 ## Customize
 
