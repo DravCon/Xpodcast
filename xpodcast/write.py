@@ -11,7 +11,7 @@ from typing import Any
 
 from .common import PROMPTS_DIR, gemini_generate, log
 
-WORDS_PER_MINUTE = 140  # measured: Kokoro at speed 1.05, including pauses
+WORDS_PER_MINUTE = 148  # measured: Kokoro at speed 1.05, including pauses
 
 
 def _lines_prop(host_names: list[str]) -> dict[str, Any]:
@@ -243,20 +243,28 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date) -> dict
     intro = [ln for ln in plan.get("intro_lines", []) if ln.get("text", "").strip()]
     outro = [ln for ln in plan.get("outro_lines", []) if ln.get("text", "").strip()]
 
-    # Part 2: one call per segment, each with its own word budget
-    per_seg = max(180, min(450, (target - _words(intro) - _words(outro)) // len(segments)))
+    # Part 2: one call per segment. Models rarely hit a word count exactly, so after each segment
+    # we measure how much of the request it delivered and scale the next request to stay on target.
     seg_lines: list[list[dict]] = []
     prev = intro[-1] if intro else {"speaker": host_names[0], "text": "Welcome to the show."}
+    asked_total = got_total = 0
     for k, seg in enumerate(segments, 1):
+        remaining = target - _words(intro) - _words(outro) - got_total
+        need = max(150, remaining // (len(segments) - k + 1))
+        ratio = (got_total / asked_total) if asked_total else 1.0
+        ask = int(min(700, need / max(ratio, 0.4)))
         nxt = segments[k]["headline"] if k < len(segments) else None
         user = build_material(digest, only=seg["items"]) + SEGMENT_TASK.format(
             num=k, total=len(segments), headline=seg["headline"], angle=seg["angle"],
-            words=per_seg, lo=int(per_seg * 0.85), hi=int(per_seg * 1.15),
+            words=ask, lo=int(ask * 0.85), hi=int(ask * 1.15),
             prev_speaker=prev["speaker"], prev_text=prev["text"][-300:],
             next_hint=f" The next segment is about: {nxt}. You may end with a light lead-in to it." if nxt else "",
         )
         lines = [ln for ln in call(user, segment_schema(host_names)).get("lines", []) if ln.get("text", "").strip()]
-        log.info("  segment %d/%d: %d words — %s", k, len(segments), _words(lines), seg["headline"])
+        got = _words(lines)
+        asked_total += ask
+        got_total += got
+        log.info("  segment %d/%d: asked %d, got %d words — %s", k, len(segments), ask, got, seg["headline"])
         seg_lines.append(lines)
         if lines:
             prev = lines[-1]

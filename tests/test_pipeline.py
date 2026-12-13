@@ -192,10 +192,31 @@ def test_segmented_script_lands_in_range(cfg, monkeypatch):
     monkeypatch.setenv("XPODCAST_WRITER", "gemini")
     script = write.run_write(cfg, _digest(), date(2026, 12, 13))
     assert len(calls) == 1 + 7                     # plan + one call per segment
-    assert 2100 <= script["word_count"] <= 2800    # 15-20 minutes
+    assert 2220 <= script["word_count"] <= 2960    # 15-20 minutes
     assert "segment 3 of 7" in calls[3] and "Story 2" in calls[3]
     assert "Item 99" not in calls[1]               # bad item numbers are ignored
     assert [s["url"] for s in script["stories"]] == ["https://a", "https://b"]
+
+
+def test_undershooting_model_gets_bigger_asks(cfg, monkeypatch):
+    """A model that writes ~70% of what it's asked should still land in range."""
+    calls = []
+
+    def fake(system, user, schema, model):
+        calls.append(user)
+        if "segments" in schema["properties"]:
+            return {"title": "T", "summary": "S",
+                    "segments": [{"items": [1], "headline": f"S{i}", "angle": "a"} for i in range(7)],
+                    "intro_lines": [{"speaker": "Maya", "text": "word " * 90}],
+                    "outro_lines": [{"speaker": "Theo", "text": "word " * 80}]}
+        import re
+        asked = int(re.search(r"Length: (\d+) words", user).group(1))
+        return {"lines": [{"speaker": "Maya", "text": "word " * int(asked * 0.7)}]}
+
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    assert 2220 <= script["word_count"] <= 2960
 
 
 def test_overlong_script_drops_last_segments(cfg, monkeypatch):
@@ -203,4 +224,4 @@ def test_overlong_script_drops_last_segments(cfg, monkeypatch):
     monkeypatch.setattr(write, "write_with_gemini", fake)
     monkeypatch.setenv("XPODCAST_WRITER", "gemini")
     script = write.run_write(cfg, _digest(), date(2026, 12, 13))
-    assert script["word_count"] <= 2800           # never more than 20 minutes
+    assert script["word_count"] <= 2960           # never more than 20 minutes
