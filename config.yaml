@@ -80,6 +80,10 @@ sources:
     - { name: "DHH",                   handle: "dhh",           url: "https://world.hey.com/dhh/feed.atom" }
     - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss" }
     - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://blog.langchain.com/rss/" }
+    - { name: "LangChain Blog (alt 1)", handle: "LangChainAI",  url: "https://blog.langchain.dev/rss/" }
+    - { name: "LangChain Blog (alt 2)", handle: "LangChainAI",  url: "https://www.langchain.com/blog/rss.xml" }
+    - { name: "LangChain Blog (alt 3)", handle: "LangChainAI",  url: "https://changelog.langchain.com/feed.rss" }
+    - { name: "Paul Graham (alt)",     handle: "paulg",         url: "http://www.paulgraham.com/rss.html" }
     - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml" }
     - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml" }
 
@@ -90,12 +94,8 @@ sources:
     - { name: "One Useful Thing (Ethan Mollick)",   kind: newsletter, url: "https://www.oneusefulthing.org/feed" }
     - { name: "Last Week in AI",                    kind: newsletter, url: "https://lastweekin.ai/feed" }
     - { name: "AI as Normal Technology (Narayanan & Kapoor)", kind: newsletter, url: "https://www.normaltech.ai/feed" }
-    - { name: "AI Snake Oil (Narayanan & Kapoor)",  kind: newsletter, url: "https://www.aisnakeoil.com/feed" }
     - { name: "Exponential View (Azeem Azhar)",     kind: newsletter, url: "https://www.exponentialview.co/feed" }
-    - { name: "Marcus on AI (Gary Marcus)",         kind: newsletter, url: "https://garymarcus.substack.com/feed" }
-    - { name: "The Batch (DeepLearning.AI)",        kind: newsletter, url: "https://www.deeplearning.ai/the-batch/feed/" }
-    - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai" }
-    - { name: "Chip Huyen",                         kind: newsletter, url: "https://huyenchip.com/feed.xml" }
+    - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai", boost: 200 }   # link roundup: lower weight
     - { name: "Lil'Log (Lilian Weng)",              kind: newsletter, url: "https://lilianweng.github.io/index.xml" }
     - { name: "MIT Technology Review: AI",          kind: news,       url: "https://www.technologyreview.com/topic/artificial-intelligence/feed" }
 
