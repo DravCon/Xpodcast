@@ -440,3 +440,12 @@ def test_select_ranks_by_weight_and_caps_each_source():
     assert sources[4] == "Interconnects"                      # newsletter above HN 200-202
     assert sources[5] == "arXiv"                              # 250 + 20 upvotes beats HN at 200-202 points
     assert sources[6:] == ["Hacker News"] * 3
+
+
+def test_undated_feed_items_are_new_only_once(tmp_path):
+    from xpodcast.fetch import undated_new
+
+    store = tmp_path / "seen.json"
+    assert undated_new("PG", ["a", "b"], store) == []          # first sight: back catalogue, not news
+    assert undated_new("PG", ["c", "a", "b"], store) == ["c"]   # a new essay appears
+    assert undated_new("PG", ["c", "a", "b"], store) == []      # and is only news once

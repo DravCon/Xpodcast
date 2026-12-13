@@ -78,12 +78,8 @@ sources:
     - { name: "Julia Evans",           handle: "b0rk",          url: "https://jvns.ca/atom.xml" }
     - { name: "Mitchell Hashimoto",    handle: "mitchellh",     url: "https://mitchellh.com/feed.xml" }
     - { name: "DHH",                   handle: "dhh",           url: "https://world.hey.com/dhh/feed.atom" }
-    - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss" }
-    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://blog.langchain.com/rss/" }
-    - { name: "LangChain Blog (alt 1)", handle: "LangChainAI",  url: "https://blog.langchain.dev/rss/" }
-    - { name: "LangChain Blog (alt 2)", handle: "LangChainAI",  url: "https://www.langchain.com/blog/rss.xml" }
-    - { name: "LangChain Blog (alt 3)", handle: "LangChainAI",  url: "https://changelog.langchain.com/feed.rss" }
-    - { name: "Paul Graham (alt)",     handle: "paulg",         url: "http://www.paulgraham.com/rss.html" }
+    - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss" }   # undated: new essays are spotted via episodes/undated_seen.json
+    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml" }
     - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml" }
     - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml" }
 

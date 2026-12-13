@@ -4,8 +4,12 @@ A free, private, daily two-host podcast about AI and tech, built from the people
 
 Every morning a GitHub Action:
 
-1. **Fetches** the last day's posts from the blogs and newsletters of the people you follow (Simon Willison, Karpathy, Import AI, Latent Space, Julia Evans, and others), plus Hacker News stories with 150+ points.
-2. **Picks and de-duplicates** up to 20 stories. People you follow come first, then Hacker News by points, and anything covered in the last 3 days is skipped.
+1. **Fetches** the last day's posts from:
+   - the blogs and newsletters of the people you follow (Simon Willison, Karpathy, Import AI, Latent Space, Julia Evans, and others);
+   - respected AI newsletters (Interconnects, Ahead of AI, One Useful Thing, Last Week in AI, AI as Normal Technology, Exponential View, TLDR AI, Lil'Log) and MIT Technology Review's AI section;
+   - up to 3 notable new arXiv papers, picked by community upvotes on Hugging Face Daily Papers;
+   - Hacker News stories with 150+ points.
+2. **Picks and de-duplicates** up to 20 stories. People you follow come first, then newsletters, papers and Hacker News by weight (`boost` in `config.yaml`). No single source takes more than 4 slots, and anything covered in the last 3 days is skipped.
 3. **Writes** a 15–20 minute conversation between two hosts. **Maya** is the anchor and **Theo** is the skeptic engineer. The writer is Gemini (free tier) or Claude (optional, paid).
 4. **Voices** it with Kokoro, a free open-source model that runs on the Action's CPU, and saves an MP3.
 5. **Publishes** the MP3 as a GitHub Release asset and updates a podcast feed on GitHub Pages. You subscribe once on your phone.
@@ -33,7 +37,8 @@ Everything lives in [`config.yaml`](config.yaml):
 
 | Want to… | Change |
 |---|---|
-| Add or remove sources | `sources.rss` (any RSS/Atom feed) |
+| Add or remove sources | `sources.rss` (any RSS/Atom feed; `boost:` sets its priority), `sources.arxiv`, `sources.hackernews` |
+| Test every source from GitHub | Actions → **Check sources** → Run workflow |
 | Longer or shorter episodes | `episode.min_minutes` / `episode.max_minutes` |
 | Different topics emphasised | `interests` |
 | Host names, personalities or voices | `hosts` (Kokoro voices: `af_heart`, `af_bella`, `am_michael`, `am_adam`, `bf_emma`, `bm_george`, …) |

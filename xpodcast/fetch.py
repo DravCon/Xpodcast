@@ -87,6 +87,28 @@ def _entry_html(entry: Any) -> str:
     return entry.get("summary", "") or entry.get("description", "")
 
 
+# ---------------------------------------------------------------- undated feeds
+
+UNDATED_SEEN = EPISODES_DIR / "undated_seen.json"
+
+
+def undated_new(feed: str, links: list[str], store_path=None) -> list[str]:
+    """For feeds without dates: return links not seen before, and remember them.
+
+    The first time a feed is seen, everything is recorded and nothing is returned,
+    so the back catalogue doesn't flood the episode. The store is committed with the episodes.
+    """
+    path = store_path or UNDATED_SEEN
+    store = read_json(path) if path.exists() else {}
+    known = set(store.get(feed, []))
+    first_time = feed not in store
+    new = [] if first_time else [u for u in links if u not in known]
+    if first_time or new:
+        store[feed] = sorted(known | set(links))
+        write_json(path, store)
+    return new
+
+
 # ---------------------------------------------------------------- sources
 
 def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Item]:
@@ -100,8 +122,12 @@ def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int) -> list[Ite
         log.warning("feed failed: %s (%s): %s", name, url, exc)
         return []
     items: list[Item] = []
+    undated = [e["link"] for e in parsed.entries if e.get("link") and not _entry_time(e)]
+    fresh = set(undated_new(name, undated)) if undated else set()
     for entry in parsed.entries:
         when = _entry_time(entry)
+        if not when and entry.get("link") in fresh:
+            when = utcnow()  # first time we've seen this undated post: treat it as new today
         if not when or when < since or not entry.get("link"):
             continue
         items.append(Item(
