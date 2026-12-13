@@ -39,7 +39,7 @@ writer:
   # gemini    -> free tier API key from Google AI Studio (GEMINI_API_KEY)
   # anthropic -> Claude via Anthropic API key (ANTHROPIC_API_KEY), paid, best quality
   engine: "gemini"
-  gemini_model: "gemini-2.5-flash"
+  gemini_model: "gemini-3.5-flash-lite"   # free tier; Google retires models often
   anthropic_model: "claude-opus-5-5"
 
 tts:
@@ -55,7 +55,7 @@ sources:
   # Feeds that fail are logged and skipped — run `python -m xpodcast check-feeds` to test them.
   rss:
     - { name: "Simon Willison",        handle: "simonw",        url: "https://simonwillison.net/atom/everything/" }
-    - { name: "Import AI (Jack Clark)", handle: "jackclarkSF",   url: "https://importai.substack.com/feed" }
+    - { name: "Import AI (Jack Clark)", handle: "jackclarkSF",   url: "https://jack-clark.net/feed/" }   # importai.substack.com blocks GitHub servers
     - { name: "Latent Space (swyx)",   handle: "swyx",          url: "https://www.latent.space/feed" }
     - { name: "Andrej Karpathy",       handle: "karpathy",      url: "https://karpathy.bearblog.dev/feed/" }
     - { name: "Hamel Husain",          handle: "HamelHusain",   url: "https://hamel.dev/index.xml" }

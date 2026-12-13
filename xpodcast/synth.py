@@ -11,7 +11,7 @@ from typing import Any
 import numpy as np
 import requests
 
-from .common import CACHE_DIR, log
+from .common import CACHE_DIR, gemini_generate, log
 
 SAMPLE_RATE = 24000
 KOKORO_RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
@@ -76,11 +76,7 @@ def synth_kokoro(lines: list[dict], voices: dict[str, str], speed: float) -> np.
 # ---------------------------------------------------------------- Gemini multi-speaker TTS
 
 def synth_gemini(lines: list[dict], voices: dict[str, str], model: str, max_chars: int = 3500) -> np.ndarray:
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise RuntimeError("GEMINI_API_KEY is not set")
     speakers = list(voices)
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
     # Gemini TTS handles a limited amount of text per request: send the dialogue in batches.
     batches, cur, size = [], [], 0
@@ -108,10 +104,7 @@ def synth_gemini(lines: list[dict], voices: dict[str, str], model: str, max_char
                 ]}},
             },
         }
-        resp = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=600)
-        if resp.status_code != 200:
-            raise RuntimeError(f"Gemini TTS error {resp.status_code}: {resp.text[:500]}")
-        part = resp.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+        part = gemini_generate(model, body, timeout=600)["candidates"][0]["content"]["parts"][0]["inlineData"]
         pcm = np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768.0
         out += [pcm, _silence(0.3)]
         log.info("  gemini tts batch %d/%d", n, len(batches))

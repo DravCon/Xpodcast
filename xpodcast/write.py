@@ -8,9 +8,8 @@ import re
 from datetime import date
 from typing import Any
 
-import requests
 
-from .common import PROMPTS_DIR, log
+from .common import PROMPTS_DIR, gemini_generate, log
 
 WORDS_PER_MINUTE = 150
 
@@ -87,9 +86,6 @@ def build_material(digest: dict[str, Any]) -> str:
 # ---------------------------------------------------------------- backends
 
 def write_with_gemini(system: str, material: str, schema: dict, model: str) -> dict[str, Any]:
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        raise RuntimeError("GEMINI_API_KEY is not set (get a free key at https://aistudio.google.com/apikey)")
     # Gemini's responseSchema accepts an OpenAPI subset: strip keys it doesn't understand.
     def clean(s: Any) -> Any:
         if isinstance(s, dict):
@@ -98,7 +94,6 @@ def write_with_gemini(system: str, material: str, schema: dict, model: str) -> d
             return [clean(v) for v in s]
         return s
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": material}]}],
@@ -109,10 +104,7 @@ def write_with_gemini(system: str, material: str, schema: dict, model: str) -> d
             "maxOutputTokens": 16000,
         },
     }
-    resp = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=300)
-    if resp.status_code != 200:
-        raise RuntimeError(f"Gemini error {resp.status_code}: {resp.text[:500]}")
-    data = resp.json()
+    data = gemini_generate(model, body)
     try:
         text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
     except (KeyError, IndexError) as exc:

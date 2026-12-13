@@ -137,3 +137,26 @@ def test_feed_and_site(cfg, tmp_repo, monkeypatch):
     assert root.find("channel/link").text == "https://dravcon.github.io/xpodcast/"
     assert (site / "cover.png").stat().st_size > 1000
     assert "feed.xml" in (site / "index.html").read_text()
+
+
+def test_gemini_retired_model_fallback(monkeypatch):
+    calls = []
+
+    class R:
+        def __init__(self, code, text, data=None):
+            self.status_code, self.text, self._d = code, text, data
+
+        def json(self):
+            return self._d
+
+    def fake_post(url, **kw):
+        calls.append(url)
+        if "old-model" in url:
+            return R(404, '{"message": "Please update your code to use models/new-model-lite for the latest"}')
+        return R(200, "", {"ok": True})
+
+    import requests
+    monkeypatch.setenv("GEMINI_API_KEY", "test")
+    monkeypatch.setattr(requests, "post", fake_post)
+    assert common.gemini_generate("old-model", {}) == {"ok": True}
+    assert "new-model-lite:generateContent" in calls[-1]

@@ -23,6 +23,29 @@ log = logging.getLogger("xpodcast")
 logging.getLogger("phonemizer").setLevel(logging.ERROR)
 
 
+def gemini_generate(model: str, body: dict[str, Any], timeout: int = 300) -> dict[str, Any]:
+    """POST generateContent. If Google has retired `model`, retry once with the model its error suggests."""
+    import re
+
+    import requests
+
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY is not set (get a free key at https://aistudio.google.com/apikey)")
+    for _ in range(2):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        resp = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=timeout)
+        if resp.status_code == 200:
+            return resp.json()
+        suggested = re.search(r"use (?:models/)?([\w.\-]+) for", resp.text) if resp.status_code == 404 else None
+        if suggested and suggested.group(1) != model:
+            log.warning("Gemini model %s retired; retrying with %s (update config.yaml)", model, suggested.group(1))
+            model = suggested.group(1)
+            continue
+        break
+    raise RuntimeError(f"Gemini error {resp.status_code} for {model}: {resp.text[:600]}")
+
+
 def load_config(path: str | Path | None = None) -> dict[str, Any]:
     path = Path(path) if path else ROOT / "config.yaml"
     with open(path, encoding="utf-8") as fh:
