@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "title": "India ties new messaging accounts to SIM cards",
+  "summary": "Reuters reports that India will require messaging apps to link new accounts to a phone’s SIM card starting January 1, with a phased transition for existing users. Anthropic’s interviews surface different priorities for AI users across countries, and The Decoder reports on OpenAI’s latest proposed math proof. We also cover Rematiq’s funding, a privacy watchdog’s estimate about Character.AI users, and what leaked documents reveal about a Moscow fintech’s stablecoin transfers.",
+  "stories": [
+    {
+      "headline": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+    },
+    {
+      "headline": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+      "source": "Anthropic",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+    },
+    {
+      "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "headline": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+      "source": "Tech Funding News",
+      "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+    },
+    {
+      "headline": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+    },
+    {
+      "headline": "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-13/breaking-2026-12-13.mp3",
+  "bytes": 5479769,
+  "duration_s": 684.0,
+  "published_at": "2026-12-13T14:33:17.941065+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "kokoro",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 42.89,
+      "links": []
+    },
+    {
+      "title": "India ties messaging accounts to SIMs",
+      "start_s": 42.89,
+      "end_s": 144.69,
+      "links": [
+        {
+          "headline": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+        }
+      ]
+    },
+    {
+      "title": "AI users want safety and access",
+      "start_s": 144.69,
+      "end_s": 233.67,
+      "links": [
+        {
+          "headline": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+          "source": "Anthropic",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI’s math proof faces review",
+      "start_s": 233.67,
+      "end_s": 339.65,
+      "links": [
+        {
+          "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Rematiq raises money for compliance AI",
+      "start_s": 339.65,
+      "end_s": 460.24,
+      "links": [
+        {
+          "headline": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+          "source": "Tech Funding News",
+          "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Watchdog flags Character.AI user data",
+      "start_s": 460.24,
+      "end_s": 553.14,
+      "links": [
+        {
+          "headline": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "Leaks reveal A7 stablecoin transfers",
+      "start_s": 553.14,
+      "end_s": 650.82,
+      "links": [
+        {
+          "headline": "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 650.82,
+      "end_s": 683.96,
+      "links": []
+    }
+  ]
+}

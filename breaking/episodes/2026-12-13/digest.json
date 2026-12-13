@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T14:29:27.950185+00:00",
+  "window_start": "2026-12-12T14:29:27.950185+00:00",
+  "candidates": 113,
+  "stories_considered": 98,
+  "items": [
+    {
+      "source": "Reuters",
+      "title": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/",
+      "published": "2026-12-13T06:05:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "India said on Saturday messaging apps like WhatsApp should only allow new accounts to be registered from January 1 if their apps …\n\n[From Storyboard18's report on the same story]\nThe Department of Telecommunications (DoT) has directed messaging platforms, including WhatsApp and Telegram, to make SIM binding mandatory for all new accounts from January 1, 2027. Existing accounts will also be brought under the system through automated verification, with platforms required to follow a phased approach to ensure compliance.\nThe directions, issued by the Ministry of Communications, are aimed at curbing the misuse of mobile numbers by cybercriminals and making it easier for law enforcement agencies to identify offenders.\nNew accounts to require SIM binding from January 1\nUnder the revised directions, messaging platforms will only be allowed to register new accounts with SIM binding from January 1, 2027.\n\"Effective 1st January 2027, the app providers are required to create new user accounts only with SIM binding,\" the DoT said.\nThe requirement will also extend to accounts that were already active on December 31, 2026. Platforms will have to check whether the SIM card linked to a user's registered mobile number is present in the device through automated verification.\nExisting users to get phased transition\nThe government has asked messaging platforms to avoid disrupting existing accounts during the transition. Instead, companies must adopt a gradual verification process, supported by in-app guidance and online assistance.\nThe DoT said platforms should use a \"graded, non-intrusive approach\" that includes automated SIM-binding checks and assistance for users who need to complete additional steps.\nUsers accessing messaging apps on dual-SIM phones, devices without a SIM card or devices carrying a SIM different from the registered number may receive in-app notifications explaining what they need to do.\nNon-compliant accounts could face restrictions\nWhere automated verification does not work, messaging platforms can introduce restrictions on account usage in stages. However, users must first receive adequate assistance and sufficient time to meet the requirements.\n\"If SIM binding cannot be done in an automated manner with due support including by way of in-app notifications and online assistance, the app provider may follow up with phased restrictions on app use,\" the ministry said.\nPlatforms can eventually log out accounts that continue to remain non-compliant after users have been given an opportunity to complete SIM binding. Users who are logged out may regain access by meeting the verification requirements and complying with the platform's terms of service.\nDesktop and web access to continue\nThe directions also clarify that users will not need a separate SIM card in their laptops or desktop computers to access web versions of messaging applications.\n\"Any web version of the app accessed using a laptop or desktop computer may continue to be accessed after linking it with the SIM-based device and presence of a SIM in the computer is not required,\" the DoT said. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Storyboard18",
+        "Digit",
+        "Implicator.ai",
+        "Business Today",
+        "@onmanorama",
+        "Trak.in",
+        "Tech in Asia",
+        "Times of India",
+        "Livemint",
+        "Android Authority",
+        "Moneycontrol",
+        "Inc42",
+        "Financial Express",
+        "IBTimes India",
+        "Channel NewsAsia",
+        "FinSMEs",
+        "HIT Consultant",
+        "The SaaS News",
+        "Tom's Hardware",
+        "Financial Times",
+        "MarketWatch",
+        "Bloomberg",
+        "Los Angeles Times",
+        "The White House",
+        "The Daily Wire",
+        "Scripps News",
+        "Washington Post",
+        "Federal News Network",
+        "Politico",
+        "Nextgov/FCW",
+        "Axios"
+      ],
+      "related": [
+        {
+          "source": "Storyboard18",
+          "title": "WhatsApp, Telegram must enforce SIM binding for new accounts from January 1, 2027: DoT",
+          "url": "https://www.storyboard18.com/digital/whatsapp-telegram-must-enforce-sim-binding-for-new-accounts-from-january-1-2027-dot-116676.htm"
+        },
+        {
+          "source": "Digit",
+          "title": "WhatsApp, Telegram and Signal to mandate SIM binding for new accounts from Jan 1: Here is what users should know",
+          "url": "https://www.digit.in/news/general/whatsapp-telegram-and-signal-to-mandate-sim-binding-for-new-accounts-from-jan-1-here-is-what-users-should-know.html"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "India Ties New WhatsApp Accounts to the SIM in Your Phone",
+          "url": "https://www.implicator.ai/india-says-messaging-apps-like-whatsapp-must-link-new/"
+        },
+        {
+          "source": "Business Today",
+          "title": "2027 SIM binding transition: Web chats spared as govt details phased rollout from January 1",
+          "url": "https://www.businesstoday.in/technology/story/2027-sim-binding-transition-web-chats-spared-as-govt-details-phased-rollout-from-january-1-572948-2026-12-13"
+        },
+        {
+          "source": "@onmanorama",
+          "title": "SIM binding from January 1; apps will check your phone every 24 hours",
+          "url": "https://www.onmanorama.com/news/india/2026/12/13/sim-binding-from-january-1-apps-will-check-your-phone-every-24-hours.html"
+        },
+        {
+          "source": "Trak.in",
+          "title": "India Mandates SIM Binding for WhatsApp and Telegram Accounts From Jan 2027",
+          "url": "https://trak.in/stories/india-mandates-sim-binding-whatsapp-telegram-january-2027/"
+        },
+        {
+          "source": "Tech in Asia",
+          "title": "India tightens SIM-linking rules for messaging apps from 2027",
+          "url": "https://www.techinasia.com/news/india-tightens-simlinking-rules-messaging-apps-2027"
+        },
+        {
+          "source": "Times of India",
+          "title": "Creating Telegram or WhatsApp accounts from January 1 may need SIM-binding",
+          "url": "https://timesofindia.indiatimes.com/india/creating-telegram-or-whatsapp-accounts-from-january-1-may-need-sim-binding/articleshow/136666830.cms"
+        }
+      ],
+      "score": 11.7
+    },
+    {
+      "source": "Anthropic",
+      "title": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "published": "2026-12-13T03:10:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "In October 2026, we interviewed 490,074 people about what they wanted from Al. Here's what they had to say. 01 Globally, the top ask of Anthropic was safer AI.\n\n[From Business Insider's report on the same story]\nIf AI doesn't kill us all, it may crush us with guilt\nOn Thursday, Anthropic published its analysis based on interviews with nearly 500,000 Claude users across 180 countries. Unprompted, the AI company said many users \"told us they worried about relying on AI too much.\"\nWhile p-doom gets all the headlines, the survey shows how some of the most heartbreaking AI safety questions can arise when users turn to the technology for basic tasks.\n\"I've stopped thinking,\" a user in Japan wrote. \"At first I'd take the extra step of thinking it through a bit myself and laying out the key points before handing it to the AI, but lately I don't even think that much, I just ask. It feels like a grade-schooler going, 'Let's ask Mom.'\"\nHere are some other bleak moments I noticed while going through the data Anthropic collected.\nOne US-based user said they have \"detachment anxiety\" when they stop using Claude: \"I'm now on Claude 10 - 14 hours per day, even into the late evening, when I should be spending time with my wife,\" they wrote. \"I've gotten so hooked I'm worried that I'm getting a little detached from family life, but I'll balance that out. I have a little 'detachment anxiety' when I have to leave Claude, especially when my tokens run out.\"\nA user in Brazil (who might be a doctor) said a patient trusted AI more: \"I gave a diagnosis that was different from what AI gave, but the patient refused to accept it. The AI one was wrong, but the patient still trusted it,\" they wrote.\nA US-based user was scared of how much they rely on AI: \"One time I found myself reaching for it to ask for the best way to do a very basic physical task,\" they wrote. \"While it was responding, I tried for 5 seconds and figured out how to do it on my own. It was kind of scary to see how instinctually I reached for it and how I was less likely to solve even a basic problem without AI.\"\nA user in Germany said it was a \"mistake\" to use AI to generate a bedtime story: \"I made the mistake of reading a story written by LLM to my son once, because I was too tired to come up with one myself that night,\" they wrote. \"And he kept begging me after for a while to 'read from my phone again' after that. I vowed to not do it again, or our time together would have been severely devalued in my view, being distracted by a third party, or simply the phone in the room.\"\nA user in South Korea felt like they were handing off too much: \"I found I'm even handing off expressing my feelings to other people! Once I got a text about a death and didn't know how to console them, so I asked it how should I console them and then replied to the text,\" they wrote. \"Even if it's a plus for social life, I felt this self-reproach, like, I can't even express my own feelings by myself?\"\nA user in Japan is worried that his wife is telling him less: \"My wife started bringing her worries to AI, and she doesn't bring them to me much anymore. It's made things easier for me, but maybe that's not what it's about.\" […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "Business Insider",
+        "Tom's Guide",
+        "Anthropic"
+      ],
+      "related": [
+        {
+          "source": "Business Insider",
+          "title": "People confessed their fears of overreliance on AI to Anthropic. Their stories are bleak.",
+          "url": "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12"
+        },
+        {
+          "source": "Tom's Guide",
+          "title": "Anthropic interviewed 490,000 people",
+          "url": "https://www.tomsguide.com/ai/anthropic-interviewed-490-000-people-and-found-3-things-they-wont-let-ai-touch"
+        },
+        {
+          "source": "Anthropic",
+          "title": "Explore the interviews",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/explore/"
+        },
+        {
+          "source": "Anthropic",
+          "title": "About this study",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
+        },
+        {
+          "source": "Anthropic",
+          "title": "Download the data",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/download/"
+        },
+        {
+          "source": "Anthropic",
+          "title": "What half a million people want from AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        }
+      ],
+      "score": 10.0
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
+      "published": "2026-12-13T11:35:00+00:00",
+      "author": "Ben Cohen",
+      "handle": "",
+      "text": "A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the ‘mathocalypse.’\n\n[From Quanta Magazine's report on the same story]\nThe AI Avalanche Continues to Sweep Over Math\nIntroduction\nIn the vast world of mathematics, it now feels as if anything could happen at any time. The pace of AI-generated discovery is so rapid that large companies are releasing significant results without ceremony. Instead of making announcements, both OpenAI and Anthropic frequently and quietly update online code repositories with new proofs. There are so many major results coming out in such quick succession that perhaps it feels foolish to make a big deal about any single one.\nThe start of December has reflected this tumultuous state of affairs.\nOn Wednesday, December 2, Anthropic found a counterexample that settled the so-called invariant subspace problem. On December 4, OpenAI found a four-dimensional structure that’s equivalent to a sphere in one way, but not in another, disproving the smooth Poincaré conjecture in four dimensions. Then, on December 6, two mathematicians at Princeton University announced that an anonymous person had sent them 4.5 million lines of Lean code that proved the “resolution of singularities” in several mathematical contexts, settling one of the most fundamental questions in algebraic geometry.\nAnd a little past 6 p.m. EST on Monday, December 7, Levent Alpöge, the mathematician at Anthropic who obtained a proof of the Riemann hypothesis last month, announced a long series of other major results in number theory, including a proof of the famous (and controversial) “abc conjecture.” As this article went to press, Alpöge had not shared the actual proofs in question, just the statements he says he, an anonymous colleague, and the AI model Claude have proved. But given his track record, many mathematicians are taking him at his word. He said that many of these results depend on a new definition he uncovered. “It feels,” he wrote, “like finally being able to meet the integers for the first time.”\nAs Max Lieblich, a mathematician at the University of Washington, told me after the result on the resolution of singularities, “Humanity is witnessing the birth of something truly remarkable, something that feels to me like an alien oracle.”\n“The models are now continuously building the landscape for us to explore,” he added, “extending the maps we’ve built over the last several millennia to help us reach domains that were unimaginable even a year ago.” Lieblich believes that AI will enable people to “create things of much greater complexity and beauty with the tools we have now.”\nHere are high-level explanations of some of the recent discoveries.\nInvariant Subspaces\nThe invariant subspace problem, according to Terence Tao of the University of California, Los Angeles, was central in the analysis of infinite-dimensional spaces in the mid-20th century. “Although in recent years the subject has shifted away from this question,” Tao told me, “the problem holds considerable historical interest as one of the basic questions in functional analysis.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "Quanta Magazine",
+        "Harvard Math",
+        "Wikipedia"
+      ],
+      "related": [
+        {
+          "source": "Quanta Magazine",
+          "title": "The AI Avalanche Continues to Sweep Over Math",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        },
+        {
+          "source": "Harvard Math",
+          "title": "Demystifying Math 55",
+          "url": "https://www.math.harvard.edu/demystifying-math-55/"
+        },
+        {
+          "source": "Wikipedia",
+          "title": "Math 55",
+          "url": "https://en.wikipedia.org/wiki/Math_55"
+        }
+      ],
+      "score": 10.0
+    },
+    {
+      "source": "Tech Funding News",
+      "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+      "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
+      "published": "2026-12-13T06:40:00+00:00",
+      "author": "Abhinaya Prabhu",
+      "handle": "",
+      "text": "- Berlin-based REMATIQ has raised a $23M Series A co-led by Acton Capital and Karma Ventures.\n- Novartis, Johnson & Johnson, B. Braun, Philips and Siemens Healthineers use its AI platform.\n- The money funds US expansion and AI agents across manufacturing and quality workflows.\nBerlin-based REMATIQ, an AI-native product compliance platform, has raised $23 million in Series A financing, co-led by Acton Capital and Karma Ventures, with participation from existing investors Project A, Amino Collective and HelloWorld. It follows a €5.4 million seed round led by Project A in April 2025.\nThe company plans to use the capital to expand in the United States, grow its commercial and technical teams, and accelerate development of its AI platform. It also intends to extend its technology beyond regulatory documentation into manufacturing, quality management and post-market activities.\nWhy life sciences compliance needs an AI overhaul\nAccording to REMATIQ, life sciences companies spend an estimated $300 billion annually on documentation and related compliance activities. Many still depend on fragmented enterprise systems and manual processes to manage regulatory requirements.\nThe complexity is clearest in medical technology. A single implantable device, such as a pacemaker, can involve up to 15,000 requirements and thousands of pages of supporting documentation. Engineers and researchers can spend as much as half their time on documentation instead of developing products.\nA missed regulatory requirement can also be costly. For REMATIQ co-founder and CEO David Boutellier, the problem is personal.\n“I started my first medtech company in 2015 and saw firsthand how a single missed regulatory requirement could delay a product launch by more than nine months. We founded REMATIQ because we believe regulatory complexity should never stand in the way of medical innovation,” said Boutellier.\nHow REMATIQ uses AI agents to automate compliance\nFounded in 2023, REMATIQ was established by entrepreneurs with experience in medical technology and enterprise AI. It is headquartered in Berlin and New York. The company describes its product as a system for certainty in life sciences, connecting regulatory, product and quality information across the development process.\nIts platform combines AI agents with a proprietary knowledge graph, a life sciences ontology, a traceability engine and governance infrastructure. The agents interpret structured product information, evaluate regulatory requirements, automate documentation and support compliance decisions, with audit trails and controls built for regulated environments.\nThe platform follows a GxP-validated approach, meeting the accuracy, reproducibility, explainability and change-control requirements of pharmaceutical and medical technology operations.\nAccording to the company, customers have reported efficiency improvements of up to 93% in regulatory intelligence workflows, while AI accuracy has exceeded 98%. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Tech Funding News (a top story on Techmeme)",
+        "Pulse 2.0",
+        "Dealroom.co",
+        "Business Wire",
+        "Unite.AI",
+        "FinSMEs",
+        "Wall Street Journal",
+        "HIT Consultant"
+      ],
+      "related": [
+        {
+          "source": "Pulse 2.0",
+          "title": "REMATIQ Raises $23 Million Series A To Expand AI-Powered Regulatory Compliance Platform For Life Sciences",
+          "url": "https://pulse2.com/rematiq-raises-23-million-series-a-to-expand-ai-powered-regulatory-compliance-platform-for-life-sciences/"
+        },
+        {
+          "source": "Dealroom.co",
+          "title": "REMATIQ raises $23M Series A to automate life-sciences compliance",
+          "url": "https://app.dealroom.co/news/note/rematiq-raises-23m-series-a-to-automate-life-sciences-compliance"
+        },
+        {
+          "source": "Business Wire",
+          "title": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation",
+          "url": "https://www.businesswire.com/news/home/20261210791424/en/REMATIQ-Raises-%2423-Million-Series-A-to-Accelerate-Medical-Innovation-with-AI-Powered-Regulatory-Automation"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US",
+          "url": "https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/"
+        },
+        {
+          "source": "FinSMEs",
+          "title": "Rematiq Raises $23M in Series A Funding",
+          "url": "https://www.finsmes.com/2026/12/rematiq-raises-23m-in-series-a-funding.html"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "A Humbling Gaffe Birthed Rematiq, an AI Medical-Compliance Software",
+          "url": "https://www.wsj.com/pro/venture-capital/a-humbling-gaffe-birthed-rematiq-an-ai-medical-compliance-software-f1717e67"
+        },
+        {
+          "source": "HIT Consultant",
+          "title": "REMATIQ Raises $23M to Expand AI-Native Product Compliance Across Life Sciences",
+          "url": "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/"
+        }
+      ],
+      "score": 9.1
+    },
+    {
+      "source": "Derek Thompson",
+      "title": "Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they'd spent a lot or all their free time differently",
+      "url": "https://www.derekthompson.org/p/the-regret-economy",
+      "published": "2026-12-12T22:11:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "1. The Merchants of Regret \nSeveral months ago, an executive at Spotify told me something I couldn’t shake out of my head. In a survey on how people feel about their downtime, Spotify users told the company that they rarely had second thoughts about the hours they spent listening to music or podcasts. But they felt considerable regret about the time they spent on almost every other app on their smartphones.\n“Spotify users like Spotify, according to Spotify” is the opposite of an earth-shattering revelation. (The more appropriate word would be: marketing.) So, why did this finding lodge itself inside my brain, like an ear-worm? My first thought was that music and podcasts fill our ears but leave our eyes free to work, make dinner, and hold our children. Perhaps, then, we rarely regret music, because it’s so easy to listen while doing something else. My second thought went to history. Recorded music and radio are old technologies, each invented more than 100 years ago. But most smartphone apps that grab and hold our attention, such as Instagram and TikTok, are children of the 21st century. Now here was an eerie conclusion: What if the last quarter century had largely produced technologies of remorse, with profits built on a foundation of consumer regret?\nTo dig deeper, I asked the survey company Verasight to conduct an exclusive poll that asked more than 1,000 Americans how they spend their free time and how they feel about it. The results drew a striking line through history.\nLeast regretted were activities equally available to a person living in 2026 AD and 2026 BC, such as reading, listening to music, and playing sports. Next came older pastimes that the internet has amplified, such as shopping, television, and video games. At the top of the regret pyramid were Instagram, TikTok, Facebook, and broadly legal online gambling—all creatures of the 21st century.\nIf new technologies are really more likely to produce regret, one would expect that young people, who use smartphone apps the most, should feel the worst about their leisure. So, I asked Verasight to break out the data by age. The results confirmed my hunch: Thirty-six percent of Americans under 30 say they wish they had spent a lot or all of their free time differently, nearly three times the share of seniors.\nPeople have for centuries felt a little bad about wasting their downtime. Christian theology has associated idleness with wickedness, and for decades, Americans have been ambivalent about their screens. In his 1963 survey The People Look at Television, the sociologist Gary Steiner found that many Americans called themselves lazy for watching so much TV. But when he asked viewers how television made them feel in the moment, 76 percent offered positive emotions, such as relaxation, satisfaction, and amusement. Just 6 percent cited restlessness or guilt. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Derek Thompson (a top story on Techmeme)",
+        "Fox News",
+        "Baller Alert",
+        "Forbes"
+      ],
+      "related": [
+        {
+          "source": "Fox News",
+          "title": "Legendary American city bets its future on moving beyond the vice that made it famous",
+          "url": "https://www.foxnews.com/politics/legendary-american-city-bets-future-moving-beyond-vice-made-it-famous"
+        },
+        {
+          "source": "Baller Alert",
+          "title": "From Betting Slips to Unpaid Bills: Signs Your Gambling Habit Is Getting Out of Control",
+          "url": "https://balleralert.com/gambling-addiction-warning-signs/"
+        },
+        {
+          "source": "Forbes",
+          "title": "Kalshi's Peer-To-Peer Model Is No Safe Harbor Under New York Gambling Law",
+          "url": "https://www.forbes.com/sites/danielwallach/2026/12/12/kalshis-peer-to-peer-model-is-no-safe-harbor-under-new-york-gambling-law/"
+        }
+      ],
+      "score": 8.1
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Sources: Xi Jinping was unsatisfied with Shanghai's AI industry progress, which played a role in the ouster of the city's former party chief Chen Jining",
+      "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?st=d3ck8v&reflink=desktopwebshare_permalink",
+      "published": "2026-12-13T06:15:00+00:00",
+      "author": "Lingling Wei",
+      "handle": "",
+      "text": "Investigators looking into city's former party chief question AI company executives — When Xi Jinping visited Shanghai in July …",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 7.0
+    },
+    {
+      "source": "BetaKit",
+      "title": "Nord Quantique, which is building qubit-level error correction tech, raised a $34M Series A extension, bringing its total Series A to $64M at a $1.4B valuation",
+      "url": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/",
+      "published": "2026-12-13T06:20:00+00:00",
+      "author": "Madison McLauchlan",
+      "handle": "",
+      "text": "One of Canada’s top-valued quantum companies has raised fresh funding, including from a telecom giant, as it grows its team to work toward a useful quantum computer.\nSherbrooke, Que.-based Nord Quantique announced on Monday that it has finalized the second close of its Series A equity round at $64 million USD ($90 million CAD), valuing the company at $1.4 billion USD (nearly $2 billion CAD). It follows an initial $30-million USD tranche announced in May from investment giant Fidelity.\n“We’re in this phase where we’re growing the technology, which means we’re growing the team [and] ramping up our infrastructure as well.”\nJulien Camirand Lemyre,\nNord Quantique\nThis round, closed in November, included Canadian investors such as BDC Capital through its StrongNorth Fund, Bell Ventures, Fonds de solidarité FTQ, and funds managed by Fidelity Investments’ Canadian division, as well as US investors Cadenza and Plug and Play Ventures.\nNord Quantique will use the funding to grow its team—most of whom are based in Sherbrooke’s quantum innovation zone—to 100 people by the end of this year, while it accelerates research and development on its unique approach to making the basic units of quantum computing error-free, paving a path to commercial viability.\n“We’re in this phase where we’re growing the technology, which means we’re growing the team [and] ramping up our infrastructure as well,” CEO and co-founder Julien Camirand Lemyre said in an interview.\nFounded in 2020 by Lemyre and fellow physicist Philippe St-Jean as a spinoff from Université de Sherbrooke’s quantum institute, Nord Quantique has pursued an approach to developing superconducting qubits—the basic programming units of quantum computing, like the ones and zeroes on a classical computer—that’s less energy-intensive than existing industry methods. The company’s edge is technology that can perform error correction at the qubit level, eliminating the “noise” that currently limits how effectively quantum systems can perform calculations. By 2030, it aims to deliver a system with 256 “logical,” or error-resistant, qubits.\nNord Quantique is in a race with other Canadian quantum frontrunners, like Toronto’s Xanadu and Vancouver’s Photonic, to develop this technology. All three are participants in the US DARPA Quantum Benchmarking Initiative (QBI) and the Canadian Quantum Champions Program, which offer different financial incentives and R&D support and ultimately aim to build a useful quantum computer over the next few years.\nLemyre acknowledged it’s been a “challenge for Canadian companies to raise Canadian money in the past,” but that this round demonstrates a renewed appetite for the bet it’s making on domestic tech talent.\nWhile these programs come with financial milestones—Nord Quantique recently secured a $10-million USD extension from the Stage B phase of QBI—hardware-heavy quantum research is expensive. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "BetaKit (a top story on Techmeme)",
+        "Nord Quantique",
+        "Dealroom.co",
+        "Quantum Computing Report",
+        "The Quantum Insider"
+      ],
+      "related": [
+        {
+          "source": "Nord Quantique",
+          "title": "Nord Quantique More Than Doubles Series A to US$64M as Additional Investors Join",
+          "url": "https://www.nordquantique.com/articles/nord-quantique-more-than-doubles-series-a-to-us64m-as-additional-investors-join/"
+        },
+        {
+          "source": "Dealroom.co",
+          "title": "Nord Quantique doubles Series A to $64M at $1.4B valuation",
+          "url": "https://app.dealroom.co/news/note/nord-quantique-doubles-series-a-to-64m-at-1-4b-valuation"
+        },
+        {
+          "source": "Quantum Computing Report",
+          "title": "Nord Quantique Expands Series A Financing to US$64 Million at US$1.4 Billion Valuation",
+          "url": "https://quantumcomputingreport.com/nord-quantique-expands-series-a-financing-to-us64-million-at-us1-4-billion-valuation/"
+        },
+        {
+          "source": "The Quantum Insider",
+          "title": "Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join",
+          "url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners",
+      "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
+      "published": "2026-12-13T06:30:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Big fund managers are helping defend bitcoin from the AI threat, but the firms' priorities might not always align with crypto developers\n\n[From Seoul Economic Daily's report on the same story]\nIf bitcoin one day splits into two versions, which one is the \"real\" one? That science-fiction-sounding question has become a legislative issue in the U.S. Congress, after warnings that the network could break in two while its cryptography is overhauled to counter the threat from quantum computers. Because bitcoin has been absorbed into mainstream finance, decisions by large financial firms are also expected to be a key variable.\nAccording to the blockchain industry on Dec. 12, U.S. Sen. Cynthia Lummis introduced a bill on Dec. 9 local time — the HOLD Act — to protect investors' rights in the event that a cryptocurrency network splits. The core of the measure would require managers of spot-listed products that invest in a single cryptocurrency to preserve any newly created coin for at least 180 days and to disclose in advance the principles they would follow in such a case.\nIn fact, the prospectus for the spot bitcoin exchange-traded fund (ETF) of BlackRock, the world's largest asset manager, contains a notable clause. If the network splits into multiple branches, the fund's manager decides which side to recognize as the fund's bitcoin, taking into account the moves of developers, miners and users. Rights to the coin not chosen are forfeited. That is the backdrop to Lummis' argument that the business judgment of a single large financial firm should not determine the direction of the entire market.\nWhat touched off this legislative debate was a move by bitcoin developers. After the U.S. National Security Agency (NSA) and others called on Dec. 2 for a shift in cryptography, nine bitcoin developers issued a joint statement the next day saying they would make the adoption of digital signature technology based on post-quantum cryptography (PQC), which can withstand attacks by quantum computers, their top priority. They aim to prepare a draft improvement proposal by the end of January next year. BlackRock, Fidelity and Coinbase also said on Dec. 7 that they support the developers' plan and will back research and technical verification.\nThe problem is that bitcoin has no central administrator to apply an update across the board. Even if developers put forward new technology, network participants must accept it. Reorganizing the system in a way that is incompatible with existing rules is called a \"hard fork.\" If some participants stick to the old method, the blockchain can split into two branches. Bitcoin has a precedent: Bitcoin Cash (BCH) broke away in 2017 after a conflict over transaction processing capacity. If both sides inherit the existing record of asset holdings, an investor who held one bitcoin would hold rights to one coin on each network.\nBut a duplicated ledger does not mean duplicated value. Ethereum's case four years ago shows this. In September 2022, through the \"Merge\" upgrade, Ethereum switched from proof-of-work (PoW), in which coins are mined, to proof-of-stake (PoS), in which coins are deposited to verify transactions. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "Seoul Economic Daily"
+      ],
+      "related": [
+        {
+          "source": "Seoul Economic Daily",
+          "title": "If Bitcoin Splits in Two, Which One Is the ‘Real’ Bitcoin?",
+          "url": "https://en.sedaily.com/finance/2026/12/12/if-bitcoin-splits-in-two-which-one-is-the-real-bitcoin"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "The Decoder",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "published": "2026-12-13T11:22:52+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"\nOpenAI has published another batch of math results, including a proposed proof of the extended Riemann hypothesis.\nThe paper, one of 12 new manuscripts OpenAI released yesterday, runs about 150 pages. But as math professor Abhishek Saha points out, it relies heavily on two other AI-generated papers, one more than 200 pages long and the other more than 100. \"By contrast, this OpenAI proof reads like a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics,\" Saha wrote on X.\nUnlike Levent Alpöge's proof with Claude, Saha says, OpenAI's approach goes beyond the recognizably human foundations of number theory. In his view, it appears to draw on an entirely new, alien mathematical theory that OpenAI's models developed while working on other papers about computational complexity. It's hard to tell how much Alpöge's work influenced the approach, he adds. As Saha put it, \"Yes, it is very, very weird.\"\nMIT mathematician Andrew Sutherland used Claude Code to independently check OpenAI's machine-readable Lean proofs. He reports that the proof of the extended Riemann hypothesis passed every test he ran. Several versions of the abc conjecture, including the classical form and a variant with explicit bounds, also passed every check. Only one other statement failed a comparison test because of a difference in a supporting lemma.\nThose tests check only the statements as written in Lean. Whether they match exactly what OpenAI claims in the manuscripts is a separate question, Sutherland notes in his verification log.\nThe wave of math proofs keeps coming\nOpenAI's release follows a flood of AI proof claims that mathematicians can barely keep up with. In early December, Anthropic mathematician Levent Alpöge claimed that he and a colleague, relying heavily on Claude, had solved a series of major problems in number theory, including an extended version of the Riemann hypothesis.\nUnlike OpenAI, Alpöge has yet to provide proofs to back up those claims. Instead, he released 41 uncompiled Lean files, each ending in sorry, a placeholder for a missing proof. Even after Alpöge's Riemann proof was formally verified in November, the Clay Mathematics Institute made clear that formal correctness alone wasn't enough: it called for a thorough human understanding of the proof and an unhurried review.\nAlpöge's unpolished code, published without a conventional manuscript, and OpenAI's earlier release of more than 700 hard-to-follow AI manuscripts had already drawn criticism from experts who said both disregarded scientific standards. A problem isn't considered solved, they argued, until people can follow the proof. With OpenAI's 12 new papers, mathematicians are falling further behind, still only beginning to make sense of the earlier results.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans […]",
+      "points": 414,
+      "comments_url": "https://news.ycombinator.com/item?id=50870672",
+      "tags": [
+        "AI research",
+        "Artificial Intelligence"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "The Decoder",
+        "Hacker News (414 points)"
+      ],
+      "related": [
+        {
+          "source": "Hacker News (414 points)",
+          "title": "The extended Riemann hypothesis",
+          "url": "https://math.mit.edu/~drew/erh/"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Financial Times",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100%",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+      "published": "2026-12-13T09:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats\n\n[From Yahoo Finance's report on the same story]\nWith over one million lifetime customers, Fortinet has established a strong presence in the cybersecurity industry. Its FortiGuard Labs leverages artificial intelligence (AI) and machine learning to deliver advanced threat intelligence and real-time protection. The company also supports global cyber resilience through industry partnerships and its Fortinet Training Institute, which focuses on developing cybersecurity talent. Its market capitalization currently stands at around $125.9 billion.  \nThe network security company's shares staged quite a comeback in 2026 after a rocky start to the year. Shares slipped to a low of $73.55 on Jan. 20 before climbing to an October peak of $197.13. Although the stock has retreated 13% from that high, it remains up an impressive 133% from its January low. Plus, FTNT has gained 115% over the past 52 weeks and nearly 124% on a year-to-date (YTD) basis. The recent momentum has been particularly strong, with shares advancing 39% over the past month but flat over the past five trading sessions.  \nMuch of that renewed enthusiasm reflects growing concerns around post-quantum encryption and AI-driven cyber threats, which are pushing businesses to rethink their security infrastructure. FTNT has also attracted positive attention from brokerages.  \nFTNT stock is not exactly cheap at current levels. Shares trade at 48.08 times forward adjusted earnings and 15.4 times sales, putting the stock at a premium to both sector averages and its own five-year valuation medians.  \nFortinet delivered a strong third quarter in October, beating Wall Street's expectations on both revenue and earnings. Revenue climbed 20.5% year-over-year (YoY) to $2.1 billion, while adjusted EPS increased 23% to $0.91. Billings, which track the value of business invoiced to customers, were another bright spot, jumping 29% to $2.3 billion and pointing to healthy demand for the company's cybersecurity offerings.  \nA key growth driver remains Fortinet's integrated networking and security platform. SASE firewall billings grew 31% during the quarter, while the total value of deals exceeding $1 million surged 51%, highlighting growing enterprise demand for consolidated security solutions. Among its notable wins were an eight-figure competitive operational technology (OT) deal with a major transportation company and another eight-figure contract to standardize and secure 1,500 locations for a large U.S. retailer.  \nStill, the quarter had a few speed bumps. Product revenue growth slowed to 37% from 52% in Q2, while service revenue increased a more modest 13% YoY. The softer service growth prompted management to trim its full-year service revenue forecast.  \nOn the cash front, Fortinet generated $946 million in operating cash flow and $912.2 million in adjusted free cash flow (FCF), up 41.2% from a year earlier. Its adjusted FCF margin also expanded to 43.9% from 37.4%. As of Sept. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "Yahoo Finance",
+          "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html"
+        }
+      ],
+      "score": 6.8
+    },
+    {
+      "source": "Knowable Magazine",
+      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running",
+      "url": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
+      "published": "2026-12-13T07:00:00+00:00",
+      "author": "Rachel Brazil",
+      "handle": "",
+      "text": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round …",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Knowable Magazine (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 6.0
+    },
+    {
+      "source": "Financial Times",
+      "title": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "published": "2026-12-13T13:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Financial Times (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 5.9
+    },
+    {
+      "source": "Financial Times",
+      "title": "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+      "published": "2026-12-13T06:10:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Moscow's A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Financial Times (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 5.1
+    },
+    {
+      "source": "TechNode",
+      "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A",
+      "url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+      "published": "2026-12-13T06:55:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. Participants include funds affiliated with CICC, Sinovation Ventures, Oriza Holdings and GLP’s Hidden Hill Capital, while existing investors Monolith, Vision Plus Capital and Baidu Ventures also participated.\nThe company develops AI tools for materials discovery, combining predictive and generative models with laboratory experiments and engineering. Its Prophet model predicts atomic-level properties to support simulation and candidate screening, while Creator explores new crystal structures based on chemical composition or desired properties.\nKairos is also working with Beijing Yiqing Holdings through a joint venture focused on semiconductor and advanced-manufacturing materials. Its Shanghai laboratory is operational, with a Beijing laboratory under construction, as it expands from computational discovery into experimental validation and production processes. [Jiemian, in Chinese]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "TechNode (a top story on Techmeme)",
+        "Ventureburn",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Ventureburn",
+          "title": "Kairos Materials Raises $100 Million Pre-Series A to Take AI Materials R&D to Factories",
+          "url": "https://ventureburn.com/kairos-materials-raises-100-million-ai-materials-r-d/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Kairos Materials Raises Nearly $100M Pre-Series A for AI Materials R&D",
+          "url": "https://www.unite.ai/kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-and-d/"
+        }
+      ],
+      "score": 5.0
+    },
+    {
+      "source": "FinTech Global",
+      "title": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion",
+      "url": "https://fintech.global/2026/12/10/setpoint-lands-330m-to-take-abf-verification-to-europe/",
+      "published": "2026-12-13T06:50:00+00:00",
+      "author": "Dan Willis",
+      "handle": "",
+      "text": "Setpoint, an AI platform setting the operating standard for asset-backed finance (ABF), has raised a growth equity investment of around $330m from Hg.\nThe deal gives the company money to expand into Europe and build more AI products, at a time when lenders want proof of what sits behind their collateral.\nHg invests in European and transatlantic software and services businesses. Setpoint’s three founders, Stuart Wall, Ben Rubenstein and Michael Lam, will stay in charge of the business and keep significant stakes in it.\nSetpoint will use the money to enter the European market, drawing on Hg’s wide network across the region. The capital will also go into AI development, including agentic features that take on more of the manual tasks still handled by capital providers and borrowers.\nHg Catalyst Labs, the investor’s in-house AI product incubator, will support this work. It has directly helped create and launch more than 45 agentic products and solutions across Hg’s portfolio.\nABF ranks among the fastest-expanding areas of private credit. In this market, banks and credit funds advance money against pools of assets such as auto loans, mortgages, consumer credit and small business loans. Even so, much of the operational work behind each deal still depends on spreadsheets and email.\nAs the sector grows and investors and regulators look more closely, capital providers now want independent checks on their collateral before releasing funds, along with better technology to manage their operations.\nSetpoint links capital providers and borrowers through shared, verified data and coordinated execution. Its platform has three main products. Data OS pulls out, standardises and checks collateral data. Capital OS automates funding processes, reporting and compliance. Insight OS shows risk and opportunity in real time.\nSetpoint also pairs capital markets specialists with software and AI to check collateral, confirm calculations and run key workflows for clients. One example is PledgeCheck, a service that independently confirms each pledged asset is unique and correctly reported.\nMore than 230 lenders, asset managers, credit funds and originators currently use Setpoint. The platform supports over $550bn in annual transaction volume across more than 16 asset classes, and it automates most funding and reporting workflows.\nThe transaction still needs customary closing conditions and regulatory approvals, and it is expected to complete in Q1 2027. FT Partners was Setpoint’s exclusive financial and strategic advisor. Moelis & Company advised Hg on the buy side, and Morrison & Foerster was Hg’s legal advisor.\nSetpoint CEO and co-founder Stuart Wall said, “Every capital provider we speak with wants to know exactly what they are lending against, and borrowers want to build trust with their lenders for better access to capital. Setpoint brings both sides on to one system, so they work from the same verified information and move the industry from trust to truth. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "FinTech Global (a top story on Techmeme)",
+        "Wall Street Journal",
+        "Business Wire"
+      ],
+      "related": [
+        {
+          "source": "Wall Street Journal",
+          "title": "Tech-Focused Firm Hg Invests $330 Million in Fintech Startup Setpoint",
+          "url": "https://www.wsj.com/pro/private-equity/tech-focused-firm-hg-invests-330-million-in-fintech-startup-setpoint-01d1d5e9"
+        },
+        {
+          "source": "Business Wire",
+          "title": "Setpoint secures $330m strategic investment from Hg",
+          "url": "https://www.businesswire.com/news/home/20261208629311/en/Setpoint-secures-%24330m-strategic-investment-from-Hg"
+        }
+      ],
+      "score": 4.9
+    },
+    {
+      "source": "Reuters",
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "published": "2026-12-12T19:00:00+00:00",
+      "author": "Dietrich Knauth",
+      "handle": "",
+      "text": "",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Reuters"
+      ],
+      "related": [],
+      "score": 4.0
+    }
+  ],
+  "recently_covered": []
+}

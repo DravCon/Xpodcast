@@ -1,0 +1,399 @@
+{
+  "title": "India ties new messaging accounts to SIM cards",
+  "summary": "Reuters reports that India will require messaging apps to link new accounts to a phone’s SIM card starting January 1, with a phased transition for existing users. Anthropic’s interviews surface different priorities for AI users across countries, and The Decoder reports on OpenAI’s latest proposed math proof. We also cover Rematiq’s funding, a privacy watchdog’s estimate about Character.AI users, and what leaked documents reveal about a Moscow fintech’s stablecoin transfers.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Sunday, December thirteenth, twenty twenty-six. Reuters reports that India will tie new WhatsApp and other messaging accounts to a phone’s SIM card starting January first. This one’s all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Anthropic says safer AI was the top request in its interviews overall, but better access came first in lower-income countries. That’s a useful finding, as long as we’re clear about who got asked."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Plus, The Decoder reports on OpenAI’s proposed proof of the extended Riemann hypothesis. We’ll get into what an independent check did, and didn’t, establish."
+    },
+    {
+      "speaker": "Ava",
+      "text": "First, a different kind of verification. Reuters reports that India will require messaging apps like WhatsApp to tie new accounts to the SIM in the phone starting January first. This one’s all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s a sign-up change, not just a settings change."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Storyboard18 says the rule also covers Telegram, and that India’s telecom department wants to curb misuse of mobile numbers. Existing accounts are covered too, but verification will be phased in."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So if you own onboarding, plan for the moment the app can’t find the SIM tied to the number someone’s registering. Can they tell what went wrong and fix it without starting over?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "And for existing users, Storyboard18 reports that apps will check automatically. People with two SIMs, no SIM, or a SIM that doesn’t match their registered number may get in-app instructions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Please let those instructions be more helpful than ‘Something went wrong.’"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Low bar. Important bar. Storyboard18 says platforms have to give people help and time to comply before phasing in restrictions. If the account still doesn’t comply, they can eventually log the user out."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What about desktop?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Storyboard18 says web chats can still work on a laptop or desktop linked to the phone with the SIM. The computer doesn’t need a SIM of its own."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The thing I’d watch is what happens when that automatic check fails. If you’re the product manager, test the recovery path before you ship the restriction. Can someone get back in without having to contact support?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That recovery question gets at a bigger one: who gets to use the tool in the first place? Anthropic has published findings from interviews it conducted in October with just over four hundred and ninety thousand people."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a lot of interviews."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Anthropic says the top ask overall was safer AI. But in lower-income countries, the top ask was better access."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. That's not a vote against safety. It tells you which problem came first for the people Anthropic heard from."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Business Insider reports those were Claude users across a hundred and eighty countries. So can I put 'the world has spoken' on my roadmap slide?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Only if you want me to edit your slides. A huge sample of Claude users still can't tell you what people who don't use Claude want."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what can it tell you?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "What to dig into. Business Insider highlighted one user who asked Claude how to do a basic physical task, then figured it out while waiting for the answer. That's one person's experience, not a measure of how widespread overreliance is. But it gives you something concrete to test."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Like whether offering a hint instead of a full answer helps someone do the next task on their own."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. And on access, don't jump straight from 'people want it' to 'we know what to ship.' I'd ask who tried to use the product and couldn't. What stopped them? Your current users might help you frame the question, but they're not the only people you need to ask."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And even when you get an answer, check that it answers the question you asked. The Decoder reports that OpenAI released twelve math manuscripts yesterday, including a proposed proof of the extended Riemann hypothesis."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Proposed is doing work there."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Decoder says the paper runs about a hundred and fifty pages and leans heavily on two other AI-generated papers. Math professor Abhishek Saha said it reads like a psychedelic dream conjured up by a superhuman AI."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not the blurb I'd put on the cover."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Maybe on the paperback. But here's the more concrete signal: The Decoder reports that MIT mathematician Andrew Sutherland used Claude Code to independently check OpenAI's machine-readable proofs in Lean. He says the extended Riemann hypothesis proof passed every test he ran."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's meaningful. But Sutherland's verification log draws a line: his tests checked the statements as written in Lean. Do those statements say exactly what the manuscript claims? That's a separate question, and a passing check doesn't answer it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would you ask if this landed in a product review?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Show me where the claim in the release notes appears in the test. Say you promise that every user can export their data, but your test only checks admins. That test can pass every time without backing up the promise."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And you're not saying OpenAI's statements actually differ from the manuscript?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "No. That's what I'd watch for next: can reviewers map the manuscript's claim, including its assumptions, to the exact statement Lean checked? Until then, give the check credit for what it tested, not for everything the paper says."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That distinction matters in compliance, too: what did the software actually check? Tech Funding News reports that Rematiq, which builds AI compliance software for life sciences companies, raised twenty-three million dollars in a Series A co-led by Acton Capital and Karma Ventures."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So where's the money going?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Tech Funding News says Rematiq plans to expand in the United States and grow its commercial and technical teams. It also wants to take its AI beyond regulatory documentation and into manufacturing, quality management and work that happens after a product goes to market."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a bigger job."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. The outlet reports that the platform already uses AI agents to evaluate requirements and help produce documentation, with audit trails. It lists Novartis, Philips and Siemens Healthineers among the companies using it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you're a PM building a medical device, the useful demo isn't an agent writing a page. It's someone changing a product requirement and a reviewer being able to see which documents are affected and why."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So you're not buying the one-click paperwork bonfire."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Please keep the paperwork. Ideally somewhere you can find it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Now, the numbers: Tech Funding News says Rematiq cites customer-reported efficiency improvements of up to ninety-three percent in regulatory intelligence workflows. The company also says AI accuracy exceeded ninety-eight percent."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Up to isn't typical. And ninety-eight percent accurate at what? I'd ask for the baseline on efficiency and a breakdown of the errors on accuracy. A formatting mistake and a missed requirement shouldn't count the same in a buying decision."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's the thing to watch as they expand?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Whether Rematiq can show time savings in a manufacturing or quality workflow while making it easy for a human reviewer to see what the agent did and catch what it missed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And knowing what you missed matters when you're counting users, too. Reuters reports that Character dot A I has collected data on one hundred ninety million users since twenty twenty-one, according to a privacy watchdog appointed by a bankruptcy court."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big number."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And here's the number the watchdog is flagging: Reuters says more than one hundred million of those users may be under eighteen."
+    },
+    {
+      "speaker": "Leo",
+      "text": "May be. That's doing a lot of work."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. The Reuters headline doesn't explain how the watchdog estimated their ages. So we've got an estimate, not a verified count of users under eighteen."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And for a product manager, that distinction matters. If you're relying on age to decide what experience someone gets, you want to know whether that age is something you actually know or something your system is guessing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the dashboard needs an 'I don't know' button?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd settle for an 'I don't know' column. But seriously, if you can't tell how old some users are, that should be visible to the people deciding what data to collect and what protections to put in place."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Reuters gives us a figure for users Character dot A I has collected data on since twenty twenty-one. That's not a count of how many young people are using the product today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. The first thing I'd watch for is an explanation of the method. What evidence did the watchdog use to put someone in the under-eighteen group? Until we know that, the estimate is worth paying attention to, but it's not a head count."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And here's another number where the distinction matters. The Financial Times reports today that leaked documents show Moscow-based fintech A7 moved more than ten billion dollars' worth of the stablecoin U S D T in the six months to August twenty twenty-five."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, more than ten billion?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's the amount the FT says A7 moved in that period. The reporting is new today. The transfers aren't."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. And that's a transfer figure, not a tally of what Russian businesses spent on imports."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The FT describes A7 as running a Kremlin-backed money laundering network. It reports that the scheme leaned heavily on that stablecoin to help Russian businesses pay for imports despite Western sanctions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you're a payments PM, that's a reason to look beyond whether the transfer went through. Can your team tell who the payment is really for and what it's paying for?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "So a green check mark isn't a compliance strategy."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Even if it's a really nice green."
+    },
+    {
+      "speaker": "Ava",
+      "text": "What would you actually bring to a product review?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd bring one sample payment and ask the team to walk me through it. What can we verify about the parties and the purpose before we let it through? If we can't verify enough, who can pause it, and what would they need to clear it?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the number to watch next isn't just a bigger total. Can the FT's reporting separate how much A7 moved from how much actually paid for imports?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. That split would tell us more about what the network was used for than the headline figure alone. The material we have doesn't give us that breakdown."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether WhatsApp or Telegram explains what users in India will see when the app can’t verify the SIM tied to their account. Storyboard Eighteen reports that India wants a gradual transition for existing users, with in-app guidance before restrictions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the screen I’d look for. If you build onboarding, the useful detail is what the app asks someone to do next when an automatic check doesn’t work."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. Thanks for listening. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+    },
+    {
+      "headline": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+      "source": "Anthropic",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+    },
+    {
+      "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "headline": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+      "source": "Tech Funding News",
+      "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+    },
+    {
+      "headline": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+    },
+    {
+      "headline": "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "India ties messaging accounts to SIMs",
+      "line": 3,
+      "links": [
+        {
+          "headline": "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/india-tightens-sim-binding-rules-messaging-apps-like-whatsapp-days-after-2026-12-12/"
+        }
+      ]
+    },
+    {
+      "title": "AI users want safety and access",
+      "line": 13,
+      "links": [
+        {
+          "headline": "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+          "source": "Anthropic",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI’s math proof faces review",
+      "line": 23,
+      "links": [
+        {
+          "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Rematiq raises money for compliance AI",
+      "line": 33,
+      "links": [
+        {
+          "headline": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+          "source": "Tech Funding News",
+          "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Watchdog flags Character.AI user data",
+      "line": 45,
+      "links": [
+        {
+          "headline": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+        }
+      ]
+    },
+    {
+      "title": "Leaks reveal A7 stablecoin transfers",
+      "line": 55,
+      "links": [
+        {
+          "headline": "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 67,
+      "links": []
+    }
+  ],
+  "word_count": 1769,
+  "date": "2026-12-13",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
