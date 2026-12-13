@@ -1,7 +1,10 @@
 # Xpodcast configuration — edit this file to change sources, hosts, voices and length.
 
 show:
-  title: "The Daily Brief"
+  title: "Kotwal's Daily Podcast"
+  # Optional custom square artwork (PNG/JPG, ideally 3000x3000) committed to the repo.
+  # Leave empty to use a generated cover.
+  cover_image: ""
   description: >-
     A private daily two-host podcast covering the most important things in AI and tech,
     built from the blogs and newsletters of people worth following.

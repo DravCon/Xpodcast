@@ -1,4 +1,4 @@
-# Xpodcast: The Daily Brief
+# Xpodcast: Kotwal's Daily Podcast
 
 A free, private, daily two-host podcast about AI and tech, built from the people you follow on X.
 

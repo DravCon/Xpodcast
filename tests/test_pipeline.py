@@ -383,3 +383,14 @@ def test_writer_falls_back_to_gemini_when_openrouter_fails(cfg, monkeypatch):
     assert script["writer"] == "gemini" and "402" in script["writer_fallback_reason"]
     with pytest.raises(RuntimeError):
         write.run_write(cfg, _digest(), date(2026, 12, 13), allow_fallback=False)
+
+
+def test_custom_cover_is_squared(cfg, tmp_repo, monkeypatch, tmp_path):
+    from PIL import Image
+
+    src = tmp_path / "me.jpg"
+    Image.new("RGB", (2000, 1500), (200, 100, 50)).save(src)
+    monkeypatch.setattr(publish, "ROOT", tmp_path)
+    cfg["show"]["cover_image"] = "me.jpg"
+    site = publish.build_site(cfg)
+    assert Image.open(site / "cover.png").size == (1500, 1500)

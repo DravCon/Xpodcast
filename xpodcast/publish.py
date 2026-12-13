@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 
 import requests
 
-from .common import EPISODES_DIR, SITE_DIR, log, read_json, utcnow, write_json
+from .common import EPISODES_DIR, ROOT, SITE_DIR, log, read_json, utcnow, write_json
 
 GITHUB_API = "https://api.github.com"
 
@@ -38,7 +38,7 @@ def _gh_headers() -> dict[str, str]:
     return {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
 
 
-def upload_to_github_release(day: date, mp3: Path, title: str) -> str:
+def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podcast") -> str:
     """Attach the MP3 to a release tagged ep-YYYY-MM-DD and return its public download URL."""
     repo = os.environ["GITHUB_REPOSITORY"]
     headers = _gh_headers()
@@ -49,7 +49,7 @@ def upload_to_github_release(day: date, mp3: Path, title: str) -> str:
     else:
         r = requests.post(f"{GITHUB_API}/repos/{repo}/releases", headers=headers, timeout=30, json={
             "tag_name": tag, "name": f"{day.isoformat()} — {title}",
-            "body": "Daily Brief audio. Generated automatically.", "make_latest": "false",
+            "body": f"{show} audio. Generated automatically.", "make_latest": "false",
         })
         r.raise_for_status()
         release = r.json()
@@ -67,7 +67,7 @@ def upload_to_github_release(day: date, mp3: Path, title: str) -> str:
 def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], mp3: Path,
                     audio: dict[str, Any], target: str) -> dict[str, Any]:
     if target == "github":
-        audio_url = upload_to_github_release(day, mp3, script["title"])
+        audio_url = upload_to_github_release(day, mp3, script["title"], config["show"]["title"])
     elif target == "local":
         dest = SITE_DIR / "audio" / mp3.name
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -216,10 +216,6 @@ def make_cover(path: Path, title: str) -> None:
     draw = ImageDraw.Draw(img)
     for i, color in enumerate([(99, 102, 241), (236, 72, 153), (34, 197, 94)]):
         draw.ellipse((880 - i * 140, 160 + i * 90, 1240 - i * 140, 520 + i * 90), outline=color, width=18)
-    try:
-        big, small = ImageFont.load_default(size=150), ImageFont.load_default(size=64)
-    except TypeError:  # very old Pillow
-        big = small = ImageFont.load_default()
     words, lines, cur = title.split(), [], ""
     for w in words:
         if len(cur) + len(w) > 11 and cur:
@@ -228,12 +224,29 @@ def make_cover(path: Path, title: str) -> None:
         else:
             cur = f"{cur} {w}".strip()
     lines.append(cur)
-    y = 760
-    for ln in lines[:3]:
+    lines = lines[:3]
+    size, step = (150, 170) if len(lines) <= 2 else (136, 152)
+    try:
+        big, small = ImageFont.load_default(size=size), ImageFont.load_default(size=64)
+    except TypeError:  # very old Pillow
+        big = small = ImageFont.load_default()
+    y = 1195 - step * len(lines)  # bottom-align the title just above the tagline
+    for ln in lines:
         draw.text((110, y), ln, font=big, fill=(255, 255, 255))
-        y += 170
+        y += step
     draw.text((115, 1240), "AI · tech · daily", font=small, fill=(156, 163, 175))
     img.save(path, "PNG")
+
+
+def prepare_cover(src: Path, dest: Path, size: int = 3000) -> None:
+    """Podcast apps want square RGB artwork between 1400 and 3000 px: centre-crop and resize."""
+    from PIL import Image
+
+    img = Image.open(src).convert("RGB")
+    side = min(img.size)
+    left, top = (img.width - side) // 2, (img.height - side) // 2
+    img = img.crop((left, top, left + side, top + side))
+    img.resize((min(size, max(1400, side)),) * 2, Image.LANCZOS).save(dest, "PNG", optimize=True)
 
 
 def build_site(config: dict[str, Any]) -> Path:
@@ -246,7 +259,10 @@ def build_site(config: dict[str, Any]) -> Path:
     (SITE_DIR / "index.html").write_text(render_index(config, episodes), encoding="utf-8")
     (SITE_DIR / ".nojekyll").write_text("", encoding="utf-8")
     cover = SITE_DIR / "cover.png"
-    if not cover.exists():
+    custom = config["show"].get("cover_image")
+    if custom and (ROOT / custom).exists():
+        prepare_cover(ROOT / custom, cover)
+    else:
         make_cover(cover, config["show"]["title"])
     log.info("site: %d episodes -> %s/feed.xml", len(episodes), base_url(config))
     return SITE_DIR

@@ -415,7 +415,7 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
         chapters.append({"title": "One thing to watch", "line": len(all_lines), "links": []})
     all_lines += outro
     script = {
-        "title": plan.get("title", "The Daily Brief"),
+        "title": plan.get("title") or config["show"]["title"],
         "summary": plan.get("summary", ""),
         "lines": all_lines,
         "stories": stories,
