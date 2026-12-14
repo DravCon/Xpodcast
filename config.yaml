@@ -64,8 +64,8 @@ tts:
   # kokoro -> free open-source voices, runs on the GitHub Actions CPU, no key needed
   # gemini -> Google multi-speaker TTS (GEMINI_API_KEY): much more expressive and human.
   #           Falls back to kokoro automatically if Gemini fails (e.g. free-tier limits).
-  engine: "kokoro"
-  gemini_model: "gemini-2.5-flash-preview-tts"
+  engine: "gemini"          # paid Gemini voices; Kokoro is the automatic backup
+  gemini_model: "gemini-3.8-flash-tts"
   speed: 1.05
   mp3_bitrate_kbps: 64
 

@@ -72,8 +72,8 @@ writer:
   openrouter_fallbacks: ["openai/gpt-6.1-sol"]
 
 tts:
-  engine: "kokoro"
-  gemini_model: "gemini-2.5-flash-preview-tts"
+  engine: "gemini"          # paid Gemini voices; Kokoro is the automatic backup
+  gemini_model: "gemini-3.8-flash-tts"
   speed: 1.05
   mp3_bitrate_kbps: 64
 

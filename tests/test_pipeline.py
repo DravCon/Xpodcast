@@ -286,7 +286,10 @@ def test_contractions_make_speech_natural():
 
 def test_length_target_follows_voice_speed(cfg, monkeypatch):
     monkeypatch.setenv("XPODCAST_TTS", "gemini")
+    cfg["tts"]["gemini_model"] = "gemini-2.5-flash-preview-tts"
     assert write.words_per_minute(cfg) == 167
+    cfg["tts"]["gemini_model"] = "gemini-3.8-flash-tts"
+    assert write.words_per_minute(cfg) == 140
     monkeypatch.setenv("XPODCAST_TTS", "kokoro")
     assert write.words_per_minute(cfg) == 148
 

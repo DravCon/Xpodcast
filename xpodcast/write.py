@@ -13,10 +13,17 @@ from .common import PROMPTS_DIR, ROOT, gemini_generate, log
 
 WORDS_PER_MINUTE = 148  # measured: Kokoro voices, including pauses
 SPEAKING_RATE = {"kokoro": 148, "gemini": 167}  # measured words per minute for each voice engine
+GEMINI_MODEL_RATE = {"gemini-3.8": 140}           # newer Gemini voices speak slower (measured on a sample)
 
 
 def words_per_minute(config: dict[str, Any]) -> int:
-    engine = os.environ.get("XPODCAST_TTS") or config.get("tts", {}).get("engine", "kokoro")
+    tcfg = config.get("tts", {})
+    engine = os.environ.get("XPODCAST_TTS") or tcfg.get("engine", "kokoro")
+    if engine == "gemini":
+        model = tcfg.get("gemini_model", "")
+        for prefix, rate in GEMINI_MODEL_RATE.items():
+            if model.startswith(prefix):
+                return rate
     return SPEAKING_RATE.get(engine, WORDS_PER_MINUTE)
 
 
