@@ -1,23 +1,18 @@
 {
   "date": "2026-12-14",
-  "version": 3,
-  "title": "Meta and Azure Outages, Korea’s Free AI",
-  "summary": "Meta says its apps are back after a widespread outage, and Microsoft says its Azure storage incident is resolved. Reuters reports that South Korea is rolling out free, state-backed AI services. China’s commerce ministry has also lifted restrictions on an ASML supplier, and two new research reports examine chip use and AI security.",
+  "version": 4,
+  "title": "Azure Storage Fails, Meta Apps Recover",
+  "summary": "Microsoft marked its Azure Storage outage mitigated after disruptions across cloud services and flight cancellations at IndiGo, while Meta said its separate app outage was resolved. We also cover China’s move to lift restrictions on an ASML supplier, fresh funding for Monzo and robotics data startup LatentWorlds, and what to watch as South Korea rolls out free AI services tomorrow.",
   "stories": [
-    {
-      "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
-    },
     {
       "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
       "source": "The Register",
       "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
     },
     {
-      "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+      "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
     },
     {
       "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
@@ -25,45 +20,33 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
     },
     {
-      "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
-      "source": "Unemployment Labs",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+      "headline": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
     },
     {
-      "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "headline": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9"
     }
   ],
-  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-14/breaking-2026-12-14-v3.mp3",
-  "bytes": 5790285,
-  "duration_s": 722.7,
-  "published_at": "2026-12-14T10:48:21.624044+00:00",
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-14/breaking-2026-12-14-v4.mp3",
+  "bytes": 4768299,
+  "duration_s": 595.1,
+  "published_at": "2026-12-14T12:50:40.743718+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
-  "tts": "kokoro",
+  "tts": "gemini",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 40.29,
+      "end_s": 36.56,
       "links": []
     },
     {
-      "title": "Meta apps recover worldwide",
-      "start_s": 40.29,
-      "end_s": 143.19,
-      "links": [
-        {
-          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
-        }
-      ]
-    },
-    {
-      "title": "Azure storage failure cascades",
-      "start_s": 143.19,
-      "end_s": 251.33,
+      "title": "Azure Storage Outage Ripples Out",
+      "start_s": 36.56,
+      "end_s": 144.18,
       "links": [
         {
           "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
@@ -71,28 +54,28 @@
           "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
         },
         {
-          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
+          "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
         }
       ]
     },
     {
-      "title": "South Korea rolls out free AI",
-      "start_s": 251.33,
-      "end_s": 354.22,
+      "title": "Meta Apps Come Back Online",
+      "start_s": 144.18,
+      "end_s": 244.58,
       "links": [
         {
-          "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+          "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
           "source": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
         }
       ]
     },
     {
-      "title": "China delists an ASML supplier",
-      "start_s": 354.22,
-      "end_s": 463.36,
+      "title": "China Delists an ASML Supplier",
+      "start_s": 244.58,
+      "end_s": 355.77,
       "links": [
         {
           "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
@@ -102,33 +85,33 @@
       ]
     },
     {
-      "title": "Blackwell traces in Chinese models",
-      "start_s": 463.36,
-      "end_s": 576.91,
+      "title": "Monzo Funds Its European Expansion",
+      "start_s": 355.77,
+      "end_s": 460.85,
       "links": [
         {
-          "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
-          "source": "Unemployment Labs",
-          "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+          "headline": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
         }
       ]
     },
     {
-      "title": "Tetris distracts AI security agents",
-      "start_s": 576.91,
-      "end_s": 690.2,
+      "title": "LatentWorlds Raises Robotics Seed Round",
+      "start_s": 460.85,
+      "end_s": 564.43,
       "links": [
         {
-          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+          "headline": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "start_s": 690.2,
-      "end_s": 722.75,
+      "start_s": 564.43,
+      "end_s": 595.13,
       "links": []
     }
   ]
