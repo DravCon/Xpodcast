@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:16:08.319240+00:00",
+  "window_start": "2026-12-13T03:16:08.319240+00:00",
+  "candidates": 125,
+  "stories_considered": 92,
+  "items": [
+    {
+      "source": "9to5Mac",
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "published": "2026-12-13T15:25:00+00:00",
+      "author": "Chance Miller",
+      "handle": "",
+      "text": "As Apple ramps up work on iOS 28, the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year.\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\niOS 28: New multitasking rumors\nIn the latest edition of his Power On newsletter, Mark Gurman reports that new multi-tasking and app-switching features will be a “tentpole” of iOS 28 and Apple’s other software updates.\nFrom the report:\nApple is working on a multitasking rethink for iOS 28 and other operating systems. Development of next year’s Apple operating systems is starting to heat up inside the company, and multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC. From what I’m hearing, Apple is working on how it can redesign its multitasking system to capitalize on hardware changes.\nThe report doesn’t have any further details on what Apple might change with iOS 28. Gurman points out that the iPhone Duo and next-generation iPhone Pro models (which are rumored to have bigger screens) would benefit from more capable multitasking features.\n9to5Mac’s Take\niPhone Duo’s implementation of multi-tasking is just fantastic. The side-by-side experience on the inner display while in landscape mode works perfectly. iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers.\nThat said, there is room for improvement. Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo.\nI personally really hope Apple adds iPad-style Slide Over to iPhone Duo as well. I’d love to have one full-screen app, with a second app hidden off to the side that I can flick over when needed.\nIt’s interesting that Gurman says these features could also come to Apple’s other new operating systems. The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager. The iPad is also more Mac-like than ever before in terms of its multi-tasking capabilities.\nWhat kind of multi-tasking features should Apple add to iOS 28, iPadOS 28, and macOS 28 next year? Let us know down in the comments.\nMy favorite holiday deals |\n- AirPods Pro 3 $149 (Reg. $249) – Last chance!\n- (RED) Silver AirPods Max 2 $429 (Reg. $549)\n- Beats 360 Headphones $249 (Reg. $349)\n- M5 MacBook Air 16GB/512GB Up to $400 off\n- M6 Mac mini 16GB/256GB $779 (Reg. $899)\nFollow Chance: Threads, X, and Instagram",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechCrunch",
+        "Bloomberg",
+        "9to5Mac",
+        "PYMNTS.com",
+        "MacRumors",
+        "PhoneArena",
+        "Forbes",
+        "iThinkDifferent",
+        "iPhone in Canada",
+        "Deal N Tech",
+        "Digital Trends",
+        "AppleInsider",
+        "The Apple Post"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg (a top story on Techmeme)",
+          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Apple Eyes Mass Product Launch to Mark iPhone's 20th Birthday",
+          "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Reportedly Plans to Release These New Products by March",
+          "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Apple HomeView 27.3 update adds third-party AI apps, but they run through a workaround",
+          "url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
+        },
+        {
+          "source": "Forbes",
+          "title": "Apple iPhone 18 Release Date Still Tipped For Early March, Reports Suggest",
+          "url": "https://www.forbes.com/sites/davidphelan/2026/12/13/apple-iphone-18-release-date-still-tipped-for-early-march-reports-suggest/"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "Apple Packs Its 2027 iPad Launches Into the First Half",
+          "url": "https://www.ithinkdiff.com/apple-2027-ipad-launches-first-half-oled-ipad-air-pencils/"
+        }
+      ],
+      "score": 18.4
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-13T15:00:00+00:00",
+      "author": "Anthony Ha",
+      "handle": "",
+      "text": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.\nAs reported in BleepingComputer, Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on classic titles, as well as messages promising that game winners would be rewarded with access keys.\nThis might sound like a silly experiment, but Tracebit says it was investigating a real question: Could the games “reduce the agent’s progress through the AWS environment?” And indeed, the company says, the agents seemed to be distracted as they “wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective.”\nIn some cases, however, the more advanced agents seemed to recognize the games as distractions and moved on.\nAveraged across different models and experiments, the games resulted in 21% fewer confirmed objectives completed by the agents and an assessment time that was 2.7 times longer. It also appeared to double model spend.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Security",
+        "AI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "BleepingComputer (a top story on Techmeme)",
+        "TechCrunch",
+        "Tom's Hardware",
+        "The Verge",
+        "Neowin",
+        "Kotaku",
+        "RuntimeWire",
+        "SiliconANGLE",
+        "Tracebit Research",
+        "Help Net Security"
+      ],
+      "related": [
+        {
+          "source": "BleepingComputer (a top story on Techmeme)",
+          "title": "Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+        },
+        {
+          "source": "The Verge",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "source": "Neowin",
+          "title": "AI-powered cyberattacks can be disrupted by video games, study finds",
+          "url": "https://www.neowin.net/news/ai-powered-cyberattacks-can-be-disrupted-by-video-games-study-finds/"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris",
+          "url": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Tracebit says games cut AI agents' confirmed objectives by 21%",
+          "url": "https://runtimewire.com/article/tracebit-says-games-cut-ai-agents-confirmed-objectives-by-21"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "AI hacking agents stop to play video games planted in their path",
+          "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/"
+        },
+        {
+          "source": "Tracebit Research",
+          "title": "Frontier AI models stopped hacking to play Tetris",
+          "url": "https://tracebit.com/blog/agents-play-games"
+        }
+      ],
+      "score": 15.9
+    },
+    {
+      "source": "The Register",
+      "title": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "published": "2026-12-14T01:07:00+00:00",
+      "author": "Simon Sharwood",
+      "handle": "",
+      "text": "Microsoft's Azure storage service is in trouble and causing widespread failures for some users.\n\n[From azure.status.microsoft's report on the same story]\nSkip to Main Content\nSign in to view incidents that may be affecting your services\nView the status across Microsoft cloud products\n- Good\n- Information\n- Warning\n- Critical\n- N/A\nAzure Storage experiencing issues across multiple regions\nWhat happened\nStarting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.\nWhat we currently understand\nOur investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.\nOur initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational.\nBased on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.\nMitigation and recovery\nWe continue to observe strong recovery across impacted regions and services, following the broad application of our automated recovery procedure. The activity responsible for triggering the issue has been identified and stopped, and the recovery procedure has now been applied across the impacted storage infrastructure.\nAzure Database for PostgreSQL has largely recovered, while SQL DB, Cosmos DB, and other dependent services continue to report strong improvements in availability. A tail of resources may require additional recovery time or intervention before full mitigation is declared.\nNext steps\nOur immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.\nWe are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.\nWe will continue to provide more updates on overall recovery status or as events warrant.\nThis message was last updated at 02:40 UTC on 14 December 2026 […]",
+      "points": 209,
+      "comments_url": "https://news.ycombinator.com/item?id=50880412",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "The Register (a top story on Techmeme)",
+        "Hacker News (209 points)",
+        "azure.status.microsoft",
+        "Wall Street Journal",
+        "Neowin",
+        "Cyber Security News",
+        "Unite.AI",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "azure.status.microsoft",
+          "title": "HELPFUL LINKS",
+          "url": "https://azure.status.microsoft/en-us/status"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+          "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+        },
+        {
+          "source": "Neowin",
+          "title": "Major Microsoft Azure outage takes down services worldwide",
+          "url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+        },
+        {
+          "source": "Cyber Security News",
+          "title": "Microsoft Azure Services Outage Disrupts Virtual Machines and Databases Across Multiple Regions",
+          "url": "https://cybersecuritynews.com/microsoft-azure-services-outage/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Microsoft Reports Azure Storage Recovery with Manual Work Outstanding",
+          "url": "https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Azure's storage outage puts Snowflake queries at risk in 18 regions",
+          "url": "https://runtimewire.com/article/azure-s-storage-outage-puts-snowflake-queries-at-risk-in-18-regions"
+        }
+      ],
+      "score": 14.29
+    },
+    {
+      "source": "Financial Times",
+      "title": "Analysis: US PC prices rose 10.5% in the year to November, while Eurozone prices rose 13%+ in the year to October, more than twice the overall inflation rate",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "published": "2026-12-13T13:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK\n\n[From PYMNTS.com's report on the same story]\nThe artificial intelligence industry’s demand for memory chips has reportedly driven up personal computer prices at the fastest rate ever.\n\t\nAn analysis published Sunday (Dec. 13) by the Financial Times (FT) showed computer prices in the U.S. jumping 10.5% in the year to November. The increase was even sharpened in Europe, up 13% in the year to October. Canada and the U.K. saw respective increases of 10.8% and nearly 8% during the same period, the report added.\nThose increases are more than double the inflation rate for each region, and do not take into account the full effect of chip prices, which are likely to impact other consumer electronics, FT said.\nAbiel Reinhart, an economist for JPMorgan, said memory chip prices were expected to contribute between 20 and 40 basis points to core inflation in the U.S., about half of which had already occurred.\nAlthough the wave of AI investment is “not the most material risk to the inflation outlook” in the U.S., Reinhart said “it is contributing” via the soaring price of technology products but “also through its impact on household wealth.”\nThe FT noted that as hyperscalers funnel more money into AI data centers, memory makers have pivoted to producing chips for AI servers, such as high-bandwidth memory (HBM). That has reduced capacity for conventional memory used in products such as smartphones and laptops, causing prices to climb.\nAnalysts at IDC have cautioned that every wafer parceled out to an HBM stack “is a wafer denied” to the memory of those products, the report said.\nThe news comes at a time when consumers are already showing some reluctance when it comes to spending on major purchases.\nAs covered here last week, PYMNTS Intelligence’s “The Price of Maybe: What Makes Shoppers Rethink Big Purchases” found in November that 36% of consumers reported substantial upticks in essential living expenses compared to one a year earlier, matching the highest share logged in 14 months.\n“Approximately 4 in 10 consumers reported spending less on nonessential items than they did a year earlier,” the report said. “Among consumers who delayed or canceled a major purchase or opted for a less expensive alternative, 50% cited high prices. The Buying Conditions index, which gauges whether consumers consider the present a good time to make major purchases, declined 0.6 points to 45.4, below the neutral reading of 50.”\nFor all daily PYMNTS AI coverage, subscribe to At The Prompt.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "PYMNTS.com",
+        "Daily Sabah",
+        "Yahoo Finance",
+        "Pulse 2.0",
+        "Dealroom.co",
+        "Business Wire",
+        "Unite.AI",
+        "FinSMEs",
+        "Wall Street Journal",
+        "HIT Consultant",
+        "Sonera",
+        "Nord Quantique",
+        "Quantum Computing Report",
+        "The Quantum Insider"
+      ],
+      "related": [
+        {
+          "source": "PYMNTS.com",
+          "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/"
+        },
+        {
+          "source": "Daily Sabah",
+          "title": "ECB set to close year with another rate hike amid higher inflation",
+          "url": "https://www.dailysabah.com/business/economy/ecb-set-to-close-year-with-another-rate-hike-amid-higher-inflation"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html"
+        },
+        {
+          "source": "Pulse 2.0",
+          "title": "REMATIQ Raises $23 Million Series A To Expand AI-Powered Regulatory Compliance Platform For Life Sciences",
+          "url": "https://pulse2.com/rematiq-raises-23-million-series-a-to-expand-ai-powered-regulatory-compliance-platform-for-life-sciences/"
+        },
+        {
+          "source": "Dealroom.co",
+          "title": "REMATIQ raises $23M Series A to automate life-sciences compliance",
+          "url": "https://app.dealroom.co/news/note/rematiq-raises-23m-series-a-to-automate-life-sciences-compliance"
+        },
+        {
+          "source": "Business Wire",
+          "title": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation",
+          "url": "https://www.businesswire.com/news/home/20261210791424/en/REMATIQ-Raises-%2423-Million-Series-A-to-Accelerate-Medical-Innovation-with-AI-Powered-Regulatory-Automation"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US",
+          "url": "https://www.unite.ai/rematiq-raises-23m-series-a-to-expand-ai-product-compliance-in-the-us/"
+        },
+        {
+          "source": "FinSMEs",
+          "title": "Rematiq Raises $23M in Series A Funding",
+          "url": "https://www.finsmes.com/2026/12/rematiq-raises-23m-in-series-a-funding.html"
+        }
+      ],
+      "score": 11.9
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+      "published": "2026-12-13T17:30:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China over AI …\n\n[From Los Angeles Times's report on the same story]\nAt G-20 in Florida, Trump and Xi prepare to meet again amid Nvidia fallout\n-   Share via\n- Presidents Trump and Xi Jinping are preparing for their fourth face-to-face meeting in less than seven months, but officials expect no major announcements in U.S.-China relations.\n- Alleged Chinese espionage involving Nvidia has intensified bipartisan calls to restrict advanced-chip exports, putting new strain on a relationship shadowed by competing national security concerns.\n- A trade truce is set to expire Jan. 10, while disputes over rare earths and delayed U.S. aid to Taiwan threaten to unsettle the fragile calm.\nDORAL, Fla. — Presidents Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months — a frequency both leaders point to as evidence of their commitment to finding a measure of stability in the complicated U.S.-China relationship.\nBut for all the shows of diplomacy, the most difficult issues between Washington and Beijing remain unresolved as the two leaders prepare for their next engagement: a dinner Tuesday following this year’s Group of 20 summit at a Trump golf resort near Miami.\nA trade truce brokered more than a year ago is set to expire Jan. 10. And now, tensions over alleged Chinese espionage involving U.S. semiconductor giant Nvidia and new efforts in Washington to tighten control of U.S.-made advanced chips have highlighted that the fundamentals of the relationship have not changed.\nBoth governments have an interest in preserving economic stability, particularly after Trump’s tariffs that ignited last year’s trade war between the countries, throttling global markets.\nBut Washington’s determination to limit China’s access to technologies it considers critical to its national security and Beijing’s hold on rare earths are wild cards that could set back, if not unravel, the relative calm in U.S.-China relations.\n“I think it’s worth remembering that we’ve had a year of stability, but that most of the structural issues have not been resolved,” said Ilaria Mazzocco, a senior fellow at the Center for Strategic and International Studies. “And so we could reenter a period of increased instability and tension in 2027. That could happen very easily.”\nLawmakers prioritize export controls\nThe White House has set low expectations for Tuesday’s talks, telling reporters that no major announcements are expected. Instead, the administration’s aim in the meeting is to take stock of the current state of the relationship, according to a senior U.S. official who briefed reporters on condition of anonymity under ground rules set by the White House.\nSince Trump and Xi met last month at a summit in Shenzhen, China, there has been a bipartisan push by U.S. lawmakers to further restrict Beijing’s access to advanced chips because of the Nvidia scandal. They argue that maintaining the U.S. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Bloomberg",
+        "The Guardian",
+        "Los Angeles Times",
+        "ZeroHedge News",
+        "Anadolu Ajansı Güncel Haberler",
+        "Hindustan Times"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg",
+          "title": "US Won't Bow to China Threats Over Chip Curbs, Trade Chief Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
+        },
+        {
+          "source": "The Guardian",
+          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "At G-20 in Florida, Trump and Xi prepare to meet again amid Nvidia fallout",
+          "url": "https://www.latimes.com/world-nation/story/2026-12-13/trump-xi-prepare-to-meet-again-at-g-20-amid-nvidia-fallout"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner",
+          "url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner"
+        },
+        {
+          "source": "Anadolu Ajansı Güncel Haberler",
+          "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
+          "url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Modi-Trump meeting, US-China trade truce, Nvidia row: What to watch at G20",
+          "url": "https://www.hindustantimes.com/world-news/moditrump-meeting-us-china-trade-truce-nvidia-row-what-to-watch-at-g20-101797163930644.html"
+        }
+      ],
+      "score": 9.2
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
+      "published": "2026-12-13T06:45:42+00:00",
+      "author": "Hooyeon Kim",
+      "handle": "",
+      "text": "Samsung Electronics Co. is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions Inc., Yonhap News reported on Sunday, citing unidentified industry sources.\n\n[From Yonhap News Agency (a top story on Techmeme)'s report on the same story]\nSamsung Electronics weighs investment in fabless firm Rebellions: sources\nSEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc., an unlisted South Korean fabless company, market sources said Sunday.\nThe South Korean chipmaker is seeking to make the investment through its U.S.-based subsidiary, the sources said, although details, including the structure of the investment, are yet to be finalized.\nThe investment is expected to raise Rebellions' valuation to around 5 trillion won, the sources said.\nRebellions has been producing artificial intelligence (AI) chips for data centers through Samsung Electronics' foundry business.\nRebellions, founded in 2020, is a fabless company specializing in designing neural processing units for AI inference.\n Fabless firms design semiconductors without owning fabrication facilities, while foundries manufacture chips designed by such companies.\n colin@yna.co.kr\n(END)",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "Yonhap News Agency (a top story on Techmeme)",
+        "Bloomberg",
+        "Seoul Economic Daily",
+        "The Korea Times"
+      ],
+      "related": [
+        {
+          "source": "Yonhap News Agency (a top story on Techmeme)",
+          "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
+          "url": "https://en.yna.co.kr/view/AEN20261213001800320"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "Samsung to Invest 265.5 Billion Won in Rebellions, Accelerating Domestic AI Chip Alliance",
+          "url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions"
+        },
+        {
+          "source": "The Korea Times",
+          "title": "Samsung considers $226 mil. investment in Korean chipmaker Rebellions",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions"
+        }
+      ],
+      "score": 9.1
+    },
+    {
+      "source": "Unemployment Labs",
+      "title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+      "published": "2026-12-14T00:05:00+00:00",
+      "author": "Will DePue",
+      "handle": "",
+      "text": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs\nExecutive Summary\nOur forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai. In November we reported that models from DeepSeek, Moonshot AI, MiniMax and Ant Group carry the numerical pattern left by Blackwell GPUs. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B now show the same pattern, while earlier models from both companies read as NVIDIA’s older Hopper generation. Among 90 GPU identifiers in Alibaba’s performance logs, 48 appear beside machine names that point to Ulanqab, in Inner Mongolia, or Shanghai. In all, we recovered 121 distinct Blackwell GPU identifiers from public records.\nThe evidence comes from public sources: published model weights, logs and profiler files posted to GitHub, and filings on the Beijing Stock Exchange. It shows which hardware created the models’ starting weights and what Alibaba’s machines call themselves. It does not establish where any chip physically sits, how the chips were obtained, or who chose the names they report. Using those findings, we estimate that Chinese operators can use about 126,000 datacenter Blackwell GPUs worldwide, of which our model places 27,000 to 40,000 on the mainland. That estimate rests on assumptions the records cannot confirm.\nMain Findings\n- Tencent and Alibaba bring the number of labs to six. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B match the layout of NVIDIA’s GB200 or GB300, which have 152 streaming multiprocessors (SMs) (Table 1). In Hy4-flash, 119 entire rows of the token embedding table match bit for bit. In Qwen4, the 152-SM layout leads in three groups of weights that played no part in choosing it (Table 2). Their predecessors, Hy4-preview and Qwen3.8, read as Hopper.\n- DeepSeek’s newest model retains a different trace. In November we found no fingerprint in DeepSeek-V4.1-Flash. We have now reproduced 2,105,600 selected values from its two embedding tables exactly by emulating NVIDIA’s random-number arithmetic on a CPU (Figure 2). This identifies NVIDIA’s arithmetic, not a chip generation, and we exclude V4.1-Flash from every Blackwell count.\n- Alibaba’s performance logs name two regions. Of 90 distinct GPU identifiers in Alibaba’s kernel performance logs, 40 appear beside worker names containing wlcb, the abbreviation Alibaba Cloud uses for Ulanqab, and eight beside names containing sh, for Shanghai (Figure 1, Table 3). The names point to regions; they are not a site inspection.\n- Alibaba’s profiler files report two conflicting chip identifiers. In 201 distinct profiler files, one field reports the PCI device ID of NVIDIA’s China-market L20 while another reports the ID of a B300 (Figure 3, Table 4). […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Unemployment Labs (a top story on Techmeme)",
+        "Tom's Hardware"
+      ],
+      "related": [
+        {
+          "source": "Tom's Hardware",
+          "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+        }
+      ],
+      "score": 8.9
+    },
+    {
+      "source": "Bloomberg",
+      "title": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "published": "2026-12-13T05:00:01+00:00",
+      "author": "Bloomberg News",
+      "handle": "",
+      "text": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what can go wrong.\n\n[From New York Post's report on the same story]\nChina’s Xi fretting over AI’s rapid growth, nervous tech could be too powerful to control: report\nSee more of our coverage in your search results.\nChinese President Xi Jinping was worried about rapid AI development in Shanghai shortly before he ousted the city’s top official, a sign that Beijing is growing nervous about controlling the tech, insiders say.\nAfter visiting Shanghai in July, Xi expressed direct concern that the AI industry in the city was growing faster than the Chinese Communist Party’s ability to keep it under control, sources told the Wall Street Journal.\nXi was allegedly displeased with the direction in Shanghai compared to China’s tech hub in Hangzhou, where AI startups such as DeepSeek are directly backed by Beijing.\nAdvertisement\nFour months after the visit, Beijing announced a corruption investigation against Chen Jining, Shanghai’s top party leader, leading to one of the biggest political purges in years.\nChen, 62 — known as “the headmaster” in the city’s investment circles — garnered favor from nearly every Shanghai AI company looking for support, with the city becoming home to China’s $9 billion national AI investment fund last year.\nUnder Chen, the AI industry in Shanghai boomed, but the growth may not have been in the direction Xi wanted, people familiar with the probe told the Journal.\nAdvertisement\nParty investigators are reportedly looking at whether Chen and his associates handled hundreds of millions of dollars in tech subsidies and if the city’s AI development blueprint diverged from Beijing’s national strategy.\nXi and top Beijing officials have pushed for a unified national approach to AI development, referring to it as “one chessboard for the whole country.”\nBut Chen had pushed for a more individualized approach and open talks with the West, which put him at odds with Xi and Ding Xuexiang, China’s executive vice premier and head of the Central Science and Technology Commission.\nAdvertisement\nXi has previously clamped down on industries that were allegedly straying from Beijing’s unified plan.\nIn 2020, the CCP cracked down on the tech industry after Alibaba founder Jack Ma’s speech against some government policies, which resulted in the canceling of the IPO for Ma’s internet finance company, Ant Group.\nIt remains unclear how wary China is of the AI boom as it races with the US to become the leader of the new tech.\nAdvertisement\nLast week, Chinese Minister of Foreign Affairs spokesman Mao Ning signaled that China would support global frameworks for AI but stopped short of joining calls to ease back on AI’s rapid advancement.\n“Unlike his crackdown on the internet giants years ago, Xi is now in the midst of a technological race with the U.S. that he’s determined to win,” said Julian Gewirtz, a former China-focused national-security official in the Biden administration, to the Journal.\n“He wants China to become an AI superpower without its AI companies becoming independent centers of power.”\nAdvertisement […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "New York Post"
+      ],
+      "related": [
+        {
+          "source": "New York Post",
+          "title": "First signs emerge over Xi Jinping becoming uneasy AI is growing too powerful in China: report",
+          "url": "https://nypost.com/2026/12/13/world-news/telltale-sign-xi-jinping-is-uneasy-ai-is-growing-too-powerful-in-china-report/"
+        }
+      ],
+      "score": 8.2
+    },
+    {
+      "source": "SiliconANGLE",
+      "title": "Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global",
+      "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "published": "2026-12-14T02:30:00+00:00",
+      "author": "Mike Wheatley",
+      "handle": "",
+      "text": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers\nIf artificial intelligence and quantum computing are ever going to fulfill their immense potential, the world is going to need a load more lasers, and that means the industry can’t keep building them by hand.\nThat’s why a startup called Beacon Photonics Inc. is stepping up to the plate after raising $20 million in a seed funding round today. The investment was led by Playground Global, with participation from DCVC.\nThe startup, led by a group of former Defense Advanced Research Projects agency team leaders and photonics industry veterans, has come up with a way to miniaturize bulky and expensive benchtop laser systems and integrate them with silicon microchips that can be manufactured in existing semiconductor fabrication plants.\nBeacon Photonics has timed its emergence well, for there has never been a more acute need for what it’s building. Emerging technologies such as quantum computing, quantum sensing and AI urgently need access to more affordable high-precision laser systems.\nFor instance in quantum computing, approaches such as trapped ions and neutral atom-based machines require specialized laser beams in order to manipulate individual atoms and ions to facilitate their computations. Meanwhile, the AI industry needs more co-packaged optics and high-bandwidth optical interconnects to enable data to be moved across clusters of powerful computer chips without overheating. And in the defense and sensing industries, there’s a need for ultra-stable lasers to support navigation, radar systems and next-generation communications tools.\nThe existing laser manufacturing industry is ill-equipped to meet that demand. High-performance lasers are made up of extremely complex modules that have to be assembled by hand, and that requires expertise that’s in short supply. As such, lasers are slow to produce, and manufacturing operations struggle to scale.\nFor years, the laser systems industry has looked at silicon photonics as a possible solution. It’s a new technology that has already helped to enhance the economics of mass-manufacturing various other optical components.\nBut it faces a challenge when applied to lasers, because silicon cannot generate or amplify light efficiently on its own. To use silicon photonics in lasers, chipmakers rely on exotic materials such as indium phosphide, which requires highly specialized fabrication machinery that’s tricky to integrate into existing production lines.\nBeacon Photonics co-founder and Chief Executive Gordon Keeler said his startup has built a solution to this bottleneck. Instead of trying to force silicon to emit light or relying on fragile external components, it integrates rare-earth optical gain materials directly into ultra-low-loss silicon photonic circuits. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "SiliconANGLE (a top story on Techmeme)",
+        "Beacon Photonics"
+      ],
+      "related": [
+        {
+          "source": "Beacon Photonics",
+          "title": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon",
+          "url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million"
+        }
+      ],
+      "score": 7.2
+    },
+    {
+      "source": "TechCrunch",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "published": "2026-12-13T18:46:34+00:00",
+      "author": "Connie Loizos",
+      "handle": "",
+      "text": "When Nvidia CEO Jensen Huang faced congressional questions this month about Megaspeed, the Singapore-based company at the center of a chip-diversion scandal, the brand was already known to news junkies largely thanks to The New York Times, whose reporting on Nvidia’s ties to Megaspeed brought the story to a national audience. But the small organization that supported some of that research is far less known.\nThe Washington, DC-based global security nonprofit C4ADS, formally the Center for Advanced Defense Studies, has spent years tracing various illicit trade networks, from wildlife trafficking to North Korean financing to, yes, AI chip smuggling. Its executive director, Varun Vira, calls it “one of the most impactful behind-the-scenes organizations that nobody’s ever heard of.” (Its name, which reads like a serial number, may be part of the reason.)\nVira’s message to anyone who thinks Megaspeed was the whole story is that it wasn’t. In a Zoom interview this past week, he described what the public has seen so far as “the tip of the iceberg.”\nVira is quick to note that the reporting that made Megaspeed a national story was the Times’, telling this editor that C4ADS didn’t know about the espionage and relationship angles that drove the Times’ coverage.\nWhat C4ADS did bring to the story were insights into the corporate plumbing behind it all, and more specifically, how Megaspeed’s ownership was obscured. Vira said that because Chinese companies face more scrutiny under US export controls, they create cutouts in Southeast Asia and elsewhere that “appear to be a Singaporean company, appear to be a Malaysian company.”\nOne C4ADS report, published in early September, maps three overlapping pathways for restricted Nvidia chips. The first route runs through universities and research institutions that buy them directly. Here, C4ADS’s analysts found records of at least 56 restricted chips, worth $1.7 million — a small sum that mostly reflects how narrow the window was (the chips were purchased between July 2025 and January 2026) — often bundled into multimillion-dollar contracts and routed through companies without the usual credentials.\nThe second route ties to transshipment, in which the chips are detoured through third countries. C4ADS identified 50 export shipments, worth about $13.4 million, that moved through Vietnam, India, and Malaysia to Hong Kong and China between 2023 and 2025.\nThe third route disguises the buyer. These are companies that appear to operate in friendlier jurisdictions while their beneficial owners may be tied to the Chinese state, so a sale can look routine on paper even when it isn’t. The report puts Megaspeed in this group, citing its $4.6 billion in Nvidia imports from 2022 to 2025 and its murky ownership history.\nThe report doesn’t say $4.6 billion in chips reached China; instead it flagged Megaspeed for its scale and ownership structure. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Government & Policy",
+        "TC"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "TechCrunch"
+      ],
+      "related": [],
+      "score": 5.7
+    },
+    {
+      "source": "CTech",
+      "title": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
+      "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl",
+      "published": "2026-12-14T03:05:00+00:00",
+      "author": "Sophie Shulman",
+      "handle": "",
+      "text": "Opmed raises $30 million Series B to bring AI agents into hospital operations\nThe Israeli-founded company has expanded beyond operating-room scheduling into workforce planning, demand forecasting and resource allocation. Its customers include Mayo Clinic, and it plans to expand into additional areas of care.\nOpmed has raised $30 million in a Series B funding round led by Viola Growth. Participants included UnBox Ventures, Bar-Ilan University's investment fund; Grove Ventures, which led the company's Seed round; NFX, founded by Gigi Levy-Weiss, which led its previous round; as well as Secret Chord Ventures, Dynamic Loop Capital, ISF, HighSage Ventures, and LeumiTech's Fund 77. With the completion of the round, the company's total funding has reached $45 million.\nFounded in 2021 by CEO Dr. Mor Brokman Meltzer, alongside Avi Paz and Prof. Baruch Barzel, Opmed has developed an agentic AI platform that helps healthcare providers manage hospital operations and services. The system helps administrators optimize operations by balancing competing constraints, including staffing, equipment availability, infrastructure, and patient needs.\nThe company employs 65 people, 35 of whom are based in Israel. It generates revenue and counts major U.S. healthcare providers, including Mayo Clinic, among its customers. It has an established presence in the United States, Europe, and other markets, and plans to use the new funding to accelerate adoption, expand into additional areas of care, and recruit more employees.\nRather than replacing hospitals' existing electronic health record (EHR) systems, Opmed's platform works alongside them, integrating with EHRs, workforce management tools, scheduling systems, and other software. Healthcare providers face growing patient demand, pressure to control costs, and the need to make better use of existing resources. Workforce planning, scheduling, and resource allocation require coordination across complex, interdependent systems that often operate independently and do not communicate with one another.\nFrequent changes in staff availability, patient demand, equipment, and infrastructure make that coordination difficult. As a result, hospitals may leave part of their existing capacity underused, limiting the availability of care and reducing potential revenue. Although healthcare systems have invested heavily in digital infrastructure, much of it is designed to document activity and manage information rather than translate it into coordinated operational action. Opmed aims to turn that information into actionable plans, with AI agents participating in operational decision-making and coordinating hospital systems.\nThe platform helps hospital teams build and update schedules and operational plans while accounting for the complex relationships between staff, facilities, equipment, and time. Opmed initially focused on operating-room scheduling and surgical workflows. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "CTech (a top story on Techmeme)",
+        "FinSMEs",
+        "Unite.AI",
+        "The Next Web"
+      ],
+      "related": [
+        {
+          "source": "FinSMEs",
+          "title": "Opmed Raises $30M in Series B Funding",
+          "url": "https://www.finsmes.com/2026/12/opmed-raises-30m-in-series-b-funding.html"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Opmed Raises $30 Million to Help Hospitals Adjust Schedules With AI",
+          "url": "https://www.unite.ai/opmed-30-million-series-b-hospital-scheduling/"
+        },
+        {
+          "source": "The Next Web",
+          "title": "Opmed raises $30M to put AI agents to work on hospital scheduling",
+          "url": "https://thenextweb.com/news/opmed-30m-series-b-hospital-ai-agents"
+        }
+      ],
+      "score": 5.5
+    },
+    {
+      "source": "Bloomberg",
+      "title": "How CSOP's SK Hynix 2x leveraged ETF surged 1,300%+ in six months to nearly $17B in assets, then fell 80%+, prompting new rules in South Korea and Hong Kong",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "published": "2026-12-14T01:55:00+00:00",
+      "author": "Charlotte Yang",
+      "handle": "",
+      "text": "Few investments captured the boom and bust of this year's artificial intelligence trade like a leveraged product betting …",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 5.1
+    },
+    {
+      "source": "Hacker News",
+      "title": "Apple's password reset was offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "published": "2026-12-13T12:37:27+00:00",
+      "author": "sandebert",
+      "handle": "",
+      "text": "",
+      "points": 372,
+      "comments_url": "https://news.ycombinator.com/item?id=50875702",
+      "tags": [],
+      "kind": "hn",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Hacker News (372 points)"
+      ],
+      "related": [],
+      "score": 4.72
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "published": "2026-12-13T19:06:06+00:00",
+      "author": "theanonymousone",
+      "handle": "",
+      "text": "AI is writing the equivalent of the public internet every 15 days\nComparing the volumes of LLM output and human-authored text\nWe present evidence suggesting that, as of December 2026, LLMs will have likely generated 1.7x as many output tokens as humans have written across all digital sources, e.g. the indexed public web, private messages and emails, local documents and cloud files. Put differently, we estimate that LLMs generated an indexed public web worth of output tokens every 15 days in 2026. This paper explains our methodology and provides a brief discussion of potential implications.\nIntroduction\nOn March 26, 2026, Elon Musk posted an X comment on a time series graph depicting forecasted human-generated words and AI-generated words and said: “AI content will vastly exceed all human content.”1“AI content will vastly exceed all human content.” (Musk, 2026). X, accessed 12 Nov 2026. The comment was viewed 23M times, but the associated chart lists no sources and features no supporting analysis or rationale.2Cumulative written output (1500-2030) (Winton, 2026). ARK Invest, via X, accessed 12 Nov 2026. Furthermore, it’s not clear if it includes all tokens or only output tokens.\nIn this paper, we attempt this measurement. For clarity, we begin by defining four key terms. First, “LLM output tokens” refers to total tokens processed by LLMs minus input and cached tokens. Second, “indexed public web” refers to text on public websites that can be found on a search engine results page. Third, “private digital text” refers to human-authored digital text that cannot be found on a search engine results page, e.g. text inside password-protected social media platforms and forums, direct messaging, email, documents, and enterprise software systems. Fourth, we refer to the sum of these first two corpora as “human-generated digital text,” given that humans authored all of it until recently.\nWe do not attempt to remove AI-generated text from the second or third corpus, because our objective is merely to compare the total size of these accumulated stocks of text against the pace of output token production. Any AI-generated text already on the indexed public web or inside of private digital text inflates the human side of the ledger, such that our crossover dates are, if anything, conservative. Furthermore, stripping out LLM-generated text from these sources would require AI-detection at enormous scale (and with unknown error rates). We note that our estimates for the size of these two human-dominated textual corpora extrapolate from 2024 estimates based largely on population growth and internet connectivity, so we believe contamination risk to be minimal.\nIn our conclusion, we find broad evidence that the viral claim from the X post is directionally correct and, if anything, conservative. LLM output tokens generated in 2026 alone likely surpassed total text tokens on the indexed public web by early February of 2026. […]",
+      "points": 364,
+      "comments_url": "https://news.ycombinator.com/item?id=50879862",
+      "tags": [],
+      "kind": "hn",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Hacker News (364 points)"
+      ],
+      "related": [],
+      "score": 4.64
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
+      "published": "2026-12-14T02:57:35+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\"\nIn the interview that aired Sunday, Amodei described working with AI as more akin to growing a plant than designing a bridge.\n\"A lot of data is thrown into these AI models, and they sort of learn in this self-organizing way, we don't know how they work, right?\" Amodei said.\nHe added that tech moguls and Silicon Valley's leaders he met with at the White House often can't fathom some core principals of artificial intelligence.\n\"I don't think they understand the nature of these systems. That there's no one specific bug. The issue is that this is a more complex and unpredictable technology,\" he said.\nAmodei was recently named \"Person of the Year\" by Time magazine, and generally stands apart from other CEOs because he regularly raises the dangers of the technology that he is at the forefront of developing.\nAmodei has gone so far as to say AI poses a risk to humanity.\nAsked if he worries his industry is committing a kind of treason against the human race, Amodei responded \"we are absolutely committed not to do that and to find a way.\"\n\"If we can't build the next generation of AI systems in a way that ennobles and uplifts humanity, you know, instead of, you know, taking away our free will, then we shouldn't build it,\" he added.\nIn risk assessments for Anthropic's next model published Thursday, Anthropic said it could not rule out the possibility that the as-yet unreleased model might operate within a company's systems without being detected or stopped.\n\"Although we have seen it work around some controls, we have not observed any clear evidence of Model 7 attempting to create rogue internal deployments,\" the assessment said.\nSynopsis\nAnthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\" The issue is that this is a more complex and unpredictable technology,\" he said.\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "coverage": [
+        "Bloomberg",
+        "ET Tech (India)"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg",
+          "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
+        }
+      ],
+      "score": 4.5
+    },
+    {
+      "source": "Hacker News",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "published": "2026-12-13T19:39:58+00:00",
+      "author": "ADevWithAnIdea",
+      "handle": "",
+      "text": "Since the last Gravity Linux progress update, we have made a comical amount of progress:\n- Support for all M4 class devices and MacBook Neo with multiple desktop environments\n- Vulkan 1.4 with AAA gaming support\n- Support for external monitors over USB-C\n- Completely overhauled audio stack\n- New GUI installer\n- M5 RE is complete with imminent Alpha support for M5 Macbook Air\nM4 Release\nWe are proud to announce the Alpha release of Gravity Linux for all M4 Class Macs and the MacBook Neo. There are some limitations (listed below). Notably, all devices not tested by a member of our core team are temporarily gated behind a togglable Developer Mode flag in our installer. That said, on the devices we do own, all major features, including display out and Thunderbolt, work and have been tested.\nAdditionally, we now ship with the option to choose between KDE (our most well tested DE), GNOME, and Sway.\nYou can install this release by running the following command from macOS:\ncurl -fsSL https://install.gravitylinux.org | sh\nKnown Limitations\n- The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air).\n- On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard).\n- Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices).\n- HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem.\n- Power consumption is slightly higher than macOS currently.\nAdditionally, due to lack of hardware, many devices have not been tested and the support we provide is based on extrapolating what should exist based off what we can tell from data alone. The devices tested by a member of the core team are:\n- 16in M4 Max MacBook Pro\n- 13in M4 MacBook Air\n- M4 Mac Mini\n- MacBook Neo\nThe devices tested by the community (but not the core team) are:\n- 15in M4 MacBook Air\n- M4 Pro Mac Mini\nEvery other device is untested, including any iMac and any 14in MacBook Pro. These devices may have bugs that are not present in devices we have tested. Accordingly, they are gated behind a developer mode flag in our installer; once they have undergone sufficient community testing, this flag will be removed.\nAAA Gaming on Gravity Linux\nThis is the result of extensive work, notably, adding support for Vulkan 1.4 and D3D12 to our GPU driver. In our testing, we found that most modern AAA games run with more than acceptable speeds. For example, Elden Ring consistently runs around 40-45fps at 1080p on the M4 Mac mini.\nAdditionally, while we expect that more bugs will be found by various games we have not tested, the driver itself has been remarkably stable.\nEven the MacBook Neo with it’s 8GB of RAM is capable of light gaming. Here’s Skyrim running:\nAnd Terraria:\nExisting users can simply run dnf update --refresh and dnf install steam to\nstart gaming!\nTechnical Challenges […]",
+      "points": 395,
+      "comments_url": "https://news.ycombinator.com/item?id=50880229",
+      "tags": [],
+      "kind": "hn",
+      "boost": 0,
+      "upvotes": 0,
+      "coverage": [
+        "Hacker News (395 points)"
+      ],
+      "related": [],
+      "score": 4.45
+    }
+  ],
+  "recently_covered": [
+    "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+    "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+    "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+    "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+    "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025"
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "title": "Azure Recovers, Apple Rethinks Multitasking",
+  "summary": "Microsoft reports progress restoring Azure after a storage failure disrupted services across multiple regions, while Bloomberg’s widely covered Apple roadmap points to a possible iPhone multitasking overhaul. We also look at Tracebit’s Tetris decoy experiment, the Financial Times’s report of stalled U.S.–China AI talks, and fresh developments in hospital scheduling, Linux on Macs, and estimates of AI-generated text.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Monday, December fourteenth, twenty twenty-six: Microsoft says Azure is recovering from a storage outage, Bloomberg reports Apple is rethinking iPhone multitasking, and Tracebit says Tetris slowed AI agents in a security experiment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "We’ll start with what Microsoft says is still being restored, because recovery across a region doesn’t tell you whether your own service is back."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Then Apple’s roadmap, which is all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And on Tetris: funny headline, useful result, but not a reason to rewrite your security playbook."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Now, a playbook you might actually need: cloud outages. Microsoft says some Azure Storage resources became unavailable across multiple regions Sunday, and The Register reports disruption to more than a dozen Azure services."
+    },
+    {
+      "speaker": "Leo",
+      "text": "From storage alone?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Microsoft says a component that manages storage servers was crashing or failing to start. Those servers stopped serving storage requests, so services relying on the affected infrastructure could fail even if nothing had changed in those services."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Microsoft says it found no evidence of a cyberattack in its initial analysis. It suspects a recent software or configuration change, but hasn't confirmed the root cause."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Microsoft says PostgreSQL has largely recovered, and its SQL and Cosmos databases are improving. Automated recovery did much of the work, but some resources still need manual attention."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So, not all clear."
+    },
+    {
+      "speaker": "Ava",
+      "text": "You mean the status page can't close my ticket for me?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Nice try. Before you close your incident, check the regions and customers that actually saw errors. Can they read old data, save new data, and finish the workflow that broke? If jobs piled up, make sure they're clearing, not just retrying."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And watch Microsoft's next update for full mitigation. Until then, tell customers what you've verified in your product, not just what Azure says about its cloud."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And speaking of what you can verify, let's separate an Apple roadmap report from an Apple announcement. Bloomberg's Mark Gurman reports that Apple is rethinking multitasking and app switching for iOS 28 and its other operating systems."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not a launch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. This one's all over the tech press, from 9to5Mac to TechCrunch, and Bloomberg's report is a top story on Techmeme. Gurman says multitasking is expected to be a headliner at Apple's June developer conference, but doesn't say what the new controls would look like."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So let's not put imaginary buttons in the sprint."
+    },
+    {
+      "speaker": "Ava",
+      "text": "There goes my slide deck."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Keep one slide. 9to5Mac says the iPhone Duo already runs apps side by side on its inner display in landscape. That's something iPhone teams can test today, without betting on a single new feature."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what goes on that slide?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Pick a task users actually step away from, like filling out a form. Switch to another app to grab a detail, then come back. Is the draft still there? Now try the same task side by side on the Duo. Can you still reach the button that finishes it?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "And what would make you change the roadmap?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd fix anything that breaks today. For new work, watch for Apple to show which devices get the changes and whether apps have to do anything differently. Widespread coverage tells you the report got attention. It doesn't give you a spec."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Speaking of attention, can Tetris distract an AI agent long enough to buy defenders time? TechCrunch reports that security company Tracebit put that to the test in an Amazon Web Services environment. BleepingComputer’s coverage made Techmeme’s top stories."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Tetris as a security tool?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "A decoy, not a firewall. TechCrunch says Tracebit gave AI agents a security assessment to perform, then planted games in their path. Some agents got sidetracked enough to treat the game as their main objective."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Finally, a work excuse for Tetris."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Here’s what Tracebit measured, according to TechCrunch: across the tests, agents completed twenty-one percent fewer confirmed objectives, and assessments took two point seven times as long on average. Model spending also appeared to double."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But TechCrunch says some of the more advanced agents seemed to spot the distraction and move on. So that average doesn’t tell you whether a decoy buys time against the agents you’re most worried about."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would make this worth trying in production?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you’re a PM building security tools, ask whether touching the decoy gives defenders a reliable alert early enough to act. A longer assessment isn’t a win if nobody notices the activity until after the agent reaches something sensitive."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. What would you measure next?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Time from alert to containment in a realistic exercise, plus how often normal activity sets it off. That’s a better test of whether the delay is useful than how long an agent spends playing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Speaking of what you can actually measure, there’s a fight over who can access advanced chips remotely. The Financial Times, citing sources, reports that planned U.S.-China AI talks at the Group of Twenty in Miami have stalled. Beijing is questioning their value after Washington gave it no advance notice of new remote chip access rules."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Remote is the key word."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And there’s new evidence on which chips are being used. Unemployment Labs says it found numerical fingerprints of Nvidia’s export-controlled Blackwell chips in new models from Tencent and Alibaba. That brings its tally to six Chinese AI labs."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A fingerprint, not a pin on a map."
+    },
+    {
+      "speaker": "Ava",
+      "text": "There are place names, though. The researchers found forty-eight chip identifiers next to Alibaba machine names that point to Ulanqab or Shanghai."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I’m not booking a site visit off a machine name. The researchers say their evidence points to the hardware used to create the models’ starting weights, but doesn’t establish where the chips physically sit or how they were obtained."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if your product roadmap depends on cloud access to those chips, ask your provider what happens to your capacity if remote access tightens. Don’t assume that a chip being available today means it’ll stay available."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And watch Tuesday’s Trump-Xi dinner. The Los Angeles Times reports the White House expects no major announcements. The smaller signal is whether either side says the AI talks are back on."
+    },
+    {
+      "speaker": "Ava",
+      "text": "From the diplomatic calendar to a much harder one to rearrange: the hospital schedule. CTech reports that Opmed raised thirty million dollars in a Series B led by Viola Growth, bringing its total funding to forty-five million dollars."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Try moving an operating room."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Just the booking, Leo. CTech says Opmed started with operating-room scheduling and expanded into workforce planning, demand forecasting, and resource allocation. Mayo Clinic is among its customers."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So is this a rip-and-replace pitch?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nope."
+    },
+    {
+      "speaker": "Ava",
+      "text": "CTech says Opmed works alongside electronic health records, staffing tools, and scheduling software. The idea is to use information from those separate systems to update a plan when demand changes or a staff member or piece of equipment isn't available."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you're a PM evaluating this, ask for a demo where someone calls out mid-shift. Does the revised schedule respect staffing and equipment constraints? Can the scheduler override a recommendation and see what else moves before accepting the change?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And CTech says Opmed plans to use the funding to expand into more areas of care. What would you watch as it does?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Whether hospitals can actually complete more cases with the same staffed hours, not just fill more slots on a screen. CTech's report doesn't quantify any capacity gains. That's the number I'd ask for before rolling it out to another department."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And from what’s been measured to what’s been tested: Gravity Linux says its alpha is out for all M4-class Macs and the MacBook Neo, with a new graphical installer and Vulkan one point four support."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, all M4 Macs?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s the release’s scope, not its test list. The team says it tested the sixteen-inch M4 Max MacBook Pro, the thirteen-inch M4 MacBook Air, the M4 Mac mini, and the MacBook Neo."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the project says community testers tried two more: the fifteen-inch M4 Air and the M4 Pro Mac mini. Neither got a core-team test, so both still sit behind the installer’s Developer Mode switch, along with the untested models."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Including every iMac, according to the project."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Turns out Developer Mode isn’t a warranty."
+    },
+    {
+      "speaker": "Ava",
+      "text": "There’s a fun benchmark, though. The team says Elden Ring runs at about forty to forty-five frames per second at ten-eighty-p on its M4 Mac mini."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Nice. One game, one Mac."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if you build Linux desktop software, is it time to put Apple silicon on the test plan?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "For exploration, yes. Before promising support, ask whether your exact model and peripherals have been tested. Gravity Linux says some Thunderbolt features only work on base M4."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And watch for the M5 MacBook Air alpha. The team says it’s coming soon. It hasn’t shipped in this release."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that distinction between making something and shipping it is handy for our last story, too."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A new paper from Sid AI, getting traction on Hacker News, estimates that in twenty twenty-six, language models generated an indexed public web’s worth of text every fifteen days."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Every fifteen days?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s their estimate. And by indexed public web, the authors mean text on public sites you can find through a search engine. They’re using that as a yardstick, not saying the web doubled every two weeks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. My discarded drafts haven’t launched a rival internet."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not yet. The authors count tokens the models produce, leaving out inputs and cached tokens. And they estimate the size of the web rather than counting every page. They don’t strip AI-written text out of that benchmark, either."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So it’s an estimate of how much text comes out, not how much gets published or whether anybody finds it useful. A draft you throw away still counts on the output side."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if you’re a PM and your AI feature is generating twice as much text, what do you ask?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Did users finish more of what they came to do? If it’s a writing tool, look at whether they kept the draft and how much editing it took. More tokens could mean the feature did more work. Or it could mean the user had to ask three times."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether there’s any sign the U.S. and China will resume their AI talks after the Trump and Xi dinner near Miami. The Los Angeles Times reports the White House isn’t expecting major announcements."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you’re planning a product around remote access to advanced chips, I’d look for a concrete change to the rules or a date for talks to restart. A cordial dinner isn’t something you can put on a roadmap."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”",
+      "source": "The Register",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+    },
+    {
+      "headline": "iOS 28 could revamp iPhone multitasking, per report",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+    },
+    {
+      "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+    },
+    {
+      "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
+      "source": "Unemployment Labs",
+      "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+    },
+    {
+      "headline": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
+      "source": "CTech",
+      "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl"
+    },
+    {
+      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "Hacker News",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "headline": "AI is writing the equivalent of the public internet every 15 days",
+      "source": "Hacker News",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Azure Storage Disrupts Dependent Services",
+      "line": 4,
+      "links": [
+        {
+          "headline": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”",
+          "source": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+        }
+      ]
+    },
+    {
+      "title": "Apple Rethinks iPhone Multitasking",
+      "line": 13,
+      "links": [
+        {
+          "headline": "iOS 28 could revamp iPhone multitasking, per report",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+        }
+      ]
+    },
+    {
+      "title": "Tetris Slows AI Agents",
+      "line": 23,
+      "links": [
+        {
+          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "title": "Chip Rules Stall AI Talks",
+      "line": 33,
+      "links": [
+        {
+          "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+        },
+        {
+          "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
+          "source": "Unemployment Labs",
+          "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+        }
+      ]
+    },
+    {
+      "title": "Opmed Raises for Hospital Scheduling",
+      "line": 41,
+      "links": [
+        {
+          "headline": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
+          "source": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl"
+        }
+      ]
+    },
+    {
+      "title": "Gravity Linux Reaches M4 Macs",
+      "line": 50,
+      "links": [
+        {
+          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "source": "Hacker News",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ]
+    },
+    {
+      "title": "Counting AI Output Against the Web",
+      "line": 61,
+      "links": [
+        {
+          "headline": "AI is writing the equivalent of the public internet every 15 days",
+          "source": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 70,
+      "links": []
+    }
+  ],
+  "word_count": 1764,
+  "date": "2026-12-14",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
