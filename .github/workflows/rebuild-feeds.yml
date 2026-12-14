@@ -42,3 +42,26 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # What podcast apps actually see: the newest episodes in each live feed.
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check live feeds
+        run: |
+          sleep 30
+          for f in feed.xml breaking/feed.xml; do
+            url="https://dravcon.github.io/Xpodcast/$f?nocache=$(date +%s)"
+            {
+              echo "### $f"; echo '```'
+              curl -sSL "$url" | python3 -c "
+          import sys, xml.etree.ElementTree as ET
+          ch = ET.fromstring(sys.stdin.read()).find('channel')
+          print('show:', ch.findtext('title'))
+          for it in ch.findall('item')[:3]:
+              print(it.findtext('guid'), '|', it.findtext('pubDate'), '|', it.find('enclosure').get('url').rsplit('/', 1)[-1], '|', it.findtext('title'))
+          "
+              echo '```'
+            } | tee -a "$GITHUB_STEP_SUMMARY"
+          done
