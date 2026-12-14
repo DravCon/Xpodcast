@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "title": "Astra animates, Codex builds a town",
-  "summary": "Simon Willison opens up Astra’s animation pipeline, and a first-time game developer uses an old Echo Dot to build a playable version of his hometown. We unpack what the “public web every fifteen days” estimate actually counts and what drives forecasts of superhuman AI. Then we look at coding agents that record their own demos, incremental memory safety for C and C plus plus, Linux gaming on M4 Macs, and a way to keep open-weight model torrents from splitting their swarms.",
+  "title": "Astra’s Pelican and the Dim Software Factory",
+  "summary": "Simon Willison opens up Astra’s bizarre pelican video and finds six generated images, a custom animation engine, and a surprise from ChatGPT memory. We look at where longer model runs pay off, how software teams can stop mistakes before they compound, and what proposed open-weight rules could mean for research. Plus, a video assistant that starts preparing its answer before it needs to speak.",
   "stories": [
     {
       "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -9,24 +9,14 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "source": "Hacker News",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+      "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
     },
     {
-      "headline": "AI is writing the equivalent of the public internet every 15 days",
-      "source": "Hacker News",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-    },
-    {
-      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-      "source": "Exponential View (Azeem Azhar)",
-      "url": "https://www.exponentialview.co/p/ev-614"
-    },
-    {
-      "headline": "Memory safe C and C++, checked at compile time",
-      "source": "Hacker News",
-      "url": "https://safe-c-project.github.io/"
+      "headline": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     },
     {
       "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -34,94 +24,86 @@
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
     },
     {
-      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "source": "Hacker News",
-      "url": "https://gravitylinux.org/blog/m4-release/"
+      "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
     },
     {
-      "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "source": "Hacker News",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    },
+    {
+      "headline": "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"
+    },
+    {
+      "headline": "How US and Chinese LLMs Build on Each Other",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+    },
+    {
+      "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15490"
+    },
+    {
+      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-614"
+    },
+    {
+      "headline": "🔥 The bad news years of artificial intelligence",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
+    },
+    {
+      "headline": "Advice for new people in ML",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14.mp3",
-  "bytes": 7518301,
-  "duration_s": 938.5,
-  "published_at": "2026-12-14T03:28:31.626074+00:00",
+  "bytes": 7606811,
+  "duration_s": 949.6,
+  "published_at": "2026-12-14T03:47:40.684785+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
   "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 34.83,
+      "end_s": 34.57,
       "links": []
     },
     {
-      "title": "Astra writes its own animation engine",
-      "start_s": 34.83,
-      "end_s": 136.9,
+      "title": "Astra Builds the Animation Engine",
+      "start_s": 34.57,
+      "end_s": 152.61,
       "links": [
         {
           "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "source": "Simon Willison",
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
         }
       ]
     },
     {
-      "title": "An Echo Dot builds a town",
-      "start_s": 136.9,
-      "end_s": 245.55,
+      "title": "Who Can Stop the Line",
+      "start_s": 152.61,
+      "end_s": 277.43,
       "links": [
         {
-          "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-          "source": "Hacker News",
-          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-        }
-      ]
-    },
-    {
-      "title": "A web’s worth of tokens",
-      "start_s": 245.55,
-      "end_s": 353.58,
-      "links": [
-        {
-          "headline": "AI is writing the equivalent of the public internet every 15 days",
-          "source": "Hacker News",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ]
-    },
-    {
-      "title": "Does AI accelerate its own research?",
-      "start_s": 353.58,
-      "end_s": 468.88,
-      "links": [
-        {
-          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-          "source": "Exponential View (Azeem Azhar)",
-          "url": "https://www.exponentialview.co/p/ev-614"
-        }
-      ]
-    },
-    {
-      "title": "Memory safety without a rewrite",
-      "start_s": 468.88,
-      "end_s": 574.87,
-      "links": [
-        {
-          "headline": "Memory safe C and C++, checked at compile time",
-          "source": "Hacker News",
-          "url": "https://safe-c-project.github.io/"
-        }
-      ]
-    },
-    {
-      "title": "Agents record their own demos",
-      "start_s": 574.87,
-      "end_s": 673.79,
-      "links": [
+          "headline": "Why dim software factories are the way forward",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        },
         {
           "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
           "source": "Simon Willison",
@@ -130,33 +112,89 @@
       ]
     },
     {
-      "title": "Gravity Linux takes on M4",
-      "start_s": 673.79,
-      "end_s": 792.5,
+      "title": "When Astra Should Keep Working",
+      "start_s": 277.43,
+      "end_s": 409.33,
       "links": [
         {
-          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "source": "Hacker News",
-          "url": "https://gravitylinux.org/blog/m4-release/"
+          "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
         }
       ]
     },
     {
-      "title": "One model, one torrent swarm",
-      "start_s": 792.5,
-      "end_s": 911.7,
+      "title": "What Open Weights Share",
+      "start_s": 409.33,
+      "end_s": 555.9,
       "links": [
         {
-          "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-          "source": "Hacker News",
-          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+          "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+        },
+        {
+          "headline": "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"
+        },
+        {
+          "headline": "How US and Chinese LLMs Build on Each Other",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+        }
+      ]
+    },
+    {
+      "title": "A Video Assistant That Waits",
+      "start_s": 555.9,
+      "end_s": 675.55,
+      "links": [
+        {
+          "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15490"
+        }
+      ]
+    },
+    {
+      "title": "Capability Moves Faster Than Adoption",
+      "start_s": 675.55,
+      "end_s": 799.4,
+      "links": [
+        {
+          "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
+        },
+        {
+          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-614"
+        },
+        {
+          "headline": "🔥 The bad news years of artificial intelligence",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
+        }
+      ]
+    },
+    {
+      "title": "Borrow the Goal, Not the Playbook",
+      "start_s": 799.4,
+      "end_s": 915.09,
+      "links": [
+        {
+          "headline": "Advice for new people in ML",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "start_s": 911.7,
-      "end_s": 938.5,
+      "start_s": 915.09,
+      "end_s": 949.58,
       "links": []
     }
   ]

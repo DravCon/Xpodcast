@@ -1,406 +1,366 @@
 {
-  "title": "Astra animates, Codex builds a town",
-  "summary": "Simon Willison opens up Astra’s animation pipeline, and a first-time game developer uses an old Echo Dot to build a playable version of his hometown. We unpack what the “public web every fifteen days” estimate actually counts and what drives forecasts of superhuman AI. Then we look at coding agents that record their own demos, incremental memory safety for C and C plus plus, Linux gaming on M4 Macs, and a way to keep open-weight model torrents from splitting their swarms.",
+  "title": "Astra’s Pelican and the Dim Software Factory",
+  "summary": "Simon Willison opens up Astra’s bizarre pelican video and finds six generated images, a custom animation engine, and a surprise from ChatGPT memory. We look at where longer model runs pay off, how software teams can stop mistakes before they compound, and what proposed open-weight rules could mean for research. Plus, a video assistant that starts preparing its answer before it needs to speak.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December fourteenth, twenty twenty-six — Astra writes its own animation engine, an old Echo Dot helps build a playable town, and researchers estimate that AI puts out a searchable web’s worth of text every fifteen days."
+      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December fourteenth, twenty twenty-six. We’re starting with a pelican on a bicycle and the surprisingly elaborate animation engine Astra wrote to put it there."
     },
     {
       "speaker": "Theo",
-      "text": "Puts out, not puts online. That distinction is doing a lot of work."
+      "text": "The pelican’s got a backstory. The benchmark has a sidebar called, wait, was memory on?"
     },
     {
       "speaker": "Maya",
-      "text": "So is the pelican on a bicycle in Simon Willison’s video. The funny part is how it got there."
+      "text": "Then we’ll ask what happens when coding agents write more than anyone can review, and borrow an idea from the factory floor: give somebody the power to stop the line."
     },
     {
       "speaker": "Theo",
-      "text": "Right. Before we give the model credit for the joke, let’s check what it was told."
+      "text": "And when is it actually worth letting a model work longer?"
     },
     {
       "speaker": "Maya",
-      "text": "Well, Simon Willison typed the same thing Matthew Berman had tried: “Make the most AI-slop video you possibly can.” He ran it in a fresh Work session with GPT six point three Astra Ultra."
+      "text": "Simon Willison, the Django co-creator who does hands-on tests of new AI models, asked OpenAI’s GPT six point three Astra Ultra to make the most AI-slop video it possibly could."
     },
     {
       "speaker": "Theo",
-      "text": "And the model took that personally?"
+      "text": "Finally, a benchmark where taste counts against you."
     },
     {
       "speaker": "Maya",
-      "text": "A kitten gets zero likes on its birthday, cries hard enough to flood Dubai, and gets rescued by a muscular pelican on a bicycle."
+      "text": "A kitten gets zero likes on its birthday and cries hard enough to flood Dubai. Then a ridiculously muscular pelican pedals in to save the day. But the interesting bit is how Astra made the video."
     },
     {
       "speaker": "Theo",
-      "text": "Finally, a consequence for low engagement."
+      "text": "Not with Sora?"
     },
     {
       "speaker": "Maya",
-      "text": "But here's the neat part. OpenAI retired Sora earlier this year. Astra made six still images, each with three panels, then wrote a custom C plus plus animation engine to turn them into a thirty-second video."
+      "text": "Nope. OpenAI retired Sora earlier this year. Astra used an image tool to make six stills, each with three panels, then wrote a custom animation engine in C plus plus for the thirty-second clip. The tears are a fluid simulation. The spinning coins and fluttering banknotes are made entirely in code."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, its own engine?"
+      "text": "Okay, the tears got me."
     },
     {
       "speaker": "Maya",
-      "text": "Yep. Willison got the build scripts. There's a fluid simulation for the tears, and the spinning coins and fluttering banknotes are drawn entirely in code."
+      "text": "And Ethan Mollick, the Wharton professor who studies AI at work and in education, showed a different kind of build: a procedurally generated fantasy city that evolves, with an economy, characters, quests, and relationships. In early testing, he found Astra easier to steer than the previous version."
     },
     {
       "speaker": "Theo",
-      "text": "That's the bit I'd steal for a product prototype. Generate the art, put the motion in code, and if the boss says the coins should spin slower, you don't have to regenerate the whole shot."
+      "text": "That’s what’s interesting about both. It’s not just drawing what something looks like. It’s writing rules for what happens next. But one city doesn’t tell us how often you’ll get a working city."
     },
     {
       "speaker": "Maya",
-      "text": "Right. But about that pelican: that's Willison's signature image-generation test. ChatGPT's memory quietly slipped that detail into the conversation, along with a bunch of other personal context."
+      "text": "And one fresh chat doesn’t make a clean test. A pelican on a bicycle is Willison’s signature image benchmark. He briefly wondered if the model had learned that in training. Turns out ChatGPT’s memory had slipped it into the session without him asking."
     },
     {
       "speaker": "Theo",
-      "text": "Ah. Fresh session, not a blank slate."
+      "text": "So the pelican’s a personalized gag, not evidence it independently landed on his favorite test."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. It's a funny Easter egg if you're Simon. But if you're comparing models, how do you know the other one got the same brief?"
+      "text": "Still a good gag."
     },
     {
       "speaker": "Theo",
-      "text": "I'd test twice. With memory off, see if it can still build the animation from the same brief. Then turn memory on and ask whether the personalization actually makes the result better. The pelican and the physics engine don't have to share a grade."
+      "text": "Absolutely. Now turn memory off and run the same prompt a few times. I don’t need the pelican back. I want to know how often I get a playable clip and code I can actually rerun."
     },
     {
       "speaker": "Maya",
-      "text": "Speaking of what counts as a good result: how about whether your kids can get to Grandma and Grandpa's house? That was the test for a first-time game developer whose project took off on Hacker News."
+      "text": "MIT Technology Review's AI coverage pointed to a study with a wild gap. After developers adopted autonomous coding agents, lines of code rose twenty-four hundred and fifty percent. Releases rose thirty percent."
     },
     {
       "speaker": "Theo",
-      "text": "Tough reviewers. They know the route."
+      "text": "That's a lot more code. It isn't a lot more shipped software. And neither number tells you whether customers got something better."
     },
     {
       "speaker": "Maya",
-      "text": "He started with a tourist map of Kudowa-Zdrój, his hometown in Poland, right on the Czech border. He wanted to show off the spa park. His daughters wanted to walk to their grandparents' place. Other testers wanted bikes and a car radio they could change."
+      "text": "Right. The piece borrows a distinction from engineer Addy Osmani. In a light software factory, people review the work. In a dark one, agents ship code nobody reads. The article argues for a middle ground: the dim factory."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, a working radio?"
+      "text": "Finally, a name for my office lighting."
     },
     {
       "speaker": "Maya",
-      "text": "That was the ask. And he built almost the whole game by talking to an old Echo Dot. A custom Alexa skill passed his requests to a Mac Studio, where OpenClaw handled the conversation, kept decisions in Markdown files, and handed implementation off to Codex."
+      "text": "The idea is that people decide up front what the software must do and what the agent's allowed to change. Then checks run as the work happens. When one fails, it can stop the line before the agent builds three more things on top of a bad change."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that's clever."
+      "text": "That sounds better than asking someone to read every line at the end. But what should that person actually look at?"
     },
     {
       "speaker": "Maya",
-      "text": "Even the light ring had a job: he could tell if the assistant was busy or ready for input without looking at a screen."
+      "text": "Simon Willison, who co-created Django and built Datasette, has a neat tool for one part of that. His shot-scraper video command takes a script of browser actions and records them. An agent can read the command's help, write the script, and show you the flow it built."
     },
     {
       "speaker": "Theo",
-      "text": "Still, the speaker didn't conjure a town. He started with OpenStreetMap data, and the model used Python to stitch data sources together across the border."
+      "text": "Oh, that's handy."
     },
     {
       "speaker": "Maya",
-      "text": "Right. Three weeks in, the game covered a hundred and forty-four square kilometers. After he shared it in local groups, about a thousand people played in the first week. Adults went looking for their houses. Kids drove to school."
+      "text": "Imagine reviewing a new checkout screen. You can watch where the total appears and whether the confirmation makes sense, without reconstructing the whole flow from a code diff."
     },
     {
       "speaker": "Theo",
-      "text": "Given an open world, children will voluntarily commute. I didn't see that coming."
+      "text": "But the agent picked the route. A lovely video of a successful checkout doesn't tell you what happens if somebody clicks Pay twice."
     },
     {
       "speaker": "Maya",
-      "text": "So if you're the PM here, what do you copy? The voice setup, or the part where he let the neighbors change the brief?"
+      "text": "Exactly. The recording helps a human judge the experience. A separate check, with a pass condition the team owns, can test whether that second click creates another order."
     },
     {
       "speaker": "Theo",
-      "text": "The neighbors. Faster implementation matters because he could try their ideas. But I'd give people the map and ask them to show me where they go first. If they all head home, another beautifully rendered tourist attraction probably isn't your next feature."
+      "text": "So for your next checkout change, put the recording in the review for whoever owns the flow. But make the double-click test block the change from merging if it creates a second order. The video can help you say yes. It can't overrule the test's no."
     },
     {
       "speaker": "Maya",
-      "text": "Right, the map doesn't tell you where people actually went. And on Hacker News, a Sid AI estimate raised a similar question about text: how much did the models make, and where did it all go?"
+      "text": "Shawn Wang, better known as swyx, is cautiously upbeat about GPT six point three Astra. He's an AI engineer who co-hosts Latent Space, and his read is that OpenAI made a big correction after the mixed reception to six point two. He's not ready to say it's fully closed the gap with Gemini and Claude."
     },
     {
       "speaker": "Theo",
-      "text": "How much are we talking?"
+      "text": "Good. You can get better without being crowned king of everything."
     },
     {
       "speaker": "Maya",
-      "text": "The researchers estimate that in twenty twenty-six, models generated an indexed public web's worth of output tokens every fifteen days. That's the text on public pages a search engine can find, not your inbox or your company's docs."
+      "text": "The feature I want to test is persistent mode. It can keep working on one task for up to twenty-four hours. On OpenAI's kernel-writing benchmark, where Astra has to write fast, correct code for custom AI hardware, OpenAI reports sixty point eight percent at max effort and seventy-six point five percent in persistent mode."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, every fifteen days?"
+      "text": "Okay, that's a real jump."
     },
     {
       "speaker": "Maya",
-      "text": "That's their estimate for the year. And output is the key word: they're counting the chunks of text the models generate, not the prompts going in or the cached tokens."
+      "text": "Right? And then there's the price comparison. OpenAI reports four dollars and forty cents per Terminal Bench task for Astra, versus forty-nine dollars and ninety-eight cents for Claude Fable five point two. Astra also scored slightly higher in that comparison."
     },
     {
       "speaker": "Theo",
-      "text": "So we have not, in fact, been getting a new internet twice a month. I was going to ask for a return label."
+      "text": "But those numbers come from two different tests. Terminal Bench doesn't tell you what it costs to get that kernel improvement, and the kernel score doesn't tell you how long you'll wait for your code migration."
     },
     {
       "speaker": "Maya",
-      "text": "Nope. Imagine your writing tool generates five drafts and you throw out four. All five count toward model output. And if you paste the fifth into a private email, none of them goes on the public web."
+      "text": "So let's use the migration. Take a batch of real migration tickets and give normal Astra and persistent Astra the same starting code and instructions. Decide what counts as done before either one starts."
     },
     {
       "speaker": "Theo",
-      "text": "That's the distinction: they compare how much text models produced over a stretch of time with how much text was already sitting on searchable pages. Same units, different measurements. It doesn't tell you how much AI text anyone published."
+      "text": "Tests pass, behavior stays the same, and a reviewer would merge it. Ideally the reviewer doesn't know which run wrote the patch."
     },
     {
       "speaker": "Maya",
-      "text": "And for a PM, that's a useful warning about dashboards. If my writing feature doubles its output, did people get more done, or did they keep hitting regenerate?"
+      "text": "Then log total spend, including failed runs and retries, and divide it by the number of patches you'd actually merge. Keep the pass rate next to that number, and time each run from submission to a reviewable patch."
     },
     {
       "speaker": "Theo",
-      "text": "Exactly. If the job is drafting emails, I'd look at whether people actually sent a draft and how much editing it took. A discarded draft might still be useful, but counting its tokens won't tell you that."
+      "text": "And count the ones that miss your deadline. A beautiful patch that arrives after the release window is a very expensive suggestion for next week."
     },
     {
       "speaker": "Maya",
-      "text": "A lot of text came out. The interesting question is what got done with it. And that gets trickier when the job is doing AI research itself."
+      "text": "Start with one repeatable job that can wait overnight. Make persistent mode the default for that job only if it gets more patches accepted by morning at a cost per accepted patch you'd actually pay."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The proposed TRACE Act would make people identify themselves when downloading certain open AI models. Shawn Wang, the AI engineer known as swyx who co-hosts Latent Space, went looking for the government ID requirement. He found it under uploader."
     },
     {
       "speaker": "Theo",
-      "text": "Right. Did the model help build a better model, or did it just make the research team feel like they should schedule fewer meetings?"
+      "text": "Wait, not downloader?"
     },
     {
       "speaker": "Maya",
-      "text": "Azeem Azhar digs into that in Exponential View. He cites METR, which had access to Anthropic's internal data and estimates that AI doing research and development accounts for roughly eighty percent of the recent speedup in Anthropic's model improvements."
+      "text": "Right. An individual uploading a covered model would have to show government ID. Downloaders would give the platform their name, country, affiliation, verified email and phone number, plus payment information if applicable. And yes, downloading from the command line counts."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, eighty percent?"
+      "text": "The terminal is not a fake mustache. Got it."
     },
     {
       "speaker": "Maya",
-      "text": "Of the speedup. Not eighty percent of the research, and not eighty percent of what makes the models better. But if better models help researchers build the next ones faster, that could make the timeline look very different."
+      "text": "Wang says the key word is ‘and.’ The model has to come from a foreign entity of concern or be derived from one of its models. And it has to meet a parameter cutoff set by Commerce, be specifically designated by Commerce, or have an uploader declare a covered use."
     },
     {
       "speaker": "Theo",
-      "text": "And here's the wrinkle: Azhar says other researchers see almost no sign of that effect in Anthropic's spending data so far."
+      "text": "And that's total parameters. Compressing the file doesn't change how many parameters are in it."
     },
     {
       "speaker": "Maya",
-      "text": "Huh. Does that undercut METR?"
+      "text": "That distinction between where the weights came from and where the ideas came from is worth sitting with. Sebastian Raschka, a machine learning researcher who wrote Build a Large Language Model from Scratch, traced architectural ideas crossing between American and Chinese labs."
     },
     {
       "speaker": "Theo",
-      "text": "It makes me cautious, but they're not looking at the same thing. A team could get through research faster and spend the savings on more experiments. The bill wouldn't necessarily tell you how much faster they got."
+      "text": "Traced how? Two models doing the same thing isn't proof one borrowed from the other."
     },
     {
       "speaker": "Maya",
-      "text": "And the stakes are in the dates. Azhar describes a model from economists working with Anthropic: if the feedback loop keeps getting stronger, it points to superhuman AI by the end of twenty twenty-eight. If the loop is weak, it puts that closer to twenty thirty."
+      "text": "Exactly. He separates documented links from look-alikes. Xiaomi explicitly cites Longformer for sliding-window attention, where a token looks at a nearby stretch of text. Primer and Kimi Linear both use a similar technique inside attention, but Raschka couldn't establish a direct link. Kimi Linear cites Gated DeltaNet for it."
     },
     {
       "speaker": "Theo",
-      "text": "With a tiny footnote, if your font can fit trillions. In that weaker case, Azhar says the inputs could cost Anthropic four point eight to eighteen trillion dollars a year by then, depending on how fast compute gets cheaper. A model can assume you spend it. That's not the same as raising it."
+      "text": "Okay, that's a useful map. But a citation tells you an idea traveled, not that anyone needed to download the weights."
     },
     {
       "speaker": "Maya",
-      "text": "So if you're planning a product, don't pick a year and build backward from it. Ask which capability would actually change your plan. Can the model finish the workflow, with review, at a cost you'd be willing to pay?"
+      "text": "Nathan Lambert makes a different argument. He's an AI researcher focused on open models and post-training, and he writes Interconnects. He says we need access to open models now to learn how to make them safer later. He thinks banning them now would ultimately make both open and closed models more harmful."
     },
     {
       "speaker": "Theo",
-      "text": "Exactly. Put that test on the roadmap. Leave the year in the scenario notes."
+      "text": "That's a stronger claim than his post establishes. And TRACE is a proposal, not a ban. The question I'd want answered is which safety experiments need the actual weights, and which researchers would stop doing them if getting access meant identifying themselves."
     },
     {
       "speaker": "Maya",
-      "text": "Speaking of things you could actually put on a roadmap, Chad Smith has a pitch for teams with a pile of C or C plus plus: start checking it for memory safety without signing up for a rewrite. Safe C and Safe C plus plus drew a lot of attention on Hacker News."
+      "text": "Xuyi Yang, the first author of a new preprint called Stream J I T, and colleagues are working on a video assistant that can watch a live feed, get an answer ready, and then do the hard part: keep quiet until it's actually time to tell you."
     },
     {
       "speaker": "Theo",
-      "text": "You had me at not rewriting the pile."
+      "text": "A rare ambition for an assistant."
     },
     {
       "speaker": "Maya",
-      "text": "Smith's tools check a restricted subset of each language. They reject things like pointer arithmetic and dangling references, and the diagnostics suggest what to use instead. In C plus plus, that could mean replacing a raw pointer and a separate length with a span, which carries the length with it."
+      "text": "Say you ask it to tell you each time your dog jumps onto the couch. One way to do that is to spot the jump, then start generating the response. But now you're waiting for the model to finish writing after the thing you cared about already happened."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, that's useful."
+      "text": "So what can it do early?"
     },
     {
       "speaker": "Maya",
-      "text": "And you can run the analysis in C I without swapping out your compiler. Pick one file, fix what it flags, and decide whether to expand. If you do use it as your compiler, it adds runtime bounds checks where it can't prove an index is safe."
+      "text": "It keeps watching while it drafts possible answers, using the same visual information for both jobs. The draft isn't the alert. A separate part learns when to send it, so some of the work is already done when it's time to speak."
     },
     {
       "speaker": "Theo",
-      "text": "Different pilot, different question. The first tells you what you'd have to change. The second lets you measure what those checks cost on your workload."
+      "text": "Oh, that's neat."
     },
     {
       "speaker": "Maya",
-      "text": "Right. The project reports zero to nine percent runtime overhead for most of its ports, depending on how much indexing they do."
+      "text": "And the training doesn't insist there's exactly one correct instant to notify you. It treats different valid times for the same event as alternatives, while accounting for whether it caught the event and how many alerts it sent."
     },
     {
       "speaker": "Theo",
-      "text": "And you can explicitly mark blocks unsafe. Convenient for a hot loop. Less convenient when someone asks what the green checkmark means."
+      "text": "Right. I asked about the dog jumping up, not for a running census of the dog remaining on the couch."
     },
     {
       "speaker": "Maya",
-      "text": "So what would you put on the pilot dashboard?"
+      "text": "Exactly. Their benchmark checks whether the system fulfilled the whole request. That includes events that happen once, events that repeat, and cases where nothing happens and silence is the right answer."
     },
     {
       "speaker": "Theo",
-      "text": "Which files are checked, which are untouched, and where we opted out. Give each opt-out an owner and a reason. I'd pay special attention to unchecked code that handles outside input, not just count how many files passed."
+      "text": "Okay. How often did it get the whole thing right?"
     },
     {
       "speaker": "Maya",
-      "text": "So the demo is, 'This file passes.'"
+      "text": "The preprint reports thirty-eight point nine six percent, versus fifteen point five eight percent for the underlying Qwen model used as the baseline."
     },
     {
       "speaker": "Theo",
-      "text": "Exactly. Don't let the slide title turn it into, 'We fixed memory safety.'"
+      "text": "That's a big improvement. And it's still fewer than four requests in ten. I'd want to know what sinks the rest. Does it miss the jump? Does it see it but send the alert too late? Does it send three?"
     },
     {
       "speaker": "Maya",
-      "text": "Right. And don't let a slick demo turn into, ‘We tested the feature.’ Though I do want to see the demo, especially if the coding agent can record it for me."
+      "text": "Because having a draft ready only helps if you've got the right thing to say and know when to say it."
     },
     {
       "speaker": "Theo",
-      "text": "I'll watch. I'm not signing anything."
+      "text": "Exactly. The score tells me they got better at the whole job. It doesn't tell me which part is still getting in the way."
     },
     {
       "speaker": "Maya",
-      "text": "Simon Willison wrote about a video command he added to shot-scraper, his terminal tool for taking screenshots and interacting with web pages. A coding agent can read the command's help text to learn the syntax, then write a YAML file that lays out what to do on the site, step by step."
+      "text": "Ethan Mollick thinks the economy is more than a decade away from fully using what today's AI models can already do. He's the Wharton professor who studies how AI changes work and education. His point is that even if the models stopped improving, we'd still have years of change ahead."
     },
     {
       "speaker": "Theo",
-      "text": "So the agent writes the choreography, and shot-scraper follows it in the browser while recording?"
+      "text": "Wait, a decade?"
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. Imagine you asked an agent to build a new filter for a dashboard. Instead of just getting ‘Done,’ you could ask it for a clip that shows the dashboard before and after it applies the filter."
+      "text": "That's his intuition, not a measurement he lays out in the post. In a separate post, he describes getting Astra to make an evolving fantasy city, complete with an economy and relationships. That's a glimpse of what he can get the model to do, not evidence for the timeline."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that's useful."
+      "text": "The fantasy city does have one advantage. Nobody has to migrate the old payroll system."
     },
     {
       "speaker": "Maya",
-      "text": "Especially if you're the PM reviewing the change. You can spot that the results are right but the active filter is easy to miss. That's a much better conversation than guessing what ‘filter implemented’ means."
+      "text": "And Azeem Azhar, the technology analyst who founded Exponential View, thinks the lag cuts both ways. His hypothesis is that people looking to cause harm can use the tech as soon as it ships, while getting benefits like better healthcare to households takes institutions a lot longer."
     },
     {
       "speaker": "Theo",
-      "text": "But the demo can pick the one filter that returns a lovely set of results. What happens when nothing matches? Or when you clear the filter? A recording of the happy path can't answer either of those."
+      "text": "Which means slow adoption isn't necessarily a cushion."
     },
     {
       "speaker": "Maya",
-      "text": "No. But it might help you notice which questions to ask."
+      "text": "Right. He points to England's industrial transformation: the country got richer, but average wages barely rose for about fifty years. That doesn't tell us how AI plays out. It does show why a growing economy and a typical household feeling better off aren't the same milestone."
     },
     {
       "speaker": "Theo",
-      "text": "Fair. I'd ask for the clip and a separate automated check that fails if clearing the filter doesn't restore the full list. The clip shows what happened once. The check gives you a way to catch it breaking later."
+      "text": "And his own model puts the wait for gains to outweigh harms for the typical household at twenty-nine years in the bleakest scenario and fifteen with every policy lever pulled. Those are scenarios, not a countdown. And they're not measuring what Mollick is talking about."
     },
     {
       "speaker": "Maya",
-      "text": "So the video isn't the acceptance test. It's how I finally get you to watch a product demo."
+      "text": "Exactly. We could be nowhere near using the models' full capabilities and still see broad gains sooner than Azhar expects. Or we could adopt AI quickly and see most of the gains go to shareholders first."
     },
     {
       "speaker": "Theo",
-      "text": "Let's not make claims we haven't tested."
+      "text": "So I'd watch whether ordinary households start seeing gains while the institutions are still catching up. That could challenge Azhar's ordering without settling Mollick's decade at all."
     },
     {
       "speaker": "Maya",
-      "text": "Okay, here's a claim with a test attached: the Gravity Linux team says Elden Ring consistently ran at around forty to forty-five frames per second at ten eighty p on an M4 Mac mini. That release was a standout on Hacker News."
+      "text": "Nathan Lambert, an AI researcher who works on open models and how they're trained after the initial training run, wrote something refreshingly awkward in his Interconnects newsletter. His advice to people starting out in machine learning might be perfect for a handful of them. For a few, it might actively hurt."
     },
     {
       "speaker": "Theo",
-      "text": "On Linux? A Windows game on an Arm Mac?"
+      "text": "A surprisingly honest opening for an advice column."
     },
     {
       "speaker": "Maya",
-      "text": "Right. And getting it to run takes more than one kind of translation. Wine handles the Windows-to-Linux part, so the game's calls to Windows have somewhere to go."
+      "text": "And he remembers being on the other side of it. When someone you admire tells you what to do, it's hard not to hear it as the right answer. But he's drawing a line between what worked for him and what makes sense for you."
     },
     {
       "speaker": "Theo",
-      "text": "Then you've got the graphics calls. The game speaks DirectX, so a translation layer turns those calls into Vulkan. Gravity's new driver support for Vulkan one point four is a big part of the release."
+      "text": "Hold on. Does he even know what worked for him?"
     },
     {
       "speaker": "Maya",
-      "text": "And the processor still can't read the game's instructions. FEX translates those from x eighty-six sixty-four to Arm sixty-four."
+      "text": "That's the good part. He knows what he did. He can tell you he posted regularly on Twitter, wrote a technical blog, and worked in public. What he can't tell you with the same confidence is which of those things actually drove his success."
     },
     {
       "speaker": "Theo",
-      "text": "Surely that's everyone."
+      "text": "Right. A diary isn't a controlled experiment."
     },
     {
       "speaker": "Maya",
-      "text": "One more. Even the chunks the system uses to manage memory are different sizes: four kilobytes versus sixteen. A tool called P three S bridges that gap."
+      "text": "And look at what came bundled with the visible stuff. He writes quickly and has a distinctive voice. He says he's decent at understanding the Twitter algorithm. And he's in a rare spot: he works openly while knowing what's happening close to the frontier of large language models."
     },
     {
       "speaker": "Theo",
-      "text": "That's a lot of interpreters for a game where I mostly roll into walls."
+      "text": "You can copy the posting schedule. The rest doesn't come with the calendar invite."
     },
     {
       "speaker": "Maya",
-      "text": "But it's also why I like the demo. Forty to forty-five frames tells you something about the whole stack working together on that machine, not just whether the game launches."
+      "text": "Exactly. He still tells people to build distribution, meaning find a way for your work to reach people. But he wants them to borrow that goal, not assume his particular way of getting there will work for them. Finding their own way is going to take trial and error."
     },
     {
       "speaker": "Theo",
-      "text": "On that machine. The alpha covers the M4 lineup and the MacBook Neo, but the core team has only tested four models. If they haven't tested yours themselves, you have to flip on Developer Mode in the installer."
+      "text": "I wouldn't toss the playbook entirely, though. Someone ahead of you might know which skills quietly matter, or where the gates are that nobody tells you about."
     },
     {
       "speaker": "Maya",
-      "text": "Even if it's another M4. The fourteen-inch MacBook Pros haven't been tested, and some Thunderbolt features, like tunneling USB or PCI Express, only work on the base M4 right now."
+      "text": "Neither would he. He sees explaining those hidden rules as part of giving advice. That's different from telling you what your next move should be."
     },
     {
       "speaker": "Theo",
-      "text": "So if you're the PM writing the compatibility page, don't just ask, 'Does it support M4?' Ask, 'On which model, and for what?' Running Elden Ring and working with somebody's dock are two different tests."
+      "text": "So the question I'd want to ask a mentor is: which part of this would you still recommend to someone who's nothing like you?"
     },
     {
       "speaker": "Maya",
-      "text": "And sometimes the compatibility question is, 'Will my users even find each other?' A proposal on Hacker News wants to make sure two tools packing the same open-weight model can put their users in the same BitTorrent swarm."
+      "text": "One thing to watch: at noon Pacific today, Emily M. Bender, the University of Washington computational linguist who co-wrote the stochastic parrots paper, has another Mystery AI Hype Theater livestream."
     },
     {
       "speaker": "Theo",
-      "text": "Wait, same files, different swarm?"
+      "text": "Her last episode took up this idea that society should align to AI, rather than the other way around. That’s put a question in my head for the next product review: are we fixing a limitation, or asking users to live with it?"
     },
     {
       "speaker": "Maya",
-      "text": "Yep. BitTorrent identifies a torrent by its infohash. That's a fingerprint of the torrent's packaging metadata, not just the model files. Two tools can pick different chunk sizes, list the files in a different order, or name their padding files differently."
-    },
-    {
-      "speaker": "Theo",
-      "text": "So the model hasn't changed, but the label on the box has. And in BitTorrent, the label tells you which room all the other people with that box are in."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Exactly. People seeding one ID don't show up for people downloading the other. If you're shipping a model and different tools package it independently, you can end up splitting the people who could've been helping each other download it."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Nothing says peer-to-peer like putting half your peers in another room."
-    },
-    {
-      "speaker": "Maya",
-      "text": "So the proposal is a shared recipe. Sort file paths by their raw bytes. Pick the chunk size based only on the total size. Use the same layout for both versions of BitTorrent, even if there's only one file. The test is whether your packaging metadata matches the reference tool byte for byte."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Okay, that's testable."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Here's the catch, though. The folder name goes into the fingerprint. And one packing flow drops hidden files while another can include them. So two people can have identical weights and still not be packing the same thing."
-    },
-    {
-      "speaker": "Theo",
-      "text": "Right. If I'm the PM, I wouldn't stop at 'we both follow the spec.' I'd ask two tools to package the release the way users actually will, then compare the IDs. If they don't match, check whether the tools even started with the same file list."
-    },
-    {
-      "speaker": "Maya",
-      "text": "That's what I'd watch: whether independent tools converge on the same IDs for real releases. The recipe can keep seeders together, but only if the tools agree on what's in the box."
-    },
-    {
-      "speaker": "Maya",
-      "text": "One thing to watch: what happens when you ask an agent to revise a demo instead of make one from scratch? Change the request, hand it back the files, and see what it can reuse."
-    },
-    {
-      "speaker": "Theo",
-      "text": "And see if someone else on the team can tell what changed. A polished clip gets you through the meeting. A demo you can update without starting over might save you some work next week."
-    },
-    {
-      "speaker": "Maya",
-      "text": "That’s Kotwal’s Daily Podcast. See you tomorrow."
+      "text": "That’s it for Kotwal’s Daily Podcast. See you tomorrow."
     }
   ],
   "stories": [
@@ -410,24 +370,14 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "source": "Hacker News",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+      "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
     },
     {
-      "headline": "AI is writing the equivalent of the public internet every 15 days",
-      "source": "Hacker News",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-    },
-    {
-      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-      "source": "Exponential View (Azeem Azhar)",
-      "url": "https://www.exponentialview.co/p/ev-614"
-    },
-    {
-      "headline": "Memory safe C and C++, checked at compile time",
-      "source": "Hacker News",
-      "url": "https://safe-c-project.github.io/"
+      "headline": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     },
     {
       "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -435,14 +385,44 @@
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
     },
     {
-      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "source": "Hacker News",
-      "url": "https://gravitylinux.org/blog/m4-release/"
+      "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
     },
     {
-      "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "source": "Hacker News",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+      "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+    },
+    {
+      "headline": "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"
+    },
+    {
+      "headline": "How US and Chinese LLMs Build on Each Other",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+    },
+    {
+      "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15490"
+    },
+    {
+      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-614"
+    },
+    {
+      "headline": "🔥 The bad news years of artificial intelligence",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
+    },
+    {
+      "headline": "Advice for new people in ML",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
     }
   ],
   "chapters": [
@@ -452,64 +432,30 @@
       "links": []
     },
     {
-      "title": "Astra writes its own animation engine",
+      "title": "Astra Builds the Animation Engine",
       "line": 4,
       "links": [
         {
           "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "source": "Simon Willison",
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
         }
       ]
     },
     {
-      "title": "An Echo Dot builds a town",
+      "title": "Who Can Stop the Line",
       "line": 16,
       "links": [
         {
-          "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-          "source": "Hacker News",
-          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-        }
-      ]
-    },
-    {
-      "title": "A web’s worth of tokens",
-      "line": 28,
-      "links": [
-        {
-          "headline": "AI is writing the equivalent of the public internet every 15 days",
-          "source": "Hacker News",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ]
-    },
-    {
-      "title": "Does AI accelerate its own research?",
-      "line": 39,
-      "links": [
-        {
-          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-          "source": "Exponential View (Azeem Azhar)",
-          "url": "https://www.exponentialview.co/p/ev-614"
-        }
-      ]
-    },
-    {
-      "title": "Memory safety without a rewrite",
-      "line": 50,
-      "links": [
-        {
-          "headline": "Memory safe C and C++, checked at compile time",
-          "source": "Hacker News",
-          "url": "https://safe-c-project.github.io/"
-        }
-      ]
-    },
-    {
-      "title": "Agents record their own demos",
-      "line": 62,
-      "links": [
+          "headline": "Why dim software factories are the way forward",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+        },
         {
           "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
           "source": "Simon Willison",
@@ -518,34 +464,87 @@
       ]
     },
     {
-      "title": "Gravity Linux takes on M4",
-      "line": 74,
+      "title": "When Astra Should Keep Working",
+      "line": 28,
       "links": [
         {
-          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "source": "Hacker News",
-          "url": "https://gravitylinux.org/blog/m4-release/"
+          "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
         }
       ]
     },
     {
-      "title": "One model, one torrent swarm",
-      "line": 86,
+      "title": "What Open Weights Share",
+      "line": 39,
       "links": [
         {
-          "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-          "source": "Hacker News",
-          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+          "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+        },
+        {
+          "headline": "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4ilgjnriy2m"
+        },
+        {
+          "headline": "How US and Chinese LLMs Build on Each Other",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+        }
+      ]
+    },
+    {
+      "title": "A Video Assistant That Waits",
+      "line": 51,
+      "links": [
+        {
+          "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15490"
+        }
+      ]
+    },
+    {
+      "title": "Capability Moves Faster Than Adoption",
+      "line": 65,
+      "links": [
+        {
+          "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
+        },
+        {
+          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-614"
+        },
+        {
+          "headline": "🔥 The bad news years of artificial intelligence",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
+        }
+      ]
+    },
+    {
+      "title": "Borrow the Goal, Not the Playbook",
+      "line": 75,
+      "links": [
+        {
+          "headline": "Advice for new people in ML",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "line": 97,
+      "line": 87,
       "links": []
     }
   ],
-  "word_count": 2604,
+  "word_count": 2592,
   "date": "2026-12-14",
   "writer": "openrouter:openai/gpt-6.2-sol"
 }
