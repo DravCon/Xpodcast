@@ -22,11 +22,13 @@ paths:
 episode:
   min_minutes: 10
   max_minutes: 14
-  min_segments: 7             # stories per episode
+  min_segments: 5             # stories per episode (fewer only on a quiet day)
   max_segments: 10
   lookback_hours: 24          # only news from the last 24 hours
   max_items: 16               # stories handed to the writer, best first
   max_per_source: 3           # no outlet leads more than 3 of them
+  min_score: 6                # minimum coverage score to count as news. Roughly: one major outlet plus a
+                              # Techmeme pick, or several outlets. Stories only on Hacker News don't qualify.
   max_chars_per_item: 3000
   skip_days_seen: 2           # don't repeat a story from the last 2 episodes (unless there's news)
 

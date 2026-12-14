@@ -102,6 +102,7 @@ class Item:
     kind: str = ""              # blog | newsletter | news | paper | hn
     boost: int = 0              # ranking weight from config (see fetch.select)
     upvotes: int = 0            # Hugging Face Daily Papers upvotes (papers only)
+    who: str = ""               # who the person/source is, so the hosts can say why it's worth hearing
     coverage: list[str] = field(default_factory=list)       # outlets that reported the same story
     related: list[dict[str, str]] = field(default_factory=list)  # their articles: source, title, url
     score: float = 0.0          # ranking score (Breaking Tech show)

@@ -1,15 +1,15 @@
 # Xpodcast: Kotwal's Daily Podcast
 
-A free, private, daily two-host podcast about AI and tech, built from the people you follow on X.
+A free, private, daily two-host podcast on what the most credible people in AI and tech are saying, building and arguing about. (The day's breaking news is the job of the second show, [Breaking Tech](breaking/README.md).)
 
 Every morning a GitHub Action:
 
-1. **Fetches** the last day's posts from:
+1. **Fetches** the last 3 days' posts from:
    - the blogs and newsletters of the people you follow (Simon Willison, Karpathy, Import AI, Latent Space, Julia Evans, and others);
    - respected AI newsletters (Interconnects, Ahead of AI, One Useful Thing, Last Week in AI, AI as Normal Technology, Exponential View, TLDR AI, Lil'Log) and MIT Technology Review's AI section;
-   - up to 3 notable new arXiv papers, picked by community upvotes on Hugging Face Daily Papers;
-   - Hacker News stories with 150+ points.
-2. **Picks and de-duplicates** up to 20 stories. People you follow come first, then newsletters, papers and Hacker News by weight (`boost` in `config.yaml`). No single source takes more than 4 slots, and anything covered in the last 3 days is skipped.
+   - what credible AI and tech people are saying on Bluesky in their own words (Ethan Mollick, Nathan Lambert, Gary Marcus, Casey Newton and others): a free stand-in for X;
+   - up to 3 notable new arXiv papers, picked by community upvotes on Hugging Face Daily Papers.
+2. **Picks and de-duplicates** up to 20 items. People you follow come first, then Bluesky voices, newsletters and papers by weight (`boost` in `config.yaml`). No single source takes more than 3 slots, and anything discussed in the last 4 episodes is skipped. Each source has a one-line bio (`who`), so the hosts can say why a person's view carries weight.
 3. **Writes** a 15–20 minute conversation between two hosts. **Maya** is the anchor and **Theo** is the skeptic engineer. The writer is Gemini (free tier) or Claude (optional, paid).
 4. **Voices** it with Kokoro, a free open-source model that runs on the Action's CPU, and saves an MP3.
 5. **Publishes** the MP3 as a GitHub Release asset and updates a podcast feed on GitHub Pages. You subscribe once on your phone.

@@ -18,12 +18,14 @@ from .common import EPISODES_DIR, Item, episodes_root, log, read_json, utcnow, w
 USER_AGENT = "Mozilla/5.0 (compatible; xpodcast/0.1; personal podcast feed reader)"
 HN_SEARCH = "https://hn.algolia.com/api/v1/search"
 HF_PAPERS = "https://huggingface.co/api/daily_papers"
+BSKY_FEED = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed"
 
 # Default ranking weights (override per source with `boost:` in config.yaml).
 # Hacker News stories score their points (150+), so these place each kind relative to HN.
 BOOST_FOLLOWED = 1000   # blogs of people you follow on X: always considered first
 BOOST_SOURCE = 300      # other blogs, newsletters and news sites
 BOOST_PAPER = 250       # arXiv papers, plus their Hugging Face upvotes
+BOOST_VOICE = 400       # Bluesky posts from credible voices, plus a little for likes
 TIMEOUT = 20
 
 
@@ -144,6 +146,7 @@ def fetch_feed(src: dict[str, Any], since: datetime, max_chars: int, store_path=
             tags=[t.get("term", "") for t in entry.get("tags", []) if t.get("term")][:6],
             kind=src.get("kind", "blog"),
             boost=int(src.get("boost", BOOST_FOLLOWED if src.get("handle") else BOOST_SOURCE)),
+            who=src.get("who", ""),
         ))
     log.info("feed %-40s %d new", name, len(items))
     return items
@@ -265,15 +268,80 @@ def fetch_papers(cfg: dict[str, Any], since: datetime, max_chars: int) -> list[I
     return items
 
 
+def _bsky_post_url(post: dict[str, Any], handle: str) -> str:
+    rkey = (post.get("uri") or "").rsplit("/", 1)[-1]
+    return f"https://bsky.app/profile/{handle}/post/{rkey}" if rkey else ""
+
+
+def fetch_voice(voice: dict[str, Any], since: datetime, cfg: dict[str, Any], max_chars: int) -> list[Item]:
+    """One credible person's own recent Bluesky posts (not reposts or replies), best first, as one item."""
+    handle = voice["handle"]
+    try:
+        resp = requests.get(BSKY_FEED, params={"actor": handle, "limit": 50, "filter": "posts_no_replies"},
+                            headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+        resp.raise_for_status()
+        feed = resp.json().get("feed", [])
+    except Exception as exc:
+        log.warning("Bluesky %s failed: %s", handle, exc)
+        return []
+    posts = []
+    for entry in feed:
+        if entry.get("reason"):  # a repost of someone else
+            continue
+        post = entry.get("post") or {}
+        record = post.get("record") or {}
+        when = _iso(record.get("createdAt") or post.get("indexedAt") or "")
+        text = " ".join((record.get("text") or "").split())
+        likes = int(post.get("likeCount") or 0)
+        if not when or when < since or len(text) < cfg.get("min_chars", 80) or likes < cfg.get("min_likes", 20):
+            continue
+        ext = ((post.get("embed") or {}).get("external") or {})
+        link = f" [links to: {ext.get('title', '')} {ext.get('uri', '')}]".rstrip() if ext.get("uri") else ""
+        posts.append((likes, when, text + link, _bsky_post_url(post, handle)))
+    if not posts:
+        return []
+    posts.sort(key=lambda p: -p[0])
+    top = posts[: cfg.get("max_posts_per_person", 4)]
+    name = voice.get("name", handle)
+    body = "\n\n".join(f"- ({likes} likes, {when:%a %H:%M} UTC) {text}" for likes, when, text, _ in top)
+    return [Item(
+        source=f"{name} on Bluesky",
+        title=f"{name}: {top[0][2][:120]}",
+        url=top[0][3],
+        published=max(p[1] for p in top).isoformat(),
+        author=name,
+        text=trim(f"{name}'s most-liked recent posts on Bluesky:\n{body}", max_chars),
+        kind="social",
+        boost=int(cfg.get("boost", BOOST_VOICE)) + min(sum(p[0] for p in top) // 20, 200),
+        who=voice.get("who", ""),
+    )]
+
+
+def fetch_voices(cfg: dict[str, Any], since: datetime, max_chars: int) -> list[Item]:
+    voices = cfg.get("accounts", [])
+    since = min(since, utcnow() - timedelta(hours=cfg.get("lookback_hours", 48)))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        batches = list(pool.map(lambda v: fetch_voice(v, since, cfg, max_chars), voices))
+    items = [it for b in batches for it in b]
+    log.info("Bluesky voices: %d of %d people posted something notable", len(items), len(voices))
+    return items
+
+
 # ---------------------------------------------------------------- selection
 
 def recently_used_urls(day: date, days: int, root=None) -> set[str]:
-    """URLs already covered in the previous `days` episodes, so we don't repeat ourselves."""
+    """URLs the previous `days` episodes actually covered, so we don't repeat ourselves.
+
+    Items that were collected but not discussed stay eligible (the look-back window can be a few days).
+    """
     seen: set[str] = set()
     for i in range(1, days + 1):
-        p = (root or EPISODES_DIR) / (day - timedelta(days=i)).isoformat() / "digest.json"
-        if p.exists():
-            seen.update(normalize_url(it["url"]) for it in read_json(p).get("items", []))
+        folder = (root or EPISODES_DIR) / (day - timedelta(days=i)).isoformat()
+        ep, digest = folder / "episode.json", folder / "digest.json"
+        if ep.exists():
+            seen.update(normalize_url(s["url"]) for s in read_json(ep).get("stories", []) if s.get("url"))
+        elif digest.exists():
+            seen.update(normalize_url(it["url"]) for it in read_json(digest).get("items", []))
     return seen
 
 
@@ -332,6 +400,9 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     papers = sources.get("arxiv", {})
     if papers.get("enabled"):
         items += fetch_papers(papers, since, max_chars)
+    voices = sources.get("bluesky", {})
+    if voices.get("enabled"):
+        items += fetch_voices(voices, since, max_chars)
 
     chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3), root), ep.get("max_items", 20),
                     ep.get("max_per_source", 4))
@@ -374,4 +445,18 @@ def check_feeds(config: dict[str, Any]) -> list[tuple[str, str, str]]:
         except Exception as exc:
             status = f"ERROR {type(exc).__name__}: {exc}"
         results.append(("arXiv (Hugging Face Daily Papers)", HF_PAPERS, status))
+    bsky = config.get("sources", {}).get("bluesky", {})
+    for v in bsky.get("accounts", []) if bsky.get("enabled") else []:
+        try:
+            resp = requests.get(BSKY_FEED, params={"actor": v["handle"], "limit": 30, "filter": "posts_no_replies"},
+                                headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+            feed = resp.json().get("feed", []) if resp.status_code == 200 else []
+            own = [e for e in feed if not e.get("reason")]
+            latest = max((_iso((e.get("post") or {}).get("indexedAt") or "") for e in own), default=None,
+                         key=lambda t: t or datetime.min.replace(tzinfo=timezone.utc))
+            status = (f"OK, {len(own)} own posts, latest {latest:%Y-%m-%d}" if latest
+                      else "no posts" if resp.status_code == 200 else f"HTTP {resp.status_code}")
+        except Exception as exc:
+            status = f"ERROR {type(exc).__name__}: {exc}"
+        results.append((f"Bluesky: {v.get('name', v['handle'])}", f"@{v['handle']}", status))
     return results

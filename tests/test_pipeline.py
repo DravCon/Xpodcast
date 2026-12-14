@@ -449,3 +449,79 @@ def test_undated_feed_items_are_new_only_once(tmp_path):
     assert undated_new("PG", ["a", "b"], store) == []          # first sight: back catalogue, not news
     assert undated_new("PG", ["c", "a", "b"], store) == ["c"]   # a new essay appears
     assert undated_new("PG", ["c", "a", "b"], store) == []      # and is only news once
+
+
+def test_product_takeaways_capped_and_no_forced_segues(cfg, monkeypatch):
+    calls = []
+
+    def fake(system, user, schema, model):
+        calls.append(user)
+        if "segments" in schema["properties"]:
+            return {"title": "T", "summary": "S",
+                    "segments": [{"items": [i + 1], "headline": f"Story {i}", "angle": "a", "product_takeaway": True}
+                                 for i in range(7)],
+                    "intro_lines": [{"speaker": "Maya", "text": "word " * 90}],
+                    "outro_lines": [{"speaker": "Theo", "text": "word " * 80}]}
+        return {"lines": [{"speaker": "Maya", "text": "word " * 20}] * 16}
+
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    digest = {"items": [Item("Blog", f"T{i}", f"https://x/{i}", "2026-12-13T00:00:00+00:00").to_dict() for i in range(7)]}
+    write.run_write(cfg, digest, date(2026, 12, 13))
+    segs = calls[1:]
+    assert sum(write.ENDING_TAKEAWAY in c for c in segs) == 2      # the model asked for 7; capped at 2
+    assert all('Never use the phrase "speaking of"' in c for c in segs)
+    assert all(write.OPENING_CLEAN in c for c in segs)              # no shared items, so no bridges
+
+
+def test_thin_day_runs_short_instead_of_padding(cfg, monkeypatch):
+    fake, calls = _fake_writer(seg_words=320, n_segments=3)
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    script = write.run_write(cfg, _digest(), date(2026, 12, 13))
+    import re
+    asks = [int(re.search(r"Length: (\d+) words", c).group(1)) for c in calls[1:]]
+    assert asks[0] < 520              # each story near its normal length (~400-500), not ~800 to fill 15 minutes
+    assert script["word_count"] < 2220
+
+
+def test_main_show_skips_only_stories_it_discussed(tmp_path):
+    from xpodcast.fetch import normalize_url, recently_used_urls
+
+    common.write_json(tmp_path / "2026-12-13" / "digest.json", {"items": [{"url": "https://a"}, {"url": "https://b"}]})
+    common.write_json(tmp_path / "2026-12-13" / "episode.json", {"stories": [{"url": "https://a"}]})
+    assert recently_used_urls(date(2026, 12, 14), 3, tmp_path) == {normalize_url("https://a")}
+
+
+def test_bluesky_voice_keeps_own_substantial_posts(monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    from xpodcast import fetch
+
+    now = datetime.now(timezone.utc)
+
+    def post(text, likes, hours=1, repost=False):
+        e = {"post": {"uri": f"at://did:plc:x/app.bsky.feed.post/{abs(hash(text))}", "likeCount": likes,
+                      "record": {"text": text, "createdAt": (now - timedelta(hours=hours)).isoformat()}}}
+        if repost:
+            e["reason"] = {"$type": "app.bsky.feed.defs#reasonRepost"}
+        return e
+
+    long = "Long-context benchmarks mostly test retrieval, not reasoning over the whole document, and that matters a lot."
+    feed = {"feed": [post(long, 300), post("lol", 900), post(long + " Again.", 5), post(long + " Old.", 400, hours=80),
+                     post("Someone else's great point about evals and why they matter so much right now.", 999, repost=True)]}
+
+    class Resp:
+        status_code = 200
+        def raise_for_status(self): pass
+        def json(self): return feed
+
+    monkeypatch.setattr(fetch.requests, "get", lambda *a, **k: Resp())
+    items = fetch.fetch_voice({"handle": "emollick.bsky.social", "name": "Ethan Mollick", "who": "Wharton professor"},
+                              now - timedelta(hours=48), {"min_likes": 20, "min_chars": 80}, 3500)
+    assert len(items) == 1
+    it = items[0]
+    assert it.source == "Ethan Mollick on Bluesky" and it.who == "Wharton professor" and it.kind == "social"
+    assert "300 likes" in it.text and "lol" not in it.text and "Again." not in it.text and "Old." not in it.text
+    assert "Someone else" not in it.text
+    assert it.url.startswith("https://bsky.app/profile/emollick.bsky.social/post/")
+    assert "Who: Wharton professor" in write.build_material({"items": [it.to_dict()]})

@@ -13,12 +13,11 @@ Editorial rules:
 1. This is a breaking-news show. Only cover things that happened or were announced in the last 24 hours: launches, deals, funding, lawsuits and rulings, policy moves, outages, security incidents, earnings, leadership changes, research results. Skip features, opinion columns, explainers, reviews, evergreen pieces and anything that is not new today.
 2. Lead with the biggest story: the one most widely reported, or an official announcement from a major company. Use the coverage list to judge importance, and say when a story is everywhere ("this one is all over the tech press today").
 3. Use ONLY facts from the material. Never invent numbers, quotes, dates, or details. Attribute every claim: "according to Bloomberg", "OpenAI says", "The Verge reports". Be clear about what is confirmed, what is reported by one outlet or based on anonymous sources, and what is rumour. If the material only has a headline, say just what the headline says.
-4. For each story: what happened, who it affects, why it matters for people who build products, and what to watch next. {host_b} should calmly call out hype or missing details at least twice in the episode.
+4. For each story: what happened, who it affects, why it matters, and what to watch next. {host_b} should calmly call out hype or missing details at least twice in the episode.
 5. Keep it tight and energetic, like a good morning news briefing between two colleagues:
    - Mostly short turns (1–3 sentences). No turn longer than ~60 words. Quick reactions as their own lines: "Wait, how much?", "Right.", "That's a big deal."
    - Contractions and everyday words. Start some sentences with "So", "And", "But".
-   - Concrete "if you're a PM, this means…" moments that make it relevant to the listener.
-   - Link related stories when there's a real connection.
+   - Link related stories only when there's a real connection; otherwise just move on to the next headline.
 6. This is audio. No URLs, markdown, emoji, bullet points, stage directions or sound-effect notes. Spell out symbols ("percent", "dollars"). Say acronyms the way people say them.
 7. Open with a one-line welcome, the date, and the top two or three headlines. Close with one thing to watch tomorrow and a short sign-off.
 8. The whole episode runs {min_minutes}–{max_minutes} minutes. Hit the word count you are given for each part — depth comes from context in the source text and why it matters, never from filler.

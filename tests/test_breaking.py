@@ -39,7 +39,9 @@ HOME = """<DIV CLASS="clus">
 
 @pytest.fixture()
 def bcfg():
-    return load_config(common.ROOT / "breaking" / "config.yaml")
+    cfg = load_config(common.ROOT / "breaking" / "config.yaml")
+    cfg["episode"]["min_score"] = 0  # ranking-logic tests use tiny samples; the bar has its own test
+    return cfg
 
 
 def item(title, source="The Verge", url=None, kind="news", hours_ago=1, **kw) -> Item:
@@ -130,7 +132,8 @@ def test_scoring_prefers_widely_reported_and_official(bcfg):
     titles = [p.title for p in picked]
     assert considered == 3  # one person's share alone isn't news
     assert titles[0] == "Nvidia unveils Rubin Ultra GPU"
-    assert titles.index("Introducing Claude 6") < titles.index("Startup Foo raises $12M Series A for widgets")
+    assert titles[1] == "Introducing Claude 6"
+    assert "Startup Foo raises $12M Series A for widgets" not in titles[:2]  # small rounds rank low (or drop out)
     top = picked[0]
     assert len(top.coverage) == 3 and len(top.related) == 2
 
@@ -171,7 +174,7 @@ def test_breaking_prompt_material_and_length(bcfg):
     assert "Who's covering it (3): The Verge, TechCrunch, Hacker News (300 points)" in material
     assert "Already covered in the last few episodes" in material and "OpenAI releases GPT-6" in material
     assert "Already covered" not in write.build_material(digest, only=[1])
-    assert write.segment_range(bcfg) == (7, 10) and write.length_range(bcfg) == (10, 14)
+    assert write.segment_range(bcfg) == (5, 10) and write.length_range(bcfg) == (10, 14)
 
 
 def test_breaking_site_lives_in_its_own_folder(bcfg, tmp_path, monkeypatch):
@@ -201,3 +204,25 @@ def test_main_show_keeps_its_ids():
     assert publish.show_id(cfg) == "" and publish.site_dir(cfg) == publish.SITE_DIR
     assert common.episodes_root(cfg) == common.EPISODES_DIR
     assert write.prompt_file(cfg) == common.PROMPTS_DIR / "script_writer.md"
+
+
+def test_minor_stories_fall_below_the_news_bar(bcfg):
+    now = datetime.now(timezone.utc)
+    bcfg["episode"]["min_score"] = load_config(common.ROOT / "breaking" / "config.yaml")["episode"]["min_score"]
+    big = [item("Nvidia unveils Rubin Ultra GPU", s) for s in ("The Verge", "TechCrunch", "Bloomberg")]
+    official = [item("Introducing Claude 6", "Anthropic", kind="official")]
+    funding = [item("Startup Foo raises $30M Series B for hospital scheduling", s) for s in ("TechCrunch", "CTech")]
+    hn_only = [item("Linux now runs on M4 Macs", "Hacker News", kind="hn", points=395)]
+    picked, _ = rank.pick_stories(big + official + funding + hn_only, bcfg, now=now)
+    assert [p.title for p in picked] == ["Nvidia unveils Rubin Ultra GPU"]
+
+
+def test_breaking_skips_what_the_main_show_covered(tmp_path, monkeypatch):
+    from datetime import date
+    from xpodcast.common import write_json
+
+    day = date(2026, 12, 14)
+    write_json(tmp_path / "2026-12-14" / "script.json",
+               {"stories": [{"headline": "Gravity Linux reaches M4 Macs", "url": "https://gravitylinux.org/blog/m4"}]})
+    urls, titles = bfetch.recently_covered(tmp_path, day, 1, start=0)
+    assert urls == {bfetch.normalize_url("https://gravitylinux.org/blog/m4")} and titles == ["Gravity Linux reaches M4 Macs"]

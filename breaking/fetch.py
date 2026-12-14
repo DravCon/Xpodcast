@@ -7,7 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from typing import Any
 
-from xpodcast.common import episodes_root, log, read_json, utcnow, write_json
+from xpodcast.common import EPISODES_DIR, episodes_root, log, read_json, utcnow, write_json
 from xpodcast.fetch import check_feeds, fetch_article_text, fetch_feed, fetch_hackernews, normalize_url
 
 from .rank import pick_stories
@@ -33,10 +33,10 @@ def collect(config: dict[str, Any], since, store) -> list:
     return [it for batch in batches for it in batch]
 
 
-def recently_covered(root, day: date, days: int) -> tuple[set[str], list[str]]:
-    """Links and headlines the show covered in the previous `days` episodes."""
+def recently_covered(root, day: date, days: int, start: int = 1) -> tuple[set[str], list[str]]:
+    """Links and headlines a show covered in its episodes from `start` to `days` days ago."""
     urls, titles = set(), []
-    for i in range(1, days + 1):
+    for i in range(start, days + 1):
         p = root / (day - timedelta(days=i)).isoformat() / "script.json"
         if p.exists():
             for s in read_json(p).get("stories", []):
@@ -80,6 +80,10 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     root = episodes_root(config)
     items = collect(config, since, root / "undated_seen.json")
     seen_urls, seen_titles = recently_covered(root, day, ep.get("skip_days_seen", 2))
+    # Don't repeat what the main show (Kotwal's Daily Podcast) covered this morning or yesterday.
+    main_urls, main_titles = recently_covered(EPISODES_DIR, day, 1, start=0)
+    seen_urls |= main_urls
+    seen_titles += main_titles
     stories, considered = pick_stories(items, config, seen_urls, seen_titles, now)
     add_article_text(stories, ep.get("max_chars_per_item", 3000))
     digest = {

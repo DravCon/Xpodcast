@@ -153,7 +153,7 @@ def story_score(cluster: list[Item], weights: dict[str, float], interests: list[
     if any(re.search(rf"\b{re.escape(k)}\b", titles, flags=re.I) for k in interests):
         score += 1.0
     if SMALL_ROUND.search(titles) and not BIG_MONEY.search(titles):
-        score -= 1.5  # a startup's funding round is everywhere on press-release wires, but rarely big news
+        score -= 3.0  # a startup's funding round is everywhere on press-release wires, but rarely big news
     if now:
         newest = max(datetime.fromisoformat(it.published) for it in cluster)
         score += 0.5 if now - newest < timedelta(hours=8) else 0.0
@@ -228,8 +228,11 @@ def pick_stories(items: list[Item], cfg: dict[str, Any], seen_urls: set[str] | N
         if covered_recently(c, seen_urls or set(), seen_titles or []):
             continue
         scored.append((story_score(c, weights, interests, now), c))
-    scored.sort(key=lambda sc: -sc[0])
     ep = cfg["episode"]
+    # A story needs real coverage to count as breaking news. Below the bar it's left out, and a quiet
+    # day makes a shorter episode instead of one padded with minor stories.
+    scored = [sc for sc in scored if sc[0] >= ep.get("min_score", 0)]
+    scored.sort(key=lambda sc: -sc[0])
     cap, per_source, out = ep.get("max_per_source", 3), {}, []
     for score, c in scored:
         story = summarize(c, score)

@@ -1,6 +1,6 @@
 # Breaking Tech
 
-The second Xpodcast show: a 10–14 minute daily briefing on the tech and AI news that broke in the **last 24 hours**. Two hosts, **Ava** (the anchor) and **Leo** (the analyst), cover 7–10 stories, lead with the biggest, and say who is reporting what.
+The second Xpodcast show: a 10–14 minute daily briefing on the tech and AI news that broke in the **last 24 hours**. Two hosts, **Ava** (the anchor) and **Leo** (the analyst), cover 5–10 stories (fewer on a quiet day), lead with the biggest, and say who is reporting what.
 
 **Subscribe:** `https://dravcon.github.io/Xpodcast/breaking/feed.xml`
 (Apple Podcasts: Library → ⋯ → *Follow a Show by URL*; Overcast / Pocket Casts: *Add URL*.)
@@ -17,8 +17,8 @@ A new episode is ready around **6:30 AM India time** every day. It runs right af
    - links shared on **Bluesky** by tech journalists and researchers (Casey Newton, Kara Swisher, Simon Willison, Ethan Mollick and others).
 2. **Drops** what isn't news: deals, how-tos, puzzle hints, Ask HN, podcasts and newsletters.
 3. **Groups** headlines about the same story across outlets.
-4. **Ranks** each story by how widely it was reported and by whom: an official announcement or a Techmeme top story counts more than one small blog, and Hacker News points and Bluesky shares add to it. AI and big-tech stories get a small boost; small funding rounds get a small penalty.
-5. **Skips** stories already covered in the last two episodes, unless there is a real update.
+4. **Ranks** each story by how widely it was reported and by whom: an official announcement or a Techmeme top story counts more than one small blog, and Hacker News points and Bluesky shares add to it. AI and big-tech stories get a small boost; small funding rounds get a penalty. Stories below a minimum score (`min_score`) are left out, so a story only on Hacker News, or one minor report, doesn't make the show.
+5. **Skips** stories already covered in the last two episodes (unless there is a real update), and anything the main show discussed that morning.
 6. Hands the top 16 to the writer, with the best article for each (or another outlet's if the first is paywalled).
 
 ## Customize

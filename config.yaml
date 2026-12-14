@@ -6,8 +6,8 @@ show:
   # Leave empty to use a generated cover.
   cover_image: ""
   description: >-
-    A private daily two-host podcast covering the most important things in AI and tech,
-    built from the blogs and newsletters of people worth following.
+    A private daily two-host podcast on what the most credible people in AI and tech are
+    saying, building and arguing about. (Breaking news is covered by Breaking Tech.)
   author: "Xpodcast"
   language: "en-us"
   # Public URL where feed.xml is served (GitHub Pages). Leave empty to auto-detect
@@ -17,11 +17,11 @@ show:
 episode:
   min_minutes: 15           # episode length range (~140 spoken words per minute)
   max_minutes: 20
-  lookback_hours: 26        # how far back to look for new items each day
+  lookback_hours: 72        # blogs and newsletters post weekly, so look back 3 days (covered stories are skipped)
   max_items: 20             # max stories handed to the script writer
-  max_per_source: 4         # no blog/newsletter takes more than 4 of those (Hacker News exempt)
+  max_per_source: 3         # no single blog/newsletter takes more than 3 of those
   max_chars_per_item: 3500  # article text kept per story
-  skip_days_seen: 3         # don't re-cover a URL used in the last N episodes
+  skip_days_seen: 4         # don't re-cover a story discussed in the last N episodes
 
 # Topics the writer should prioritise when choosing what to cover.
 interests:
@@ -68,35 +68,59 @@ sources:
   # Blogs / newsletters of the people you follow on X. `handle` = their X handle.
   # Feeds that fail are logged and skipped — run `python -m xpodcast check-feeds` to test them.
   rss:
-    - { name: "Simon Willison",        handle: "simonw",        url: "https://simonwillison.net/atom/everything/" }
-    - { name: "Import AI (Jack Clark)", handle: "jackclarkSF",   url: "https://jack-clark.net/feed/" }   # importai.substack.com blocks GitHub servers
-    - { name: "Latent Space (swyx)",   handle: "swyx",          url: "https://www.latent.space/feed" }
-    - { name: "Andrej Karpathy",       handle: "karpathy",      url: "https://karpathy.bearblog.dev/feed/" }
-    - { name: "Hamel Husain",          handle: "HamelHusain",   url: "https://hamel.dev/index.xml" }
-    - { name: "Answer.AI (Jeremy Howard)", handle: "jeremyphoward", url: "https://www.answer.ai/index.xml" }
-    - { name: "fast.ai",               handle: "jeremyphoward", url: "https://www.fast.ai/index.xml" }
-    - { name: "Julia Evans",           handle: "b0rk",          url: "https://jvns.ca/atom.xml" }
-    - { name: "Mitchell Hashimoto",    handle: "mitchellh",     url: "https://mitchellh.com/feed.xml" }
-    - { name: "DHH",                   handle: "dhh",           url: "https://world.hey.com/dhh/feed.atom" }
-    - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss" }   # undated: new essays are spotted via episodes/undated_seen.json
-    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml" }
-    - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml" }
-    - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml" }
+    - { name: "Simon Willison",        handle: "simonw",        url: "https://simonwillison.net/atom/everything/",
+        who: "Co-creator of the Django web framework and creator of Datasette; one of the most hands-on independent testers of new AI models and tools." }
+    - { name: "Import AI (Jack Clark)", handle: "jackclarkSF",   url: "https://jack-clark.net/feed/",
+        who: "Co-founder of Anthropic; writes Import AI, a long-running weekly newsletter on AI research and policy." }   # importai.substack.com blocks GitHub servers
+    - { name: "Latent Space (swyx)",   handle: "swyx",          url: "https://www.latent.space/feed",
+        who: "swyx (Shawn Wang), AI engineer who popularised the term 'AI engineer'; co-hosts the Latent Space podcast and newsletter." }
+    - { name: "Andrej Karpathy",       handle: "karpathy",      url: "https://karpathy.bearblog.dev/feed/",
+        who: "Founding member of OpenAI and former director of AI at Tesla; known for clear explanations of how neural networks and LLMs work." }
+    - { name: "Hamel Husain",          handle: "HamelHusain",   url: "https://hamel.dev/index.xml",
+        who: "Machine learning engineer and consultant, known for practical work on evaluating LLM applications." }
+    - { name: "Answer.AI (Jeremy Howard)", handle: "jeremyphoward", url: "https://www.answer.ai/index.xml",
+        who: "Jeremy Howard, co-founder of fast.ai and founder of the Answer.AI research lab." }
+    - { name: "fast.ai",               handle: "jeremyphoward", url: "https://www.fast.ai/index.xml",
+        who: "Jeremy Howard's fast.ai, known for free practical deep learning courses and libraries." }
+    - { name: "Julia Evans",           handle: "b0rk",          url: "https://jvns.ca/atom.xml",
+        who: "Software engineer and writer known for clear explanations and zines about systems, networking and programming tools." }
+    - { name: "Mitchell Hashimoto",    handle: "mitchellh",     url: "https://mitchellh.com/feed.xml",
+        who: "Co-founder of HashiCorp (Terraform, Vagrant) and creator of the Ghostty terminal." }
+    - { name: "DHH",                   handle: "dhh",           url: "https://world.hey.com/dhh/feed.atom",
+        who: "David Heinemeier Hansson, creator of Ruby on Rails and co-founder of 37signals (Basecamp, HEY); outspoken on software business and cloud costs." }
+    - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss",
+        who: "Co-founder of Y Combinator; his essays on startups are widely read." }   # undated: new essays are spotted via episodes/undated_seen.json
+    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml",
+        who: "The company behind LangChain and LangGraph, widely used frameworks for building LLM agents." }
+    - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml",
+        who: "Google's AI research lab, led by Demis Hassabis." }
+    - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml",
+        who: "OpenAI's official announcements." }
 
     # Respected AI newsletters (people you don't follow yet). They rank above most Hacker News
     # stories but below the people you follow; raise or lower `boost` to change that.
-    - { name: "Interconnects (Nathan Lambert)",     kind: newsletter, url: "https://www.interconnects.ai/feed" }
-    - { name: "Ahead of AI (Sebastian Raschka)",    kind: newsletter, url: "https://magazine.sebastianraschka.com/feed" }
-    - { name: "One Useful Thing (Ethan Mollick)",   kind: newsletter, url: "https://www.oneusefulthing.org/feed" }
-    - { name: "Last Week in AI",                    kind: newsletter, url: "https://lastweekin.ai/feed" }
-    - { name: "AI as Normal Technology (Narayanan & Kapoor)", kind: newsletter, url: "https://www.normaltech.ai/feed" }
-    - { name: "Exponential View (Azeem Azhar)",     kind: newsletter, url: "https://www.exponentialview.co/feed" }
-    - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai", boost: 200 }   # link roundup: lower weight
-    - { name: "Lil'Log (Lilian Weng)",              kind: newsletter, url: "https://lilianweng.github.io/index.xml" }
-    - { name: "MIT Technology Review: AI",          kind: news,       url: "https://www.technologyreview.com/topic/artificial-intelligence/feed" }
+    - { name: "Interconnects (Nathan Lambert)",     kind: newsletter, url: "https://www.interconnects.ai/feed",
+        who: "Nathan Lambert, AI researcher focused on open models and post-training (RLHF); writes Interconnects." }
+    - { name: "Ahead of AI (Sebastian Raschka)",    kind: newsletter, url: "https://magazine.sebastianraschka.com/feed",
+        who: "Sebastian Raschka, machine learning researcher and author of 'Build a Large Language Model (From Scratch)'." }
+    - { name: "One Useful Thing (Ethan Mollick)",   kind: newsletter, url: "https://www.oneusefulthing.org/feed",
+        who: "Ethan Mollick, Wharton professor who studies how AI changes work and education." }
+    - { name: "Last Week in AI",                    kind: newsletter, url: "https://lastweekin.ai/feed",
+        who: "A weekly roundup of AI news." }
+    - { name: "AI as Normal Technology (Narayanan & Kapoor)", kind: newsletter, url: "https://www.normaltech.ai/feed",
+        who: "Arvind Narayanan and Sayash Kapoor, Princeton computer scientists and authors of 'AI Snake Oil'; known for evidence-based skepticism of AI claims." }
+    - { name: "Exponential View (Azeem Azhar)",     kind: newsletter, url: "https://www.exponentialview.co/feed",
+        who: "Azeem Azhar, technology analyst and founder of Exponential View." }
+    - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai", boost: 200,
+        who: "A daily roundup of AI links." }   # link roundup: lower weight
+    - { name: "Lil'Log (Lilian Weng)",              kind: newsletter, url: "https://lilianweng.github.io/index.xml",
+        who: "Lilian Weng, AI researcher and former OpenAI research leader; known for in-depth technical explainers." }
+    - { name: "MIT Technology Review: AI",          kind: news,       url: "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        who: "MIT Technology Review's AI coverage." }
 
+  # Off: Hacker News is covered by Breaking Tech, and this show is about what credible people say.
   hackernews:
-    enabled: true
+    enabled: false
     min_points: 150     # only stories that clearly broke through
     max_items: 12
     fetch_articles: true
@@ -108,3 +132,32 @@ sources:
     min_upvotes: 15
     max_items: 3
     lookback_hours: 72   # papers trend for a few days, and none are featured at weekends
+
+  # What credible AI and tech people are saying in their own words on Bluesky (free, no key):
+  # a stand-in for X, whose API is paid. Each person's most-liked recent posts become one item.
+  # Test handles with Actions -> Check sources; a failing handle is just skipped.
+  bluesky:
+    enabled: true
+    lookback_hours: 48
+    min_likes: 20          # skip posts that got little attention
+    min_chars: 80          # skip one-liners
+    max_posts_per_person: 4
+    accounts:
+      - { handle: "simonwillison.net",        name: "Simon Willison",  who: "Co-creator of Django and creator of Datasette; hands-on tester of new AI models and tools." }
+      - { handle: "swyx.io",                  name: "swyx",            who: "AI engineer, co-host of the Latent Space podcast." }
+      - { handle: "b0rk.jvns.ca",             name: "Julia Evans",     who: "Software engineer and writer known for explaining systems and programming tools." }
+      - { handle: "mitchellh.com",            name: "Mitchell Hashimoto", who: "Co-founder of HashiCorp and creator of the Ghostty terminal." }
+      - { handle: "sebastianraschka.com",     name: "Sebastian Raschka", who: "Machine learning researcher and author of 'Build a Large Language Model (From Scratch)'." }
+      - { handle: "hamel.dev",                name: "Hamel Husain",    who: "Machine learning engineer known for practical work on evaluating LLM applications." }
+      - { handle: "howard.fm",                name: "Jeremy Howard",   who: "Co-founder of fast.ai and founder of Answer.AI." }
+      - { handle: "fchollet.bsky.social",     name: "Francois Chollet", who: "Creator of the Keras deep learning library and of the ARC-AGI benchmark." }
+      - { handle: "ylecun.bsky.social",       name: "Yann LeCun",      who: "Turing Award winner and pioneer of convolutional neural networks; long-time Meta AI chief scientist." }
+      - { handle: "emollick.bsky.social",     name: "Ethan Mollick",   who: "Wharton professor who studies how AI changes work and education." }
+      - { handle: "natolambert.bsky.social",  name: "Nathan Lambert",  who: "AI researcher focused on open models and post-training; writes Interconnects." }
+      - { handle: "garymarcus.bsky.social",   name: "Gary Marcus",     who: "Cognitive scientist and one of the most prominent skeptics of current AI." }
+      - { handle: "mmitchell.bsky.social",    name: "Margaret Mitchell", who: "AI ethics researcher; former co-lead of Google's Ethical AI team." }
+      - { handle: "emilymbender.bsky.social", name: "Emily M. Bender", who: "University of Washington computational linguist; co-author of the 'stochastic parrots' paper." }
+      - { handle: "caseynewton.bsky.social",  name: "Casey Newton",    who: "Tech journalist, founder of Platformer and co-host of the Hard Fork podcast." }
+      - { handle: "kevinroose.com",           name: "Kevin Roose",     who: "New York Times tech columnist and co-host of the Hard Fork podcast." }
+      - { handle: "anildash.com",             name: "Anil Dash",       who: "Technologist and long-time writer on the tech industry." }
+      - { handle: "karaswisher.bsky.social",  name: "Kara Swisher",    who: "Veteran tech journalist and podcaster." }

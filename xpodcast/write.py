@@ -49,8 +49,9 @@ def plan_schema(host_names: list[str]) -> dict[str, Any]:
                         "items": {"type": "array", "items": {"type": "integer"}},
                         "headline": {"type": "string"},
                         "angle": {"type": "string"},
+                        "product_takeaway": {"type": "boolean"},
                     },
-                    "required": ["items", "headline", "angle"],
+                    "required": ["items", "headline", "angle", "product_takeaway"],
                     "additionalProperties": False,
                 },
             },
@@ -76,9 +77,9 @@ PLAN_TASK = """
 ---
 
 TASK (part 1 of the episode): plan today's show.
-- "segments": the {seg_lo} to {seg_hi} stories to cover, most important first (fewer only if the material is thin). Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), and an "angle": one sentence on what the hosts should dig into.
+- "segments": the {seg_lo} to {seg_hi} stories to cover, most important first. Pick fewer if the material is thin: a weak story is worse than a shorter show. Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), an "angle": one sentence on what the hosts should dig into, and "product_takeaway": true for at most two segments where there's a genuinely useful lesson for someone who builds products, false for the rest.
 - "intro_lines": the opening, about {intro_words} words: welcome, the date, and a teaser of the top 2-3 segments.
-- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off.
+- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off. The thing to watch must add something new (an upcoming date, decision or release), not retell a segment.
 - "title": a short, specific episode title. "summary": 2-3 sentence show notes.
 """
 
@@ -90,10 +91,20 @@ TASK: write segment {num} of {total} of today's episode, about this story only:
 Headline: {headline}
 Angle: {angle}
 
-Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened, why it matters for people who build products, and one sharp question, caveat or takeaway. Make it a lively back-and-forth: mostly short turns, at least two quick reaction lines, and one moment of humor or friendly disagreement.
+Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened and why it matters. {ending} Make it a lively back-and-forth: mostly short turns, at least two quick reaction lines, and one moment of humor or friendly disagreement.
 The previous line of the show was ({prev_speaker}): "{prev_text}"
-Start with a natural hand-off from that line into this story.{next_hint} Do not welcome listeners, recap other stories, or sign off. Return only "lines".
+{opening} Never use the phrase "speaking of", and don't build a wordplay bridge from the last line. Do not welcome listeners, recap other stories, or sign off. Return only "lines".
 """
+
+
+ENDING_TAKEAWAY = ("End with one concrete, practical takeaway for someone who builds products "
+                   "(not a generic 'ask your vendor' line).")
+ENDING_OTHER = ("Do not add a takeaway for product managers. End on whatever fits this story best: the open question, "
+                "where the hosts disagree, what would prove it wrong, or what happens next.")
+OPENING_CLEAN = ("Start this story cleanly, usually straight in with the news or the person "
+                 "(a short 'Next,' or 'Different topic:' is fine).")
+OPENING_LINKED = ("This story has a real link to an earlier one: you may open by naming that connection "
+                  "in one short line, then go straight in.")
 
 
 def length_range(config: dict[str, Any]) -> tuple[int, int]:
@@ -137,6 +148,8 @@ def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str
         meta = [f"Source: {it['source']}"]
         if it.get("handle"):
             meta.append(f"(followed on X as @{it['handle']})")
+        if it.get("who"):
+            meta.append(f"\nWho: {it['who']}")
         if it.get("kind") == "paper":
             meta.append(f"(research paper, arXiv preprint, not yet peer reviewed; "
                         f"{it.get('upvotes', 0)} upvotes on Hugging Face Daily Papers)")
@@ -144,6 +157,8 @@ def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str
                 meta.append(f"Authors: {it['author']}")
         elif it.get("kind") == "newsletter":
             meta.append("(newsletter)")
+        elif it.get("kind") == "social":
+            meta.append("(short posts on Bluesky: their own words, so brief quotes are fine)")
         elif it.get("kind") == "official":
             meta.append("(official announcement from the company itself)")
         if it.get("points"):
@@ -395,6 +410,19 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
         raise RuntimeError("The plan picked no usable stories")
     intro = normalize_lines(plan.get("intro_lines", []), host_names)
     outro = normalize_lines(plan.get("outro_lines", []), host_names)
+    # Fewer stories than usual means a thin day: keep each story at its normal length (a bit more at most)
+    # and let the episode run short, rather than padding every story to fill the time.
+    per_story = (target - 170) / max(seg_lo, 1)
+    if len(segments) < seg_lo:
+        target = min(target, int(170 + len(segments) * per_story * 1.25))
+        log.info("thin day: %d stories planned (normally %d+), aiming for %d words", len(segments), seg_lo, target)
+    takeaways = 0
+    for seg in segments:  # models over-use this; keep the "if you build products..." beat to two stories
+        seg["product_takeaway"] = bool(seg.get("product_takeaway")) and takeaways < 2
+        takeaways += seg["product_takeaway"]
+    # Segments that share a source item with an earlier one are genuinely connected.
+    linked = {k for k in range(2, len(segments) + 1)
+              if set(segments[k - 1]["items"]) & {i for s in segments[:k - 1] for i in s["items"]}}
 
     # Part 2: one call per segment. Models rarely hit a word count exactly, so after each segment
     # we measure how much of the request it delivered and scale the next request to stay on target.
@@ -406,12 +434,12 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
         need = max(150, remaining // (len(segments) - k + 1))
         ratio = (got_total / asked_total) if asked_total else 1.0
         ask = int(min(700, need / max(ratio, 0.4)))
-        nxt = segments[k]["headline"] if k < len(segments) else None
         user = build_material(digest, only=seg["items"]) + SEGMENT_TASK.format(
             num=k, total=len(segments), headline=seg["headline"], angle=seg["angle"],
             words=ask, lo=int(ask * 0.85), hi=int(ask * 1.15),
             prev_speaker=prev["speaker"], prev_text=prev["text"][-300:],
-            next_hint=f" The next segment is about: {nxt}. You may end with a light lead-in to it." if nxt else "",
+            ending=ENDING_TAKEAWAY if seg.get("product_takeaway") else ENDING_OTHER,
+            opening=OPENING_LINKED if k in linked else OPENING_CLEAN,
         )
         lines = normalize_lines(call(user, segment_schema(host_names)).get("lines", []), host_names)
         got = _words(lines)
