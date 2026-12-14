@@ -9,6 +9,7 @@
   following    turn your X archive / copied following page into a CSV
   openrouter-models  list OpenRouter models with price per episode (--free for free ones)
   bakeoff      write today's script with several models and compare (--models a,b,c)
+  voice-samples  voice the latest episode's opening with Gemini TTS models (--models a,b; --publish github)
 """
 
 from __future__ import annotations
@@ -72,7 +73,7 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="xpodcast", description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("command", choices=["run", "fetch", "write", "synth", "site", "check-feeds", "following",
-                                       "openrouter-models", "bakeoff"])
+                                       "openrouter-models", "bakeoff", "voice-samples"])
     p.add_argument("--date", help="episode date YYYY-MM-DD (default: today)")
     p.add_argument("--config", help="path to config.yaml")
     p.add_argument("--publish", choices=["github", "local", "none"], default="local",
@@ -105,6 +106,23 @@ def main(argv: list[str] | None = None) -> int:
         from .publish import build_site
 
         build_site(cfg)
+    elif a.command == "voice-samples":
+        from .voice_sample import run_samples, tts_models
+
+        try:
+            print("Gemini TTS models this key can use:", ", ".join(tts_models()))
+        except Exception as exc:
+            print(f"Could not list models: {exc}")
+        models = [x.strip() for x in (a.models or cfg["tts"].get("gemini_model", "")).split(",") if x.strip()]
+        results = run_samples(cfg, models, Path(a.out))
+        for r in results:
+            if r["ok"] and a.publish == "github":
+                from .publish import upload_to_github_release
+                r["url"] = upload_to_github_release(day, r["path"], "Voice samples", cfg["show"]["title"],
+                                                    tag_prefix="voice-samples")
+            print(f"- {r['model']}: " + (f"OK, {r['seconds']} s  {r.get('url', r['path'])}" if r["ok"]
+                                          else f"FAILED: {r['error']}"))
+        return 0 if all(r["ok"] for r in results) else 1
     elif a.command == "check-feeds":
         from .fetch import check_feeds
 
