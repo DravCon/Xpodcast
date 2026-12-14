@@ -1,7 +1,8 @@
 {
   "date": "2026-12-14",
-  "title": "Astra’s Pelican and the Dim Software Factory",
-  "summary": "Simon Willison opens up Astra’s bizarre pelican video and finds six generated images, a custom animation engine, and a surprise from ChatGPT memory. We look at where longer model runs pay off, how software teams can stop mistakes before they compound, and what proposed open-weight rules could mean for research. Plus, a video assistant that starts preparing its answer before it needs to speak.",
+  "version": 3,
+  "title": "Astra’s Pelican and the Software Stop Cord",
+  "summary": "Simon Willison takes apart Astra’s homemade animation, and Shawn Wang puts the model’s launch benchmarks and long-running mode in context. We look at where humans should stop an agent’s work, what open-weight rules could mean for research, and how to tell whether a robot skill or a simulated doctor actually transfers to a new situation.",
   "stories": [
     {
       "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -9,9 +10,9 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
-      "source": "Ethan Mollick on Bluesky",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
+      "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
     },
     {
       "headline": "Why dim software factories are the way forward",
@@ -22,11 +23,6 @@
       "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "source": "Simon Willison",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-    },
-    {
-      "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "source": "Latent Space (swyx)",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
     },
     {
       "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -44,9 +40,19 @@
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
     },
     {
-      "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
       "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.15490"
+      "url": "https://arxiv.org/abs/2612.17072"
+    },
+    {
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    },
+    {
+      "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
     },
     {
       "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
@@ -59,28 +65,28 @@
       "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
     },
     {
-      "headline": "Advice for new people in ML",
-      "source": "Interconnects (Nathan Lambert)",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16318"
     }
   ],
-  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14.mp3",
-  "bytes": 7606811,
-  "duration_s": 949.6,
-  "published_at": "2026-12-14T03:47:40.684785+00:00",
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14-v3.mp3",
+  "bytes": 7685401,
+  "duration_s": 959.4,
+  "published_at": "2026-12-14T10:40:43.542221+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
   "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 34.57,
+      "end_s": 33.21,
       "links": []
     },
     {
-      "title": "Astra Builds the Animation Engine",
-      "start_s": 34.57,
-      "end_s": 152.61,
+      "title": "Astra Builds Its Own Animator",
+      "start_s": 33.21,
+      "end_s": 161.04,
       "links": [
         {
           "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -88,16 +94,16 @@
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
         },
         {
-          "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
-          "source": "Ethan Mollick on Bluesky",
-          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n"
+          "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
         }
       ]
     },
     {
-      "title": "Who Can Stop the Line",
-      "start_s": 152.61,
-      "end_s": 277.43,
+      "title": "Who Pulls the Stop Cord?",
+      "start_s": 161.04,
+      "end_s": 276.38,
       "links": [
         {
           "headline": "Why dim software factories are the way forward",
@@ -112,21 +118,9 @@
       ]
     },
     {
-      "title": "When Astra Should Keep Working",
-      "start_s": 277.43,
-      "end_s": 409.33,
-      "links": [
-        {
-          "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-          "source": "Latent Space (swyx)",
-          "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
-        }
-      ]
-    },
-    {
-      "title": "What Open Weights Share",
-      "start_s": 409.33,
-      "end_s": 555.9,
+      "title": "What Open Weights Carry",
+      "start_s": 276.38,
+      "end_s": 410.67,
       "links": [
         {
           "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -146,21 +140,33 @@
       ]
     },
     {
-      "title": "A Video Assistant That Waits",
-      "start_s": 555.9,
-      "end_s": 675.55,
+      "title": "Robot Skills Without Retraining",
+      "start_s": 410.67,
+      "end_s": 546.2,
       "links": [
         {
-          "headline": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+          "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
           "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.15490"
+          "url": "https://arxiv.org/abs/2612.17072"
         }
       ]
     },
     {
-      "title": "Capability Moves Faster Than Adoption",
-      "start_s": 675.55,
-      "end_s": 799.4,
+      "title": "Would Your Doctor Say That?",
+      "start_s": 546.2,
+      "end_s": 677.39,
+      "links": [
+        {
+          "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+        }
+      ]
+    },
+    {
+      "title": "Capability Runs Ahead of Adoption",
+      "start_s": 677.39,
+      "end_s": 808.45,
       "links": [
         {
           "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
@@ -180,23 +186,22 @@
       ]
     },
     {
-      "title": "Borrow the Goal, Not the Playbook",
-      "start_s": 799.4,
-      "end_s": 915.09,
+      "title": "Teaching Models to Seek Evidence",
+      "start_s": 808.45,
+      "end_s": 926.4,
       "links": [
         {
-          "headline": "Advice for new people in ML",
-          "source": "Interconnects (Nathan Lambert)",
-          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+          "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16318"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "start_s": 915.09,
-      "end_s": 949.58,
+      "start_s": 926.4,
+      "end_s": 959.39,
       "links": []
     }
-  ],
-  "version": 2
+  ]
 }
