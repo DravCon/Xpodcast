@@ -5,6 +5,8 @@ on:
     # 00:23 UTC = 5:53 AM India time (IST is UTC+5:30). A run takes ~8 minutes, and GitHub
     # can delay scheduled runs at busy times, so this leaves an hour of buffer before 7 AM IST.
     - cron: "23 0 * * *"
+    # Catch-up at 01:37 UTC (7:07 AM IST) in case GitHub skipped the first run; see the gate job.
+    - cron: "37 1 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -34,7 +36,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # The second cron above is a catch-up for mornings when GitHub drops or delays the first
+  # scheduled run. A scheduled run that finds today's episode already made does nothing.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "episodes/$(date -u +%F)/episode.json" ]; then
+            echo "Today's episode already exists; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
