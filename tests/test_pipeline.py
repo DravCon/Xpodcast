@@ -549,3 +549,21 @@ def test_people_are_introduced_once(cfg, monkeypatch):
     assert "Already introduced" not in calls[1]
     assert "don't repeat who they are: Simon Willison." in calls[2]
     assert "don't repeat who they are: Simon Willison, Ethan Mollick." in calls[3]
+
+
+def test_remade_episode_gets_new_id_and_file(cfg, tmp_repo, monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "me/pod")
+    day = date(2026, 12, 14)
+    script = {"title": "T", "summary": "S", "stories": []}
+    audio = {"bytes": 10, "duration_s": 60.0, "tts": "kokoro"}
+    mp3 = tmp_repo / "daily-brief-2026-12-14.mp3"
+    mp3.write_bytes(b"x" * 10)
+
+    first = publish.publish_episode(cfg, day, script, mp3, audio, "local")
+    assert first["version"] == 1 and first["audio_url"].endswith("/daily-brief-2026-12-14.mp3")
+    second = publish.publish_episode(cfg, day, script, mp3, audio, "local")
+    assert second["version"] == 2 and second["audio_url"].endswith("/daily-brief-2026-12-14-v2.mp3")
+
+    feed = publish.render_feed(cfg, [second, {**first, "date": "2026-12-13"}])
+    assert ">xpodcast-2026-12-14-v2</guid>" in feed      # apps see the remake as a new episode
+    assert ">xpodcast-2026-12-13</guid>" in feed         # untouched episodes keep their IDs

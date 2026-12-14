@@ -51,8 +51,12 @@ def _gh_headers() -> dict[str, str]:
     return {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"}
 
 
-def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podcast", tag_prefix: str = "ep") -> str:
-    """Attach the MP3 to a release tagged <tag_prefix>-YYYY-MM-DD and return its public download URL."""
+def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podcast", tag_prefix: str = "ep",
+                             replaces: str | None = None) -> str:
+    """Attach the MP3 to a release tagged <tag_prefix>-YYYY-MM-DD and return its public download URL.
+
+    `replaces`: file-name stem of earlier versions of this episode, removed from the release.
+    """
     repo = os.environ["GITHUB_REPOSITORY"]
     headers = _gh_headers()
     tag = f"{tag_prefix}-{day.isoformat()}"
@@ -66,8 +70,8 @@ def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podc
         })
         r.raise_for_status()
         release = r.json()
-    for asset in release.get("assets", []):  # re-run: replace the old file
-        if asset["name"] == mp3.name:
+    for asset in release.get("assets", []):  # re-run: replace the old file(s)
+        if asset["name"] == mp3.name or (replaces and asset["name"].startswith(replaces)):
             requests.delete(asset["url"], headers=headers, timeout=30).raise_for_status()
     upload_url = release["upload_url"].split("{")[0]
     with open(mp3, "rb") as fh:
@@ -77,11 +81,26 @@ def upload_to_github_release(day: date, mp3: Path, title: str, show: str = "Podc
     return r.json()["browser_download_url"]
 
 
+def episode_guid(config: dict[str, Any], ep: dict[str, Any]) -> str:
+    """Stable ID for the feed. A remade episode gets a new one (-v2, -v3...), so podcast apps
+    treat it as a new episode and download it, instead of keeping the copy they already have."""
+    version = int(ep.get("version", 1))
+    return f"{show_id(config) or 'xpodcast'}-{ep['date']}" + (f"-v{version}" if version > 1 else "")
+
+
 def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], mp3: Path,
                     audio: dict[str, Any], target: str) -> dict[str, Any]:
+    ep_path = episodes_root(config, EPISODES_DIR) / day.isoformat() / "episode.json"
+    previous = read_json(ep_path) if ep_path.exists() else None
+    version = int(previous.get("version", 1)) + 1 if previous and previous.get("audio_url") else 1
+    stem = mp3.stem
+    if version > 1:  # new file name too, so no app or cache serves the old audio for it
+        versioned = mp3.with_name(f"{stem}-v{version}{mp3.suffix}")
+        shutil.copy2(mp3, versioned)
+        mp3 = versioned
     if target == "github":
         audio_url = upload_to_github_release(day, mp3, script["title"], config["show"]["title"],
-                                             show_id(config) or "ep")
+                                             show_id(config) or "ep", replaces=stem)
     elif target == "local":
         dest = site_dir(config) / "audio" / mp3.name
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -91,6 +110,7 @@ def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], m
         raise ValueError(f"Unknown publish target: {target}")
     episode = {
         "date": day.isoformat(),
+        "version": version,
         "title": script["title"],
         "summary": script["summary"],
         "stories": script.get("stories", []),
@@ -102,8 +122,8 @@ def publish_episode(config: dict[str, Any], day: date, script: dict[str, Any], m
         "tts": audio.get("tts"),
         "chapters": audio.get("chapters", []),
     }
-    write_json(episodes_root(config, EPISODES_DIR) / day.isoformat() / "episode.json", episode)
-    log.info("published %s -> %s", day, audio_url)
+    write_json(ep_path, episode)
+    log.info("published %s%s -> %s", day, f" (version {version})" if version > 1 else "", audio_url)
     return episode
 
 
@@ -154,7 +174,6 @@ def chapters_json(ep: dict[str, Any]) -> dict[str, Any]:
 
 def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
     show, site = config["show"], base_url(config)
-    guid_prefix = show_id(config) or "xpodcast"
     items = []
     for ep in episodes:
         pub = datetime.fromisoformat(ep["published_at"]).astimezone(timezone.utc)
@@ -166,7 +185,7 @@ def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
       <description><![CDATA[{notes}]]></description>
       <itunes:summary>{escape(ep["summary"])}</itunes:summary>
       <pubDate>{format_datetime(pub)}</pubDate>
-      <guid isPermaLink="false">{escape(guid_prefix)}-{ep["date"]}</guid>
+      <guid isPermaLink="false">{escape(episode_guid(config, ep))}</guid>
       <enclosure url="{escape(ep["audio_url"])}" length="{ep["bytes"]}" type="audio/mpeg"/>
       <itunes:duration>{_duration(ep["duration_s"])}</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>{chapters_tag}

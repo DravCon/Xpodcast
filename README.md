@@ -44,6 +44,7 @@ Everything lives in [`config.yaml`](config.yaml):
 |---|---|
 | Add or remove sources | `sources.rss` (any RSS/Atom feed; `boost:` sets its priority), `sources.arxiv`, `sources.hackernews` |
 | Test every source from GitHub | Actions → **Check sources** → Run workflow |
+| Update the feeds after changing a title, cover or description | Actions → **Rebuild feeds** → Run workflow (no new audio) |
 | Longer or shorter episodes | `episode.min_minutes` / `episode.max_minutes` |
 | Different topics emphasised | `interests` |
 | Host names, personalities or voices | `hosts` (Kokoro voices: `af_heart`, `af_bella`, `am_michael`, `am_adam`, `bf_emma`, `bm_george`, …) |
