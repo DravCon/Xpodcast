@@ -79,7 +79,7 @@ PLAN_TASK = """
 TASK (part 1 of the episode): plan today's show.
 - "segments": the {seg_lo} to {seg_hi} stories to cover, most important first. Pick fewer if the material is thin: a weak story is worse than a shorter show. Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), an "angle": one sentence on what the hosts should dig into, and "product_takeaway": true for at most two segments where there's a genuinely useful lesson for someone who builds products, false for the rest.
 - "intro_lines": the opening, about {intro_words} words: welcome, the date, and a teaser of the top 2-3 segments.
-- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off. The thing to watch must add something new (an upcoming date, decision or release), not retell a segment.
+- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off. The thing to watch must be about something none of the segments cover (an upcoming date, decision or release), so it adds something new instead of retelling a story.
 - "title": a short, specific episode title. "summary": 2-3 sentence show notes.
 """
 
@@ -93,7 +93,7 @@ Angle: {angle}
 
 Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened and why it matters. {ending} Make it a lively back-and-forth: mostly short turns, at least two quick reaction lines, and one moment of humor or friendly disagreement.
 The previous line of the show was ({prev_speaker}): "{prev_text}"
-{opening} Never use the phrase "speaking of", and don't build a wordplay bridge from the last line. Do not welcome listeners, recap other stories, or sign off. Return only "lines".
+{introduced}{opening} Never use the phrase "speaking of", and don't build a wordplay bridge from the last line. Do not welcome listeners, recap other stories, or sign off. Return only "lines".
 """
 
 
@@ -101,8 +101,9 @@ ENDING_TAKEAWAY = ("End with one concrete, practical takeaway for someone who bu
                    "(not a generic 'ask your vendor' line).")
 ENDING_OTHER = ("Do not add a takeaway for product managers. End on whatever fits this story best: the open question, "
                 "where the hosts disagree, what would prove it wrong, or what happens next.")
-OPENING_CLEAN = ("Start this story cleanly, usually straight in with the news or the person "
-                 "(a short 'Next,' or 'Different topic:' is fine).")
+OPENING_CLEAN = ("Start straight in with the news or the person, like a newsreader turning to a new "
+                 "headline (a chime already marks the change). Don't open with 'Next', 'Moving on' or a bridge "
+                 "from the last story.")
 OPENING_LINKED = ("This story has a real link to an earlier one: you may open by naming that connection "
                   "in one short line, then go straight in.")
 
@@ -429,6 +430,7 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
     seg_lines: list[list[dict]] = []
     prev = intro[-1] if intro else {"speaker": host_names[0], "text": "Welcome to the show."}
     asked_total = got_total = 0
+    introduced: list[str] = []
     for k, seg in enumerate(segments, 1):
         remaining = target - _words(intro) - _words(outro) - got_total
         need = max(150, remaining // (len(segments) - k + 1))
@@ -439,6 +441,8 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
             words=ask, lo=int(ask * 0.85), hi=int(ask * 1.15),
             prev_speaker=prev["speaker"], prev_text=prev["text"][-300:],
             ending=ENDING_TAKEAWAY if seg.get("product_takeaway") else ENDING_OTHER,
+            introduced=(f"Already introduced earlier in the show, so don't repeat who they are: "
+                        f"{', '.join(introduced)}.\n" if introduced else ""),
             opening=OPENING_LINKED if k in linked else OPENING_CLEAN,
         )
         lines = normalize_lines(call(user, segment_schema(host_names)).get("lines", []), host_names)
@@ -446,6 +450,11 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
         asked_total += ask
         got_total += got
         log.info("  segment %d/%d: asked %d, got %d words — %s", k, len(segments), ask, got, seg["headline"])
+        for i in seg["items"]:  # people/sources this segment introduced
+            it = digest["items"][i - 1]
+            name = it.get("author") if it.get("kind") == "social" else it.get("source")
+            if name and it.get("who") and name not in introduced:
+                introduced.append(name)
         seg_lines.append(lines)
         if lines:
             prev = lines[-1]

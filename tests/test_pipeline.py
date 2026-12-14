@@ -525,3 +525,27 @@ def test_bluesky_voice_keeps_own_substantial_posts(monkeypatch):
     assert "Someone else" not in it.text
     assert it.url.startswith("https://bsky.app/profile/emollick.bsky.social/post/")
     assert "Who: Wharton professor" in write.build_material({"items": [it.to_dict()]})
+
+
+def test_people_are_introduced_once(cfg, monkeypatch):
+    calls = []
+
+    def fake(system, user, schema, model):
+        calls.append(user)
+        if "segments" in schema["properties"]:
+            return {"title": "T", "summary": "S",
+                    "segments": [{"items": [1], "headline": "A", "angle": "a", "product_takeaway": False},
+                                 {"items": [2], "headline": "B", "angle": "b", "product_takeaway": False},
+                                 {"items": [1], "headline": "C", "angle": "c", "product_takeaway": False}],
+                    "intro_lines": [{"speaker": "Maya", "text": "hi"}], "outro_lines": [{"speaker": "Theo", "text": "bye"}]}
+        return {"lines": [{"speaker": "Maya", "text": "word " * 20}] * 10}
+
+    monkeypatch.setattr(write, "write_with_gemini", fake)
+    monkeypatch.setenv("XPODCAST_WRITER", "gemini")
+    digest = {"items": [Item("Simon Willison", "A", "https://a", "2026-12-13T00:00:00+00:00", who="Django co-creator").to_dict(),
+                        Item("Ethan Mollick on Bluesky", "B", "https://b", "2026-12-13T00:00:00+00:00", author="Ethan Mollick",
+                             kind="social", who="Wharton professor").to_dict()]}
+    write.run_write(cfg, digest, date(2026, 12, 13))
+    assert "Already introduced" not in calls[1]
+    assert "don't repeat who they are: Simon Willison." in calls[2]
+    assert "don't repeat who they are: Simon Willison, Ethan Mollick." in calls[3]
