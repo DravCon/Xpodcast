@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-14",
+  "title": "Astra animates, Codex builds a town",
+  "summary": "Simon Willison opens up Astra’s animation pipeline, and a first-time game developer uses an old Echo Dot to build a playable version of his hometown. We unpack what the “public web every fifteen days” estimate actually counts and what drives forecasts of superhuman AI. Then we look at coding agents that record their own demos, incremental memory safety for C and C plus plus, Linux gaming on M4 Macs, and a way to keep open-weight model torrents from splitting their swarms.",
+  "stories": [
+    {
+      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "source": "Hacker News",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+    },
+    {
+      "headline": "AI is writing the equivalent of the public internet every 15 days",
+      "source": "Hacker News",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-614"
+    },
+    {
+      "headline": "Memory safe C and C++, checked at compile time",
+      "source": "Hacker News",
+      "url": "https://safe-c-project.github.io/"
+    },
+    {
+      "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "Hacker News",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "source": "Hacker News",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14.mp3",
+  "bytes": 7518301,
+  "duration_s": 938.5,
+  "published_at": "2026-12-14T03:28:31.626074+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "kokoro",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.83,
+      "links": []
+    },
+    {
+      "title": "Astra writes its own animation engine",
+      "start_s": 34.83,
+      "end_s": 136.9,
+      "links": [
+        {
+          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ]
+    },
+    {
+      "title": "An Echo Dot builds a town",
+      "start_s": 136.9,
+      "end_s": 245.55,
+      "links": [
+        {
+          "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+          "source": "Hacker News",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+        }
+      ]
+    },
+    {
+      "title": "A web’s worth of tokens",
+      "start_s": 245.55,
+      "end_s": 353.58,
+      "links": [
+        {
+          "headline": "AI is writing the equivalent of the public internet every 15 days",
+          "source": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ]
+    },
+    {
+      "title": "Does AI accelerate its own research?",
+      "start_s": 353.58,
+      "end_s": 468.88,
+      "links": [
+        {
+          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-614"
+        }
+      ]
+    },
+    {
+      "title": "Memory safety without a rewrite",
+      "start_s": 468.88,
+      "end_s": 574.87,
+      "links": [
+        {
+          "headline": "Memory safe C and C++, checked at compile time",
+          "source": "Hacker News",
+          "url": "https://safe-c-project.github.io/"
+        }
+      ]
+    },
+    {
+      "title": "Agents record their own demos",
+      "start_s": 574.87,
+      "end_s": 673.79,
+      "links": [
+        {
+          "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ]
+    },
+    {
+      "title": "Gravity Linux takes on M4",
+      "start_s": 673.79,
+      "end_s": 792.5,
+      "links": [
+        {
+          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "source": "Hacker News",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ]
+    },
+    {
+      "title": "One model, one torrent swarm",
+      "start_s": 792.5,
+      "end_s": 911.7,
+      "links": [
+        {
+          "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "source": "Hacker News",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 911.7,
+      "end_s": 938.5,
+      "links": []
+    }
+  ]
+}

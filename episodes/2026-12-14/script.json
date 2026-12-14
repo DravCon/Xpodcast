@@ -1,0 +1,551 @@
+{
+  "title": "Astra animates, Codex builds a town",
+  "summary": "Simon Willison opens up Astra’s animation pipeline, and a first-time game developer uses an old Echo Dot to build a playable version of his hometown. We unpack what the “public web every fifteen days” estimate actually counts and what drives forecasts of superhuman AI. Then we look at coding agents that record their own demos, incremental memory safety for C and C plus plus, Linux gaming on M4 Macs, and a way to keep open-weight model torrents from splitting their swarms.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December fourteenth, twenty twenty-six — Astra writes its own animation engine, an old Echo Dot helps build a playable town, and researchers estimate that AI puts out a searchable web’s worth of text every fifteen days."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Puts out, not puts online. That distinction is doing a lot of work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So is the pelican on a bicycle in Simon Willison’s video. The funny part is how it got there."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Before we give the model credit for the joke, let’s check what it was told."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Well, Simon Willison typed the same thing Matthew Berman had tried: “Make the most AI-slop video you possibly can.” He ran it in a fresh Work session with GPT six point three Astra Ultra."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the model took that personally?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "A kitten gets zero likes on its birthday, cries hard enough to flood Dubai, and gets rescued by a muscular pelican on a bicycle."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, a consequence for low engagement."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But here's the neat part. OpenAI retired Sora earlier this year. Astra made six still images, each with three panels, then wrote a custom C plus plus animation engine to turn them into a thirty-second video."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, its own engine?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep. Willison got the build scripts. There's a fluid simulation for the tears, and the spinning coins and fluttering banknotes are drawn entirely in code."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the bit I'd steal for a product prototype. Generate the art, put the motion in code, and if the boss says the coins should spin slower, you don't have to regenerate the whole shot."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. But about that pelican: that's Willison's signature image-generation test. ChatGPT's memory quietly slipped that detail into the conversation, along with a bunch of other personal context."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. Fresh session, not a blank slate."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. It's a funny Easter egg if you're Simon. But if you're comparing models, how do you know the other one got the same brief?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd test twice. With memory off, see if it can still build the animation from the same brief. Then turn memory on and ask whether the personalization actually makes the result better. The pelican and the physics engine don't have to share a grade."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Speaking of what counts as a good result: how about whether your kids can get to Grandma and Grandpa's house? That was the test for a first-time game developer whose project took off on Hacker News."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Tough reviewers. They know the route."
+    },
+    {
+      "speaker": "Maya",
+      "text": "He started with a tourist map of Kudowa-Zdrój, his hometown in Poland, right on the Czech border. He wanted to show off the spa park. His daughters wanted to walk to their grandparents' place. Other testers wanted bikes and a car radio they could change."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, a working radio?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That was the ask. And he built almost the whole game by talking to an old Echo Dot. A custom Alexa skill passed his requests to a Mac Studio, where OpenClaw handled the conversation, kept decisions in Markdown files, and handed implementation off to Codex."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Even the light ring had a job: he could tell if the assistant was busy or ready for input without looking at a screen."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Still, the speaker didn't conjure a town. He started with OpenStreetMap data, and the model used Python to stitch data sources together across the border."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Three weeks in, the game covered a hundred and forty-four square kilometers. After he shared it in local groups, about a thousand people played in the first week. Adults went looking for their houses. Kids drove to school."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Given an open world, children will voluntarily commute. I didn't see that coming."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So if you're the PM here, what do you copy? The voice setup, or the part where he let the neighbors change the brief?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "The neighbors. Faster implementation matters because he could try their ideas. But I'd give people the map and ask them to show me where they go first. If they all head home, another beautifully rendered tourist attraction probably isn't your next feature."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right, the map doesn't tell you where people actually went. And on Hacker News, a Sid AI estimate raised a similar question about text: how much did the models make, and where did it all go?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much are we talking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The researchers estimate that in twenty twenty-six, models generated an indexed public web's worth of output tokens every fifteen days. That's the text on public pages a search engine can find, not your inbox or your company's docs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, every fifteen days?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's their estimate for the year. And output is the key word: they're counting the chunks of text the models generate, not the prompts going in or the cached tokens."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So we have not, in fact, been getting a new internet twice a month. I was going to ask for a return label."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nope. Imagine your writing tool generates five drafts and you throw out four. All five count toward model output. And if you paste the fifth into a private email, none of them goes on the public web."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the distinction: they compare how much text models produced over a stretch of time with how much text was already sitting on searchable pages. Same units, different measurements. It doesn't tell you how much AI text anyone published."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And for a PM, that's a useful warning about dashboards. If my writing feature doubles its output, did people get more done, or did they keep hitting regenerate?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. If the job is drafting emails, I'd look at whether people actually sent a draft and how much editing it took. A discarded draft might still be useful, but counting its tokens won't tell you that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "A lot of text came out. The interesting question is what got done with it. And that gets trickier when the job is doing AI research itself."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Did the model help build a better model, or did it just make the research team feel like they should schedule fewer meetings?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Azeem Azhar digs into that in Exponential View. He cites METR, which had access to Anthropic's internal data and estimates that AI doing research and development accounts for roughly eighty percent of the recent speedup in Anthropic's model improvements."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, eighty percent?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Of the speedup. Not eighty percent of the research, and not eighty percent of what makes the models better. But if better models help researchers build the next ones faster, that could make the timeline look very different."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And here's the wrinkle: Azhar says other researchers see almost no sign of that effect in Anthropic's spending data so far."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Huh. Does that undercut METR?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "It makes me cautious, but they're not looking at the same thing. A team could get through research faster and spend the savings on more experiments. The bill wouldn't necessarily tell you how much faster they got."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the stakes are in the dates. Azhar describes a model from economists working with Anthropic: if the feedback loop keeps getting stronger, it points to superhuman AI by the end of twenty twenty-eight. If the loop is weak, it puts that closer to twenty thirty."
+    },
+    {
+      "speaker": "Theo",
+      "text": "With a tiny footnote, if your font can fit trillions. In that weaker case, Azhar says the inputs could cost Anthropic four point eight to eighteen trillion dollars a year by then, depending on how fast compute gets cheaper. A model can assume you spend it. That's not the same as raising it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So if you're planning a product, don't pick a year and build backward from it. Ask which capability would actually change your plan. Can the model finish the workflow, with review, at a cost you'd be willing to pay?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Put that test on the roadmap. Leave the year in the scenario notes."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Speaking of things you could actually put on a roadmap, Chad Smith has a pitch for teams with a pile of C or C plus plus: start checking it for memory safety without signing up for a rewrite. Safe C and Safe C plus plus drew a lot of attention on Hacker News."
+    },
+    {
+      "speaker": "Theo",
+      "text": "You had me at not rewriting the pile."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Smith's tools check a restricted subset of each language. They reject things like pointer arithmetic and dangling references, and the diagnostics suggest what to use instead. In C plus plus, that could mean replacing a raw pointer and a separate length with a span, which carries the length with it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And you can run the analysis in C I without swapping out your compiler. Pick one file, fix what it flags, and decide whether to expand. If you do use it as your compiler, it adds runtime bounds checks where it can't prove an index is safe."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Different pilot, different question. The first tells you what you'd have to change. The second lets you measure what those checks cost on your workload."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The project reports zero to nine percent runtime overhead for most of its ports, depending on how much indexing they do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And you can explicitly mark blocks unsafe. Convenient for a hot loop. Less convenient when someone asks what the green checkmark means."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So what would you put on the pilot dashboard?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which files are checked, which are untouched, and where we opted out. Give each opt-out an owner and a reason. I'd pay special attention to unchecked code that handles outside input, not just count how many files passed."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So the demo is, 'This file passes.'"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Don't let the slide title turn it into, 'We fixed memory safety.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And don't let a slick demo turn into, ‘We tested the feature.’ Though I do want to see the demo, especially if the coding agent can record it for me."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll watch. I'm not signing anything."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison wrote about a video command he added to shot-scraper, his terminal tool for taking screenshots and interacting with web pages. A coding agent can read the command's help text to learn the syntax, then write a YAML file that lays out what to do on the site, step by step."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the agent writes the choreography, and shot-scraper follows it in the browser while recording?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Imagine you asked an agent to build a new filter for a dashboard. Instead of just getting ‘Done,’ you could ask it for a clip that shows the dashboard before and after it applies the filter."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Especially if you're the PM reviewing the change. You can spot that the results are right but the active filter is easy to miss. That's a much better conversation than guessing what ‘filter implemented’ means."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But the demo can pick the one filter that returns a lovely set of results. What happens when nothing matches? Or when you clear the filter? A recording of the happy path can't answer either of those."
+    },
+    {
+      "speaker": "Maya",
+      "text": "No. But it might help you notice which questions to ask."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Fair. I'd ask for the clip and a separate automated check that fails if clearing the filter doesn't restore the full list. The clip shows what happened once. The check gives you a way to catch it breaking later."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So the video isn't the acceptance test. It's how I finally get you to watch a product demo."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Let's not make claims we haven't tested."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Okay, here's a claim with a test attached: the Gravity Linux team says Elden Ring consistently ran at around forty to forty-five frames per second at ten eighty p on an M4 Mac mini. That release was a standout on Hacker News."
+    },
+    {
+      "speaker": "Theo",
+      "text": "On Linux? A Windows game on an Arm Mac?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And getting it to run takes more than one kind of translation. Wine handles the Windows-to-Linux part, so the game's calls to Windows have somewhere to go."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Then you've got the graphics calls. The game speaks DirectX, so a translation layer turns those calls into Vulkan. Gravity's new driver support for Vulkan one point four is a big part of the release."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the processor still can't read the game's instructions. FEX translates those from x eighty-six sixty-four to Arm sixty-four."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Surely that's everyone."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One more. Even the chunks the system uses to manage memory are different sizes: four kilobytes versus sixteen. A tool called P three S bridges that gap."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a lot of interpreters for a game where I mostly roll into walls."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But it's also why I like the demo. Forty to forty-five frames tells you something about the whole stack working together on that machine, not just whether the game launches."
+    },
+    {
+      "speaker": "Theo",
+      "text": "On that machine. The alpha covers the M4 lineup and the MacBook Neo, but the core team has only tested four models. If they haven't tested yours themselves, you have to flip on Developer Mode in the installer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Even if it's another M4. The fourteen-inch MacBook Pros haven't been tested, and some Thunderbolt features, like tunneling USB or PCI Express, only work on the base M4 right now."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So if you're the PM writing the compatibility page, don't just ask, 'Does it support M4?' Ask, 'On which model, and for what?' Running Elden Ring and working with somebody's dock are two different tests."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And sometimes the compatibility question is, 'Will my users even find each other?' A proposal on Hacker News wants to make sure two tools packing the same open-weight model can put their users in the same BitTorrent swarm."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, same files, different swarm?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep. BitTorrent identifies a torrent by its infohash. That's a fingerprint of the torrent's packaging metadata, not just the model files. Two tools can pick different chunk sizes, list the files in a different order, or name their padding files differently."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the model hasn't changed, but the label on the box has. And in BitTorrent, the label tells you which room all the other people with that box are in."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. People seeding one ID don't show up for people downloading the other. If you're shipping a model and different tools package it independently, you can end up splitting the people who could've been helping each other download it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Nothing says peer-to-peer like putting half your peers in another room."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So the proposal is a shared recipe. Sort file paths by their raw bytes. Pick the chunk size based only on the total size. Use the same layout for both versions of BitTorrent, even if there's only one file. The test is whether your packaging metadata matches the reference tool byte for byte."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's testable."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Here's the catch, though. The folder name goes into the fingerprint. And one packing flow drops hidden files while another can include them. So two people can have identical weights and still not be packing the same thing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. If I'm the PM, I wouldn't stop at 'we both follow the spec.' I'd ask two tools to package the release the way users actually will, then compare the IDs. If they don't match, check whether the tools even started with the same file list."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what I'd watch: whether independent tools converge on the same IDs for real releases. The recipe can keep seeders together, but only if the tools agree on what's in the box."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: what happens when you ask an agent to revise a demo instead of make one from scratch? Change the request, hand it back the files, and see what it can reuse."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And see if someone else on the team can tell what changed. A polished clip gets you through the meeting. A demo you can update without starting over might save you some work next week."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s Kotwal’s Daily Podcast. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "source": "Hacker News",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+    },
+    {
+      "headline": "AI is writing the equivalent of the public internet every 15 days",
+      "source": "Hacker News",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    },
+    {
+      "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-614"
+    },
+    {
+      "headline": "Memory safe C and C++, checked at compile time",
+      "source": "Hacker News",
+      "url": "https://safe-c-project.github.io/"
+    },
+    {
+      "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "source": "Hacker News",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "source": "Hacker News",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Astra writes its own animation engine",
+      "line": 4,
+      "links": [
+        {
+          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ]
+    },
+    {
+      "title": "An Echo Dot builds a town",
+      "line": 16,
+      "links": [
+        {
+          "headline": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+          "source": "Hacker News",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+        }
+      ]
+    },
+    {
+      "title": "A web’s worth of tokens",
+      "line": 28,
+      "links": [
+        {
+          "headline": "AI is writing the equivalent of the public internet every 15 days",
+          "source": "Hacker News",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ]
+    },
+    {
+      "title": "Does AI accelerate its own research?",
+      "line": 39,
+      "links": [
+        {
+          "headline": "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-614"
+        }
+      ]
+    },
+    {
+      "title": "Memory safety without a rewrite",
+      "line": 50,
+      "links": [
+        {
+          "headline": "Memory safe C and C++, checked at compile time",
+          "source": "Hacker News",
+          "url": "https://safe-c-project.github.io/"
+        }
+      ]
+    },
+    {
+      "title": "Agents record their own demos",
+      "line": 62,
+      "links": [
+        {
+          "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ]
+    },
+    {
+      "title": "Gravity Linux takes on M4",
+      "line": 74,
+      "links": [
+        {
+          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "source": "Hacker News",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ]
+    },
+    {
+      "title": "One model, one torrent swarm",
+      "line": 86,
+      "links": [
+        {
+          "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "source": "Hacker News",
+          "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 97,
+      "links": []
+    }
+  ],
+  "word_count": 2604,
+  "date": "2026-12-14",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
