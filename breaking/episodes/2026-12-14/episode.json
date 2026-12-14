@@ -1,22 +1,27 @@
 {
   "date": "2026-12-14",
-  "title": "Azure Recovers, Apple Rethinks Multitasking",
-  "summary": "Microsoft reports progress restoring Azure after a storage failure disrupted services across multiple regions, while Bloomberg’s widely covered Apple roadmap points to a possible iPhone multitasking overhaul. We also look at Tracebit’s Tetris decoy experiment, the Financial Times’s report of stalled U.S.–China AI talks, and fresh developments in hospital scheduling, Linux on Macs, and estimates of AI-generated text.",
+  "title": "Apple’s iPhone Multitasking Plans and Azure’s Storage Outage",
+  "summary": "Bloomberg reports that Apple is rethinking iPhone multitasking for iOS 28, while Microsoft says an Azure storage failure disrupted services across multiple regions. Also: Tracebit tests whether Tetris can distract AI agents, Anthropic’s CEO talks about why models are hard to predict, and new reporting on stalled US–China AI talks sits alongside fresh evidence of Blackwell use by Chinese AI labs.",
   "stories": [
-    {
-      "headline": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”",
-      "source": "The Register",
-      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
-    },
     {
       "headline": "iOS 28 could revamp iPhone multitasking, per report",
       "source": "9to5Mac",
       "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
     },
     {
+      "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+      "source": "The Register",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+    },
+    {
       "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "headline": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
     },
     {
       "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
@@ -27,52 +32,25 @@
       "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
       "source": "Unemployment Labs",
       "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
-    },
-    {
-      "headline": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
-      "source": "CTech",
-      "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl"
-    },
-    {
-      "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "source": "Hacker News",
-      "url": "https://gravitylinux.org/blog/m4-release/"
-    },
-    {
-      "headline": "AI is writing the equivalent of the public internet every 15 days",
-      "source": "Hacker News",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
     }
   ],
   "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-14/breaking-2026-12-14.mp3",
-  "bytes": 5696434,
-  "duration_s": 711.0,
-  "published_at": "2026-12-14T03:21:05.770770+00:00",
+  "bytes": 5594345,
+  "duration_s": 698.3,
+  "published_at": "2026-12-14T03:54:34.168872+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
   "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 39.78,
+      "end_s": 40.45,
       "links": []
     },
     {
-      "title": "Azure Storage Disrupts Dependent Services",
-      "start_s": 39.78,
-      "end_s": 130.32,
-      "links": [
-        {
-          "headline": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with “no evidence of a cybersecurity event”",
-          "source": "The Register",
-          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
-        }
-      ]
-    },
-    {
-      "title": "Apple Rethinks iPhone Multitasking",
-      "start_s": 130.32,
-      "end_s": 219.46,
+      "title": "Apple rethinks iPhone multitasking",
+      "start_s": 40.45,
+      "end_s": 133.91,
       "links": [
         {
           "headline": "iOS 28 could revamp iPhone multitasking, per report",
@@ -82,9 +60,21 @@
       ]
     },
     {
-      "title": "Tetris Slows AI Agents",
-      "start_s": 219.46,
-      "end_s": 320.22,
+      "title": "Azure storage outage ripples downstream",
+      "start_s": 133.91,
+      "end_s": 247.26,
+      "links": [
+        {
+          "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+          "source": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+        }
+      ]
+    },
+    {
+      "title": "Tetris distracts some AI agents",
+      "start_s": 247.26,
+      "end_s": 355.97,
       "links": [
         {
           "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -94,15 +84,34 @@
       ]
     },
     {
-      "title": "Chip Rules Stall AI Talks",
-      "start_s": 320.22,
-      "end_s": 413.85,
+      "title": "Anthropic’s CEO on unpredictable models",
+      "start_s": 355.97,
+      "end_s": 455.7,
+      "links": [
+        {
+          "headline": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
+        }
+      ]
+    },
+    {
+      "title": "US–China AI talks reportedly stall",
+      "start_s": 455.7,
+      "end_s": 560.43,
       "links": [
         {
           "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
           "source": "Financial Times",
           "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
-        },
+        }
+      ]
+    },
+    {
+      "title": "Blackwell traces in two more models",
+      "start_s": 560.43,
+      "end_s": 666.5,
+      "links": [
         {
           "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
           "source": "Unemployment Labs",
@@ -111,45 +120,9 @@
       ]
     },
     {
-      "title": "Opmed Raises for Hospital Scheduling",
-      "start_s": 413.85,
-      "end_s": 506.35,
-      "links": [
-        {
-          "headline": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
-          "source": "CTech",
-          "url": "https://www.calcalistech.com/ctechnews/article/hkjjotsxxl"
-        }
-      ]
-    },
-    {
-      "title": "Gravity Linux Reaches M4 Macs",
-      "start_s": 506.35,
-      "end_s": 594.6,
-      "links": [
-        {
-          "headline": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "source": "Hacker News",
-          "url": "https://gravitylinux.org/blog/m4-release/"
-        }
-      ]
-    },
-    {
-      "title": "Counting AI Output Against the Web",
-      "start_s": 594.6,
-      "end_s": 678.17,
-      "links": [
-        {
-          "headline": "AI is writing the equivalent of the public internet every 15 days",
-          "source": "Hacker News",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-        }
-      ]
-    },
-    {
       "title": "One thing to watch",
-      "start_s": 678.17,
-      "end_s": 711.02,
+      "start_s": 666.5,
+      "end_s": 698.27,
       "links": []
     }
   ]
