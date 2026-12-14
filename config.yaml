@@ -15,7 +15,7 @@ show:
   base_url: ""
 
 episode:
-  min_minutes: 15           # episode length range (~140 spoken words per minute)
+  min_minutes: 15           # episode length range
   max_minutes: 20
   lookback_hours: 72        # blogs and newsletters post weekly, so look back 3 days (covered stories are skipped)
   max_items: 20             # max stories handed to the script writer

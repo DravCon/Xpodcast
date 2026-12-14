@@ -18,7 +18,9 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 @pytest.fixture()
 def cfg():
-    return load_config()
+    config = load_config()
+    config["tts"]["engine"] = "kokoro"   # length tests assume a fixed pace (148 wpm), whatever the live voice is
+    return config
 
 
 @pytest.fixture()
@@ -289,7 +291,7 @@ def test_length_target_follows_voice_speed(cfg, monkeypatch):
     cfg["tts"]["gemini_model"] = "gemini-2.5-flash-preview-tts"
     assert write.words_per_minute(cfg) == 167
     cfg["tts"]["gemini_model"] = "gemini-3.8-flash-tts"
-    assert write.words_per_minute(cfg) == 140
+    assert write.words_per_minute(cfg) == 165
     monkeypatch.setenv("XPODCAST_TTS", "kokoro")
     assert write.words_per_minute(cfg) == 148
 

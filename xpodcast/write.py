@@ -13,7 +13,7 @@ from .common import PROMPTS_DIR, ROOT, gemini_generate, log
 
 WORDS_PER_MINUTE = 148  # measured: Kokoro voices, including pauses
 SPEAKING_RATE = {"kokoro": 148, "gemini": 167}  # measured words per minute for each voice engine
-GEMINI_MODEL_RATE = {"gemini-3.8": 140}           # newer Gemini voices speak slower (measured on a sample)
+GEMINI_MODEL_RATE = {"gemini-3.8": 165}           # measured on two full episodes (162 and 169 wpm)
 
 
 def words_per_minute(config: dict[str, Any]) -> int:
