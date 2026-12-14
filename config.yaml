@@ -23,6 +23,9 @@ episode:
   max_chars_per_item: 3500  # article text kept per story
   skip_days_seen: 4         # don't re-cover a story discussed in the last N episodes
 
+# Titles to always skip (regex, case-insensitive): company newsletters and promo roundups.
+exclude_titles: ['\bnewsletter\b', '\bwebinar\b', '\bwe.re hiring\b']
+
 # Topics the writer should prioritise when choosing what to cover.
 interests:
   - frontier AI research and model releases
@@ -90,9 +93,9 @@ sources:
         who: "David Heinemeier Hansson, creator of Ruby on Rails and co-founder of 37signals (Basecamp, HEY); outspoken on software business and cloud costs." }
     - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss",
         who: "Co-founder of Y Combinator; his essays on startups are widely read." }   # undated: new essays are spotted via episodes/undated_seen.json
-    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml",
+    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml", boost: 500,
         who: "The company behind LangChain and LangGraph, widely used frameworks for building LLM agents." }
-    - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml",
+    - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml", boost: 500,
         who: "Google's AI research lab, led by Demis Hassabis." }
     - { name: "OpenAI News",           url: "https://openai.com/news/rss.xml",
         who: "OpenAI's official announcements." }
@@ -144,20 +147,12 @@ sources:
     max_posts_per_person: 4
     accounts:
       - { handle: "simonwillison.net",        name: "Simon Willison",  who: "Co-creator of Django and creator of Datasette; hands-on tester of new AI models and tools." }
-      - { handle: "swyx.io",                  name: "swyx",            who: "AI engineer, co-host of the Latent Space podcast." }
       - { handle: "b0rk.jvns.ca",             name: "Julia Evans",     who: "Software engineer and writer known for explaining systems and programming tools." }
-      - { handle: "mitchellh.com",            name: "Mitchell Hashimoto", who: "Co-founder of HashiCorp and creator of the Ghostty terminal." }
-      - { handle: "sebastianraschka.com",     name: "Sebastian Raschka", who: "Machine learning researcher and author of 'Build a Large Language Model (From Scratch)'." }
-      - { handle: "hamel.dev",                name: "Hamel Husain",    who: "Machine learning engineer known for practical work on evaluating LLM applications." }
       - { handle: "howard.fm",                name: "Jeremy Howard",   who: "Co-founder of fast.ai and founder of Answer.AI." }
-      - { handle: "fchollet.bsky.social",     name: "Francois Chollet", who: "Creator of the Keras deep learning library and of the ARC-AGI benchmark." }
-      - { handle: "ylecun.bsky.social",       name: "Yann LeCun",      who: "Turing Award winner and pioneer of convolutional neural networks; long-time Meta AI chief scientist." }
       - { handle: "emollick.bsky.social",     name: "Ethan Mollick",   who: "Wharton professor who studies how AI changes work and education." }
       - { handle: "natolambert.bsky.social",  name: "Nathan Lambert",  who: "AI researcher focused on open models and post-training; writes Interconnects." }
       - { handle: "garymarcus.bsky.social",   name: "Gary Marcus",     who: "Cognitive scientist and one of the most prominent skeptics of current AI." }
       - { handle: "mmitchell.bsky.social",    name: "Margaret Mitchell", who: "AI ethics researcher; former co-lead of Google's Ethical AI team." }
       - { handle: "emilymbender.bsky.social", name: "Emily M. Bender", who: "University of Washington computational linguist; co-author of the 'stochastic parrots' paper." }
       - { handle: "caseynewton.bsky.social",  name: "Casey Newton",    who: "Tech journalist, founder of Platformer and co-host of the Hard Fork podcast." }
-      - { handle: "kevinroose.com",           name: "Kevin Roose",     who: "New York Times tech columnist and co-host of the Hard Fork podcast." }
       - { handle: "anildash.com",             name: "Anil Dash",       who: "Technologist and long-time writer on the tech industry." }
-      - { handle: "karaswisher.bsky.social",  name: "Kara Swisher",    who: "Veteran tech journalist and podcaster." }

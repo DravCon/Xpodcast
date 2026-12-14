@@ -404,6 +404,8 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     if voices.get("enabled"):
         items += fetch_voices(voices, since, max_chars)
 
+    skip = [re.compile(p, re.I) for p in config.get("exclude_titles", [])]
+    items = [it for it in items if not any(p.search(it.title) for p in skip)]
     chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3), root), ep.get("max_items", 20),
                     ep.get("max_per_source", 4))
     digest = {
