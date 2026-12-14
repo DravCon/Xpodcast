@@ -1,14 +1,9 @@
 {
   "date": "2026-12-14",
-  "version": 3,
-  "title": "Astra’s Pelican and the Software Stop Cord",
-  "summary": "Simon Willison takes apart Astra’s homemade animation, and Shawn Wang puts the model’s launch benchmarks and long-running mode in context. We look at where humans should stop an agent’s work, what open-weight rules could mean for research, and how to tell whether a robot skill or a simulated doctor actually transfers to a new situation.",
+  "version": 4,
+  "title": "Astra, the Pelican, and the Stop Cord",
+  "summary": "Shawn Wang sizes up GPT six point three Astra’s cost and persistent mode, while Simon Willison opens up the custom animation engine behind its gloriously awful pelican video. We look at how to stop a coding agent before its mistakes pile up, then dig into transferable robot skills, open-weight policy, and the trouble with polling an AI clone of a doctor.",
   "stories": [
-    {
-      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-    },
     {
       "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "source": "Latent Space (swyx)",
@@ -25,6 +20,16 @@
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
     },
     {
+      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17072"
+    },
+    {
       "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
       "source": "Latent Space (swyx)",
       "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
@@ -38,11 +43,6 @@
       "headline": "How US and Chinese LLMs Build on Each Other",
       "source": "Ahead of AI (Sebastian Raschka)",
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
-    },
-    {
-      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17072"
     },
     {
       "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -65,34 +65,29 @@
       "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
     },
     {
-      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.16318"
+      "headline": "Advice for new people in ML",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
     }
   ],
-  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14-v3.mp3",
-  "bytes": 7685401,
-  "duration_s": 959.4,
-  "published_at": "2026-12-14T10:40:43.542221+00:00",
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-14/daily-brief-2026-12-14-v4.mp3",
+  "bytes": 7220423,
+  "duration_s": 901.3,
+  "published_at": "2026-12-14T12:46:37.154971+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
-  "tts": "kokoro",
+  "tts": "gemini",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 33.21,
+      "end_s": 35.79,
       "links": []
     },
     {
-      "title": "Astra Builds Its Own Animator",
-      "start_s": 33.21,
-      "end_s": 161.04,
+      "title": "Astra Changes the Task Economics",
+      "start_s": 35.79,
+      "end_s": 131.57,
       "links": [
-        {
-          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "source": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-        },
         {
           "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
           "source": "Latent Space (swyx)",
@@ -101,9 +96,9 @@
       ]
     },
     {
-      "title": "Who Pulls the Stop Cord?",
-      "start_s": 161.04,
-      "end_s": 276.38,
+      "title": "Give Coding Agents a Stop Cord",
+      "start_s": 131.57,
+      "end_s": 237.88,
       "links": [
         {
           "headline": "Why dim software factories are the way forward",
@@ -118,9 +113,33 @@
       ]
     },
     {
-      "title": "What Open Weights Carry",
-      "start_s": 276.38,
-      "end_s": 410.67,
+      "title": "The Pelican Runs on Code",
+      "start_s": 237.88,
+      "end_s": 353.93,
+      "links": [
+        {
+          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ]
+    },
+    {
+      "title": "Teach the Task, Not the Robot",
+      "start_s": 353.93,
+      "end_s": 460.78,
+      "links": [
+        {
+          "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17072"
+        }
+      ]
+    },
+    {
+      "title": "What Open Weights Carry Across Borders",
+      "start_s": 460.78,
+      "end_s": 567.5,
       "links": [
         {
           "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -140,21 +159,9 @@
       ]
     },
     {
-      "title": "Robot Skills Without Retraining",
-      "start_s": 410.67,
-      "end_s": 546.2,
-      "links": [
-        {
-          "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17072"
-        }
-      ]
-    },
-    {
-      "title": "Would Your Doctor Say That?",
-      "start_s": 546.2,
-      "end_s": 677.39,
+      "title": "Would the Real Doctor Agree?",
+      "start_s": 567.5,
+      "end_s": 665.44,
       "links": [
         {
           "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -164,9 +171,9 @@
       ]
     },
     {
-      "title": "Capability Runs Ahead of Adoption",
-      "start_s": 677.39,
-      "end_s": 808.45,
+      "title": "The Adoption Lag Cuts Both Ways",
+      "start_s": 665.44,
+      "end_s": 771.05,
       "links": [
         {
           "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
@@ -186,21 +193,21 @@
       ]
     },
     {
-      "title": "Teaching Models to Seek Evidence",
-      "start_s": 808.45,
-      "end_s": 926.4,
+      "title": "Don’t Copy the Career Playbook",
+      "start_s": 771.05,
+      "end_s": 869.76,
       "links": [
         {
-          "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.16318"
+          "headline": "Advice for new people in ML",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "start_s": 926.4,
-      "end_s": 959.39,
+      "start_s": 869.76,
+      "end_s": 901.3,
       "links": []
     }
   ]

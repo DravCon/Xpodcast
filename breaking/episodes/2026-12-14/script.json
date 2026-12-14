@@ -1,295 +1,270 @@
 {
-  "title": "Meta and Azure Outages, Korea’s Free AI",
-  "summary": "Meta says its apps are back after a widespread outage, and Microsoft says its Azure storage incident is resolved. Reuters reports that South Korea is rolling out free, state-backed AI services. China’s commerce ministry has also lifted restrictions on an ASML supplier, and two new research reports examine chip use and AI security.",
+  "title": "Azure Storage Fails, Meta Apps Recover",
+  "summary": "Microsoft marked its Azure Storage outage mitigated after disruptions across cloud services and flight cancellations at IndiGo, while Meta said its separate app outage was resolved. We also cover China’s move to lift restrictions on an ASML supplier, fresh funding for Monzo and robotics data startup LatentWorlds, and what to watch as South Korea rolls out free AI services tomorrow.",
   "lines": [
     {
       "speaker": "Ava",
-      "text": "Welcome to Breaking Tech. It’s Monday, December fourteenth, twenty twenty-six. Meta says its services are back after a widespread outage that hit Instagram, Facebook and WhatsApp. This one is all over the tech press today."
+      "text": "Welcome to Breaking Tech. It’s Monday, December fourteenth, twenty twenty-six. Microsoft’s Azure Storage outage is all over the tech press today: Microsoft reported failures across multiple regions, and Reuters reported flight cancellations at India’s IndiGo."
     },
     {
       "speaker": "Leo",
-      "text": "And separately, Microsoft says its Azure storage outage is resolved. We’ll look at how a storage failure spilled into databases and virtual machines, and what Microsoft still doesn’t know about the cause."
+      "text": "And the BBC says Meta’s apps are back after their own outage. Two big disruptions on the same night, but PCMag found no apparent link between them."
     },
     {
       "speaker": "Ava",
-      "text": "Then, Reuters reports South Korea is about to offer free, government-backed AI, and The Korea Times says you can use it without downloading a new app."
+      "text": "Then, Bloomberg reports China has lifted restrictions on a German supplier to ASML. We’ll get into what that actually changes for exporters, and what still needs approval."
     },
     {
       "speaker": "Ava",
-      "text": "Instagram, Facebook and WhatsApp are back after a global outage. This one’s all over the tech press today: Bloomberg reports that tens of thousands of users across Asia, Europe and the U.S. couldn’t fully use Meta’s apps for several hours."
+      "text": "Microsoft says Azure Storage started failing across multiple regions on Sunday. This one’s all over the tech press, and it wasn’t just a storage outage. The Register counted at least a dozen Azure services affected, including databases, virtual machines, web apps, and Azure Backup."
     },
     {
       "speaker": "Leo",
-      "text": "Several hours?"
+      "text": "Even Backup?"
     },
     {
       "speaker": "Ava",
-      "text": "Yes. Reuters puts the start at around eleven thirty-five Sunday night, Eastern time, and reports that Threads, Messenger and Meta’s AI tool Muse were affected too."
+      "text": "It was on Microsoft’s list. And Reuters reports India’s IndiGo canceled more than two hundred thirty flights and delayed eight hundred seventy because of the Microsoft outage."
     },
     {
       "speaker": "Leo",
-      "text": "So much for switching Meta apps."
+      "text": "Oof. Try refreshing the departure board."
     },
     {
       "speaker": "Ava",
-      "text": "And it wasn’t just the apps. Silicon Republic says Meta’s status page flagged major disruptions involving Facebook and WhatsApp, with problems across Ads Manager, the marketing A.P.I. and tools for business developers."
+      "text": "PC Mag reports IndiGo has resumed operations and Microsoft has marked the outage as mitigated. Microsoft ruled out a cyberattack, according to PC Mag. But do we know what actually broke?"
     },
     {
       "speaker": "Leo",
-      "text": "That’s a different kind of headache. An app glitch can interrupt a conversation. Trouble with Ads Manager can get in the way of checking a campaign, and an A.P.I. disruption can affect software that relies on it."
+      "text": "Not yet. Microsoft suspects a recent software or configuration change. It saw signs of memory corruption in a piece of software that manages storage servers. That software was crashing or failing to start, Microsoft says, leaving affected servers unable to handle storage requests."
     },
     {
       "speaker": "Ava",
-      "text": "Right. And for a sense of what users were seeing, Silicon Republic says Downdetector logged more than seventeen hundred Instagram reports in the U.K. around six this morning."
+      "text": "Microsoft says the rate of new server failures stabilized after it paused updates. It also says it found a way to recover affected servers without rebooting them."
     },
     {
       "speaker": "Leo",
-      "text": "That’s a count of reports, not a head count of everyone who lost access. And it doesn’t tell us whether everyone was seeing the same problem."
+      "text": "A fix that works isn’t the same as a confirmed root cause. PC Mag says Microsoft plans to share a post-incident report within seventy-two hours. I’d look for whether it identifies the change and explains why the effects reached multiple regions."
     },
     {
       "speaker": "Ava",
-      "text": "Silicon Republic says Meta’s status page marked all issues resolved by seven twenty this morning. But we don’t have a cause from Meta in the reporting we’ve seen."
+      "text": "So if I’ve got a fallback in another region, am I covered?"
     },
     {
       "speaker": "Leo",
-      "text": "So recovery is the confirmed part. What I’m watching for is whether Meta explains what failed, and whether that same failure accounts for the trouble on both the consumer and business sides."
+      "text": "Only if it can do the job without the same failing dependency. Here’s the test: in staging, block storage access from both your primary and fallback paths. Then try one critical customer action end to end. See whether the fallback actually completes it, not just whether the page loads."
     },
     {
       "speaker": "Ava",
-      "text": "Microsoft had its own outage, this time inside Azure. Microsoft says it started around five thirty p.m. UTC on Sunday, when some storage infrastructure became unavailable across multiple regions."
+      "text": "Azure wasn’t the only outage on Sunday. Meta’s apps are back online after disruptions across Asia, Europe and the U.S., and this one is all over the tech press today."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Reuters, citing Downdetector, reported problems for thousands of U.S. users across Instagram, Facebook, Muse and WhatsApp. Threads and Messenger were also reported affected."
     },
     {
       "speaker": "Leo",
-      "text": "And storage was just the start."
+      "text": "What actually stopped working?"
     },
     {
       "speaker": "Ava",
-      "text": "Right. The Register counted at least a dozen affected services on Microsoft's status page, including Azure SQL Database, virtual machines, and Azure Backup."
+      "text": "PCMag says some WhatsApp users couldn’t send images, while people on Facebook and Instagram had trouble refreshing their feeds. A PCMag staffer ran into similar problems."
     },
     {
       "speaker": "Leo",
-      "text": "So even if your team didn't touch its database or virtual machines, Microsoft says those services could still run into trouble because they depended on affected storage."
+      "text": "So the app could open and still not do the thing you opened it for."
     },
     {
       "speaker": "Ava",
-      "text": "Microsoft traced the failures to a piece of software that manages storage servers. It was crashing or failing to start, leaving some servers unable to handle storage requests."
+      "text": "Right. And no, refreshing harder doesn’t count as troubleshooting."
     },
     {
       "speaker": "Leo",
-      "text": "Okay, but what made it crash?"
+      "text": "There goes my whole technique."
     },
     {
       "speaker": "Ava",
-      "text": "That's still open. Microsoft found memory corruption in that software. It suspected a recent software or configuration change, and said the rate of new server failures stabilized after it paused updates."
+      "text": "PCMag says Downdetector’s Instagram reports peaked at more than thirty-four thousand around eleven fifty-two p.m. Eastern. Complaints were tapering off by about one fifty in the morning."
     },
     {
       "speaker": "Leo",
-      "text": "That's a clue, not a verdict."
+      "text": "And that’s thirty-four thousand people flagging problems, not a head count of everyone affected. Some people hit an error and never report it. Others might not have opened the app during the outage at all. The spike tells you when complaints surged, not how far the outage reached."
     },
     {
       "speaker": "Ava",
-      "text": "Microsoft said it found a way to recover servers without rebooting them. Silicon Republic reports that all reported issues were resolved by four thirty this morning."
+      "text": "The BBC reports Meta says the issues are resolved, and PCMag found Facebook, Instagram and WhatsApp appeared to be working again. Meta acknowledged the disruption, but it hasn’t explained what caused it."
     },
     {
       "speaker": "Leo",
-      "text": "Now I'd watch for Microsoft's root-cause write-up. In the meantime, how many fallback plans quietly assume the database and the backup won't have a bad day together?"
+      "text": "And PCMag found no apparent link to the Azure outage. Two outages on the same day can look connected, but timing alone doesn’t tell you whether they share a cause."
     },
     {
       "speaker": "Ava",
-      "text": "They're on separate lines in the spreadsheet. Surely that counts."
+      "text": "So we know what users saw, and we know Meta says it’s fixed."
     },
     {
       "speaker": "Leo",
-      "text": "Only in the spreadsheet. In your next staging drill, make storage, the database, and virtual machines unavailable together. Then check whether your app can still show customers a status message."
+      "text": "What we don’t know is why several apps ran into trouble that night. That’s the question only an explanation from Meta could really settle."
     },
     {
       "speaker": "Ava",
-      "text": "South Korea is rolling out free, government-backed AI nationwide on Tuesday, Reuters reports. The Korea Times says the services go live at ten in the morning, with no fees or usage limits."
+      "text": "China has taken a German supplier to chip equipment maker A S M L off its export control list. Bloomberg reports the company is Sindlhauser Materials, and this one’s getting plenty of coverage, from The Information to the South China Morning Post."
     },
     {
       "speaker": "Leo",
-      "text": "What do people have to download?"
+      "text": "So can suppliers ship again?"
     },
     {
       "speaker": "Ava",
-      "text": "That's the thing. The Korea Times says the services use channels people already know: phone calls, texts, TV and KakaoTalk. The agents come from SK Telecom, KT and Kakao."
+      "text": "They can ask to. Global Times reports that China’s Commerce Ministry removed Sindlhauser from the list on Monday, effective immediately. The ministry says Chinese exporters can now apply for approval to ship dual-use items to the company."
     },
     {
       "speaker": "Leo",
-      "text": "So much for my folder of chatbot apps. But seriously, if you already know how to make a call or send a text, you don't have to learn a new interface just to try the service."
+      "text": "Right. The paperwork’s still invited."
     },
     {
       "speaker": "Ava",
-      "text": "And The Korea Times says these agents can help book train tickets, get government documents and check public benefits. Kakao's agent can even send benefits notifications."
+      "text": "Very much so. According to Global Times, when China listed Sindlhauser in July, exports of those items were barred except in exceptional circumstances, and even then exporters had to apply. Now there’s a route to apply without needing that exception."
     },
     {
       "speaker": "Leo",
-      "text": "That's useful. If it's right."
+      "text": "And that’s a meaningful change for Sindlhauser and the Chinese companies that sell to it. But being able to file an application isn’t the same as having one approved, and neither report tells us whether this changes anything for A S M L itself."
     },
     {
       "speaker": "Ava",
-      "text": "Right. The Korea Times says the ministry will test the services through December thirtieth, looking at accuracy, potential bias, safety and usefulness. It also says SK Telecom's agent only takes action after the user authorizes it and verifies their identity."
+      "text": "There’s a diplomatic backdrop, too. Global Times says Sindlhauser was one of fourteen European entities China listed a day after the European Union announced a Russia sanctions package that also targeted companies in mainland China and Hong Kong."
     },
     {
       "speaker": "Leo",
-      "text": "And those are separate questions. Did it give me the right benefits information? Did it avoid acting without permission? And did it actually help me get what I needed? A smooth conversation doesn't tell you any of that."
+      "text": "Bloomberg reads the removal as a sign of easing tensions between Beijing and the European Union. Maybe. But one company coming off a list doesn’t tell us what’ll happen to the others."
     },
     {
       "speaker": "Ava",
-      "text": "So what would you test first if you were building one of these?"
+      "text": "The ministry’s explanation, as reported by Global Times, is specific to Sindlhauser. It says the company took steps to address what the ministry called harm, fulfilled its commitments, and then applied to come off the list. The ministry approved that request after a review."
     },
     {
       "speaker": "Leo",
-      "text": "Pick one task your customers already do by phone or text and pilot the agent in that channel. Count how many people finish the task correctly without switching channels or starting over, not how many start a conversation."
+      "text": "Now there’s a separate decision to watch: whether China approves any actual shipments. That’s when we’ll know whether the change on paper makes a difference for this supplier."
     },
     {
       "speaker": "Ava",
-      "text": "China has taken a German supplier in ASML’s supply chain off its export control list. Bloomberg reports that the company is Sindlhauser Materials. China’s Commerce Ministry says the decision took effect immediately."
+      "text": "Monzo says it’s raised five hundred million dollars at a nine point four billion dollar valuation. Reuters reports that’s up from about five point nine billion dollars in October twenty twenty-four."
     },
     {
       "speaker": "Leo",
-      "text": "The delisting did. The deliveries didn’t."
+      "text": "That’s quite a jump."
     },
     {
       "speaker": "Ava",
-      "text": "Right. The ministry told Global Times that Chinese exporters can now apply for approval to ship dual-use items to Sindlhauser. That’s permission to ask, not permission to ship."
+      "text": "And there’s a new lead investor. Tech dot E U reports that D E Shaw Ventures led the round and Amex Ventures joined in. Existing investors Iconiq and Singapore’s sovereign wealth fund, G I C, also took part."
     },
     {
       "speaker": "Leo",
-      "text": "Not quite a ribbon-cutting for the loading dock."
+      "text": "But the key word there is ‘round.’ Tech dot E U says the deal mixes new investment with purchases of existing shares. The new investment brings money into Monzo. When investors buy existing shares, the money goes to the shareholders who sell."
     },
     {
       "speaker": "Ava",
-      "text": "So why does one small supplier matter to ASML?"
+      "text": "Same headline, different pockets."
     },
     {
       "speaker": "Leo",
-      "text": "Because a trade restriction doesn’t have to name ASML to affect its supply chain. If a supplier has fewer ways to get what it needs, that can matter downstream. This decision gives Chinese exporters a route to seek approval, but Bloomberg’s report doesn’t say what ASML might get out of it or when."
+      "text": "Exactly. And the report doesn’t give us the split. So we can say how big the deal is, but not how much fresh cash Monzo has to put to work. The valuation doesn’t answer that either."
     },
     {
       "speaker": "Ava",
-      "text": "Global Times reports that Sindlhauser was one of fourteen European Union entities China listed in July. That came a day after the European Union announced a Russia sanctions package that also targeted fourteen companies from mainland China and Hong Kong."
+      "text": "As for where the money goes, Monzo says it’ll invest in its home market, the U K, as well as expand in Europe. The bank says it has seventeen million customers, and Tech dot E U reports it’s already launched in Ireland and Spain."
     },
     {
       "speaker": "Leo",
-      "text": "So is Beijing easing up on the whole group, or did one company make its case?"
+      "text": "Right. So this isn’t a plan to take its first step into those two markets. It’s a bid to build on launches that have already happened, without making the U K an afterthought."
     },
     {
       "speaker": "Ava",
-      "text": "The ministry gave a company-specific explanation. It says Sindlhauser took steps to address what the ministry called harm, fulfilled its commitments, and applied to come off the list. The ministry says it reviewed and approved that request."
+      "text": "Monzo’s chief executive, Diana Layfield, calls Ireland and Spain just the beginning of its European ambitions. Which sounds like my cue to get the map out."
     },
     {
       "speaker": "Leo",
-      "text": "Bloomberg reads it as a sign of thawing tensions. Maybe, but one delisting isn’t a broad rollback. For Sindlhauser, watch whether exporters actually get approvals. For the bigger trade story, watch whether Beijing takes any of the other listed firms off the list."
+      "text": "Get the map out. Leave the pins in the drawer."
     },
     {
       "speaker": "Ava",
-      "text": "Unemployment Labs says it’s found traces of Nvidia’s export-controlled Blackwell chips in new models from Tencent and Alibaba. That brings its tally to six Chinese AI labs whose models carry what the researchers call a Blackwell fingerprint."
+      "text": "Fair. Monzo’s given us the direction, but the announcement doesn’t name the next country or say when it’ll launch there."
     },
     {
       "speaker": "Leo",
-      "text": "The clue is in the published model weights. The researchers say the way Nvidia hardware generates the models’ starting numbers leaves a pattern. Both new models match the layout of Nvidia’s G B two hundred or G B three hundred chips. Earlier models from both companies pointed to the older Hopper generation."
+      "text": "That’s what I’d watch for. The valuation tells us what investors were willing to pay. A named market and a launch date would tell us where that expansion gets real for customers."
     },
     {
       "speaker": "Ava",
-      "text": "How close a match?"
+      "text": "LatentWorlds has raised thirty-one million dollars in seed funding, according to WOWTALE. Northzone led the round. The Zurich-based startup is building tools to turn the video and sensor logs that robots generate into data teams can train and test models on."
     },
     {
       "speaker": "Leo",
-      "text": "Unemployment Labs says a hundred and nineteen entire rows in a Tencent model table matched bit for bit. In Alibaba’s model, the Blackwell layout came out ahead in three groups of weights that the researchers hadn’t used to pick it."
+      "text": "Thirty-one million for the data plumbing."
     },
     {
       "speaker": "Ava",
-      "text": "So a fingerprint. Not a shipping label."
+      "text": "You make it sound glamorous."
     },
     {
       "speaker": "Leo",
-      "text": "Right. And the labels they did find are machine names. In Alibaba’s public performance logs, the researchers found forty-eight graphics chip identifiers alongside machine names pointing to Ulanqab or Shanghai."
+      "text": "I make it sound like plumbing. But imagine a robot stops halfway through a task. Can the team find the video and sensor readings from that moment, work out what the robot saw, and turn that failure into a test for the next model?"
     },
     {
       "speaker": "Ava",
-      "text": "I’m guessing the machines didn’t share their location."
+      "text": "And that gets harder as fleets grow. WOWTALE cites the International Federation of Robotics, which estimates that five million robots now operate in factories worldwide. The problem for robotics teams isn't just storing more footage. It's finding the right moments in it."
     },
     {
       "speaker": "Leo",
-      "text": "Not even a pin. The authors say the logs don’t establish where the chips physically sit, who picked those names, or how the chips were obtained."
+      "text": "Right. A pile of recordings isn't a test set."
     },
     {
       "speaker": "Ava",
-      "text": "That’s the distinction that matters for export controls. The analysis points to which chips generated the starting weights. It doesn’t show whether any chips crossed a border in violation of those rules."
+      "text": "WOWTALE reports that the platform covers data collection, dataset creation, training and evaluation. LatentWorlds says its new format makes data faster to access and more efficient to store."
     },
     {
       "speaker": "Leo",
-      "text": "And the report’s broader estimate of chip access isn’t a count. The authors say it depends on assumptions about geography and cloud expansion. What would move this forward is independent evidence tying those specific machines to a physical site, or records showing how the chips got there."
+      "text": "But those are company claims. The reporting doesn't include an independent benchmark. And faster access to a file isn't the same as getting a usable test case into an engineer's hands faster."
     },
     {
       "speaker": "Ava",
-      "text": "Tetris distracted AI security agents in a controlled experiment. TechCrunch and BleepingComputer report that researchers at security company Tracebit planted games in an Amazon Web Services test environment to see if they'd slow agents sent in to look for weaknesses."
+      "text": "So what would you watch for?"
     },
     {
       "speaker": "Leo",
-      "text": "Wait, actual Tetris?"
+      "text": "A customer showing how long the whole job takes, from a robot failing in the field to an engineer running a test that checks for the same failure. That's the speed that matters to a product team."
     },
     {
       "speaker": "Ava",
-      "text": "Games based on Tetris, Space Invaders, and Frogger, according to TechCrunch. Tracebit says some agents wrote programs to play the games, some looked for shortcuts, and some treated the game as the main objective."
+      "text": "And you can measure that before you buy anything."
     },
     {
       "speaker": "Leo",
-      "text": "Finally, a measurable cost to one more round."
+      "text": "Exactly. Pick one recent robot failure. Start the clock with the raw logs, and stop it when your team has a repeatable test that catches the failure. Use that time as your baseline for judging any new tooling."
     },
     {
       "speaker": "Ava",
-      "text": "And they did measure it. BleepingComputer says the experiment covered seven models. On average, the agents completed twenty-one percent fewer confirmed objectives. TechCrunch reports that assessments took two point seven times as long, and model spending appeared to double."
+      "text": "One thing to watch tomorrow: The Korea Times says South Korea’s free, state-backed AI services are due to go live nationwide at ten in the morning local time, with options that work through phone calls, texts, and KakaoTalk."
     },
     {
       "speaker": "Leo",
-      "text": "Those are two different results. Taking longer is one thing. Getting less done is another. The interesting part for defenders is that Tracebit saw both in this test. A delay could buy time to respond, even if it doesn't stop the agent."
+      "text": "I’ll be watching whether people can get a useful answer about government benefits through a channel they already use. The Korea Times says the ministry will test accuracy and usefulness, so tomorrow’s rollout is the start of that test, not the verdict."
     },
     {
       "speaker": "Ava",
-      "text": "And it didn't stop every agent. Tracebit says some of the more advanced ones seemed to recognize the games as distractions and moved on."
-    },
-    {
-      "speaker": "Leo",
-      "text": "Right. The average doesn't tell you how much time you'd gain against an agent that sees through the decoy. And the experiment doesn't show whether the same trick would work outside that setup."
-    },
-    {
-      "speaker": "Ava",
-      "text": "So what would make this more than a good lab result?"
-    },
-    {
-      "speaker": "Leo",
-      "text": "I'd want to see it tested in other environments, with the results broken out by model. Do agents still finish fewer objectives, or does the average mostly reflect a few that got really into Frogger? That's the difference between something defenders might be able to count on and a distraction that only works on some agents."
-    },
-    {
-      "speaker": "Ava",
-      "text": "One thing to watch tomorrow: whether Rivian gives a firmer date for its Point to Point rollout. TechCrunch says early-access customers are up first, with a wider release planned for mid twenty twenty-seven."
-    },
-    {
-      "speaker": "Leo",
-      "text": "That’s the feature where you enter an address and the car handles turns, traffic lights and intersections, according to TechCrunch. But it’s still driver assistance. A smooth demo ride isn’t the same as a driverless launch."
-    },
-    {
-      "speaker": "Ava",
-      "text": "That’s Breaking Tech. Thanks for listening. We’ll see you tomorrow."
+      "text": "That’s Breaking Tech. See you tomorrow."
     }
   ],
   "stories": [
-    {
-      "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
-    },
     {
       "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
       "source": "The Register",
       "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
     },
     {
-      "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+      "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
     },
     {
       "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
@@ -297,14 +272,14 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
     },
     {
-      "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
-      "source": "Unemployment Labs",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+      "headline": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
     },
     {
-      "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "headline": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9"
     }
   ],
   "chapters": [
@@ -314,19 +289,8 @@
       "links": []
     },
     {
-      "title": "Meta apps recover worldwide",
+      "title": "Azure Storage Outage Ripples Out",
       "line": 3,
-      "links": [
-        {
-          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
-        }
-      ]
-    },
-    {
-      "title": "Azure storage failure cascades",
-      "line": 13,
       "links": [
         {
           "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
@@ -334,26 +298,26 @@
           "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
         },
         {
-          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
+          "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
         }
       ]
     },
     {
-      "title": "South Korea rolls out free AI",
-      "line": 25,
+      "title": "Meta Apps Come Back Online",
+      "line": 13,
       "links": [
         {
-          "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+          "headline": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
           "source": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
         }
       ]
     },
     {
-      "title": "China delists an ASML supplier",
-      "line": 35,
+      "title": "China Delists an ASML Supplier",
+      "line": 26,
       "links": [
         {
           "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
@@ -363,34 +327,34 @@
       ]
     },
     {
-      "title": "Blackwell traces in Chinese models",
-      "line": 45,
+      "title": "Monzo Funds Its European Expansion",
+      "line": 36,
       "links": [
         {
-          "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
-          "source": "Unemployment Labs",
-          "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+          "headline": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
         }
       ]
     },
     {
-      "title": "Tetris distracts AI security agents",
-      "line": 55,
+      "title": "LatentWorlds Raises Robotics Seed Round",
+      "line": 48,
       "links": [
         {
-          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+          "headline": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "line": 65,
+      "line": 60,
       "links": []
     }
   ],
-  "word_count": 1786,
+  "word_count": 1675,
   "date": "2026-12-14",
   "writer": "openrouter:openai/gpt-6.2-sol"
 }

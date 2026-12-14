@@ -1,9 +1,9 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:42:01.714875+00:00",
-  "window_start": "2026-12-13T10:42:01.714875+00:00",
-  "candidates": 150,
-  "stories_considered": 110,
+  "generated_at": "2026-12-14T12:47:29.970436+00:00",
+  "window_start": "2026-12-13T12:47:29.970436+00:00",
+  "candidates": 161,
+  "stories_considered": 125,
   "items": [
     {
       "source": "The Register",
@@ -13,7 +13,7 @@
       "author": "Simon Sharwood",
       "handle": "",
       "text": "Microsoft’s Azure storage service is in trouble and causing widespread failures for some users.\nRedmond’s status page reveals that “Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources.”\nThat’s a bit of an understatement, because at the time of writing, 22:00 UTC, Microsoft’s status page reports at least a dozen services that are currently inaccessible: Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps. Outages have hit all Azure locations other than China.\nMicrosoft says the cause is likely failures in a Host Agent, called “RDAgent,” which manages the servers that support Azure Storage.\n“This component … is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests,” Microsoft explained.\nMicrosoft has spotted “indications of memory corruption within the Host Agent” and thinks a recent software or configuration change included a bug that caused the problem.\nThe company is yet to nail down the cause of the incident but when it stopped deploying updates, “confirmed that the rate of new server failures has stabilized.”\nOr in other words: “We broke our own cloud while trying to upgrade it.”\nIn its latest status update, Microsoft says it’s validated a recovery procedure that fixes the host agent and allows servers to resume proper operations without a reboot.\n“These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.”\nBut Redmond says full recovery for all customers will take at least three hours.\n“This remains a preliminary estimate, not a confirmed restoration time,” Microsoft warned. “Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner.”\nThis incident comes a month after Microsoft’s Office 365 took the weekend off, again because of a code change that included bugs. An October code change broke Exchange Admin Center and in September another bad update broke Microsoft’s hybrid clouds in late September.\nWe’ve reported Redmond using the same excuse for service disruptions impacting Outlook and GitHub. We’ve also spotted AWS and Google pushing disruptively bad code into production.\nHyperscale cloud operators claim they’re masters of resilience and will therefore deliver greater reliability and uptime than users can achieve themselves.\nThis incident, and other previous outages, shows they don’t always live up to those promises. […]",
-      "points": 252,
+      "points": 256,
       "comments_url": "https://news.ycombinator.com/item?id=50880412",
       "tags": [
         "off-prem"
@@ -24,19 +24,24 @@
       "who": "",
       "coverage": [
         "The Register (a top story on Techmeme)",
+        "New York Times",
         "The Register",
         "ET Tech (India)",
-        "Hacker News (252 points)",
+        "Hacker News (256 points)",
         "azure.status.microsoft",
         "Reuters",
-        "Business Today",
+        "Computerworld",
         "Cyber Daily",
+        "Business Today",
         "Moneycontrol",
-        "The Cyber Express",
+        "Joe.My.God.",
+        "ITPro",
+        "Verdict",
         "GeekWire",
-        "Türkiye Today",
-        "IBTimes India",
+        "The Cyber Express",
         "Unite.AI",
+        "IBTimes India",
+        "Türkiye Today",
         "The Indian Express",
         "Wall Street Journal",
         "Windows Report",
@@ -45,11 +50,6 @@
         "RuntimeWire"
       ],
       "related": [
-        {
-          "source": "azure.status.microsoft",
-          "title": "HELPFUL LINKS",
-          "url": "https://azure.status.microsoft/en-us/status"
-        },
         {
           "source": "azure.status.microsoft",
           "title": "What happened",
@@ -61,9 +61,14 @@
           "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/"
         },
         {
-          "source": "Business Today",
-          "title": "Microsoft 365 to Azure Storage outages: A look at Microsoft's biggest service disruptions of 2026",
-          "url": "https://www.businesstoday.in/technology/news/story/microsoft-365-to-azure-storage-outages-a-look-at-microsofts-biggest-service-disruptions-of-2026-573140-2026-12-14"
+          "source": "Computerworld",
+          "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
+          "url": "https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html"
+        },
+        {
+          "source": "New York Times",
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
         },
         {
           "source": "Cyber Daily",
@@ -71,85 +76,95 @@
           "url": "https://www.cyberdaily.au/tech/14578-oh-no-not-again-microsoft-tackling-major-global-azure-outage"
         },
         {
+          "source": "Business Today",
+          "title": "Microsoft 365 to Azure Storage outages: A look at Microsoft's biggest service disruptions of 2026",
+          "url": "https://www.businesstoday.in/technology/news/story/microsoft-365-to-azure-storage-outages-a-look-at-microsofts-biggest-service-disruptions-of-2026-573140-2026-12-14"
+        },
+        {
           "source": "Moneycontrol",
           "title": "Microsoft Azure outage affects storage services across multiple regions; database platforms report recovery",
           "url": "https://www.moneycontrol.com/technology/microsoft-azure-outage-affects-storage-services-across-multiple-regions-database-platforms-report-recovery-article-14102959.html"
         },
         {
-          "source": "The Cyber Express",
-          "title": "Microsoft Azure Outage Disrupts IndiGo Flights, 51,264 Passengers Affected",
-          "url": "https://thecyberexpress.com/microsoft-azure-outage-indigo-flights/"
-        },
-        {
-          "source": "GeekWire",
-          "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
-          "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/"
+          "source": "Joe.My.God.",
+          "title": "Reuters: Microsoft Sees Global Cloud Services Outage",
+          "url": "https://www.joemygod.com/2026/12/reuters-microsoft-sees-global-cloud-services-outage/"
         }
       ],
-      "score": 19.22
+      "score": 20.86
     },
     {
-      "source": "Bloomberg",
-      "title": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage",
-      "published": "2026-12-14T06:12:43+00:00",
-      "author": "Olivia Poh and Newley Purnell",
+      "source": "Reuters",
+      "title": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+      "published": "2026-12-14T05:35:00+00:00",
+      "author": "Bipasha Dey",
       "handle": "",
-      "text": "Users of Meta Platforms Inc. services across Asia, Europe and the US reported widespread disruptions on Monday, leaving tens of thousands unable to fully use apps like Instagram for several hours on Monday.\n\n[From Silicon Republic's report on the same story]\nMicrosoft says no evidence found linking outages to a cybersecurity event.\nFreshly resolved outages at Meta and Microsoft-owned services puts mounting attention on the cyber preparedness of some of the most widely used platforms globally.\nMeta’s status page revealed “high disruptions” impacting WhatsApp and Facebook in the early hours of the day (14 December), spanning its ads manager, marketing API and business developer services.\nOutage tracking site Downdetector recorded 27 user reports of disruptions impacting Facebook in Ireland at around 6:00 am today, alongside around 40 reports on WhatsApp and more than 120 complaints regarding Instagram.\nAround the same time, users in the UK made more than 800 reports around issues accessing Facebook, 800 WhatsApp reports and more than 1,700 reports regarding Instagram. Meta’s AI agent tool Muse also showed a number of similar reports on Downdetector.\nAll issues across the company’s platforms have been resolved as of 7:20 am, according to Meta’s updated status page.\nMeanwhile, Microsoft’s Azure cloud platform experienced a number of failures across multiple regions yesterday (13 December) evening at around 5:30 pm.\nAccording to Microsoft’s status page, affected customers experienced failed storage operations, increased latency and intermittent availability. These caused downstream issues across that impacted storage infrastructure, including virtual machines and database services, the company said.\nThe tech giant clarified that no evidence was found linking these latest outages to a cybersecurity event.\nIt said that it found failures involving a host agent responsible for managing the underlying servers supporting Azure storage. Further investigation revealed memory corruption within the agent.\nAll reported issues were resolved by 4:30 am today. Microsoft said it is still investigating the underlying mechanism responsible for the memory corruption.\nJust weeks ago, a service disruption across Microsoft’s 365 range of business products impacted hundreds of thousands of users globally, exposing major flaws in the company’s engineering systems as well as its crisis response.\nAffected services included Outlook, Copilot, Teams, 365 Education, admin functionalities and Defender security tools. User organisations affected included globally dispersed governments, trading firms and airlines.\nFollowing the incident, the company launched a ‘Code Red’ drive to reassess how it prevents and responds to significant service disruptions.\nMeanwhile, an October disruption to Google Cloud’s services in western Europe affected major companies including Revolut, Lloyds Bank, HSBC, Royal Mail and Cloudflare.\nDon’t miss out on the knowledge you need to succeed. Sign up for the Daily Brief, Silicon Republic’s digest of need-to-know sci-tech news.",
+      "text": "Meta Platforms' (META.O) Instagram, Facebook, Muse and WhatsApp were down for thousands of users in the US on Sunday, according to outage-tracking website Downdetector.com.\n\n[From PCMag's report on the same story]\nInstagram, Facebook, WhatsApp, and Microsoft Azure have recovered from hours-long outages that began on Sunday.\nAccording to outage tracker Downdetector, issues with Meta’s apps began around 10:52 p.m. ET. Users reported difficulties sending images on WhatsApp and refreshing their feeds on Facebook and Instagram.\nA PCMag staffer also experienced similar issues during the outage. Reports on Downdetector peaked at around 11:52 p.m. ET, with more than 34,000 users flagging issues with Instagram.\nMeta acknowledged the outage but didn’t explain the cause or provide a timeline for full resolution. “We’re aware that some people are having trouble accessing Meta platforms. We’re working to get things back to normal as quickly as possible and we apologize for any inconvenience,” the company said in a statement shared with multiple outlets.\nComplaints on Downdetector tapered off at around 1:50 a.m. As of writing, Facebook, Instagram, and WhatsApp appear to be working fine.\nMicrosoft Azure Outage Disrupts India's Largest Airline\nLess than a month after a global Microsoft 365 outage left services inaccessible for nearly two days, a disruption to Microsoft’s Azure cloud platform affected businesses across multiple regions on Sunday.\nThe outage began at around 12:20 p.m. ET on Sunday afternoon and lasted till 11:30 p.m. ET. Explaining the outage, the company said, “A subset of Azure Storage infrastructure across multiple Azure regions experienced failures that resulted in some storage resources becoming unavailable.”\nMicrosoft ruled out a cyberattack and has now marked the issue as “mitigated.” While the services were down, however, Indian airports experienced massive disruptions. The country’s largest carrier, IndiGo, canceled over 280 flights, impacting travel for over 51,000 passengers, according to Reuters.\n    \n        This Tweet is currently unavailable. It might be loading or has been removed.\n    \nMicrosoft said it will continue to monitor the situation and share a post-incident report within 72 hours. IndiGo, meanwhile, has resumed operations.\nBoth incidents are still developing, and we’ll update the story as more information surfaces. For now, there doesn’t appear to be a link between the Microsoft Azure and Meta outages.\nAbout Our Expert\nJibin is a tech news writer based out of Ahmedabad, India. Previously, he served as the editor of iGeeksBlog and is a self-proclaimed tech enthusiast who loves breaking down complex information for a broader audience.",
       "points": 0,
       "comments_url": "",
-      "tags": [],
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
       "kind": "news",
-      "boost": 300,
+      "boost": 0,
       "upvotes": 0,
       "who": "",
       "coverage": [
         "Reuters (a top story on Techmeme)",
         "Bloomberg",
         "BBC",
+        "PCMag",
         "Silicon Republic",
         "Euronews",
         "CNBC",
         "Bloomberg Law",
-        "Android Police",
-        "Lovin Malta",
         "ABC",
-        "Storyboard18",
-        "Fox Business",
-        "Inc42",
         "Mashable",
         "The Nightly",
+        "WTTG-TV",
         "NDTV",
+        "Android Police",
+        "Inc42",
         "Coinpaper",
         "Coinpedia Fintech News",
         "North press agency",
         "Windows Report",
+        "Lovin Malta",
+        "Storyboard18",
         "Novinite.com",
         "NZ Herald",
         "Euro Weekly News",
         "India Today",
         "WinCentral",
         "Communicate Online",
-        "ITV News",
         "Channel NewsAsia",
-        "APA.AZ",
-        "Anadolu Ajansı Güncel Haberler"
+        "Fox Business",
+        "LADbible",
+        "Anadolu Ajansı Güncel Haberler",
+        "APA.AZ"
       ],
       "related": [
         {
-          "source": "Reuters (a top story on Techmeme)",
-          "title": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
-          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+          "source": "PCMag",
+          "title": "Meta Apps, Microsoft Azure Hit by Overnight Outages",
+          "url": "https://www.pcmag.com/news/meta-apps-microsoft-azure-hit-by-overnight-outages"
         },
         {
           "source": "Silicon Republic",
-          "title": "Platform resilience under scrutiny as Meta, Microsoft report outages",
+          "title": "Meta and Microsoft report service outages",
           "url": "https://www.siliconrepublic.com/enterprise/meta-microsoft-azure-instagram-facebook-whatsapp-outages"
         },
         {
           "source": "Euronews",
           "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
           "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage"
+        },
+        {
+          "source": "BBC",
+          "title": "Meta says issues ‘resolved’ after problems reported with Instagram, Facebook and WhatsApp",
+          "url": "https://www.bbc.com/news/live/crq8lekel478t"
         },
         {
           "source": "CNBC",
@@ -162,19 +177,14 @@
           "url": "https://news.bloomberglaw.com/tech-and-telecom-law/instagram-facebook-whatsapp-recovering-from-global-outage"
         },
         {
-          "source": "Android Police",
-          "title": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide [Update: Back online]",
-          "url": "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/"
-        },
-        {
-          "source": "Lovin Malta",
-          "title": "Instagram, WhatsApp And Facebook Hit By Major Global Outage",
-          "url": "https://lovinmalta.com/lifestyle/technology/instagram-whatsapp-and-facebook-hit-by-major-global-outage/"
-        },
-        {
           "source": "ABC",
           "title": "Meta investigates after global outage takes down Facebook and Instagram",
           "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+        },
+        {
+          "source": "Mashable",
+          "title": "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down",
+          "url": "https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026"
         }
       ],
       "score": 18.2
@@ -199,40 +209,51 @@
       "who": "",
       "coverage": [
         "CBS News (a top story on Techmeme)",
-        "Axios",
         "60 Minutes on YouTube",
+        "Axios",
+        "Wccftech",
         "Sulat AI & Tech News",
-        "Forbes",
+        "The Indian Express",
         "Barrett Media",
+        "Forbes",
         "Mediaite",
         "Washington Examiner",
         "RealClearPolitics",
-        "Digital Trends",
-        "Nairametrics",
-        "Anadolu Ajansı Güncel Haberler",
-        "Bitcoin News",
-        "Agence France-Presse",
-        "Storyboard18",
-        "Barron's Online",
-        "Moneycontrol",
-        "Proactive",
+        "BBC",
+        "The Independent",
+        "Benzinga",
         "American Greatness",
         "AzerNews",
+        "Proactive",
         "CBS News",
-        "BBC",
         "Ziarul Bursa",
-        "Unite.AI"
+        "Unite.AI",
+        "Digital Trends",
+        "The Neuron",
+        "TechCrunch",
+        "Nairametrics",
+        "Bitcoin News",
+        "Agence France-Presse",
+        "Anadolu Ajansı Güncel Haberler",
+        "Storyboard18",
+        "Barron's Online",
+        "Moneycontrol"
       ],
       "related": [
+        {
+          "source": "60 Minutes on YouTube",
+          "title": "Extended Interview: Anthropic CEO Dario Amodei",
+          "url": "https://www.youtube.com/watch?v=drOg1MMECHI"
+        },
         {
           "source": "Axios",
           "title": "The fight over AI's encryption secrets",
           "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
         },
         {
-          "source": "60 Minutes on YouTube",
-          "title": "Extended Interview: Anthropic CEO Dario Amodei",
-          "url": "https://www.youtube.com/watch?v=drOg1MMECHI"
+          "source": "Wccftech",
+          "title": "Anthropic's Dario Amodei Says NVIDIA's Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months",
+          "url": "https://wccftech.com/anthropics-dario-amodei-says-nvidias-jensen-huang-fundamentally-misunderstands-ai-risks-warns-chinese-models-could-break-internet-encryption-within-12-months/"
         },
         {
           "source": "Sulat AI & Tech News",
@@ -240,9 +261,9 @@
           "url": "https://news.sulat.com/2026/12/14/amodei-60-minutes/"
         },
         {
-          "source": "Forbes",
-          "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10/"
+          "source": "The Indian Express",
+          "title": "Dario Amodei's ‘60 Minutes’ interview: What he said about dangerous AI models, China race",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/"
         },
         {
           "source": "Barrett Media",
@@ -250,54 +271,47 @@
           "url": "https://barrettmedia.com/2026/12/14/dario-amodei-60-minutes-ai-takeaways-media/"
         },
         {
+          "source": "Forbes",
+          "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10/"
+        },
+        {
           "source": "Mediaite",
           "title": "60 Minutes' Ross Douthat Asks Anthropic CEO Dario Amodei If AI Industry Is Committing ‘Treason Against the Human Race’?",
           "url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
-        },
-        {
-          "source": "Washington Examiner",
-          "title": "Anthropic CEO Dario Amodei rejects AI researcher's extinction prediction",
-          "url": "https://www.washingtonexaminer.com/policy/technology/4833048/anthropic-ceo-dario-amodei-rejects-ai-extinction-prediction/"
-        },
-        {
-          "source": "RealClearPolitics",
-          "title": "Anthropic's Dario Amodei on Building AI: “More Like Growing a Plant Than Designing a Bridge”",
-          "url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
         }
       ],
-      "score": 16.0
+      "score": 15.5
     },
     {
-      "source": "TechCrunch",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "published": "2026-12-13T17:05:00+00:00",
-      "author": "Kirsten Korosec",
+      "source": "Wall Street Journal",
+      "title": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+      "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?st=MRjYN9",
+      "published": "2026-12-14T11:05:00+00:00",
+      "author": "John Keilman",
       "handle": "",
-      "text": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it. To get this in your inbox, sign up here for free — just click TechCrunch Mobility!\nI spent a couple of days in Palo Alto this week attending Rivian’s second annual Autonomy & AI Day. Covering these kinds of events is always tricky. They are carefully choreographed to project an image of innovation and strength, requiring me to separate progress from promises and projections.\nThe upshot: Rivian is making measurable progress on its advanced driver-assistance system, notably its hands-off Point to Point feature. Rivian will roll out Point to Point to early-access customers next week, with a wider release planned for mid-2027. When it does arrive, drivers will be able to plug in an address, and the vehicle will navigate to the destination, handling turns, traffic lights, and complex intersections along the way.\nI can sum up my 30-minute demo ride in a few words: smooth yet cautious. Others had similar experiences. Depending on who I spoke to at the event, that caution was either a reassuring sign of maturity or a weakness.\nMilestones like these matter for any company. But for Rivian, the stakes are particularly high. The company is betting on an incremental path to full autonomy — and there are financial rewards along the way.\nRivian scrapped its rules-based approach to driver assistance five years ago in lieu of an AI-first strategy. It is betting that a large AI model trained on data from thousands of customers’ vehicles — as well as a fleet of expert-driven vehicles in select cities — can learn how to drive and be offered as a commercial product. This Large Driving Model is designed to improve over time, enabling increasingly sophisticated driver-assistance features and, eventually, powering fully autonomous vehicles, including the robotaxis it plans to deploy on Uber’s ride-hailing network in 2028.\nIn other words, Rivian doesn’t see driver assistance and robotaxis as two distinct technological pursuits. It sees one as the path to the other.\nUber is betting on that premise, too. The ride-hailing company has agreed to invest up to $1.25 billion into Rivian through 2031 to develop robotaxis, with funding tied to certain autonomy milestones. Rivian recently hit one of those milestones following successful testing of Point to Point, unlocking a $250 million investment from Uber.\nWhether Rivian can bridge the gap between hands-off and driverless remains an open question. But the company is already getting paid to try.\nThe Point to Point launch and that $250 million unlock were hardly the only newsworthy developments at the event. I would be remiss not to mention the unveiling of the D2, a purpose-built robotaxi based on its R2 SUV that is scheduled to make its commercial debut on Uber’s network in 2028, with San Francisco and Miami among the first markets. […]",
+      "text": "Companies have long tried to harness ‘tribal knowledge.’ The new tech boom is enabling that goal—and making it more necessary than ever.\n\n[From WOWTALE's report on the same story]\nAs robots move out of pilot programs and into full-scale factory deployment, the data they generate has become a new bottleneck. The International Federation of Robotics estimates that five million robots now operate in factories worldwide, with installations up 11% in the past year. As fleets grow from a handful of machines to hundreds or thousands, the volume and complexity of their data grow with them.\nLatentWorlds, a Zurich-headquartered data infrastructure company for physical AI, has raised a $31 million seed round led by Northzone, an early backer of Spotify, Klarna and Black Forest Labs. Forward One, Graduate Ventures, Inception Fund, Creator Fund, DST Global, ZeroPrime, DCG and Illusian joined the round, which the company said was oversubscribed. Angels include the founders of Datadog, Supercell, Zalando, Wolt, Aiven, Pigment, Parloa, Silo AI and Iceye, along with Vasu Sharma, former head of world models at Tesla, Nitin Gupta, president of RobCo, and Mehdi Ghissasi, former head of product at Google DeepMind. Northzone partner Sam Endacott will join the board.\nLatentWorlds builds the data layer that lets robotics teams learn from more real-world data and develop models faster. Its platform covers continuous data collection, dataset creation, model training and evaluation. The company says its new data format sharply improves access speed and storage efficiency, while its communication protocol can collect data from any machine or sensor and protects integrity with defence-grade encryption.\nPhysical AI data needs its own tooling because it is a different kind of data. Large language models learn from text and tabular data, while physical AI learns from video, point clouds, telemetry and other real-world signals, and its models must be far more robust to work reliably in the physical world. Training data is a fraction of what is available for language models, and unlike LLMs, which were built on existing infrastructure, much of the infrastructure for physical data does not exist yet.\nCo-founder and CEO Cristian Meo holds a PhD in generative AI and world modelling from Delft University of Technology. CTO Alejandro Daniel Noel is a former Google software engineer. They founded the company in 2025, and it now has more than 20 full-time employees across Zurich and Delft. Meo said that while most companies in the space began by building models, the value lies in an infrastructure layer that supports model development at the speed the robotics industry needs. More real-world data and faster iteration, he said, will close the gap that keeps robots from working out of the box.\nEndacott said every robot, self-driving car and drone has edge cases that require real-world data to be fed back into the models behind it, and that better ways to collect, annotate, store and query that data will speed the adoption of intelligent hardware. The physical AI category needs its own Databricks, he said, and Northzone believes LatentWorlds can be it. […]",
       "points": 0,
       "comments_url": "",
       "tags": [
-        "Transportation",
-        "Rivian",
-        "robotaxis",
-        "techcrunch mobility"
+        "techmeme",
+        "techmeme-front-page"
       ],
       "kind": "news",
-      "boost": 300,
+      "boost": 0,
       "upvotes": 0,
       "who": "",
       "coverage": [
-        "New York Times (a top story on Techmeme)",
+        "Wall Street Journal (a top story on Techmeme)",
         "TechCrunch",
         "LatentWorlds",
         "WOWTALE",
         "Slip Robotics",
         "FinSMEs",
-        "The SaaS News",
         "Ascertain",
         "AIM",
         "Pulse 2.0",
+        "The SaaS News",
         "Perimeter Compute",
         "Unite.AI",
         "VC News Daily",
@@ -306,6 +320,7 @@
         "Tapstitch",
         "The Next Web",
         "Beacon Photonics",
+        "SammyGuru",
         "Seoul Economic Daily",
         "SamMobile",
         "Bloomberg",
@@ -313,20 +328,18 @@
         "KED Global",
         "The Korea Times",
         "Bloomberg Law",
+        "Wccftech",
+        "Business Standard",
         "Tom's Hardware",
         "Neowin",
+        "The Neuron",
         "SiliconANGLE",
-        "The Verge",
         "Kotaku",
         "RuntimeWire",
+        "The Verge",
         "Tracebit Research"
       ],
       "related": [
-        {
-          "source": "New York Times (a top story on Techmeme)",
-          "title": "A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of “rubber stamping” results",
-          "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share"
-        },
         {
           "source": "LatentWorlds",
           "title": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
@@ -336,6 +349,11 @@
           "source": "WOWTALE",
           "title": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI",
           "url": "https://en.wowtale.net/2026/12/13/236458/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "TechCrunch Mobility: Rivian's big autonomy bet is starting to pay off",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
         },
         {
           "source": "Slip Robotics",
@@ -348,11 +366,6 @@
           "url": "https://www.finsmes.com/2026/12/slip-robotics-raises-60m-in-series-c-funding.html"
         },
         {
-          "source": "The SaaS News",
-          "title": "Setpoint Raises $330M Growth Capital",
-          "url": "https://www.thesaasnews.com/news/setpoint-raises-330m-growth-capital/"
-        },
-        {
           "source": "Ascertain",
           "title": "Ascertain Announces $24 Million Investment to Scale Agentic AI Platform and Expand Commercial Deployments",
           "url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
@@ -361,9 +374,14 @@
           "source": "AIM",
           "title": "Enterprise AI Agents Had Their Breakout Year. Now Comes the Hard Part",
           "url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part"
+        },
+        {
+          "source": "Pulse 2.0",
+          "title": "Nventr: Interview With Jito Chadha About Agentic AI Workflows And Enterprise Automation",
+          "url": "https://pulse2.com/nventr-profile-jito-chadha-interview/"
         }
       ],
-      "score": 16.0
+      "score": 15.4
     },
     {
       "source": "9to5Mac",
@@ -372,7 +390,7 @@
       "published": "2026-12-13T15:25:00+00:00",
       "author": "Chance Miller",
       "handle": "",
-      "text": "As Apple ramps up work on iOS 28, the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year.\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\niOS 28: New multitasking rumors\nIn the latest edition of his Power On newsletter, Mark Gurman reports that new multi-tasking and app-switching features will be a “tentpole” of iOS 28 and Apple’s other software updates.\nFrom the report:\nApple is working on a multitasking rethink for iOS 28 and other operating systems. Development of next year’s Apple operating systems is starting to heat up inside the company, and multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC. From what I’m hearing, Apple is working on how it can redesign its multitasking system to capitalize on hardware changes.\nThe report doesn’t have any further details on what Apple might change with iOS 28. Gurman points out that the iPhone Duo and next-generation iPhone Pro models (which are rumored to have bigger screens) would benefit from more capable multitasking features.\n9to5Mac’s Take\niPhone Duo’s implementation of multi-tasking is just fantastic. The side-by-side experience on the inner display while in landscape mode works perfectly. iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers.\nThat said, there is room for improvement. Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo.\nTop comment by cubbuc\nI don't understand why the iPhone Duo needed to reinvent the wheel instead of sticking to the iPad formula, quite shocked by the direction they took with the duo that only seems to fragment iOS/iPadOS needlessly instead of using iOS as the base and borrowing from iPadOS when unfolded.\nThe results of their direction haven't been impressive to justify this complete departure either. Split View and Slide Over are vastly superior to whatever Apple is trying to do with iPadOS or the Duo for that matter.\nI personally really hope Apple adds iPad-style Slide Over to iPhone Duo as well. I’d love to have one full-screen app, with a second app hidden off to the side that I can flick over when needed.\nIt’s interesting that Gurman says these features could also come to Apple’s other new operating systems. The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager. The iPad is also more Mac-like than ever before in terms of its multi-tasking capabilities.\nWhat kind of multi-tasking features should Apple add to iOS 28, iPadOS 28, and macOS 28 next year? Let us know down in the comments.\nMy favorite holiday deals |\n- AirPods Pro 3 $149 (Reg. $249) – Last chance! […]",
+      "text": "As Apple ramps up work on iOS 28, the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year.\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\niOS 28: New multitasking rumors\nIn the latest edition of his Power On newsletter, Mark Gurman reports that new multi-tasking and app-switching features will be a “tentpole” of iOS 28 and Apple’s other software updates.\nFrom the report:\nApple is working on a multitasking rethink for iOS 28 and other operating systems. Development of next year’s Apple operating systems is starting to heat up inside the company, and multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC. From what I’m hearing, Apple is working on how it can redesign its multitasking system to capitalize on hardware changes.\nThe report doesn’t have any further details on what Apple might change with iOS 28. Gurman points out that the iPhone Duo and next-generation iPhone Pro models (which are rumored to have bigger screens) would benefit from more capable multitasking features.\n9to5Mac’s Take\niPhone Duo’s implementation of multi-tasking is just fantastic. The side-by-side experience on the inner display while in landscape mode works perfectly. iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers.\nThat said, there is room for improvement. Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo.\nTop comment by GreenProcessor\nI just want Apple to bring back Split View and (especially) Slide Over to the Fullscreen Apps Multitasking Mode on iPad.\nIf you’ve mastered using these pre-iPadOS 26, it’s just so apparent that Windows Apps is so much slower and a more wasteful use of screen real estate and touchscreen taps on iPad than Slide Over and Split View were.\nI personally really hope Apple adds iPad-style Slide Over to iPhone Duo as well. I’d love to have one full-screen app, with a second app hidden off to the side that I can flick over when needed.\nIt’s interesting that Gurman says these features could also come to Apple’s other new operating systems. The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager. The iPad is also more Mac-like than ever before in terms of its multi-tasking capabilities.\nWhat kind of multi-tasking features should Apple add to iOS 28, iPadOS 28, and macOS 28 next year? Let us know down in the comments.\nMy favorite holiday deals |\n- AirPods Pro 3 $149 (Reg. $249) – Last chance!\n- (RED) Silver AirPods Max 2 $429 (Reg. $549)\n- Beats 360 Headphones $249 (Reg. $349)\n- M5 MacBook Air 16GB/512GB Up to $400 off\n- M6 Mac mini 16GB/256GB $779 (Reg. $899) […]",
       "points": 0,
       "comments_url": "",
       "tags": [
@@ -385,15 +403,18 @@
       "coverage": [
         "Bloomberg (a top story on Techmeme)",
         "9to5Mac",
-        "T3",
-        "Mashable",
+        "Stratechery",
         "MacRumors",
-        "PYMNTS.com",
+        "T3",
+        "GSMArena.com",
+        "Gizchina",
+        "Mashable",
         "Trak.in",
-        "PhoneArena",
         "Digital Trends",
         "Tech Times",
         "Cult of Mac",
+        "PYMNTS.com",
+        "PhoneArena",
         "TechCrunch",
         "Forbes",
         "iPhone in Canada",
@@ -409,9 +430,29 @@
           "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k"
         },
         {
+          "source": "Stratechery",
+          "title": "AI Computers",
+          "url": "https://stratechery.com/2026/ai-computers/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+          "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/"
+        },
+        {
           "source": "T3",
-          "title": "Apple Pencil due for an overhaul - expert suggests two new Pencils will arrive with new iPads",
-          "url": "https://www.t3.com/tech/tablets/apple-pencil-due-for-an-overhaul-expert-suggests-two-new-pencils-will-arrive-with-new-ipads"
+          "title": "Apple Watch might never be the same again - Apple planning major change to smartwatch lineup in 2027, to hold off Garmin, Google, Samsung and other rivals",
+          "url": "https://www.t3.com/tech/smartwatches/apple-watch-might-never-be-the-same-again-apple-planning-major-change-to-smartwatch-lineup-in-2027-to-hold-off-garmin-google-samsung-and-other-rivals"
+        },
+        {
+          "source": "GSMArena.com",
+          "title": "Gurman: Apple is kicking off 2027 with new entry-level iPhones, base iPad and updated MacBook Air and Neo models",
+          "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php"
+        },
+        {
+          "source": "Gizchina",
+          "title": "Apple Is Planning Its Biggest iPhone Launch Ever for 2027",
+          "url": "https://www.gizchina.com/apple/apple-is-planning-its-biggest-iphone-launch-ever-for-2027"
         },
         {
           "source": "Mashable",
@@ -419,32 +460,12 @@
           "url": "https://mashable.com/tech/apple-2027-all-new-product-rumor"
         },
         {
-          "source": "MacRumors",
-          "title": "Apple Reportedly Plans to Release These New Products by March",
-          "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
-        },
-        {
-          "source": "9to5Mac",
-          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
-        },
-        {
-          "source": "PYMNTS.com",
-          "title": "Apple Eyes Mass Product Launch to Mark iPhone's 20th Birthday",
-          "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/"
-        },
-        {
           "source": "Trak.in",
           "title": "Apple Plans Six iPhones and First Smart Glasses for 2027, Report Says",
           "url": "https://trak.in/stories/apple-plans-six-iphones-first-smart-glasses-2027/"
-        },
-        {
-          "source": "PhoneArena",
-          "title": "Apple HomeView 27.3 update adds third-party AI apps, but they run through a workaround",
-          "url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
         }
       ],
-      "score": 14.9
+      "score": 13.9
     },
     {
       "source": "Bloomberg",
@@ -464,28 +485,31 @@
       "coverage": [
         "Bloomberg (a top story on Techmeme)",
         "Bloomberg",
+        "The Information",
         "Global Times",
-        "Xinhua",
         "South China Morning Post",
+        "Xinhua",
         "The Business Times",
+        "International Business Times",
         "Gizmodo",
+        "Semafor",
         "Seoul Economic Daily",
-        "ZeroHedge News",
         "The Guardian",
+        "ZeroHedge News",
         "Los Angeles Times",
         "Anadolu Ajansı Güncel Haberler",
         "Hindustan Times"
       ],
       "related": [
         {
+          "source": "The Information",
+          "title": "China Removes ASML's German Supplier From Export Control List",
+          "url": "https://www.theinformation.com/briefings/china-removes-asmls-german-supplier-export-control-list"
+        },
+        {
           "source": "Global Times",
           "title": "China removes Germany's Sindlhauser Materials from export control list",
           "url": "https://www.globaltimes.cn/page/202612/1376191.shtml"
-        },
-        {
-          "source": "Xinhua",
-          "title": "China removes German firm from export control list",
-          "url": "https://english.news.cn/20261214/ef2aabe1ea5143ff95412bf495e4f94c/c.html"
         },
         {
           "source": "South China Morning Post",
@@ -493,9 +517,19 @@
           "url": "https://www.scmp.com/economy/china-economy/article/3377965/rare-move-china-takes-german-firm-export-control-list-following-xi-merz-meeting"
         },
         {
+          "source": "Xinhua",
+          "title": "China removes German firm from export control list",
+          "url": "https://english.news.cn/20261214/ef2aabe1ea5143ff95412bf495e4f94c/c.html"
+        },
+        {
           "source": "The Business Times",
           "title": "Rare earth shortages raise the stakes for Trump's meeting with Xi at G20 summit",
           "url": "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit"
+        },
+        {
+          "source": "International Business Times",
+          "title": "The G20 Summit Begins On Monday. Here's What To Expect.",
+          "url": "https://www.ibtimes.com/2026-g20-summit-miami-wars-ai-energy-3810835"
         },
         {
           "source": "Gizmodo",
@@ -503,22 +537,73 @@
           "url": "https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187"
         },
         {
-          "source": "South China Morning Post",
-          "title": "In FocusCan China and the US make progress on AI guard rails at the G20 in Miami?",
-          "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami"
-        },
-        {
-          "source": "Seoul Economic Daily",
-          "title": "U.S.-China AI Talks Stall as Washington Tightens Chip Curbs",
-          "url": "https://en.sedaily.com/world/2026/12/14/us-china-ai-talks-stall-as-washington-tightens-chip-curbs"
-        },
-        {
-          "source": "Bloomberg",
-          "title": "US Won't Bow to China Threats Over Chip Curbs, Trade Chief Says",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
+          "source": "Semafor",
+          "title": "Divided G20 meets in Miami",
+          "url": "https://www.semafor.com/article/12/14/2026/divided-g20-meets-in-miami-with-ai-trade-and-global-conflict-discussions-expected"
         }
       ],
-      "score": 13.3
+      "score": 13.1
+    },
+    {
+      "source": "Quanta Magazine",
+      "title": "Inside a week of upheaval in math: Anthropic settles the invariant subspace problem, an anonymous 4.5M-line Lean proof resolves singularities, and more",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "published": "2026-12-14T08:49:00+00:00",
+      "author": "Konstantin Kakaes",
+      "handle": "",
+      "text": "The AI Avalanche Continues to Sweep Over Math\nIntroduction\nIn the vast world of mathematics, it now feels as if anything could happen at any time. The pace of AI-generated discovery is so rapid that large companies are releasing significant results without ceremony. Instead of making announcements, both OpenAI and Anthropic frequently and quietly update online code repositories with new proofs. There are so many major results coming out in such quick succession that perhaps it feels foolish to make a big deal about any single one.\nThe start of December has reflected this tumultuous state of affairs.\nOn Wednesday, December 2, Anthropic found a counterexample that settled the so-called invariant subspace problem. On December 4, OpenAI found a four-dimensional structure that’s equivalent to a sphere in one way, but not in another, disproving the smooth Poincaré conjecture in four dimensions. Then, on December 6, two mathematicians at Princeton University announced that an anonymous person had sent them 4.5 million lines of Lean code that proved the “resolution of singularities” in several mathematical contexts, settling one of the most fundamental questions in algebraic geometry.\nAnd a little past 6 p.m. EST on Monday, December 7, Levent Alpöge, the mathematician at Anthropic who obtained a proof of the Riemann hypothesis last month, announced a long series of other major results in number theory, including a proof of the famous (and controversial) “abc conjecture.” As this article went to press, Alpöge had not shared the actual proofs in question, just the statements he says he, an anonymous colleague, and the AI model Claude have proved. But given his track record, many mathematicians are taking him at his word. He said that many of these results depend on a new definition he uncovered. “It feels,” he wrote, “like finally being able to meet the integers for the first time.”\nAs Max Lieblich, a mathematician at the University of Washington, told me after the result on the resolution of singularities, “Humanity is witnessing the birth of something truly remarkable, something that feels to me like an alien oracle.”\n“The models are now continuously building the landscape for us to explore,” he added, “extending the maps we’ve built over the last several millennia to help us reach domains that were unimaginable even a year ago.” Lieblich believes that AI will enable people to “create things of much greater complexity and beauty with the tools we have now.”\nHere are high-level explanations of some of the recent discoveries.\nInvariant Subspaces\nThe invariant subspace problem, according to Terence Tao of the University of California, Los Angeles, was central in the analysis of infinite-dimensional spaces in the mid-20th century. “Although in recent years the subject has shifted away from this question,” Tao told me, “the problem holds considerable historical interest as one of the basic questions in functional analysis.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Quanta Magazine (a top story on Techmeme)",
+        "Harvard Math",
+        "Wikipedia",
+        "OpenAI on GitHub",
+        "Tech Times",
+        "The Information",
+        "The Decoder"
+      ],
+      "related": [
+        {
+          "source": "Harvard Math",
+          "title": "Demystifying Math 55",
+          "url": "https://www.math.harvard.edu/demystifying-math-55/"
+        },
+        {
+          "source": "Wikipedia",
+          "title": "Math 55",
+          "url": "https://en.wikipedia.org/wiki/Math_55"
+        },
+        {
+          "source": "OpenAI on GitHub",
+          "title": "New Results Added",
+          "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+        },
+        {
+          "source": "Tech Times",
+          "title": "OpenAI Riemann Hypothesis Claim Passes Lean Proof Checker; Seven Results Sit Outside Its Scope",
+          "url": "https://www.techtimes.com/articles/332545/20261214/openai-riemann-hypothesis-claim-passes-lean-proof-checker-seven-results-sit-outside-its-scope.htm"
+        },
+        {
+          "source": "The Information",
+          "title": "OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis",
+          "url": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis"
+        },
+        {
+          "source": "The Decoder",
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof “a psychedelic dream conjured up by a superhuman AI”",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ],
+      "score": 13.0
     },
     {
       "source": "Reuters",
@@ -527,7 +612,7 @@
       "published": "2026-12-14T09:35:00+00:00",
       "author": "",
       "handle": "",
-      "text": "South Korea unveiled details of a free, government-backed artificial intelligence service that will be available from Tuesday …\n\n[From The Korea Times's report on the same story]\nCOVER STORY Korea debuts state-backed AI agents for free public use\nSummary\nThe Ministry of Science and ICT launched state-backed AI agent services in Seoul on Monday, ahead of their nationwide rollout at 10 a.m. on Tuesday. Developed by SK Telecom, KT and Kakao under the AI for all program, the services offer free, unlimited access through familiar platforms including phone calls, text messages, television and KakaoTalk. Their agents can assist with tasks such as booking KTX tickets, obtaining government documents and checking public benefits. The ministry will test the services through Dec. 30 and expand AI education for older people and people with disabilities.\nKey Facts\n- SK Telecom’s A.ll uses the A.X K2 foundation model alongside other domestic AI models and can perform tasks only after user authorization and identity verification.\n- KT’s EeumCube connects specialized agents across seven areas, including real estate, finance, education, welfare and public administration.\n- Kakao’s Dr. TalkTalk combines Kakao’s Kanana and LG AI Research’s EXAONE models and can send users notifications about government benefits.\n- The public testing program will assess accuracy, potential biases, safety and usefulness, with selected users invited to participate.\n- Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon said the government aims to expand the services beyond Korea, including support for overseas accommodation bookings and transportation information.\n'AI for all' services bring AI to phone calls, TV, messaging apps\nKorea unveiled state-backed, nationwide artificial intelligence (AI) agent services developed by SK Telecom, KT and Kakao under a government program called \"AI for all.\"\nBy allowing users to access AI through familiar channels such as phone calls, text messages, television and mobile messaging apps without fees or usage limits, the country seeks to boost its AI competitiveness by promoting widespread adoption of the technology.\nThe Ministry of Science and ICT held a launch event in Seoul on Monday to showcase the services — SKT's A.ll (Adot All), KT's EeumCube and Kakao's Dr. TalkTalk — ahead of their nationwide rollout at 10 a.m. on Tuesday.\n\"'AI for all’ is a unique service that brings together Korea's AI capabilities and will serve as a smart assistant that everyone can easily use. It is an unprecedented and ambitious undertaking on a global scale,” President Lee Jae Myung said in a video message.\n“Koreans are among the world’s fastest and most innovative adopters of new technology, and with their participation, we can build AI that is smarter, more convenient and truly our own.”\nThe initiative aims to translate domestic AI capabilities into practical services by leveraging private-sector platforms and expertise, making AI more accessible to people regardless of their familiarity with the technology. […]",
+      "text": "South Korea unveiled details of a free, government-backed artificial intelligence service that will be available from Tuesday …\n\n[From The Korea Times's report on the same story]\nCOVER STORY Korea debuts state-backed AI agents for free public use\nSummary\nThe Ministry of Science and ICT showcased SK Telecom’s A.ll, KT’s EeumCube and Kakao’s Dr. TalkTalk in Seoul on Monday, ahead of their nationwide rollout at 10 a.m. on Tuesday. The state-backed services offer free, unlimited AI access through channels including calls, texts and KakaoTalk, with features such as booking KTX tickets and checking government benefits. The ministry will test the services with selected users through Dec. 30 and expand AI education for older people and people with disabilities. Officials said basic chatbot and public-service functions would remain free, while some specialized services could become paid.\nKey Facts\n- A.ll is built on SK Telecom’s A.X K2 foundation model and other Korean AI models, and can help users access public certificates, check benefit eligibility and book KTX tickets.\n- KT’s EeumCube connects specialized AI agents across seven areas, including real estate, finance, education and welfare.\n- Kakao’s Dr. TalkTalk uses Kakao’s Kanana and LG AI Research’s EXAONE models and supports searches, document editing, government certificates and proactive benefit notifications.\n- The ministry’s public testing program will assess accuracy, potential biases, safety and usefulness.\n- The companies said their services performed at around 90 percent of the free versions of leading AI models in their own tests; KT and Kakao cited weaker performance in some technical tasks, coding or image generation.\n'AI for all' services bring AI to phone calls, TV, messaging apps\nKorea unveiled state-backed, nationwide artificial intelligence (AI) agent services developed by SK Telecom, KT and Kakao under a government program called \"AI for all.\"\nBy allowing users to access AI through familiar channels such as phone calls, text messages, television and mobile messaging apps without fees or usage limits, the country seeks to boost its AI competitiveness by promoting widespread adoption of the technology.\nThe Ministry of Science and ICT held a launch event in Seoul on Monday to showcase the services — SKT's A.ll (Adot All), KT's EeumCube and Kakao's Dr. TalkTalk — ahead of their nationwide rollout at 10 a.m. on Tuesday.\nDuring the event, an SK Telecom official demonstrated how A.ll can make calls on a user's behalf.\nAsked to call his colleague to check their availability that evening, A.ll retrieved the number from his contact list and sought permission to call. With his approval, A.ll called the colleague using the official’s number, introduced itself as his AI assistant and checked the colleague’s availability for dinner.\nBuilt on SKT's A.X K2 foundation model and other Korean AI models, A.ll can also help users access public certificates, check their eligibility for government benefits and book KTX tickets. Users can access basic services such as finding nearby pharmacies by calling or texting a dedicated number, without having to install an app. […]",
       "points": 0,
       "comments_url": "",
       "tags": [
@@ -541,9 +626,13 @@
       "coverage": [
         "Reuters (a top story on Techmeme)",
         "The Korea Times",
+        "Unite.AI",
+        "Implicator.ai",
+        "AIM",
+        "Windows Report",
         "Neowin",
         "The Korea Herald",
-        "Unite.AI",
+        "Korea JoongAng Daily",
         "Reuters"
       ],
       "related": [
@@ -551,6 +640,26 @@
           "source": "The Korea Times",
           "title": "Korea debuts state-backed AI agents for free public use",
           "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "South Korea Unveils Free Nationwide AI Services for Everyday Use",
+          "url": "https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "South Korea Takes Aim at ChatGPT With Free State-Backed AI",
+          "url": "https://www.implicator.ai/south-korea-top-market-paid-ai-plans-roll-out-free-state/"
+        },
+        {
+          "source": "AIM",
+          "title": "South Korea Rolls Out Nationwide Agentic AI Service for Citizens",
+          "url": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens"
+        },
+        {
+          "source": "Windows Report",
+          "title": "South Korea to launch free “AI for All” services nationwide to take on rivals like ChatGPT, Claude, Gemini, Copilot, and more",
+          "url": "https://windowsreport.com/south-korea-to-launch-free-ai-for-all-services-nationwide-to-take-on-rivals-like-chatgpt-claude-gemini-copilot-and-more/"
         },
         {
           "source": "Neowin",
@@ -563,26 +672,21 @@
           "url": "https://www.koreaherald.com/article/10969130"
         },
         {
-          "source": "Unite.AI",
-          "title": "South Korea Unveils Free Nationwide AI Services for Everyday Use",
-          "url": "https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/"
-        },
-        {
-          "source": "Reuters",
-          "title": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/"
+          "source": "Korea JoongAng Daily",
+          "title": "Korea to open free homegrown AI assistants to bring public services closer to everyone",
+          "url": "https://www.koreajoongangdaily.com/business/korea-to-open-free-homegrown-ai-assistants-to-bring-public-services-closer-to-everyone/13022071"
         }
       ],
-      "score": 9.1
+      "score": 11.7
     },
     {
-      "source": "Unemployment Labs",
-      "title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
-      "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
-      "published": "2026-12-14T00:05:00+00:00",
-      "author": "Will DePue",
+      "source": "Tom's Hardware",
+      "title": "SMIC co-founder Xie Zhifeng says China's chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "published": "2026-12-14T06:40:00+00:00",
+      "author": "Shane Downing",
       "handle": "",
-      "text": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs\nExecutive Summary\nOur forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai. In November we reported that models from DeepSeek, Moonshot AI, MiniMax and Ant Group carry the numerical pattern left by Blackwell GPUs. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B now show the same pattern, while earlier models from both companies read as NVIDIA’s older Hopper generation. Building on Andrew Gritsevskiy’s December 9 work at Promontory Labs — which first unmasked Alibaba’s “L20D” label as a disguised B300, flagged the conflicting PCI IDs, and tied Ulanqab hostnames to mainland China — we audited Alibaba’s performance logs: among 90 GPU identifiers, 48 appear beside machine names pointing to Ulanqab, in Inner Mongolia, or Shanghai. In all, we recovered 121 distinct Blackwell GPU identifiers from public records.\nThe evidence comes from public sources: published model weights, logs and profiler files posted to GitHub, and filings on the Beijing Stock Exchange. It shows which hardware created the models’ starting weights and what Alibaba’s machines call themselves. It does not establish where any chip physically sits, how the chips were obtained, or who chose the names they report. A selected-operator scenario built from those findings estimates about 126,000 datacenter Blackwell GPUs accessible to Chinese operators worldwide, assigning 27,000 to 40,000 to the mainland depending on cloud-expansion assumptions. That scenario is neither a nationwide census nor a strictly confirmed forensic floor: it depends on modeled multipliers and geographic priors, while omitting many smaller mainland buyers and much of the offshore Southeast Asian market. External macro models from Epoch AI and the Center for Technology & Statecraft suggest total Chinese Blackwell arrivals and offshore access are substantially larger — on the order of hundreds of thousands of GPUs.\nMain Findings\n- Tencent and Alibaba bring the number of labs to six. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B match the layout of NVIDIA’s GB200 or GB300, which have 152 streaming multiprocessors (SMs) (Table 1). In Hy4-flash, 119 entire rows of the token embedding table match bit for bit. In Qwen4, the 152-SM layout leads in three groups of weights that played no part in choosing it (Table 2). Their predecessors, Hy4-preview and Qwen3.8, read as Hopper.\n- DeepSeek’s newest model retains a different trace. In November we found no fingerprint in DeepSeek-V4.1-Flash. We have now reproduced 2,105,600 selected values from its two embedding tables exactly by emulating NVIDIA’s random-number arithmetic on a CPU (Figure 2). […]",
+      "text": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment\nAlso expects memory to stay in short supply for the next 10 years.\nXie Zhifeng, a co-founder of SMIC, said in a recent interview with Tencent News that China’s advanced chipmaking is now five or six years behind TSMC, and the gap is growing. China, whose largest contract chipmaker SMIC makes Huawei’s phone and AI chips, was at one time, by his reckoning, only a year behind, but TSMC has proven the faster mover. He points to restrictions on importing and exporting chipmaking equipment, as the U.S.-led controls have kept the most advanced tools — including ASML’s EUV lithography machines — out of China’s hands.\nXie joined SMIC’s founding team in 2001 and stayed until 2011, and he says he spent 17 years competing with TSMC, the Taiwan-based semiconductor foundry that is the world’s largest contract chipmaker. He says there are more than just one or two choke points, created due to problems with inspection equipment — machines that check wafers for defects — and electronic design automation (EDA) tools, which are used to design chips, as well as the materials required for production.\nThe best-known gap is in lithography, which involves machines that print circuit patterns onto wafers. The most advanced kind, which prints the patterns for cutting-edge chips, are extreme ultraviolet (EUV)-based and can only be sourced from Dutch company ASML, which can’t sell them to China. He says that solving lithography would only expose the next problem in the chain. On the upside, Xie thinks a secure supply of every key item could be in reach within five years, though that’s a big if, given every other gap he lists.\nAs it stands, SMIC’s most advanced process is N+3, or its third generation of 7nm-class manufacturing, used in Huawei’s Kirin 9030 smartphone chip. A teardown by SemiAnalysis, a chip-industry research firm, found in June that N+3 packs in logic about as densely as TSMC’s N6. However, it only gets there by piling extra patterning steps onto its finest layers using older, deep ultraviolet (DUV) lithography machines. This costs more and raises the risk of defects and lower yields.\nTSMC reached volume production on N6 at the end of 2020, and N+3 only showed up about five years later, in late 2025. It’s still SMIC’s best, so the gap is arguably six years, which is at the top of Xie’s range. Other commentators have put the real gap at anywhere from five to 15 years. TSMC founder Morris Chang said China was five or six years behind Taiwan back in 2023, and ASML CEO Christophe Fouquet said 10 to 15 years behind Intel, TSMC and Samsung in late 2024. The main difference here is that a Chinese insider is confidently stating that gap, and the suggestion is that the gap may be getting larger. […]",
       "points": 0,
       "comments_url": "",
       "tags": [
@@ -594,17 +698,121 @@
       "upvotes": 0,
       "who": "",
       "coverage": [
-        "Unemployment Labs (a top story on Techmeme)",
-        "Tom's Hardware"
+        "Tom's Hardware (a top story on Techmeme)",
+        "RedState",
+        "Tom's Hardware",
+        "Reuters"
       ],
       "related": [
+        {
+          "source": "RedState",
+          "title": "Congress' China Hawks Might Want to Have a Word With Anthropic's CEO After This Admission",
+          "url": "https://redstate.com/jenvanlaar/2026/12/14/democrats-favorite-ai-ceo-cant-say-how-many-foreign-militaries-hes-doing-business-with-n2210452"
+        },
         {
           "source": "Tom's Hardware",
           "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+        },
+        {
+          "source": "Reuters",
+          "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion",
+          "url": "https://www.reuters.com/business/retail-consumer/chinas-h3c-plans-1-billion-nvidia-product-purchase-credit-guarantee-down-2-2026-12-14/"
         }
       ],
-      "score": 7.8
+      "score": 9.4
+    },
+    {
+      "source": "Reuters",
+      "title": "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+      "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/",
+      "published": "2026-12-14T11:45:00+00:00",
+      "author": "Lawrence White",
+      "handle": "",
+      "text": "Britain's Monzo Bank said on Monday it had secured a new $500 million funding round at a $9.4 billion valuation, up from its last valuation of around $5.9 billion in October 2024.\n\n[From Tech.eu's report on the same story]\nMonzo, the UK digital bank, today said it had raised a near $500m funding round at a $9.4bn valuation, marking a 65 per cent increase on its last public valuation.\nThe funding round, a mixture of primary investment and the purchase of existing shares, was led by new investor DE Shaw Ventures, the venture arm of the US fund management giant, with participation from another new investor, Amex Ventures, the corporate venture capital arm of American Express.\nExisting Monzo investors ICONIQ and Singapore’s sovereign wealth fund GIC also participated.\nThe $9.4bn valuation marks a 65 per cent increase on the $5.7bn valuation Monzo secured in an employee secondary share sale in 2024.\nThe digital bank, which has 17m customers, said it would use the funds to invest in its home market of the UK and support its European expansion, as it looks to move into more international markets beyond Ireland and Spain, which it has recently launched into.\nAs an alternative to the fundraise, it had been reported Monzo had also been exploring selling a stake to a private equity firm following the collapse of talks for Monzo to be acquired by Brazilian banking giant Nubank in a deal worth as much as £10bn.\nDiana Layfield, group CEO of Monzo, said: “We have a huge opportunity ahead of us. When you combine the best of technology with the trust of 17 million customers, you can build tools that genuinely make a difference to people’s financial lives. There’s so much more we can do for customers in the UK, and our launches in Ireland and Spain are just the beginning of our ambitions in Europe. This investment will help us build on that momentum, expand into more European markets and bring Monzo to millions more people.”\nJazmin Medina, investment partner at DE Shaw Ventures, said: “We are pleased to lead this investment in Monzo as it expands across Europe, and have been impressed by the team’s execution and ability to combine a scalable technology platform with a clear focus on customers. We look forward to supporting the team as it builds on those strengths.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Tech.eu",
+        "PYMNTS.com",
+        "City A.M.",
+        "The Paypers",
+        "The Banker",
+        "Business Post"
+      ],
+      "related": [
+        {
+          "source": "Tech.eu",
+          "title": "Monzo's valuation jumps to $9.4B as it raises $500M",
+          "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Monzo Raises $500 Million for UK and EU Expansion",
+          "url": "https://www.pymnts.com/news/banking/2026/monzo-raises-500-million-for-uk-and-eu-expansion/"
+        },
+        {
+          "source": "City A.M.",
+          "title": "Monzo bags valuation of $9.4bn in fresh funding injection",
+          "url": "https://www.cityam.com/monzo-bags-valuation-of-9-4bn-in-fresh-funding-injection/"
+        },
+        {
+          "source": "The Paypers",
+          "title": "Monzo secures USD 500 million at USD 9.4 billion valuation to expand in Europe",
+          "url": "https://thepaypers.com/fintech/news/monzo-secures-eur-453-million-at-eur-86-billion-valuation-to-expand-in-europe"
+        },
+        {
+          "source": "The Banker",
+          "title": "Monzo eyes £7.2bn valuation in latest funding round; Bank of England likely to raise interest rates",
+          "url": "https://www.thebanker.com/content/386e669c-2ba1-4b4c-a7e2-c44333930c8d"
+        },
+        {
+          "source": "Business Post",
+          "title": "Monzo's valuation hits €8.6bn after latest capital raising round",
+          "url": "https://www.businesspost.ie/banking/monzos-valuation-hits-e8-6bn-after-latest-capital-raising-round/"
+        }
+      ],
+      "score": 9.1
+    },
+    {
+      "source": "Axios",
+      "title": "Trade unions like Iron Workers International caution 2028 Democratic presidential candidates that data center moratoriums may alienate construction workers",
+      "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+      "published": "2026-12-14T12:45:00+00:00",
+      "author": "Alex Thompson",
+      "handle": "",
+      "text": "Some union leaders are warning potential 2028 Democratic candidates to resist progressives' calls to stop data center development — or risk losing union workers' support.\n\n[From American Prospect's report on the same story]\nRead the top story of the day in your inbox. Sign up for the Daily Prospect newsletter here.\nTo the usual arguments to workers as to why they should go union, a new one has arisen with particular urgency: A union means having some say in the way artificial intelligence will reshape, reconfigure, enhance, deskill, increase, reduce, or possibly eliminate your work. Or your hours. Or your pay.\nLast week, these realizations took hold among the workers at Cortico, a small Cambridge, Massachusetts, nonprofit that collaborates with an institute based at the MIT Media Lab on helping communities and local governments structure broad-based and more representative civic dialogues and discussions. Cortico’s staff is spread across the country. Much of their work—helping shape those discussions, reviewing them with the participants to see how they can be improved—takes place online.\nWe need to raise $100,000 by December 31st to power our reporting in 2027. Keep the Prospect independent and make a gift today.\nIn the preceding couple of weeks, managers at Cortico told employees that some of their work would now be done by AI, with few if any of the guardrails that have ensured the substance of their work with their clients, and with no input from the staff as to what tasks AI would be taking on.\nThere’s nothing really newsworthy, sad to say, about this sort of thing as AI descends upon workplace after workplace. What’s newsworthy is the speed with which Cortico workers decided to form a union. “They want to limit some of our conversations [with clients] to AI, without humans even reviewing them,” Kierran Petersen, one of the union activists, told the Prospect. “We’re not opposed to the use of AI, but we want a hand in determining what it does and doesn’t do. We want a seat at the table.”\nThe workers have asked the National Labor Relations Board to hold an election that, they’re convinced, would lead to their union’s certification. They’re in something of a rush: They fear management may start imposing changes as soon as this week. That means they’re late to the game, but the imposition of AI on thousands of workplaces has come so suddenly that they have plenty of company. What sets them apart is the speed with which they’re trying to resist management’s redefinition of their work lives by forming a union.\nThe grim fact that a bare 6 percent of private-sector workers in the United States are union members means that the overwhelming majority of the American workforce has no real way to keep their employers from imposing AI on them in any way they wish. To be sure, some of the changes that AI will bring to the world of work will happen regardless of whatever power workers may wield, as our most gifted mathematicians can now attest. And the mechanization of blue-collar work, of course, is nothing new. But in the middle of the last century, enough American workers were unionized that they could shape the speed and effects of that transformation. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "American Prospect"
+      ],
+      "related": [
+        {
+          "source": "American Prospect",
+          "title": "Want to Slow Down AI? You Need a Union.",
+          "url": "https://prospect.org/2026/12/14/want-to-slow-down-ai-you-need-a-union/"
+        }
+      ],
+      "score": 6.4
     },
     {
       "source": "TechCrunch",

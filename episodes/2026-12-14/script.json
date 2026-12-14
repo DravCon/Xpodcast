@@ -1,366 +1,373 @@
 {
-  "title": "Astra’s Pelican and the Software Stop Cord",
-  "summary": "Simon Willison takes apart Astra’s homemade animation, and Shawn Wang puts the model’s launch benchmarks and long-running mode in context. We look at where humans should stop an agent’s work, what open-weight rules could mean for research, and how to tell whether a robot skill or a simulated doctor actually transfers to a new situation.",
+  "title": "Astra, the Pelican, and the Stop Cord",
+  "summary": "Shawn Wang sizes up GPT six point three Astra’s cost and persistent mode, while Simon Willison opens up the custom animation engine behind its gloriously awful pelican video. We look at how to stop a coding agent before its mistakes pile up, then dig into transferable robot skills, open-weight policy, and the trouble with polling an AI clone of a doctor.",
   "lines": [
     {
       "speaker": "Maya",
-      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December fourteenth, twenty twenty-six. Astra made a video about a pelican on a bicycle, and the weirdest part is how it made it."
+      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December fourteenth, twenty twenty-six — we’ve got a cheaper benchmark run, a stop cord for coding agents, and a pelican with its own animation engine."
     },
     {
       "speaker": "Theo",
-      "text": "It wrote its own animation engine. Impressive, yes. Still not a reason to let a coding agent ship whatever it likes. We’ll talk about where to put the stop cord."
+      "text": "The pelican, to my knowledge, has not published a pricing page. Astra has, though, and cheaper per task isn’t the same thing as cheaper per token. Let’s pull those apart."
     },
     {
       "speaker": "Maya",
-      "text": "And we’ll get into what a proposed download rule could mean for open models, with a look at how ideas have already traveled between American and Chinese labs."
+      "text": "And when the agent starts writing more code than anyone can read, where do you put the human? I like the factory answer: put them where they can stop the line."
     },
     {
       "speaker": "Maya",
-      "text": "Simon Willison, who co-created Django and tests new AI tools hands-on, asked OpenAI’s new GPT six point three Astra to make the most AI-slop video it possibly could. It gave him a kitten that cries hard enough to flood Dubai."
+      "text": "OpenAI shipped GPT six point three Astra. And Shawn Wang, an AI engineer who co-hosts Latent Space, sees it as a big correction after the mixed reception to six point two. He's not saying it's closed the gap with Gemini and Claude across the board."
     },
     {
       "speaker": "Theo",
-      "text": "Finally, a credible model of social media."
+      "text": "Okay, so what actually got cheaper?"
     },
     {
       "speaker": "Maya",
-      "text": "The rescue crew is a muscular pelican on a bicycle. But here’s what Willison wanted to know: OpenAI retired Sora earlier this year, so what actually made the video?"
+      "text": "Not the API rates. Those are unchanged from six point two. But on Terminal Bench, OpenAI reports four dollars and forty cents per task for Astra, versus forty-nine dollars and ninety-eight cents for Claude Fable five point two. Astra also scored a little higher."
     },
     {
       "speaker": "Theo",
-      "text": "The pelican had help?"
+      "text": "Huh. That's a real gap on that test. But it's not a discount on your bill. Your tasks aren't Terminal Bench."
     },
     {
       "speaker": "Maya",
-      "text": "Six still images from an image tool, each with three panels. Then Astra wrote a custom animation engine in C plus plus. Willison got the build scripts: there’s a fluid simulation for the tears, and the coins and fluttering bills are generated in code."
+      "text": "Right. And there's a different trade-off with persistent mode. It can work on one task for up to twenty-four hours. On OpenAI's test for writing fast, correct kernels for custom AI hardware, the score went from sixty point eight percent at max effort to seventy-six point five percent in persistent mode."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that’s clever."
+      "text": "My favorite progress bar is the one I get to sleep through."
     },
     {
       "speaker": "Maya",
-      "text": "Right? The launch lists native video understanding, but that’s video going in. This demo shows the model calling an image tool and writing the software that turns stills into a thirty-second video."
+      "text": "Honestly, that's when I'd try it. If a kernel can wait overnight and you've got a way to check that it's fast and correct, extra time might buy you something. If someone's sitting there waiting to move on, that's a different product."
     },
     {
       "speaker": "Theo",
-      "text": "And the pelican wasn’t impressive mind reading, either. Willison found ChatGPT memory had quietly supplied his favorite image benchmark."
+      "text": "So pick one batch of real tasks that already runs overnight. Try both modes on the same jobs and compare dollars per result that passes your checks, counting only results that are ready by morning. That's the number I'd make the decision on."
     },
     {
       "speaker": "Maya",
-      "text": "Shawn Wang, the AI engineer who co-hosts Latent Space, rounded up the launch numbers. OpenAI puts Astra at four dollars and forty cents per Terminal Bench task, versus forty-nine dollars and ninety-eight cents for Claude Fable. Astra also scored slightly higher there."
+      "text": "Engineer Addy Osmani puts software factories on a spectrum from light to dark. At the light end, humans review the work. At the dark end, agents ship code nobody reads. An essay in MIT Technology Review makes the case for something in between: a dim factory."
     },
     {
       "speaker": "Theo",
-      "text": "That’s a striking gap on that benchmark. It doesn’t tell me what the kitten cost, or what I’d pay to let Astra keep working overnight."
+      "text": "Dim on purpose. Bold branding."
     },
     {
       "speaker": "Maya",
-      "text": "There is evidence that longer runs help. On OpenAI’s test for writing fast, correct code for custom AI hardware, switching from max effort to persistent mode took Astra from sixty point eight to seventy-six point five percent. Persistent mode can run for up to twenty-four hours."
+      "text": "Here's why. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose by twenty-four hundred and fifty percent. Releases rose by thirty percent."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, I’ll give them that. Now show me those same tasks at both settings, with the bill and the clock next to the score. The cheaper benchmark run and the better long run aren’t the same result."
+      "text": "That's a lot of code waiting for a ride."
     },
     {
       "speaker": "Maya",
-      "text": "Engineer Addy Osmani describes two ways to run a software factory with coding agents. In a light factory, people review the work. In a dark factory, agents ship code nobody reads. MIT Technology Review makes the case for something in between: a dim factory."
+      "text": "Right. Writing more code doesn't make it any easier to decide what's safe to ship. And if your answer is to read every line, you've just moved the bottleneck to review."
     },
     {
       "speaker": "Theo",
-      "text": "An unfortunate name for a pretty bright idea."
+      "text": "So borrow Toyota's stop cord. People decide up front what has to work and what the agent can touch. If a check fails, halt right there, before the agent builds three more changes on top of the first mistake."
     },
     {
       "speaker": "Maya",
-      "text": "The article cites a study that found lines of code rose by two thousand four hundred and fifty percent after developers adopted autonomous agents. Releases rose by thirty percent."
+      "text": "Oh, I like that. And Simon Willison, who co-created Django and built Datasette, has a tool for a different part of the job. His shot-scraper video command lets an agent write a little script of browser actions and record them."
     },
     {
       "speaker": "Theo",
-      "text": "That's a lot more code to read. It's not a lot of evidence that reading it all is the answer."
+      "text": "I'd watch that before reading a giant diff."
     },
     {
       "speaker": "Maya",
-      "text": "Right. The article borrows Toyota's stop cord. Catch a defect at its station, before the next station builds on it. People set the boundaries up front: what the software must do and what the agent is allowed to change. If an automatic check fails, it can stop the work right there."
+      "text": "Same. You get to see what the agent actually built."
     },
     {
       "speaker": "Theo",
-      "text": "And the check needs to be something other than asking the agent, 'You good?'"
+      "text": "On the path it recorded. A lovely checkout demo doesn't tell me what happens when the payment fails."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. And Simon Willison has something useful for the part a human does review. His shot scraper video command lets an agent write a short script describing browser actions, then records the browser as those actions run."
+      "text": "So for your next agent-built checkout change, write down one rule before it starts: a declined payment must not create an order. Make a failing test for that rule block the merge. Use the video to review what the customer sees, not to decide whether the rule holds."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison asked GPT six point three Astra Ultra to make the most AI slop video it possibly could. It gave him a kitten whose birthday got zero likes, enough tears to flood Dubai, and a ridiculously muscular pelican pedaling to the rescue."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, I'd watch that."
+      "text": "As one does."
     },
     {
       "speaker": "Maya",
-      "text": "Say the change is a new checkout flow. A recording can show whether the confirmation is easy to spot, or whether the page jumps just as you're about to click. That's hard to see in a diff."
+      "text": "But here's what got Willison's attention. Sora had already been retired. So he asked Astra for the build scripts, and it handed him a zip file. This thing ran on code."
     },
     {
       "speaker": "Theo",
-      "text": "But if the agent scripts one successful checkout, you've seen one successful checkout. You haven't seen what happens when the payment fails, and you haven't proved that the agent left unrelated code alone."
+      "text": "Okay, how much code?"
     },
     {
       "speaker": "Maya",
-      "text": "So for your next agent-built checkout change, pick one failure case before it starts. Make an automatic check stop the run if a declined payment shows a success screen. Then use the recording to judge whether the customer can tell what went wrong and what to do next."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Sebastian Raschka, a machine learning researcher who wrote Build a Large Language Model From Scratch, draws a distinction in his map of American and Chinese model designs. A solid arrow means a team cited earlier work or documented using a component. A dotted line means the designs look alike, but he couldn't establish a connection."
+      "text": "More than sixteen hundred lines of C plus plus, plus Python and JavaScript. Astra generated six still images, each with three panels, then wrote a custom animation engine to turn them into a thirty-second video."
     },
     {
       "speaker": "Theo",
-      "text": "Two people can have the same idea. Awkward for both of them."
+      "text": "Oh, that's clever."
     },
     {
       "speaker": "Maya",
-      "text": "So take Xiaomi's model, which cites Longformer for sliding-window attention. That's the documented kind. But Primer and Kimi Linear both use short convolutions in their attention systems, and Kimi cites a different design for that technique. Raschka leaves that line dotted."
+      "text": "There's a fluid simulation just for the tears. The rotating coins and fluttering banknotes are drawn entirely in code."
     },
     {
       "speaker": "Theo",
-      "text": "Right. Resemblance isn't a receipt."
+      "text": "See, that's more interesting than saying Astra makes videos. It figured out which bits to ask an image tool for and which bits to animate itself. Doesn't mean I'd hire it to make a decent movie."
     },
     {
       "speaker": "Maya",
-      "text": "His bigger claim is that American and Chinese open-weight models wouldn't be as good without each other, and that proprietary models benefit too. The map shows some of the ideas that traveled. It doesn't try to trace training techniques, which labs often don't share."
+      "text": "You'd at least take the pelican's call. And that's the other surprise. A pelican riding a bicycle is Willison's signature image benchmark. For a second he wondered if Astra had learned that from training."
     },
     {
       "speaker": "Theo",
-      "text": "And Nathan Lambert, who researches open models and post-training, makes a safety argument for keeping models open now. If you want safer open models later, he says, researchers need open models to study in the meantime."
+      "text": "But this was a fresh session, right?"
     },
     {
       "speaker": "Maya",
-      "text": "Shawn Wang went looking for what the proposed TRACE Act would actually do. The government ID requirement is for individuals uploading a covered model. Downloaders would give the platform their name, country, affiliation, verified email and phone number, plus payment information if applicable."
+      "text": "Fresh Work session in the ChatGPT app, yep. But memory had silently slipped in notes about the pelican, along with a long list of other personal context. Astra said the cameo was an Easter egg."
     },
     {
       "speaker": "Theo",
-      "text": "Even from the command line?"
+      "text": "So fresh chat, not a blank slate. I'd love to see the same prompt with memory off. Not because I expect another pelican, but because I want to see what Astra reaches for when it doesn't already know what'll make Simon laugh."
     },
     {
       "speaker": "Maya",
-      "text": "Yep. But Wang's key word is 'and.' The model has to come from a foreign entity of concern or derive from one of its models, and also meet one of three conditions: clear a parameter cutoff Commerce sets, get specifically designated by Commerce, or have an uploader declare a covered use."
+      "text": "Peiyan Li, first author of the OpenSauce preprint, and colleagues asked whether one robot could benefit from all the debugging that went into teaching another, without collecting new training data or retraining a model."
     },
     {
       "speaker": "Theo",
-      "text": "So it's not a blanket ban, and it's not law. But Lambert's argument raises a question even for narrower rules: which safety experiments get harder if access gets harder?"
+      "text": "So what actually gets passed along?"
     },
     {
       "speaker": "Maya",
-      "text": "And Raschka's map tells us where ideas traveled. It doesn't tell us which of those ideas would've traveled just as far if researchers had the papers but not the weights."
-    },
-    {
-      "speaker": "Maya",
-      "text": "Peiyan Li, first author of a new robotics preprint, and colleagues tested whether you can pass a robot skill on as instructions instead of retraining a model to do it."
+      "text": "A written task skill. A coding agent distills what worked into instructions that don't depend on a particular robot. Then a second agent adapts those instructions using an interface that tells it how to operate the new robot."
     },
     {
       "speaker": "Theo",
-      "text": "What exactly gets passed on?"
+      "text": "Like a recipe that doesn't assume your oven has the same buttons."
     },
     {
       "speaker": "Maya",
-      "text": "In their framework, OpenSauce, a coding agent takes what was learned while implementing and debugging a task and distills it into a reusable skill. A second agent takes that skill and adapts it to another robot. The trick is that the skill doesn't have to tell the second agent how to talk to that robot."
+      "text": "Exactly. And in their tests transferring between physical robots, the authors report that mean test success rose from thirty percent when developing from scratch to ninety-four point four percent when adapting a written skill."
     },
     {
       "speaker": "Theo",
-      "text": "That's a separate interface. Think recipe versus oven manual. The recipe tells you what you're trying to cook. The manual tells you which button actually turns on the oven."
+      "text": "That's a jump."
     },
     {
       "speaker": "Maya",
-      "text": "Right. And they tested that split across eight simulation platforms and two physical robot designs. For transfer from one physical robot to another, average test success went from thirty percent when developing from scratch to ninety-four point four percent when adapting a skill."
+      "text": "Right? And what excites me is that the debugging work doesn't have to stay buried in the code for the original robot. The next agent gets a head start, even when it has to work out the controls for itself."
     },
     {
       "speaker": "Theo",
-      "text": "Okay, that's a jump."
+      "text": "With help from that robot-specific interface. I'd like to know how much work goes into making one of those. The recipe might travel beautifully, but somebody still has to explain the oven."
     },
     {
       "speaker": "Maya",
-      "text": "And it wasn't just the physical robots. Simulation to real hardware went from thirty percent to eighty-nine point four. Depending on the transfer setting, adapting a skill also took about a third to nearly half less time than starting from scratch."
+      "text": "Fair. They tested across eight simulation platforms, but there were only two physical robot designs. How much confidence does that buy you?"
     },
     {
       "speaker": "Theo",
-      "text": "I'd celebrate that. I would not immediately declare that every robot runs the same cookbook. Eight simulation platforms give you useful variety, but two physical designs leave a lot of room for the next robot to be weird."
+      "text": "Enough to take the result seriously. Not enough to assume the written skills will hold up on a robot with very different capabilities. It's a preprint, and that ninety-four point four percent describes the tests they ran."
     },
     {
       "speaker": "Maya",
-      "text": "You've met an oven with a touchscreen, haven't you?"
+      "text": "So what's the test you'd want?"
     },
     {
       "speaker": "Theo",
-      "text": "We don't talk anymore. But seriously, a new interface can tell the agent how to command a robot. It can't make that robot capable of the same motions. I'd want to know how often the agent can keep the recipe and how often it has to rewrite it."
+      "text": "Hand the same written skill to a team with a third robot that moves differently. Give both agents the same controls, let only one read the skill, and see how much of that head start survives."
     },
     {
       "speaker": "Maya",
-      "text": "Especially since the authors found that even the order of examples during distillation affected cost and transfer. Turning experience into a good skill is its own problem."
+      "text": "Congress has a new bill on open model weights, and Shawn Wang went looking for the government ID requirement. In the proposed TRACE Act, it's under uploader."
     },
     {
       "speaker": "Theo",
-      "text": "That's the test I'd like to see: take a skill they already distilled, hand it to an agent working with a substantially different physical robot, and see whether it's still quicker and more reliable than starting from scratch."
+      "text": "Oh, that's a distinction."
     },
     {
       "speaker": "Maya",
-      "text": "Would your doctor say that? MIT Technology Review reports that a startup called Brox is paying doctors to help train AI versions of themselves. Drug companies can then pay to interview the clones instead of booking time with the actual doctors."
+      "text": "An individual uploading a covered model would show government ID. Downloaders would give the platform their name, country, affiliation, verified email and phone number, plus payment information if applicable."
     },
     {
       "speaker": "Theo",
-      "text": "Finally, a doctor with an open calendar."
+      "text": "And yes, the command line counts. Apparently my terminal has a front desk now."
     },
     {
       "speaker": "Maya",
-      "text": "That's basically the pitch. Hamish Brocklebank, Brox's cofounder and CEO, says he built the company to do market research much faster. Brox interviews doctors about things like how they weigh a drug's effectiveness against its side effects, then trains models meant to answer like those individual doctors."
+      "text": "Wang's other find is the word ‘and.’ A covered model has to come from a foreign entity of concern or derive from one of its models, and meet another condition: a parameter cutoff, a Commerce designation, or an uploader declaring a covered use. It's not law."
     },
     {
       "speaker": "Theo",
-      "text": "And there are buyers?"
+      "text": "Right. And borrowing an architectural idea isn't the same as deriving a model from someone else's weights."
     },
     {
       "speaker": "Maya",
-      "text": "Pfizer is a client. Brox has brought on more than a thousand physicians, and it charges two million dollars a year for its highest tier of access. That's the list price, not what we know Pfizer paid."
+      "text": "That's where Sebastian Raschka comes in. He's a machine learning researcher who wrote a book on building language models from scratch. He maps ideas crossing between American and Chinese labs. Xiaomi, for example, cites Longformer for sliding-window attention, where tokens look at a nearby stretch of text."
     },
     {
       "speaker": "Theo",
-      "text": "Right. A customer tells you there's demand. It doesn't tell you whether the answers are any good."
+      "text": "And when two designs look alike but he can't trace the connection, he marks that separately. Resemblance isn't a receipt."
     },
     {
       "speaker": "Maya",
-      "text": "But listen to Brian Michel, a New Jersey doctor who's specialized in kidney issues for more than thirty years. After an initial interview with people, he switched to phone conversations with an AI agent. He liked those calls more than the market research conversations he'd had with pharma reps. And he was impressed by how well the agent could discuss specific kidney research."
+      "text": "Nathan Lambert, an AI researcher who studies open models and writes Interconnects, makes a different case. He argues we need access to open models now to learn how to make them safer later."
     },
     {
       "speaker": "Theo",
-      "text": "Huh. I'd count that as a win for the interviewer."
+      "text": "That's an argument against a ban. The narrower question for this bill is whether researchers can still get the weights they need under those rules. A published architecture isn't a substitute for the actual model."
     },
     {
       "speaker": "Maya",
-      "text": "You sound like you're about to take the win away."
+      "text": "Hamish Brocklebank, the cofounder and CEO of Brox, has a pitch for drug companies: if you want to know why a doctor prescribes one treatment over another, you could interview an AI version of that doctor instead."
     },
     {
       "speaker": "Theo",
-      "text": "No, the interviewer can keep it. But knowing kidney research isn't the same as knowing how Brian Michel would weigh two treatment options he's never been asked to compare."
+      "text": "The clone can always fit you in."
     },
     {
       "speaker": "Maya",
-      "text": "That's the missing evidence. Brocklebank's pitch is about speed. Michel's experience tells us the training call can be good. Neither tells us how often the clone and the doctor give the same answer to a genuinely new question."
+      "text": "That's part of the appeal. Brocklebank calls it super-rapid market research. Brox interviews doctors about how they make decisions, like how they weigh effectiveness against side effects, then uses those answers to train models that are supposed to respond like each doctor. It's signed up more than a thousand physicians."
     },
     {
       "speaker": "Theo",
-      "text": "So if you're building with simulated users, set aside a batch of questions before training. Have each real participant and their clone answer them independently, then score whether they make the same choices. Compare that score with a generic model that only knows the person's specialty. If the clone doesn't beat it, don't pay extra for the name tag."
+      "text": "A thousand doctors is impressive. It doesn't tell you how many of the clones would agree with their doctors."
     },
     {
       "speaker": "Maya",
-      "text": "Ethan Mollick, the Wharton professor who studies how AI changes work and education, floated a striking thought on Bluesky. Freeze AI development right now, and he reckons it would still take more than a decade for the economy to make full use of what today's models can already do."
+      "text": "Right. Brian Michel, who's specialized in kidney issues for more than thirty years, started with an hour-long interview with humans. After that, he trained his clone over the phone with an AI agent. He's made about seven hundred dollars so far."
     },
     {
       "speaker": "Theo",
-      "text": "Hold on. Full use?"
+      "text": "What did he think of it?"
     },
     {
       "speaker": "Maya",
-      "text": "That's the slippery bit. He calls it an overhang: the gap between what the models can do and what people actually do with them. The decade is his intuition. He doesn't give us a way to tell when the gap has closed."
+      "text": "He liked it better than talking to pharma reps. And he was impressed that the agent could discuss specific kidney research accurately."
     },
     {
       "speaker": "Theo",
-      "text": "Right. Getting a model to do something once and getting an organization to trust it with that job every day are two different achievements. Only one of them makes a good demo."
+      "text": "Oh, that's neat."
     },
     {
       "speaker": "Maya",
-      "text": "Azeem Azhar, the technology analyst who founded Exponential View, asks what happens while institutions catch up. His hypothesis is that harms can spread as soon as people get access to a tool, while a lot of the benefits need institutions to change how they work."
+      "text": "But that's the agent interviewing him. It's not the clone answering for him."
     },
     {
       "speaker": "Theo",
-      "text": "Same lag, nastier view from the window."
+      "text": "Exactly. Knowing the same studies isn't the same as making the same call when two treatments have different trade-offs."
     },
     {
       "speaker": "Maya",
-      "text": "And he thinks the gains can show up on paper before households feel them. His historical comparison is England's industrial transformation: for about fifty years, the country got richer while average wages barely rose."
+      "text": "And that distinction matters if the hope is to develop drugs that better meet patients' needs, not just get quicker feedback on how to market them."
     },
     {
       "speaker": "Theo",
-      "text": "That's evidence those things can come apart, not that we're booked in for the Victorian experience."
+      "text": "I'd give Michel and the clone the same questions neither has seen, separately. And I'd want to know whether his clone predicts his answers any better than a model that's simply told to answer like a kidney specialist."
     },
     {
       "speaker": "Maya",
-      "text": "Thankfully. In the bleakest of his six scenarios, the typical household waits twenty-nine years for gains to outweigh harms. The model still gives a fifteen-year wait with every policy lever pulled. Those are scenario outputs, not dates I'd circle."
+      "text": "Ethan Mollick, a Wharton professor who studies how AI changes work and education, thinks it could take more than a decade for the economy to make full use of what AI can already do. Freeze model development right now, he says, and you'd still have years of major change ahead."
     },
     {
       "speaker": "Theo",
-      "text": "And they aren't even timing the same thing. Mollick's asking how long it takes to use the capability we've got. Azhar's asking when the upside actually outweighs the downside for households."
+      "text": "Freeze the models, not the world."
     },
     {
       "speaker": "Maya",
-      "text": "Which means we could be getting much better at using AI and still be waiting for the benefits to reach most people."
+      "text": "Exactly. A demo can show you what's possible. It can't tell you how long it takes to change the way a whole industry works. And that decade-plus is Mollick's judgment in a short post, not a measured adoption timeline."
     },
     {
       "speaker": "Theo",
-      "text": "That's the part I'd watch. If ordinary households start seeing gains early, while institutions are still figuring out what these models can do, Mollick could be right about the gap and Azhar could be wrong about who has to wait."
+      "text": "Which brings us to the less cheerful version. Azeem Azhar, a technology analyst and founder of Exponential View, argues that the adoption lag cuts both ways. People looking to do harm can use a tool as soon as it ships. Institutions take longer to figure out how to turn it into something useful at scale."
     },
     {
       "speaker": "Maya",
-      "text": "The LingSante Team, the researchers behind a new open-weight medical model, want it to learn when not to answer yet. Their preprint asks: can a model look at the evidence it has and decide what information it needs next?"
+      "text": "And even when there's a gain, who gets it first? Azhar's historical analogy is industrial England, where the country grew richer while average wages barely rose for about fifty years."
     },
     {
       "speaker": "Theo",
-      "text": "Oh, that's a different test."
+      "text": "Oof."
     },
     {
       "speaker": "Maya",
-      "text": "Right. On a quiz, somebody's already picked the facts you need. Here, picking what to ask for is part of the job. And what comes back can change what you do next."
+      "text": "In the bleakest of his six scenarios, the typical household waits twenty-nine years before the gains outweigh the harms."
     },
     {
       "speaker": "Theo",
-      "text": "The multiple-choice test rarely makes you go find option C."
+      "text": "Twenty-nine sounds like somebody started a stopwatch. It's a scenario, not a measurement, and the historical analogy doesn't tell us how long this one lasts."
     },
     {
       "speaker": "Maya",
-      "text": "Exactly. The team starts with medical and general text, then trains on case reports, diagnostic paths, and examples of tools being used across several steps. Later, they turn medical reasoning and longer interactions into tasks where the model's work can be checked."
+      "text": "Fair. But the two arguments fit together. Mollick's asking how long it takes to put existing capabilities to work. Azhar's asking what households actually feel while that's happening."
     },
     {
       "speaker": "Theo",
-      "text": "So asking for more information isn't automatically good. The trick is asking for something that could actually change your judgment."
+      "text": "And you could get a lot of adoption without much relief. I'd want to see when the gains start showing up for households, not just when more companies say they're using AI."
     },
     {
       "speaker": "Maya",
-      "text": "And there's another twist. They roll skills from several specialized teacher models into one model. But the teachers can give conflicting guidance, and the student can come up with a valid solution that isn't the one a teacher prefers."
+      "text": "Nathan Lambert wrote about giving career advice to people just getting into machine learning. And he makes an awkward admission: the same advice might be perfect for a handful of people and actively bad for a few."
     },
     {
       "speaker": "Theo",
-      "text": "Huh. Right answer, wrong handwriting."
+      "text": "Not usually how the keynote starts."
     },
     {
       "speaker": "Maya",
-      "text": "Sort of. It could be a different route, not just different wording. The team designed a version of that training to keep valid student solutions instead of treating every departure from the teacher as a mistake."
+      "text": "His example is building an audience. He thinks that's worth doing, but people hear it and think, okay, post regularly, write a technical blog, work in public. That's how Lambert does it. It's not necessarily how you should."
     },
     {
       "speaker": "Theo",
-      "text": "Which makes me want to know how they decide what's valid. An independent answer is only a win if it's actually supported."
+      "text": "Right. That's his route, not the destination."
     },
     {
       "speaker": "Maya",
-      "text": "The team reports strong results on complex reasoning and tasks where the model takes actions, in medicine and outside it. That's what they report from their evaluations in a preprint, not evidence that the model is ready to use in a clinic."
+      "text": "And look at what makes that route plausible for him. He writes quickly, he's got a distinctive voice, and he says he's decent at understanding the Twitter algorithm. Plus, he's in a rare spot: working in public while knowing what's happening near the frontier of language models."
     },
     {
       "speaker": "Theo",
-      "text": "Here's the test I'd want to see: when a real case is missing a crucial piece of evidence, does the model reliably ask for it? And if it can't get it, does it know when to stop short of a recommendation?"
+      "text": "And even with that list, he can't tell you which part made the difference. What if he'd written half as often? Same audience? No way to rerun that career."
     },
     {
       "speaker": "Maya",
-      "text": "One thing to watch: at noon Pacific today, University of Washington computational linguist Emily Bender is doing a live Mystery AI Hype Theater with Alex Hanna and Doctor Moya Bailey."
+      "text": "Exactly. And success gives him a bigger microphone before it gives him any better answer to that question."
     },
     {
       "speaker": "Theo",
-      "text": "Their previous episode took on a strange reversal: instead of asking how AI should align with society, what if you start telling society to align with AI? That’s a pretty big change in who’s expected to do the work."
+      "text": "Which makes me wonder how much of the advice is actually useful."
     },
     {
       "speaker": "Maya",
-      "text": "That’s it for Kotwal’s Daily Podcast. Catch you tomorrow."
+      "text": "Oh, I wouldn't throw it out. Lambert separates telling someone what to do next from showing them how the field works. Where are the gates nobody tells you about? Which skills pay off even though nobody lists them? A mentor can help you see those things without knowing what made their own career take off."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'll give you that. But even then, I'd ask: are you showing me a gate I'm likely to run into, or just the one you remember walking through?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: University of Washington computational linguist Emily Bender says Doctor Moya Bailey will join her and Alex Hanna on the Mystery AI Hype Theater livestream, scheduled for noon Pacific this Monday."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d listen for what they do with the word alignment. Bender flagged a version of the argument that turns it around and asks society to align to AI. That’s a pretty big change in who’s supposed to do the adapting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. See you tomorrow."
     }
   ],
   "stories": [
-    {
-      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-    },
     {
       "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "source": "Latent Space (swyx)",
@@ -377,6 +384,16 @@
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
     },
     {
+      "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17072"
+    },
+    {
       "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
       "source": "Latent Space (swyx)",
       "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
@@ -390,11 +407,6 @@
       "headline": "How US and Chinese LLMs Build on Each Other",
       "source": "Ahead of AI (Sebastian Raschka)",
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
-    },
-    {
-      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.17072"
     },
     {
       "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -417,9 +429,9 @@
       "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes"
     },
     {
-      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.16318"
+      "headline": "Advice for new people in ML",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
     }
   ],
   "chapters": [
@@ -429,14 +441,9 @@
       "links": []
     },
     {
-      "title": "Astra Builds Its Own Animator",
+      "title": "Astra Changes the Task Economics",
       "line": 3,
       "links": [
-        {
-          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "source": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-        },
         {
           "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
           "source": "Latent Space (swyx)",
@@ -445,8 +452,8 @@
       ]
     },
     {
-      "title": "Who Pulls the Stop Cord?",
-      "line": 15,
+      "title": "Give Coding Agents a Stop Cord",
+      "line": 11,
       "links": [
         {
           "headline": "Why dim software factories are the way forward",
@@ -461,8 +468,30 @@
       ]
     },
     {
-      "title": "What Open Weights Carry",
-      "line": 26,
+      "title": "The Pelican Runs on Code",
+      "line": 22,
+      "links": [
+        {
+          "headline": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ]
+    },
+    {
+      "title": "Teach the Task, Not the Robot",
+      "line": 34,
+      "links": [
+        {
+          "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17072"
+        }
+      ]
+    },
+    {
+      "title": "What Open Weights Carry Across Borders",
+      "line": 46,
       "links": [
         {
           "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -482,19 +511,8 @@
       ]
     },
     {
-      "title": "Robot Skills Without Retraining",
-      "line": 37,
-      "links": [
-        {
-          "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.17072"
-        }
-      ]
-    },
-    {
-      "title": "Would Your Doctor Say That?",
-      "line": 49,
+      "title": "Would the Real Doctor Agree?",
+      "line": 56,
       "links": [
         {
           "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -504,8 +522,8 @@
       ]
     },
     {
-      "title": "Capability Runs Ahead of Adoption",
-      "line": 61,
+      "title": "The Adoption Lag Cuts Both Ways",
+      "line": 68,
       "links": [
         {
           "headline": "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
@@ -525,23 +543,23 @@
       ]
     },
     {
-      "title": "Teaching Models to Seek Evidence",
-      "line": 73,
+      "title": "Don’t Copy the Career Playbook",
+      "line": 78,
       "links": [
         {
-          "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-          "source": "arXiv",
-          "url": "https://arxiv.org/abs/2612.16318"
+          "headline": "Advice for new people in ML",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
         }
       ]
     },
     {
       "title": "One thing to watch",
-      "line": 85,
+      "line": 88,
       "links": []
     }
   ],
-  "word_count": 2593,
+  "word_count": 2436,
   "date": "2026-12-14",
   "writer": "openrouter:openai/gpt-6.2-sol"
 }
