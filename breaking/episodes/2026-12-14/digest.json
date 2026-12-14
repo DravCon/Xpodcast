@@ -1,87 +1,10 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T03:48:43.723566+00:00",
-  "window_start": "2026-12-13T03:48:43.723566+00:00",
-  "candidates": 130,
-  "stories_considered": 95,
+  "generated_at": "2026-12-14T10:42:01.714875+00:00",
+  "window_start": "2026-12-13T10:42:01.714875+00:00",
+  "candidates": 150,
+  "stories_considered": 110,
   "items": [
-    {
-      "source": "9to5Mac",
-      "title": "iOS 28 could revamp iPhone multitasking, per report",
-      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
-      "published": "2026-12-13T15:25:00+00:00",
-      "author": "Chance Miller",
-      "handle": "",
-      "text": "As Apple ramps up work on iOS 28, the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year.\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\niOS 28: New multitasking rumors\nIn the latest edition of his Power On newsletter, Mark Gurman reports that new multi-tasking and app-switching features will be a “tentpole” of iOS 28 and Apple’s other software updates.\nFrom the report:\nApple is working on a multitasking rethink for iOS 28 and other operating systems. Development of next year’s Apple operating systems is starting to heat up inside the company, and multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC. From what I’m hearing, Apple is working on how it can redesign its multitasking system to capitalize on hardware changes.\nThe report doesn’t have any further details on what Apple might change with iOS 28. Gurman points out that the iPhone Duo and next-generation iPhone Pro models (which are rumored to have bigger screens) would benefit from more capable multitasking features.\n9to5Mac’s Take\niPhone Duo’s implementation of multi-tasking is just fantastic. The side-by-side experience on the inner display while in landscape mode works perfectly. iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers.\nThat said, there is room for improvement. Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo.\nI personally really hope Apple adds iPad-style Slide Over to iPhone Duo as well. I’d love to have one full-screen app, with a second app hidden off to the side that I can flick over when needed.\nIt’s interesting that Gurman says these features could also come to Apple’s other new operating systems. The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager. The iPad is also more Mac-like than ever before in terms of its multi-tasking capabilities.\nWhat kind of multi-tasking features should Apple add to iOS 28, iPadOS 28, and macOS 28 next year? Let us know down in the comments.\nMy favorite holiday deals |\n- AirPods Pro 3 $149 (Reg. $249) – Last chance!\n- (RED) Silver AirPods Max 2 $429 (Reg. $549)\n- Beats 360 Headphones $249 (Reg. $349)\n- M5 MacBook Air 16GB/512GB Up to $400 off\n- M6 Mac mini 16GB/256GB $779 (Reg. $899)\nFollow Chance: Threads, X, and Instagram",
-      "points": 0,
-      "comments_url": "",
-      "tags": [
-        "News"
-      ],
-      "kind": "news",
-      "boost": 300,
-      "upvotes": 0,
-      "who": "",
-      "coverage": [
-        "Bloomberg (a top story on Techmeme)",
-        "Bloomberg",
-        "9to5Mac",
-        "PYMNTS.com",
-        "MacRumors",
-        "Digital Trends",
-        "PhoneArena",
-        "iThinkDifferent",
-        "Forbes",
-        "iPhone in Canada",
-        "Deal N Tech",
-        "AppleInsider",
-        "TechCrunch",
-        "The Apple Post"
-      ],
-      "related": [
-        {
-          "source": "Bloomberg (a top story on Techmeme)",
-          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k"
-        },
-        {
-          "source": "PYMNTS.com",
-          "title": "Apple Eyes Mass Product Launch to Mark iPhone's 20th Birthday",
-          "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/"
-        },
-        {
-          "source": "MacRumors",
-          "title": "Apple Reportedly Plans to Release These New Products by March",
-          "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
-        },
-        {
-          "source": "Digital Trends",
-          "title": "Apple Watch apps never took off, so Apple could rethink the whole watch lineup in 2027",
-          "url": "https://www.digitaltrends.com/phones/apple-watch-might-get-a-watchos-rethink-in-2027-because-apps-never-quite-took-off/"
-        },
-        {
-          "source": "9to5Mac",
-          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
-        },
-        {
-          "source": "PhoneArena",
-          "title": "Apple HomeView 27.3 update adds third-party AI apps, but they run through a workaround",
-          "url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
-        },
-        {
-          "source": "iThinkDifferent",
-          "title": "Apple Packs Its 2027 iPad Launches Into the First Half",
-          "url": "https://www.ithinkdiff.com/apple-2027-ipad-launches-first-half-oled-ipad-air-pencils/"
-        },
-        {
-          "source": "Forbes",
-          "title": "Apple iPhone 18 Release Date Still Tipped For Early March, Reports Suggest",
-          "url": "https://www.forbes.com/sites/davidphelan/2026/12/13/apple-iphone-18-release-date-still-tipped-for-early-march-reports-suggest/"
-        }
-      ],
-      "score": 15.9
-    },
     {
       "source": "The Register",
       "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
@@ -90,7 +13,7 @@
       "author": "Simon Sharwood",
       "handle": "",
       "text": "Microsoft’s Azure storage service is in trouble and causing widespread failures for some users.\nRedmond’s status page reveals that “Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources.”\nThat’s a bit of an understatement, because at the time of writing, 22:00 UTC, Microsoft’s status page reports at least a dozen services that are currently inaccessible: Azure Backup, Azure Container Registry, Azure Cosmos DB, Azure Data Explorer, Azure SQL Database, EventHubs, KeyVault, Logic Apps, Service Bus, Virtual Machines, Virtual Machine Scale Sets, and Web Apps. Outages have hit all Azure locations other than China.\nMicrosoft says the cause is likely failures in a Host Agent, called “RDAgent,” which manages the servers that support Azure Storage.\n“This component … is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests,” Microsoft explained.\nMicrosoft has spotted “indications of memory corruption within the Host Agent” and thinks a recent software or configuration change included a bug that caused the problem.\nThe company is yet to nail down the cause of the incident but when it stopped deploying updates, “confirmed that the rate of new server failures has stabilized.”\nOr in other words: “We broke our own cloud while trying to upgrade it.”\nIn its latest status update, Microsoft says it’s validated a recovery procedure that fixes the host agent and allows servers to resume proper operations without a reboot.\n“These servers have remained healthy following recovery. We are now working to automate and apply this procedure in parallel across impacted infrastructure to accelerate recovery.”\nBut Redmond says full recovery for all customers will take at least three hours.\n“This remains a preliminary estimate, not a confirmed restoration time,” Microsoft warned. “Individual recovery timelines will vary depending on the affected infrastructure, and some customers may recover sooner.”\nThis incident comes a month after Microsoft’s Office 365 took the weekend off, again because of a code change that included bugs. An October code change broke Exchange Admin Center and in September another bad update broke Microsoft’s hybrid clouds in late September.\nWe’ve reported Redmond using the same excuse for service disruptions impacting Outlook and GitHub. We’ve also spotted AWS and Google pushing disruptively bad code into production.\nHyperscale cloud operators claim they’re masters of resilience and will therefore deliver greater reliability and uptime than users can achieve themselves.\nThis incident, and other previous outages, shows they don’t always live up to those promises. […]",
-      "points": 213,
+      "points": 252,
       "comments_url": "https://news.ycombinator.com/item?id=50880412",
       "tags": [
         "off-prem"
@@ -103,12 +26,22 @@
         "The Register (a top story on Techmeme)",
         "The Register",
         "ET Tech (India)",
-        "Hacker News (213 points)",
+        "Hacker News (252 points)",
         "azure.status.microsoft",
-        "Wall Street Journal",
-        "Neowin",
-        "Cyber Security News",
+        "Reuters",
+        "Business Today",
+        "Cyber Daily",
+        "Moneycontrol",
+        "The Cyber Express",
+        "GeekWire",
+        "Türkiye Today",
+        "IBTimes India",
         "Unite.AI",
+        "The Indian Express",
+        "Wall Street Journal",
+        "Windows Report",
+        "Neowin",
+        "Cloud Computing News",
         "RuntimeWire"
       ],
       "related": [
@@ -118,120 +51,51 @@
           "url": "https://azure.status.microsoft/en-us/status"
         },
         {
-          "source": "Wall Street Journal",
-          "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
-          "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a"
+          "source": "azure.status.microsoft",
+          "title": "What happened",
+          "url": "https://azure.status.microsoft/en-us/status/history/"
         },
         {
-          "source": "Neowin",
-          "title": "Major Microsoft Azure outage takes down services worldwide",
-          "url": "https://www.neowin.net/news/major-microsoft-azure-outage-takes-down-services-worldwide/"
+          "source": "Reuters",
+          "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+          "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/"
         },
         {
-          "source": "Cyber Security News",
-          "title": "Microsoft Azure Services Outage Disrupts Virtual Machines and Databases Across Multiple Regions",
-          "url": "https://cybersecuritynews.com/microsoft-azure-services-outage/"
+          "source": "Business Today",
+          "title": "Microsoft 365 to Azure Storage outages: A look at Microsoft's biggest service disruptions of 2026",
+          "url": "https://www.businesstoday.in/technology/news/story/microsoft-365-to-azure-storage-outages-a-look-at-microsofts-biggest-service-disruptions-of-2026-573140-2026-12-14"
         },
         {
-          "source": "Unite.AI",
-          "title": "Microsoft Reports Azure Storage Recovery with Manual Work Outstanding",
-          "url": "https://www.unite.ai/microsoft-reports-azure-storage-recovery-with-manual-work-outstanding/"
+          "source": "Cyber Daily",
+          "title": "Oh no, not again: Microsoft tackling major global Azure outage",
+          "url": "https://www.cyberdaily.au/tech/14578-oh-no-not-again-microsoft-tackling-major-global-azure-outage"
         },
         {
-          "source": "RuntimeWire",
-          "title": "Azure's storage outage puts Snowflake queries at risk in 18 regions",
-          "url": "https://runtimewire.com/article/azure-s-storage-outage-puts-snowflake-queries-at-risk-in-18-regions"
+          "source": "Moneycontrol",
+          "title": "Microsoft Azure outage affects storage services across multiple regions; database platforms report recovery",
+          "url": "https://www.moneycontrol.com/technology/microsoft-azure-outage-affects-storage-services-across-multiple-regions-database-platforms-report-recovery-article-14102959.html"
         },
         {
-          "source": "ET Tech (India)",
-          "title": "Microsoft Azure outage disrupts cloud services across multiple regions; 80% of affected VMs restored",
-          "url": "https://economictimes.indiatimes.com/tech/technology/microsoft-azure-outage-disrupts-cloud-services-across-multiple-regions-80-of-affected-vms-restored/articleshow/136714130.cms"
+          "source": "The Cyber Express",
+          "title": "Microsoft Azure Outage Disrupts IndiGo Flights, 51,264 Passengers Affected",
+          "url": "https://thecyberexpress.com/microsoft-azure-outage-indigo-flights/"
+        },
+        {
+          "source": "GeekWire",
+          "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+          "url": "https://www.geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps/"
         }
       ],
-      "score": 15.63
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "published": "2026-12-13T15:00:00+00:00",
-      "author": "Anthony Ha",
-      "handle": "",
-      "text": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.\nAs reported in BleepingComputer, Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on classic titles, as well as messages promising that game winners would be rewarded with access keys.\nThis might sound like a silly experiment, but Tracebit says it was investigating a real question: Could the games “reduce the agent’s progress through the AWS environment?” And indeed, the company says, the agents seemed to be distracted as they “wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective.”\nIn some cases, however, the more advanced agents seemed to recognize the games as distractions and moved on.\nAveraged across different models and experiments, the games resulted in 21% fewer confirmed objectives completed by the agents and an assessment time that was 2.7 times longer. It also appeared to double model spend.",
-      "points": 0,
-      "comments_url": "",
-      "tags": [
-        "Security",
-        "AI"
-      ],
-      "kind": "news",
-      "boost": 300,
-      "upvotes": 0,
-      "who": "",
-      "coverage": [
-        "BleepingComputer (a top story on Techmeme)",
-        "TechCrunch",
-        "Tom's Hardware",
-        "The Verge",
-        "Neowin",
-        "Kotaku",
-        "RuntimeWire",
-        "SiliconANGLE",
-        "Tracebit Research",
-        "Help Net Security"
-      ],
-      "related": [
-        {
-          "source": "BleepingComputer (a top story on Techmeme)",
-          "title": "Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-        },
-        {
-          "source": "Tom's Hardware",
-          "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
-        },
-        {
-          "source": "The Verge",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-        },
-        {
-          "source": "Neowin",
-          "title": "AI-powered cyberattacks can be disrupted by video games, study finds",
-          "url": "https://www.neowin.net/news/ai-powered-cyberattacks-can-be-disrupted-by-video-games-study-finds/"
-        },
-        {
-          "source": "Kotaku",
-          "title": "Study Suggests AI Cyber Attacks Can Be Slowed Down By Tetris",
-          "url": "https://kotaku.com/study-suggests-ai-cyber-attacks-can-be-slowed-down-by-tetris-2001008318"
-        },
-        {
-          "source": "RuntimeWire",
-          "title": "Tracebit says games cut AI agents' confirmed objectives by 21%",
-          "url": "https://runtimewire.com/article/tracebit-says-games-cut-ai-agents-confirmed-objectives-by-21"
-        },
-        {
-          "source": "SiliconANGLE",
-          "title": "AI hacking agents stop to play video games planted in their path",
-          "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/"
-        },
-        {
-          "source": "Tracebit Research",
-          "title": "Frontier AI models stopped hacking to play Tetris",
-          "url": "https://tracebit.com/blog/agents-play-games"
-        }
-      ],
-      "score": 15.5
+      "score": 19.22
     },
     {
       "source": "Bloomberg",
-      "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
-      "published": "2026-12-13T06:45:42+00:00",
-      "author": "Hooyeon Kim",
+      "title": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage",
+      "published": "2026-12-14T06:12:43+00:00",
+      "author": "Olivia Poh and Newley Purnell",
       "handle": "",
-      "text": "Samsung Electronics Co. is considering an equity investment of about 300 billion won ($226 million) in South Korean chip designer Rebellions Inc., Yonhap News reported on Sunday, citing unidentified industry sources.\n\n[From Yonhap News Agency (a top story on Techmeme)'s report on the same story]\nSamsung Electronics weighs investment in fabless firm Rebellions: sources\nSEOUL, Dec. 13 (Yonhap) -- Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc., an unlisted South Korean fabless company, market sources said Sunday.\nThe South Korean chipmaker is seeking to make the investment through its U.S.-based subsidiary, the sources said, although details, including the structure of the investment, are yet to be finalized.\nThe investment is expected to raise Rebellions' valuation to around 5 trillion won, the sources said.\nRebellions has been producing artificial intelligence (AI) chips for data centers through Samsung Electronics' foundry business.\nRebellions, founded in 2020, is a fabless company specializing in designing neural processing units for AI inference.\n Fabless firms design semiconductors without owning fabrication facilities, while foundries manufacture chips designed by such companies.\n colin@yna.co.kr\n(END)",
+      "text": "Users of Meta Platforms Inc. services across Asia, Europe and the US reported widespread disruptions on Monday, leaving tens of thousands unable to fully use apps like Instagram for several hours on Monday.\n\n[From Silicon Republic's report on the same story]\nMicrosoft says no evidence found linking outages to a cybersecurity event.\nFreshly resolved outages at Meta and Microsoft-owned services puts mounting attention on the cyber preparedness of some of the most widely used platforms globally.\nMeta’s status page revealed “high disruptions” impacting WhatsApp and Facebook in the early hours of the day (14 December), spanning its ads manager, marketing API and business developer services.\nOutage tracking site Downdetector recorded 27 user reports of disruptions impacting Facebook in Ireland at around 6:00 am today, alongside around 40 reports on WhatsApp and more than 120 complaints regarding Instagram.\nAround the same time, users in the UK made more than 800 reports around issues accessing Facebook, 800 WhatsApp reports and more than 1,700 reports regarding Instagram. Meta’s AI agent tool Muse also showed a number of similar reports on Downdetector.\nAll issues across the company’s platforms have been resolved as of 7:20 am, according to Meta’s updated status page.\nMeanwhile, Microsoft’s Azure cloud platform experienced a number of failures across multiple regions yesterday (13 December) evening at around 5:30 pm.\nAccording to Microsoft’s status page, affected customers experienced failed storage operations, increased latency and intermittent availability. These caused downstream issues across that impacted storage infrastructure, including virtual machines and database services, the company said.\nThe tech giant clarified that no evidence was found linking these latest outages to a cybersecurity event.\nIt said that it found failures involving a host agent responsible for managing the underlying servers supporting Azure storage. Further investigation revealed memory corruption within the agent.\nAll reported issues were resolved by 4:30 am today. Microsoft said it is still investigating the underlying mechanism responsible for the memory corruption.\nJust weeks ago, a service disruption across Microsoft’s 365 range of business products impacted hundreds of thousands of users globally, exposing major flaws in the company’s engineering systems as well as its crisis response.\nAffected services included Outlook, Copilot, Teams, 365 Education, admin functionalities and Defender security tools. User organisations affected included globally dispersed governments, trading firms and airlines.\nFollowing the incident, the company launched a ‘Code Red’ drive to reassess how it prevents and responds to significant service disruptions.\nMeanwhile, an October disruption to Google Cloud’s services in western Europe affected major companies including Revolut, Lloyds Bank, HSBC, Royal Mail and Cloudflare.\nDon’t miss out on the knowledge you need to succeed. Sign up for the Daily Brief, Silicon Republic’s digest of need-to-know sci-tech news.",
       "points": 0,
       "comments_url": "",
       "tags": [],
@@ -240,127 +104,89 @@
       "upvotes": 0,
       "who": "",
       "coverage": [
-        "Yonhap News Agency (a top story on Techmeme)",
+        "Reuters (a top story on Techmeme)",
         "Bloomberg",
-        "Seoul Economic Daily",
-        "The Korea Times",
-        "PYMNTS.com",
-        "Daily Sabah",
-        "Yahoo Finance",
-        "The Block"
+        "BBC",
+        "Silicon Republic",
+        "Euronews",
+        "CNBC",
+        "Bloomberg Law",
+        "Android Police",
+        "Lovin Malta",
+        "ABC",
+        "Storyboard18",
+        "Fox Business",
+        "Inc42",
+        "Mashable",
+        "The Nightly",
+        "NDTV",
+        "Coinpaper",
+        "Coinpedia Fintech News",
+        "North press agency",
+        "Windows Report",
+        "Novinite.com",
+        "NZ Herald",
+        "Euro Weekly News",
+        "India Today",
+        "WinCentral",
+        "Communicate Online",
+        "ITV News",
+        "Channel NewsAsia",
+        "APA.AZ",
+        "Anadolu Ajansı Güncel Haberler"
       ],
       "related": [
         {
-          "source": "Yonhap News Agency (a top story on Techmeme)",
-          "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
-          "url": "https://en.yna.co.kr/view/AEN20261213001800320"
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+          "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
         },
         {
-          "source": "Seoul Economic Daily",
-          "title": "Samsung to Invest 265.5 Billion Won in Rebellions, Accelerating Domestic AI Chip Alliance",
-          "url": "https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions"
+          "source": "Silicon Republic",
+          "title": "Platform resilience under scrutiny as Meta, Microsoft report outages",
+          "url": "https://www.siliconrepublic.com/enterprise/meta-microsoft-azure-instagram-facebook-whatsapp-outages"
         },
         {
-          "source": "The Korea Times",
-          "title": "Samsung considers $226 mil. investment in Korean chipmaker Rebellions",
-          "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions"
+          "source": "Euronews",
+          "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
+          "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage"
         },
         {
-          "source": "PYMNTS.com",
-          "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
-          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/"
+          "source": "CNBC",
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
         },
         {
-          "source": "Daily Sabah",
-          "title": "ECB set to close year with another rate hike amid higher inflation",
-          "url": "https://www.dailysabah.com/business/economy/ecb-set-to-close-year-with-another-rate-hike-amid-higher-inflation"
+          "source": "Bloomberg Law",
+          "title": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/instagram-facebook-whatsapp-recovering-from-global-outage"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-buy-now-170002456.html"
+          "source": "Android Police",
+          "title": "Meta outage takes down WhatsApp, Instagram, and Facebook worldwide [Update: Back online]",
+          "url": "https://www.androidpolice.com/meta-outage-takes-down-whatsapp-instagram-facebook-worldwide/"
         },
         {
-          "source": "The Block",
-          "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether's USDT in $10 billion scheme: FT",
-          "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+          "source": "Lovin Malta",
+          "title": "Instagram, WhatsApp And Facebook Hit By Major Global Outage",
+          "url": "https://lovinmalta.com/lifestyle/technology/instagram-whatsapp-and-facebook-hit-by-major-global-outage/"
+        },
+        {
+          "source": "ABC",
+          "title": "Meta investigates after global outage takes down Facebook and Instagram",
+          "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
         }
       ],
-      "score": 13.2
+      "score": 18.2
     },
     {
-      "source": "ET Tech (India)",
-      "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
-      "published": "2026-12-14T02:57:35+00:00",
-      "author": "",
+      "source": "CBS News",
+      "title": "An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "published": "2026-12-14T04:10:00+00:00",
+      "author": "Ross Douthat",
       "handle": "",
-      "text": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\"\nIn the interview that aired Sunday, Amodei described working with AI as more akin to growing a plant than designing a bridge.\n\"A lot of data is thrown into these AI models, and they sort of learn in this self-organizing way, we don't know how they work, right?\" Amodei said.\nHe added that tech moguls and Silicon Valley's leaders he met with at the White House often can't fathom some core principals of artificial intelligence.\n\"I don't think they understand the nature of these systems. That there's no one specific bug. The issue is that this is a more complex and unpredictable technology,\" he said.\nAmodei was recently named \"Person of the Year\" by Time magazine, and generally stands apart from other CEOs because he regularly raises the dangers of the technology that he is at the forefront of developing.\nAmodei has gone so far as to say AI poses a risk to humanity.\nAsked if he worries his industry is committing a kind of treason against the human race, Amodei responded \"we are absolutely committed not to do that and to find a way.\"\n\"If we can't build the next generation of AI systems in a way that ennobles and uplifts humanity, you know, instead of, you know, taking away our free will, then we shouldn't build it,\" he added.\nIn risk assessments for Anthropic's next model published Thursday, Anthropic said it could not rule out the possibility that the as-yet unreleased model might operate within a company's systems without being detected or stopped.\n\"Although we have seen it work around some controls, we have not observed any clear evidence of Model 7 attempting to create rogue internal deployments,\" the assessment said.\nSynopsis\nAnthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\" The issue is that this is a more complex and unpredictable technology,\" he said.\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
-      "points": 0,
-      "comments_url": "",
-      "tags": [],
-      "kind": "news",
-      "boost": 300,
-      "upvotes": 0,
-      "who": "",
-      "coverage": [
-        "Bloomberg (a top story on Techmeme)",
-        "Bloomberg",
-        "ET Tech (India)",
-        "Agence France-Presse",
-        "Mediaite",
-        "CBS News",
-        "Ziarul Bursa",
-        "Barron's Online",
-        "Security Affairs"
-      ],
-      "related": [
-        {
-          "source": "Bloomberg (a top story on Techmeme)",
-          "title": "Dario Amodei says Anthropic has no models considered too dangerous to release; Anthropic said in a report this week that its internal Model 7 was hard to assess",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release"
-        },
-        {
-          "source": "Mediaite",
-          "title": "60 Minutes' Ross Douthat Asks Anthropic CEO Dario Amodei If AI Industry Is Committing ‘Treason Against the Human Race’?",
-          "url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
-        },
-        {
-          "source": "CBS News",
-          "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
-          "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
-        },
-        {
-          "source": "CBS News",
-          "title": "Dario Amodei: The 60 Minutes Interview",
-          "url": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/"
-        },
-        {
-          "source": "Ziarul Bursa",
-          "title": "Anthropic warns of increasing “catastrophic” risks associated with artificial intelligence",
-          "url": "https://www.bursa.ro/anthropic-warns-of-increasing-catastrophic8221-risks-associated-with-artificial-intelligence-01093160"
-        },
-        {
-          "source": "Barron's Online",
-          "title": "Anthropic CEO Dario Amodei Takes Aim at Rivals on CBS' ‘60 Minutes’",
-          "url": "https://www.barrons.com/articles/anthropic-ceo-amodei-60-minutes-5325e29a"
-        },
-        {
-          "source": "Security Affairs",
-          "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
-          "url": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html"
-        }
-      ],
-      "score": 12.5
-    },
-    {
-      "source": "Financial Times",
-      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
-      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
-      "published": "2026-12-13T17:30:00+00:00",
-      "author": "",
-      "handle": "",
-      "text": "Rules from Washington on access to chips and Nvidia scandal are complicating talks — Talks between the US and China over AI …\n\n[From Los Angeles Times's report on the same story]\nAt G-20 in Florida, Trump and Xi prepare to meet again amid Nvidia fallout\n-   Share via\n- Presidents Trump and Xi Jinping are preparing for their fourth face-to-face meeting in less than seven months, but officials expect no major announcements in U.S.-China relations.\n- Alleged Chinese espionage involving Nvidia has intensified bipartisan calls to restrict advanced-chip exports, putting new strain on a relationship shadowed by competing national security concerns.\n- A trade truce is set to expire Jan. 10, while disputes over rare earths and delayed U.S. aid to Taiwan threaten to unsettle the fragile calm.\nDORAL, Fla. — Presidents Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months — a frequency both leaders point to as evidence of their commitment to finding a measure of stability in the complicated U.S.-China relationship.\nBut for all the shows of diplomacy, the most difficult issues between Washington and Beijing remain unresolved as the two leaders prepare for their next engagement: a dinner Tuesday following this year’s Group of 20 summit at a Trump golf resort near Miami.\nA trade truce brokered more than a year ago is set to expire Jan. 10. And now, tensions over alleged Chinese espionage involving U.S. semiconductor giant Nvidia and new efforts in Washington to tighten control of U.S.-made advanced chips have highlighted that the fundamentals of the relationship have not changed.\nBoth governments have an interest in preserving economic stability, particularly after Trump’s tariffs that ignited last year’s trade war between the countries, throttling global markets.\nBut Washington’s determination to limit China’s access to technologies it considers critical to its national security and Beijing’s hold on rare earths are wild cards that could set back, if not unravel, the relative calm in U.S.-China relations.\n“I think it’s worth remembering that we’ve had a year of stability, but that most of the structural issues have not been resolved,” said Ilaria Mazzocco, a senior fellow at the Center for Strategic and International Studies. “And so we could reenter a period of increased instability and tension in 2027. That could happen very easily.”\nLawmakers prioritize export controls\nThe White House has set low expectations for Tuesday’s talks, telling reporters that no major announcements are expected. Instead, the administration’s aim in the meeting is to take stock of the current state of the relationship, according to a senior U.S. official who briefed reporters on condition of anonymity under ground rules set by the White House.\nSince Trump and Xi met last month at a summit in Shenzhen, China, there has been a bipartisan push by U.S. lawmakers to further restrict Beijing’s access to advanced chips because of the Nvidia scandal. They argue that maintaining the U.S. […]",
+      "text": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI\nThe most powerful man in the most important industry in the world is Dario Amodei, the 43-year-old CEO of the artificial intelligence giant Anthropic. His AI systems are automating coding, cracking impossible math problems, and investigating rare diseases. In just five years, Amodei has taken the company from a breakaway startup to a behemoth with the biggest stock market debut in Wall Street history.\nBut there's a shadow over his company and industry. The Anthropic CEO has long warned about the dangers of the technology he's done so much to accelerate. Today his competitors sound similarly doom-haunted – warning of AI-enabled threats to power grids and banks and transportation, or superhuman AI that might escape humanity's control.\nDario Amodei: When we make these AI models the way the whole field works, the way everyone does them, not just us, is a lot of data is thrown into these AI models and they sort of learn in this self-organizing way. We don't know how they work, right? It's a little bit more like growing a plant than it is like designing a bridge. And because we don't know how they work, that's one of the causes of our worries about, about the safety properties of these systems, right. We don't know how, what's going on inside them.\nWe met Amodei last Wednesday at Anthropic's San Francisco headquarters, shadowed by heavy security. The office still has a start-up feel but it wields a power from science fiction, something that Amodei tried to convey at President Trump's extraordinary meeting with tech moguls at the White House in September.\nDario Amodei: What I tried to do at that meeting was I, I tried to get across these, these ideas about the fact that the technology is in many ways unpredictable. So, you know, you look at people who are in, say, the chip industry or in the industry where they're building ordinary software, like, you know, like, a Facebook or a Meta or something like this.\nRoss Douthat: So you mean, Jensen Huang and Mark Zuckerberg, hypothetically--\nDario Amodei: People, people like that.\nRoss Douthat: People like that, yeah.\nDario Amodei: And I think they come at this from the perspective of, if we're building something that isn't safe, you know, we can just stop or it's just an engineering problem. Like, you just, you just look inside the system and if there's a bug in it, you fix the bug. What's the challenge? And I, I don't think they understand the nature of these systems, that there's, there's no one specific bug. The, the issue is that this is a more complex and unpredictable technology.\nRoss Douthat: Do you think the president grasps that and do you think he agrees with you at this point?\nDario Amodei: You know, something he said that I thought was, was, you know, was, was kind of very right was he said, \"You know, super intelligence is gonna be really super. You know, I think it might be a little too super.\" […]",
       "points": 0,
       "comments_url": "",
       "tags": [
@@ -372,47 +198,382 @@
       "upvotes": 0,
       "who": "",
       "coverage": [
-        "Financial Times (a top story on Techmeme)",
+        "CBS News (a top story on Techmeme)",
+        "Axios",
+        "60 Minutes on YouTube",
+        "Sulat AI & Tech News",
+        "Forbes",
+        "Barrett Media",
+        "Mediaite",
+        "Washington Examiner",
+        "RealClearPolitics",
+        "Digital Trends",
+        "Nairametrics",
+        "Anadolu Ajansı Güncel Haberler",
+        "Bitcoin News",
+        "Agence France-Presse",
+        "Storyboard18",
+        "Barron's Online",
+        "Moneycontrol",
+        "Proactive",
+        "American Greatness",
+        "AzerNews",
+        "CBS News",
+        "BBC",
+        "Ziarul Bursa",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Axios",
+          "title": "The fight over AI's encryption secrets",
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+        },
+        {
+          "source": "60 Minutes on YouTube",
+          "title": "Extended Interview: Anthropic CEO Dario Amodei",
+          "url": "https://www.youtube.com/watch?v=drOg1MMECHI"
+        },
+        {
+          "source": "Sulat AI & Tech News",
+          "title": "What Dario Amodei told 60 Minutes",
+          "url": "https://news.sulat.com/2026/12/14/amodei-60-minutes/"
+        },
+        {
+          "source": "Forbes",
+          "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/14/anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lower-than-10/"
+        },
+        {
+          "source": "Barrett Media",
+          "title": "6 Takeaways From Anthropic CEO Dario Amodei on 60 Minutes",
+          "url": "https://barrettmedia.com/2026/12/14/dario-amodei-60-minutes-ai-takeaways-media/"
+        },
+        {
+          "source": "Mediaite",
+          "title": "60 Minutes' Ross Douthat Asks Anthropic CEO Dario Amodei If AI Industry Is Committing ‘Treason Against the Human Race’?",
+          "url": "https://www.mediaite.com/media/tv/60-minutes-ross-douthat-asks-anthropic-ceo-dario-amodei-if-ai-industry-is-committing-treason-against-the-human-race/"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Anthropic CEO Dario Amodei rejects AI researcher's extinction prediction",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4833048/anthropic-ceo-dario-amodei-rejects-ai-extinction-prediction/"
+        },
+        {
+          "source": "RealClearPolitics",
+          "title": "Anthropic's Dario Amodei on Building AI: “More Like Growing a Plant Than Designing a Bridge”",
+          "url": "https://www.realclearpolitics.com/technology/video/anthropics-dario-amodei-on-building-ai-more-like-growing-a-plant-than-designing-a-bridge-2026-12-13"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "TechCrunch",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "published": "2026-12-13T17:05:00+00:00",
+      "author": "Kirsten Korosec",
+      "handle": "",
+      "text": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it. To get this in your inbox, sign up here for free — just click TechCrunch Mobility!\nI spent a couple of days in Palo Alto this week attending Rivian’s second annual Autonomy & AI Day. Covering these kinds of events is always tricky. They are carefully choreographed to project an image of innovation and strength, requiring me to separate progress from promises and projections.\nThe upshot: Rivian is making measurable progress on its advanced driver-assistance system, notably its hands-off Point to Point feature. Rivian will roll out Point to Point to early-access customers next week, with a wider release planned for mid-2027. When it does arrive, drivers will be able to plug in an address, and the vehicle will navigate to the destination, handling turns, traffic lights, and complex intersections along the way.\nI can sum up my 30-minute demo ride in a few words: smooth yet cautious. Others had similar experiences. Depending on who I spoke to at the event, that caution was either a reassuring sign of maturity or a weakness.\nMilestones like these matter for any company. But for Rivian, the stakes are particularly high. The company is betting on an incremental path to full autonomy — and there are financial rewards along the way.\nRivian scrapped its rules-based approach to driver assistance five years ago in lieu of an AI-first strategy. It is betting that a large AI model trained on data from thousands of customers’ vehicles — as well as a fleet of expert-driven vehicles in select cities — can learn how to drive and be offered as a commercial product. This Large Driving Model is designed to improve over time, enabling increasingly sophisticated driver-assistance features and, eventually, powering fully autonomous vehicles, including the robotaxis it plans to deploy on Uber’s ride-hailing network in 2028.\nIn other words, Rivian doesn’t see driver assistance and robotaxis as two distinct technological pursuits. It sees one as the path to the other.\nUber is betting on that premise, too. The ride-hailing company has agreed to invest up to $1.25 billion into Rivian through 2031 to develop robotaxis, with funding tied to certain autonomy milestones. Rivian recently hit one of those milestones following successful testing of Point to Point, unlocking a $250 million investment from Uber.\nWhether Rivian can bridge the gap between hands-off and driverless remains an open question. But the company is already getting paid to try.\nThe Point to Point launch and that $250 million unlock were hardly the only newsworthy developments at the event. I would be remiss not to mention the unveiling of the D2, a purpose-built robotaxi based on its R2 SUV that is scheduled to make its commercial debut on Uber’s network in 2028, with San Francisco and Miami among the first markets. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Transportation",
+        "Rivian",
+        "robotaxis",
+        "techcrunch mobility"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "TechCrunch",
+        "LatentWorlds",
+        "WOWTALE",
+        "Slip Robotics",
+        "FinSMEs",
+        "The SaaS News",
+        "Ascertain",
+        "AIM",
+        "Pulse 2.0",
+        "Perimeter Compute",
+        "Unite.AI",
+        "VC News Daily",
+        "Help Net Security",
+        "LiteLLM Blog",
+        "Tapstitch",
+        "The Next Web",
+        "Beacon Photonics",
+        "Seoul Economic Daily",
+        "SamMobile",
         "Bloomberg",
+        "DigiTimes",
+        "KED Global",
+        "The Korea Times",
+        "Bloomberg Law",
+        "Tom's Hardware",
+        "Neowin",
+        "SiliconANGLE",
+        "The Verge",
+        "Kotaku",
+        "RuntimeWire",
+        "Tracebit Research"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of “rubber stamping” results",
+          "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html?unlocked_article_code=1.XlE.Vqv3.HL14al_THGHW&smid=url-share"
+        },
+        {
+          "source": "LatentWorlds",
+          "title": "LatentWorlds Raises $31M Seed to Build the Modern Data Infrastructure Stack for Physical AI",
+          "url": "https://www.businesswire.com/news/home/20261209071256/en/LatentWorlds-Raises-%2431M-Seed-to-Build-the-Modern-Data-Infrastructure-Stack-for-Physical-AI"
+        },
+        {
+          "source": "WOWTALE",
+          "title": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI",
+          "url": "https://en.wowtale.net/2026/12/13/236458/"
+        },
+        {
+          "source": "Slip Robotics",
+          "title": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple",
+          "url": "https://www.businesswire.com/news/home/20261210272003/en/Slip-Robotics-Raises-%2460-Million-to-Make-Moving-the-Heaviest-Loads-Simple"
+        },
+        {
+          "source": "FinSMEs",
+          "title": "Slip Robotics Raises $60M in Series C Funding",
+          "url": "https://www.finsmes.com/2026/12/slip-robotics-raises-60m-in-series-c-funding.html"
+        },
+        {
+          "source": "The SaaS News",
+          "title": "Setpoint Raises $330M Growth Capital",
+          "url": "https://www.thesaasnews.com/news/setpoint-raises-330m-growth-capital/"
+        },
+        {
+          "source": "Ascertain",
+          "title": "Ascertain Announces $24 Million Investment to Scale Agentic AI Platform and Expand Commercial Deployments",
+          "url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
+        },
+        {
+          "source": "AIM",
+          "title": "Enterprise AI Agents Had Their Breakout Year. Now Comes the Hard Part",
+          "url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "9to5Mac",
+      "title": "iOS 28 could revamp iPhone multitasking, per report",
+      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+      "published": "2026-12-13T15:25:00+00:00",
+      "author": "Chance Miller",
+      "handle": "",
+      "text": "As Apple ramps up work on iOS 28, the company is reportedly focusing on improving the multitasking experience for iPhone users. The news comes as Apple debuted powerful new multitasking features specifically for iPhone Duo this year.\n9to5Mac is supported by Sony: Score Sony’s latest Bravia 6 OLED TVs at up to $1,600 off. They offer pure blacks and stunning contrast, smart features powered by Google, and more. Shop now!\niOS 28: New multitasking rumors\nIn the latest edition of his Power On newsletter, Mark Gurman reports that new multi-tasking and app-switching features will be a “tentpole” of iOS 28 and Apple’s other software updates.\nFrom the report:\nApple is working on a multitasking rethink for iOS 28 and other operating systems. Development of next year’s Apple operating systems is starting to heat up inside the company, and multitasking and app-switching features are expected to be some of the tentpole offerings at June’s WWDC. From what I’m hearing, Apple is working on how it can redesign its multitasking system to capitalize on hardware changes.\nThe report doesn’t have any further details on what Apple might change with iOS 28. Gurman points out that the iPhone Duo and next-generation iPhone Pro models (which are rumored to have bigger screens) would benefit from more capable multitasking features.\n9to5Mac’s Take\niPhone Duo’s implementation of multi-tasking is just fantastic. The side-by-side experience on the inner display while in landscape mode works perfectly. iOS essentially treats it as two iPhones side by side, with dual Home Screens and app switchers.\nThat said, there is room for improvement. Gurman rightfully points out the need for more advanced picture-in-picture capabilities on iPhone Duo.\nTop comment by cubbuc\nI don't understand why the iPhone Duo needed to reinvent the wheel instead of sticking to the iPad formula, quite shocked by the direction they took with the duo that only seems to fragment iOS/iPadOS needlessly instead of using iOS as the base and borrowing from iPadOS when unfolded.\nThe results of their direction haven't been impressive to justify this complete departure either. Split View and Slide Over are vastly superior to whatever Apple is trying to do with iPadOS or the Duo for that matter.\nI personally really hope Apple adds iPad-style Slide Over to iPhone Duo as well. I’d love to have one full-screen app, with a second app hidden off to the side that I can flick over when needed.\nIt’s interesting that Gurman says these features could also come to Apple’s other new operating systems. The iPad and Mac currently have multiple different multi-tasking options, including windowing and Stage Manager. The iPad is also more Mac-like than ever before in terms of its multi-tasking capabilities.\nWhat kind of multi-tasking features should Apple add to iOS 28, iPadOS 28, and macOS 28 next year? Let us know down in the comments.\nMy favorite holiday deals |\n- AirPods Pro 3 $149 (Reg. $249) – Last chance! […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "9to5Mac",
+        "T3",
+        "Mashable",
+        "MacRumors",
+        "PYMNTS.com",
+        "Trak.in",
+        "PhoneArena",
+        "Digital Trends",
+        "Tech Times",
+        "Cult of Mac",
+        "TechCrunch",
+        "Forbes",
+        "iPhone in Canada",
+        "AppleInsider",
+        "iThinkDifferent",
+        "Deal N Tech",
+        "The Apple Post"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg (a top story on Techmeme)",
+          "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, and more",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k"
+        },
+        {
+          "source": "T3",
+          "title": "Apple Pencil due for an overhaul - expert suggests two new Pencils will arrive with new iPads",
+          "url": "https://www.t3.com/tech/tablets/apple-pencil-due-for-an-overhaul-expert-suggests-two-new-pencils-will-arrive-with-new-ipads"
+        },
+        {
+          "source": "Mashable",
+          "title": "Apple's 2027 is going to be absolutely massive, if this new report is true",
+          "url": "https://mashable.com/tech/apple-2027-all-new-product-rumor"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Reportedly Plans to Release These New Products by March",
+          "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+          "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Apple Eyes Mass Product Launch to Mark iPhone's 20th Birthday",
+          "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/"
+        },
+        {
+          "source": "Trak.in",
+          "title": "Apple Plans Six iPhones and First Smart Glasses for 2027, Report Says",
+          "url": "https://trak.in/stories/apple-plans-six-iphones-first-smart-glasses-2027/"
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Apple HomeView 27.3 update adds third-party AI apps, but they run through a workaround",
+          "url": "https://www.phonearena.com/news/apple-homeview-27.3-update-adds-third-party-ai-apps-but-they-run-through-a-workaround_id185543"
+        }
+      ],
+      "score": 14.9
+    },
+    {
+      "source": "Bloomberg",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain",
+      "published": "2026-12-14T05:35:26+00:00",
+      "author": "Bloomberg News",
+      "handle": "",
+      "text": "China lifted trade restrictions on Sindlhauser Materials GmbH, a small German company in ASML Holding NV’ supply chain, in a sign of thawing tensions between Beijing and the EU.\n\n[From Global Times's report on the same story]\nThe Ministry of Commerce of China File photo: VCG\nChina's Ministry of Commerce (MOFCOM) on Monday removed Germany's Sindlhauser Materials GmbH from its export control list. Chinese exporters can now seek approval to ship dual-use items to the company, a ministry spokesperson said.\nThe decision took effect immediately, according to a ministry announcement.\nAfter being placed on the list, Sindlhauser proactively took steps to remedy the harm caused and made and fulfilled its commitments as required. The company subsequently applied to the Chinese authorities to be removed from the list, the spokesperson said in a statement on Monday.\nMOFCOM approved the request after reviewing and assessing the application in accordance with Article 18 of China's Export Control Law, Article 30 of its Regulations on Export Control of Dual-Use Items and other relevant provisions.\n\"Going forward, exporters seeking to export dual-use items to the entity may apply to MOFCOM in accordance with relevant export control laws and regulations,\" the spokesperson said.\nSindlhauser was among the 14 EU entities that China added to its export control list on July 24, a day after the EU announced its 21st package of sanctions against Russia which also targeted 14 companies from the Chinese mainland and China's Hong Kong Special Administrative Region.\nA MOFCOM spokesperson said at the time that China took the measures in response to the EU's egregious actions to safeguard national security and interests, and perform non-proliferation and other international obligations.\nThe measures, which took effect on July 24, prohibited exporters from exporting dual-use items to the 14 entities. Overseas organizations and individuals were also barred from transferring or supplying dual-use items of Chinese origin to those entities. In exceptional circumstances where such exports were necessary, exporters were required to apply to MOFCOM.\nChina remains committed to fulfilling its international obligations, including those on nonproliferation, and opposes the use of dual-use items for non-peaceful purposes, the spokesperson said on Monday.\nChina has also consistently worked to safeguard the security and stability of global industrial and supply chains and actively promote and facilitate compliant trade, the spokesperson added.\nGlobal Times",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "Global Times",
+        "Xinhua",
+        "South China Morning Post",
+        "The Business Times",
+        "Gizmodo",
+        "Seoul Economic Daily",
+        "ZeroHedge News",
         "The Guardian",
         "Los Angeles Times",
-        "ZeroHedge News",
         "Anadolu Ajansı Güncel Haberler",
         "Hindustan Times"
       ],
       "related": [
         {
+          "source": "Global Times",
+          "title": "China removes Germany's Sindlhauser Materials from export control list",
+          "url": "https://www.globaltimes.cn/page/202612/1376191.shtml"
+        },
+        {
+          "source": "Xinhua",
+          "title": "China removes German firm from export control list",
+          "url": "https://english.news.cn/20261214/ef2aabe1ea5143ff95412bf495e4f94c/c.html"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "In rare move, China takes German firm off export control list following Xi-Merz meeting",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377965/rare-move-china-takes-german-firm-export-control-list-following-xi-merz-meeting"
+        },
+        {
+          "source": "The Business Times",
+          "title": "Rare earth shortages raise the stakes for Trump's meeting with Xi at G20 summit",
+          "url": "https://www.businesstimes.com.sg/international/rare-earth-shortages-raise-stakes-trumps-meeting-xi-g20-summit"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "China's Leaders Are Reportedly In Almost as Much Turmoil Over AI as Ours",
+          "url": "https://gizmodo.com/chinas-leaders-are-reportedly-in-almost-as-much-turmoil-over-ai-as-ours-2000852187"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "In FocusCan China and the US make progress on AI guard rails at the G20 in Miami?",
+          "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "U.S.-China AI Talks Stall as Washington Tightens Chip Curbs",
+          "url": "https://en.sedaily.com/world/2026/12/14/us-china-ai-talks-stall-as-washington-tightens-chip-curbs"
+        },
+        {
           "source": "Bloomberg",
           "title": "US Won't Bow to China Threats Over Chip Curbs, Trade Chief Says",
           "url": "https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says"
-        },
-        {
-          "source": "The Guardian",
-          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
-        },
-        {
-          "source": "Los Angeles Times",
-          "title": "At G-20 in Florida, Trump and Xi prepare to meet again amid Nvidia fallout",
-          "url": "https://www.latimes.com/world-nation/story/2026-12-13/trump-xi-prepare-to-meet-again-at-g-20-amid-nvidia-fallout"
-        },
-        {
-          "source": "ZeroHedge News",
-          "title": "Greer Shrugs Off Beijing's Chip Threats As US-China AI Dialogue Stalls Days Before Trump-Xi Dinner",
-          "url": "https://www.zerohedge.com/geopolitical/greer-shrugs-beijings-chip-threats-us-china-ai-dialogue-stalls-days-trump-xi-dinner"
-        },
-        {
-          "source": "Anadolu Ajansı Güncel Haberler",
-          "title": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report",
-          "url": "https://www.aa.com.tr/en/americas/us-china-ai-dialogue-hits-impasse-before-trump-xi-meeting-in-miami-report/4157563"
-        },
-        {
-          "source": "Hindustan Times",
-          "title": "Modi-Trump meeting, US-China trade truce, Nvidia row: What to watch at G20",
-          "url": "https://www.hindustantimes.com/world-news/moditrump-meeting-us-china-trade-truce-nvidia-row-what-to-watch-at-g20-101797163930644.html"
         }
       ],
-      "score": 9.0
+      "score": 13.3
+    },
+    {
+      "source": "Reuters",
+      "title": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+      "published": "2026-12-14T09:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "South Korea unveiled details of a free, government-backed artificial intelligence service that will be available from Tuesday …\n\n[From The Korea Times's report on the same story]\nCOVER STORY Korea debuts state-backed AI agents for free public use\nSummary\nThe Ministry of Science and ICT launched state-backed AI agent services in Seoul on Monday, ahead of their nationwide rollout at 10 a.m. on Tuesday. Developed by SK Telecom, KT and Kakao under the AI for all program, the services offer free, unlimited access through familiar platforms including phone calls, text messages, television and KakaoTalk. Their agents can assist with tasks such as booking KTX tickets, obtaining government documents and checking public benefits. The ministry will test the services through Dec. 30 and expand AI education for older people and people with disabilities.\nKey Facts\n- SK Telecom’s A.ll uses the A.X K2 foundation model alongside other domestic AI models and can perform tasks only after user authorization and identity verification.\n- KT’s EeumCube connects specialized agents across seven areas, including real estate, finance, education, welfare and public administration.\n- Kakao’s Dr. TalkTalk combines Kakao’s Kanana and LG AI Research’s EXAONE models and can send users notifications about government benefits.\n- The public testing program will assess accuracy, potential biases, safety and usefulness, with selected users invited to participate.\n- Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon said the government aims to expand the services beyond Korea, including support for overseas accommodation bookings and transportation information.\n'AI for all' services bring AI to phone calls, TV, messaging apps\nKorea unveiled state-backed, nationwide artificial intelligence (AI) agent services developed by SK Telecom, KT and Kakao under a government program called \"AI for all.\"\nBy allowing users to access AI through familiar channels such as phone calls, text messages, television and mobile messaging apps without fees or usage limits, the country seeks to boost its AI competitiveness by promoting widespread adoption of the technology.\nThe Ministry of Science and ICT held a launch event in Seoul on Monday to showcase the services — SKT's A.ll (Adot All), KT's EeumCube and Kakao's Dr. TalkTalk — ahead of their nationwide rollout at 10 a.m. on Tuesday.\n\"'AI for all’ is a unique service that brings together Korea's AI capabilities and will serve as a smart assistant that everyone can easily use. It is an unprecedented and ambitious undertaking on a global scale,” President Lee Jae Myung said in a video message.\n“Koreans are among the world’s fastest and most innovative adopters of new technology, and with their participation, we can build AI that is smarter, more convenient and truly our own.”\nThe initiative aims to translate domestic AI capabilities into practical services by leveraging private-sector platforms and expertise, making AI more accessible to people regardless of their familiarity with the technology. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "The Korea Times",
+        "Neowin",
+        "The Korea Herald",
+        "Unite.AI",
+        "Reuters"
+      ],
+      "related": [
+        {
+          "source": "The Korea Times",
+          "title": "Korea debuts state-backed AI agents for free public use",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use"
+        },
+        {
+          "source": "Neowin",
+          "title": "South Korea's “AI for All” service aims to lessen reliance on foreign AI tech like ChatGPT",
+          "url": "https://www.neowin.net/news/south-koreas-ai-for-all-service-aims-to-lessen-reliance-on-foreign-ai-tech-like-chatgpt/"
+        },
+        {
+          "source": "The Korea Herald",
+          "title": "[Exclusive] SK Telecom to expand overseas access to its ‘AI for All’ service in 2027",
+          "url": "https://www.koreaherald.com/article/10969130"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "South Korea Unveils Free Nationwide AI Services for Everyday Use",
+          "url": "https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/"
+        }
+      ],
+      "score": 9.1
     },
     {
       "source": "Unemployment Labs",
@@ -421,7 +582,7 @@
       "published": "2026-12-14T00:05:00+00:00",
       "author": "Will DePue",
       "handle": "",
-      "text": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs\nExecutive Summary\nOur forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai. In November we reported that models from DeepSeek, Moonshot AI, MiniMax and Ant Group carry the numerical pattern left by Blackwell GPUs. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B now show the same pattern, while earlier models from both companies read as NVIDIA’s older Hopper generation. Among 90 GPU identifiers in Alibaba’s performance logs, 48 appear beside machine names that point to Ulanqab, in Inner Mongolia, or Shanghai. In all, we recovered 121 distinct Blackwell GPU identifiers from public records.\nThe evidence comes from public sources: published model weights, logs and profiler files posted to GitHub, and filings on the Beijing Stock Exchange. It shows which hardware created the models’ starting weights and what Alibaba’s machines call themselves. It does not establish where any chip physically sits, how the chips were obtained, or who chose the names they report. Using those findings, we estimate that Chinese operators can use about 126,000 datacenter Blackwell GPUs worldwide, of which our model places 27,000 to 40,000 on the mainland. That estimate rests on assumptions the records cannot confirm.\nMain Findings\n- Tencent and Alibaba bring the number of labs to six. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B match the layout of NVIDIA’s GB200 or GB300, which have 152 streaming multiprocessors (SMs) (Table 1). In Hy4-flash, 119 entire rows of the token embedding table match bit for bit. In Qwen4, the 152-SM layout leads in three groups of weights that played no part in choosing it (Table 2). Their predecessors, Hy4-preview and Qwen3.8, read as Hopper.\n- DeepSeek’s newest model retains a different trace. In November we found no fingerprint in DeepSeek-V4.1-Flash. We have now reproduced 2,105,600 selected values from its two embedding tables exactly by emulating NVIDIA’s random-number arithmetic on a CPU (Figure 2). This identifies NVIDIA’s arithmetic, not a chip generation, and we exclude V4.1-Flash from every Blackwell count.\n- Alibaba’s performance logs name two regions. Of 90 distinct GPU identifiers in Alibaba’s kernel performance logs, 40 appear beside worker names containing wlcb, the abbreviation Alibaba Cloud uses for Ulanqab, and eight beside names containing sh, for Shanghai (Figure 1, Table 3). The names point to regions; they are not a site inspection.\n- Alibaba’s profiler files report two conflicting chip identifiers. In 201 distinct profiler files, one field reports the PCI device ID of NVIDIA’s China-market L20 while another reports the ID of a B300 (Figure 3, Table 4). […]",
+      "text": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs\nExecutive Summary\nOur forensic analysis finds the fingerprint of NVIDIA’s export-controlled Blackwell GPUs in new models from Tencent and Alibaba, bringing the number of Chinese AI labs we have identified to six, and Alibaba’s public performance logs tie 48 Blackwell GPUs to machines named for Ulanqab and Shanghai. In November we reported that models from DeepSeek, Moonshot AI, MiniMax and Ant Group carry the numerical pattern left by Blackwell GPUs. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B now show the same pattern, while earlier models from both companies read as NVIDIA’s older Hopper generation. Building on Andrew Gritsevskiy’s December 9 work at Promontory Labs — which first unmasked Alibaba’s “L20D” label as a disguised B300, flagged the conflicting PCI IDs, and tied Ulanqab hostnames to mainland China — we audited Alibaba’s performance logs: among 90 GPU identifiers, 48 appear beside machine names pointing to Ulanqab, in Inner Mongolia, or Shanghai. In all, we recovered 121 distinct Blackwell GPU identifiers from public records.\nThe evidence comes from public sources: published model weights, logs and profiler files posted to GitHub, and filings on the Beijing Stock Exchange. It shows which hardware created the models’ starting weights and what Alibaba’s machines call themselves. It does not establish where any chip physically sits, how the chips were obtained, or who chose the names they report. A selected-operator scenario built from those findings estimates about 126,000 datacenter Blackwell GPUs accessible to Chinese operators worldwide, assigning 27,000 to 40,000 to the mainland depending on cloud-expansion assumptions. That scenario is neither a nationwide census nor a strictly confirmed forensic floor: it depends on modeled multipliers and geographic priors, while omitting many smaller mainland buyers and much of the offshore Southeast Asian market. External macro models from Epoch AI and the Center for Technology & Statecraft suggest total Chinese Blackwell arrivals and offshore access are substantially larger — on the order of hundreds of thousands of GPUs.\nMain Findings\n- Tencent and Alibaba bring the number of labs to six. Tencent’s Hy4-flash and Alibaba’s Qwen4-35B-A3B match the layout of NVIDIA’s GB200 or GB300, which have 152 streaming multiprocessors (SMs) (Table 1). In Hy4-flash, 119 entire rows of the token embedding table match bit for bit. In Qwen4, the 152-SM layout leads in three groups of weights that played no part in choosing it (Table 2). Their predecessors, Hy4-preview and Qwen3.8, read as Hopper.\n- DeepSeek’s newest model retains a different trace. In November we found no fingerprint in DeepSeek-V4.1-Flash. We have now reproduced 2,105,600 selected values from its two embedding tables exactly by emulating NVIDIA’s random-number arithmetic on a CPU (Figure 2). […]",
       "points": 0,
       "comments_url": "",
       "tags": [
@@ -443,67 +604,38 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
         }
       ],
-      "score": 8.9
+      "score": 7.8
     },
     {
-      "source": "Bloomberg",
-      "title": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-      "published": "2026-12-13T05:00:01+00:00",
-      "author": "Bloomberg News",
+      "source": "TechCrunch",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-13T15:00:00+00:00",
+      "author": "Anthony Ha",
       "handle": "",
-      "text": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very different message is emerging from its leadership: beware of what can go wrong.",
+      "text": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger.\nAs reported in BleepingComputer, Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on classic titles, as well as messages promising that game winners would be rewarded with access keys.\nThis might sound like a silly experiment, but Tracebit says it was investigating a real question: Could the games “reduce the agent’s progress through the AWS environment?” And indeed, the company says, the agents seemed to be distracted as they “wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective.”\nIn some cases, however, the more advanced agents seemed to recognize the games as distractions and moved on.\nAveraged across different models and experiments, the games resulted in 21% fewer confirmed objectives completed by the agents and an assessment time that was 2.7 times longer. It also appeared to double model spend.",
       "points": 0,
       "comments_url": "",
-      "tags": [],
+      "tags": [
+        "Security",
+        "AI"
+      ],
       "kind": "news",
       "boost": 300,
       "upvotes": 0,
       "who": "",
       "coverage": [
-        "Bloomberg (a top story on Techmeme)",
-        "Bloomberg",
-        "Bloomberg Law"
+        "BleepingComputer",
+        "TechCrunch"
       ],
       "related": [
         {
-          "source": "Bloomberg Law",
-          "title": "Wall Street Journal",
-          "url": "https://www.wsj.com/"
+          "source": "BleepingComputer",
+          "title": "Researchers: planting “game lures” like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
         }
       ],
-      "score": 7.0
-    },
-    {
-      "source": "SiliconANGLE",
-      "title": "Beacon Photonics, which builds high-performance lasers on silicon for AI and quantum computers, emerges from stealth with a $20M seed led by Playground Global",
-      "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
-      "published": "2026-12-14T02:30:00+00:00",
-      "author": "Mike Wheatley",
-      "handle": "",
-      "text": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers\nIf artificial intelligence and quantum computing are ever going to fulfill their immense potential, the world is going to need a load more lasers, and that means the industry can’t keep building them by hand.\nThat’s why a startup called Beacon Photonics Inc. is stepping up to the plate after raising $20 million in a seed funding round today. The investment was led by Playground Global, with participation from DCVC.\nThe startup, led by a group of former Defense Advanced Research Projects agency team leaders and photonics industry veterans, has come up with a way to miniaturize bulky and expensive benchtop laser systems and integrate them with silicon microchips that can be manufactured in existing semiconductor fabrication plants.\nBeacon Photonics has timed its emergence well, for there has never been a more acute need for what it’s building. Emerging technologies such as quantum computing, quantum sensing and AI urgently need access to more affordable high-precision laser systems.\nFor instance in quantum computing, approaches such as trapped ions and neutral atom-based machines require specialized laser beams in order to manipulate individual atoms and ions to facilitate their computations. Meanwhile, the AI industry needs more co-packaged optics and high-bandwidth optical interconnects to enable data to be moved across clusters of powerful computer chips without overheating. And in the defense and sensing industries, there’s a need for ultra-stable lasers to support navigation, radar systems and next-generation communications tools.\nThe existing laser manufacturing industry is ill-equipped to meet that demand. High-performance lasers are made up of extremely complex modules that have to be assembled by hand, and that requires expertise that’s in short supply. As such, lasers are slow to produce, and manufacturing operations struggle to scale.\nFor years, the laser systems industry has looked at silicon photonics as a possible solution. It’s a new technology that has already helped to enhance the economics of mass-manufacturing various other optical components.\nBut it faces a challenge when applied to lasers, because silicon cannot generate or amplify light efficiently on its own. To use silicon photonics in lasers, chipmakers rely on exotic materials such as indium phosphide, which requires highly specialized fabrication machinery that’s tricky to integrate into existing production lines.\nBeacon Photonics co-founder and Chief Executive Gordon Keeler said his startup has built a solution to this bottleneck. Instead of trying to force silicon to emit light or relying on fragile external components, it integrates rare-earth optical gain materials directly into ultra-low-loss silicon photonic circuits. […]",
-      "points": 0,
-      "comments_url": "",
-      "tags": [
-        "techmeme",
-        "techmeme-front-page"
-      ],
-      "kind": "news",
-      "boost": 0,
-      "upvotes": 0,
-      "who": "",
-      "coverage": [
-        "SiliconANGLE (a top story on Techmeme)",
-        "Beacon Photonics"
-      ],
-      "related": [
-        {
-          "source": "Beacon Photonics",
-          "title": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon",
-          "url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million"
-        }
-      ],
-      "score": 7.0
+      "score": 6.0
     }
   ],
   "recently_covered": [
@@ -514,17 +646,18 @@
     "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
     "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
     "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+    "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
     "Why dim software factories are the way forward",
     "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-    "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
     "[AINews] TRACE Act tracks Open Weights Downloads",
     "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
     "How US and Chinese LLMs Build on Each Other",
-    "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
     "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
     "🔥 The bad news years of artificial intelligence",
-    "Advice for new people in ML",
+    "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
     "The abc conjecture [pdf]",
     "The extended Riemann hypothesis",
     "I found re-used images in Alzheimer's papers",

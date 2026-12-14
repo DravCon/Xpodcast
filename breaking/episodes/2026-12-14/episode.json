@@ -1,12 +1,13 @@
 {
   "date": "2026-12-14",
-  "title": "Apple’s iPhone Multitasking Plans and Azure’s Storage Outage",
-  "summary": "Bloomberg reports that Apple is rethinking iPhone multitasking for iOS 28, while Microsoft says an Azure storage failure disrupted services across multiple regions. Also: Tracebit tests whether Tetris can distract AI agents, Anthropic’s CEO talks about why models are hard to predict, and new reporting on stalled US–China AI talks sits alongside fresh evidence of Blackwell use by Chinese AI labs.",
+  "version": 3,
+  "title": "Meta and Azure Outages, Korea’s Free AI",
+  "summary": "Meta says its apps are back after a widespread outage, and Microsoft says its Azure storage incident is resolved. Reuters reports that South Korea is rolling out free, state-backed AI services. China’s commerce ministry has also lifted restrictions on an ASML supplier, and two new research reports examine chip use and AI security.",
   "stories": [
     {
-      "headline": "iOS 28 could revamp iPhone multitasking, per report",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+      "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
     },
     {
       "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
@@ -14,103 +15,96 @@
       "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
     },
     {
-      "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
     },
     {
-      "headline": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
-      "source": "ET Tech (India)",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
-    },
-    {
-      "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+      "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
     },
     {
       "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
       "source": "Unemployment Labs",
       "url": "https://unemploymentlabs.com/checkpoint-forensics-2"
+    },
+    {
+      "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
     }
   ],
-  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-14/breaking-2026-12-14.mp3",
-  "bytes": 5594345,
-  "duration_s": 698.3,
-  "published_at": "2026-12-14T03:54:34.168872+00:00",
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-14/breaking-2026-12-14-v3.mp3",
+  "bytes": 5790285,
+  "duration_s": 722.7,
+  "published_at": "2026-12-14T10:48:21.624044+00:00",
   "writer": "openrouter:openai/gpt-6.2-sol",
   "tts": "kokoro",
   "chapters": [
     {
       "title": "Intro",
       "start_s": 0.0,
-      "end_s": 40.45,
+      "end_s": 40.29,
       "links": []
     },
     {
-      "title": "Apple rethinks iPhone multitasking",
-      "start_s": 40.45,
-      "end_s": 133.91,
+      "title": "Meta apps recover worldwide",
+      "start_s": 40.29,
+      "end_s": 143.19,
       "links": [
         {
-          "headline": "iOS 28 could revamp iPhone multitasking, per report",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"
+          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
         }
       ]
     },
     {
-      "title": "Azure storage outage ripples downstream",
-      "start_s": 133.91,
-      "end_s": 247.26,
+      "title": "Azure storage failure cascades",
+      "start_s": 143.19,
+      "end_s": 251.33,
       "links": [
         {
           "headline": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
           "source": "The Register",
           "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+        },
+        {
+          "headline": "Instagram, Facebook, WhatsApp Recovering From Global Outage",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage"
         }
       ]
     },
     {
-      "title": "Tetris distracts some AI agents",
-      "start_s": 247.26,
-      "end_s": 355.97,
+      "title": "South Korea rolls out free AI",
+      "start_s": 251.33,
+      "end_s": 354.22,
       "links": [
         {
-          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+          "headline": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
         }
       ]
     },
     {
-      "title": "Anthropic’s CEO on unpredictable models",
-      "start_s": 355.97,
-      "end_s": 455.7,
+      "title": "China delists an ASML supplier",
+      "start_s": 354.22,
+      "end_s": 463.36,
       "links": [
         {
-          "headline": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
-          "source": "ET Tech (India)",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms"
+          "headline": "China Lifts Sanctions on German Company in ASML Supply Chain",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain"
         }
       ]
     },
     {
-      "title": "US–China AI talks reportedly stall",
-      "start_s": 455.7,
-      "end_s": 560.43,
-      "links": [
-        {
-          "headline": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
-        }
-      ]
-    },
-    {
-      "title": "Blackwell traces in two more models",
-      "start_s": 560.43,
-      "end_s": 666.5,
+      "title": "Blackwell traces in Chinese models",
+      "start_s": 463.36,
+      "end_s": 576.91,
       "links": [
         {
           "headline": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai",
@@ -120,11 +114,22 @@
       ]
     },
     {
+      "title": "Tetris distracts AI security agents",
+      "start_s": 576.91,
+      "end_s": 690.2,
+      "links": [
+        {
+          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ]
+    },
+    {
       "title": "One thing to watch",
-      "start_s": 666.5,
-      "end_s": 698.27,
+      "start_s": 690.2,
+      "end_s": 722.75,
       "links": []
     }
-  ],
-  "version": 2
+  ]
 }
