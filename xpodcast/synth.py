@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import io
 import os
 import re
 from pathlib import Path
@@ -10,6 +11,7 @@ from typing import Any
 
 import numpy as np
 import requests
+import soundfile as sf
 
 from .common import CACHE_DIR, gemini_generate, log
 
@@ -153,11 +155,32 @@ GEMINI_STYLE = (
 )
 
 
+def _decode_audio(data: bytes, mime: str) -> np.ndarray:
+    """Gemini TTS returns raw 16-bit PCM at 24 kHz (older models) or a WAV file (3.8 and later)."""
+    if data[:4] == b"RIFF":
+        audio, rate = sf.read(io.BytesIO(data), dtype="float32")
+        if audio.ndim > 1:
+            audio = audio.mean(axis=1)
+        if rate != SAMPLE_RATE:  # resample to the rest of the pipeline's rate
+            n = int(len(audio) * SAMPLE_RATE / rate)
+            audio = np.interp(np.linspace(0, len(audio) - 1, n), np.arange(len(audio)), audio).astype(np.float32)
+        return audio
+    rate = int(re.search(r"rate=(\d+)", mime).group(1)) if re.search(r"rate=(\d+)", mime) else SAMPLE_RATE
+    pcm = np.frombuffer(data, dtype="<i2").astype(np.float32) / 32768.0
+    if rate != SAMPLE_RATE:
+        n = int(len(pcm) * SAMPLE_RATE / rate)
+        pcm = np.interp(np.linspace(0, len(pcm) - 1, n), np.arange(len(pcm)), pcm).astype(np.float32)
+    return pcm
+
+
 def synth_gemini(lines: list[dict], voices: dict[str, str], model: str, breaks: set[int] = frozenset(),
-                 max_chars: int = 3500) -> tuple[np.ndarray, list[float]]:
+                 max_chars: int = 3500, styles: dict[str, str] | None = None,
+                 structured: bool | None = None) -> tuple[np.ndarray, list[float]]:
     """Return the audio and start time of every line. Batches never cross a chapter break, so chapter
     times are exact; times of other lines inside a batch are estimated from their share of the text."""
     speakers = list(voices)
+    if structured is None:  # Gemini 3.8+ TTS takes speaker labels and style as metadata on each line
+        structured = bool(re.match(r"gemini-(3\.[89]|[4-9])", model))
 
     batches: list[list[tuple[int, str]]] = []
     cur: list[tuple[int, str]] = []
@@ -183,19 +206,30 @@ def synth_gemini(lines: list[dict], voices: dict[str, str], model: str, breaks: 
             pos += len(chime)
         else:
             chapter_start = None
-        prompt = GEMINI_STYLE.format(a=speakers[0], b=speakers[1]) + "\n\n" + "\n".join(r for _, r in batch)
-        body = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "responseModalities": ["AUDIO"],
-                "speechConfig": {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
-                    {"speaker": s, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voices[s]}}}
-                    for s in speakers
-                ]}},
-            },
-        }
-        part = gemini_generate(model, body, timeout=600)["candidates"][0]["content"]["parts"][0]["inlineData"]
-        pcm = np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768.0
+        speech_config = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": sp, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voices[sp]}}} for sp in speakers
+        ]}}
+        if structured:
+            body = {"contents": [{"parts": [
+                {"text": speakable(lines[i]["text"]),
+                 "speechMetadata": {"speaker": lines[i]["speaker"],
+                                    "style": (styles or {}).get(lines[i]["speaker"], "")}}
+                for i, _ in batch]}],
+                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech_config}}
+        else:
+            prompt = GEMINI_STYLE.format(a=speakers[0], b=speakers[1]) + "\n\n" + "\n".join(r for _, r in batch)
+            body = {"contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech_config}}
+        try:
+            resp = gemini_generate(model, body, timeout=600)
+        except RuntimeError as exc:
+            if structured or "speech_metadata" not in str(exc):
+                raise
+            structured = True  # newer models want each line as its own part, labelled with its speaker
+            log.info("  %s uses per-line speaker metadata; retrying batch %d", model, n)
+            return synth_gemini(lines, voices, model, breaks, max_chars, styles, structured=True)
+        part = resp["candidates"][0]["content"]["parts"][0]["inlineData"]
+        pcm = _decode_audio(base64.b64decode(part["data"]), part.get("mimeType", ""))
         total_chars = sum(len(r) for _, r in batch) or 1
         done = 0
         for k, (_, r) in enumerate(batch):
@@ -256,6 +290,12 @@ def tag_mp3(path: Path, title: str, album: str, chapters: list[dict[str, Any]]) 
     tags.save(path, v2_version=3)
 
 
+def host_styles(hosts: list[dict[str, Any]]) -> dict[str, str]:
+    """Delivery direction per host for Gemini 3.8+ TTS (`tts_style` in config, else a default)."""
+    return {h["name"]: h.get("tts_style") or "Natural, relaxed podcast conversation; real reactions; never sounds read."
+            for h in hosts}
+
+
 def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) -> dict[str, Any]:
     tcfg = config.get("tts", {})
     engine = os.environ.get("XPODCAST_TTS") or tcfg.get("engine", "kokoro")
@@ -273,7 +313,8 @@ def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) ->
     elif engine == "gemini":
         try:
             audio, starts = synth_gemini(script["lines"], {h["name"]: h["gemini_voice"] for h in hosts},
-                                         tcfg.get("gemini_model", "gemini-2.5-flash-preview-tts"), breaks)
+                                         tcfg.get("gemini_model", "gemini-2.5-flash-preview-tts"), breaks,
+                                         styles=host_styles(hosts))
         except Exception as exc:  # free-tier limits, retired model, etc. — never miss an episode
             log.warning("Gemini TTS failed (%s); falling back to Kokoro voices", exc)
             engine = "kokoro"

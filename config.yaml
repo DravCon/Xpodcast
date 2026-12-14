@@ -35,11 +35,13 @@ interests:
 
 hosts:
   - name: "Maya"
+    tts_style: "Warm, curious, upbeat podcast host talking with a friend. Genuine excitement on surprising bits, natural pace, light laughs; never sounds read."   # delivery direction for Gemini 3.8+ voices
     persona: "The anchor. Warm, curious and easily excited; explains why a story matters and gives context."
     kokoro_voice: "af_heart"
     kokoro_speed: 1.08
     gemini_voice: "Kore"
   - name: "Theo"
+    tts_style: "Dry, witty, slightly skeptical co-host. Relaxed and conversational, deadpan humour, thoughtful pauses; never sounds read."   # delivery direction for Gemini 3.8+ voices
     persona: "The skeptic engineer. Dry, witty, asks the hard follow-up, points out hype, trade-offs and what's actually new."
     kokoro_voice: "am_michael"
     kokoro_speed: 1.0

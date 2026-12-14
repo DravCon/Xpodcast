@@ -13,7 +13,7 @@ from typing import Any
 import requests
 
 from .common import EPISODES_DIR, log, read_json
-from .synth import SAMPLE_RATE, synth_gemini, to_mp3
+from .synth import SAMPLE_RATE, host_styles, synth_gemini, to_mp3
 
 MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -46,7 +46,7 @@ def run_samples(config: dict[str, Any], models: list[str], out_dir: Path) -> lis
     for model in models:
         path = out_dir / f"voice-{model}.mp3"
         try:
-            audio, _ = synth_gemini(lines, voices, model)
+            audio, _ = synth_gemini(lines, voices, model, styles=host_styles(config["hosts"][:2]))
             to_mp3(audio, path, config.get("tts", {}).get("mp3_bitrate_kbps", 64))
             results.append({"model": model, "ok": True, "seconds": round(len(audio) / SAMPLE_RATE), "path": path})
         except Exception as exc:

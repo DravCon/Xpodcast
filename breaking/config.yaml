@@ -49,11 +49,13 @@ exclude_titles: []
 
 hosts:
   - name: "Ava"
+    tts_style: "Crisp, energetic morning-news anchor, but warm and conversational with her co-host; clear emphasis on key facts."   # delivery direction for Gemini 3.8+ voices
     persona: "The anchor. Crisp newsroom energy: leads with the facts, keeps the pace up, and says clearly who is reporting what."
     kokoro_voice: "af_bella"
     kokoro_speed: 1.05
     gemini_voice: "Aoede"
   - name: "Leo"
+    tts_style: "Calm, sharp analyst; measured, conversational British delivery with a hint of dry humour."   # delivery direction for Gemini 3.8+ voices
     persona: "The analyst. Calm and sharp: explains why it matters and what happens next, separates confirmed facts from rumours, and spots the hype."
     kokoro_voice: "bm_george"   # British English voice
     kokoro_lang: "en-gb"
