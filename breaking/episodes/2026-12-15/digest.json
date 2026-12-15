@@ -1,0 +1,1320 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:34:44.501219+00:00",
+  "window_start": "2026-12-14T03:34:44.501219+00:00",
+  "candidates": 314,
+  "stories_considered": 220,
+  "items": [
+    {
+      "source": "The Verge",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "published": "2026-12-14T19:00:00+00:00",
+      "author": "Emma Roth",
+      "handle": "",
+      "text": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities.\nOpenAI claims ChatGPT will use your computer faster than you can with Skydive\nChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing.\nAnthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better.\nIn evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup.\nUnlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well.\nThe images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI. However, OpenAI may save a transcript of interactions with Skydive, a text-based summary of what’s on screen, or a record of Skydive’s actions, if built-in safeguards flag a potentially unsafe action, which it can block. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports.\nThough Skydive may be much faster than ChatGPT’s previous computer-controlling capabilities, OpenAI notes that it will still have to wait for apps and websites to respond, which may slow it down. OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users.",
+      "points": 1149,
+      "comments_url": "https://news.ycombinator.com/item?id=50895017",
+      "tags": [
+        "AI",
+        "Apps",
+        "News",
+        "OpenAI",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "The Decoder",
+        "Engadget",
+        "9to5Mac",
+        "SiliconANGLE",
+        "OpenAI",
+        "Hacker News (1149 points)",
+        "CNBC",
+        "VINnews",
+        "The Indian Express",
+        "Digital Trends",
+        "Business Insider",
+        "Unite.AI",
+        "VentureBeat",
+        "Blockchain.News",
+        "Decrypt",
+        "International Business Times",
+        "MacStories",
+        "iPhone in Canada",
+        "CNET",
+        "The Information",
+        "PYMNTS.com",
+        "TechRadar",
+        "iThinkDifferent",
+        "Windows Report",
+        "RuntimeWire",
+        "Inc",
+        "MacRumors",
+        "The Register",
+        "Al Jazeera",
+        "Bloomberg",
+        "Fast Company",
+        "Mashable",
+        "Hackster",
+        "PCMag",
+        "iClarified"
+      ],
+      "related": [
+        {
+          "source": "Axios (a top story on Techmeme)",
+          "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
+          "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+        },
+        {
+          "source": "OpenAI",
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "source": "CNBC",
+          "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+          "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
+        },
+        {
+          "source": "VINnews",
+          "title": "OpenAI Unveils Skydive, Letting Users Control Computers Through Voice Commands",
+          "url": "https://vinnews.com/2026/12/14/openai-unveils-skydive-letting-users-control-computers-through-voice-commands/"
+        },
+        {
+          "source": "The Indian Express",
+          "title": "Meet Skydive: OpenAI's new AI can take control of your computer and get things done",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/meet-skydive-openai-ai-agent-explained-11005976/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "OpenAI reveals Skydive, a new tool to let ChatGPT control your computer faster than a human",
+          "url": "https://www.digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human/"
+        },
+        {
+          "source": "Business Insider",
+          "title": "OpenAI's new product has more staffers working from home",
+          "url": "https://www.businessinsider.com/openai-skydive-office-work-remote-2026-12"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS",
+          "url": "https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/"
+        }
+      ],
+      "score": 31.5
+    },
+    {
+      "source": "Ars Technica",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "published": "2026-12-14T17:00:04+00:00",
+      "author": "Ryan Whitwam",
+      "handle": "",
+      "text": "Every AI provider has a couple of chatbot options, but agents are the next frontier of allegedly helpful AI. Meta has Muse, OpenAI has Dots, and now Google has the Gemini Agent. This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea.\nThis is something of a do-over for Google, which already tried to launch an agent earlier this year called Spark. However, that bot seemed fairly limited and was revamped into a \"Tasks\" header in the Gemini app a couple of months later. Google says that chat and tasks will eventually merge, and the AI will understand from context if you want it to do something. The Gemini Agent is influenced more by the agent products that have launched in the second half of 2026, with a focus on working across apps and multi-step operations.\nNone of these agent tools will work well without being plugged in to the services you already use, which is a big advantage for Gemini. Since this agent operates inside the Google bubble, it has access to all the Personal Intelligence connections that the rest of the Gemini app does.",
+      "points": 448,
+      "comments_url": "https://news.ycombinator.com/item?id=50893169",
+      "tags": [
+        "AI",
+        "Google",
+        "Artificial Intelligence",
+        "gemini",
+        "google"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wired (a top story on Techmeme)",
+        "TechCrunch",
+        "Ars Technica",
+        "Wired",
+        "The Decoder",
+        "Engadget",
+        "SiliconANGLE",
+        "Hacker News (448 points)",
+        "Google",
+        "Bloomberg",
+        "Android Police",
+        "CNBC",
+        "Wall Street Journal",
+        "Semafor",
+        "PYMNTS.com",
+        "Blockchain.News",
+        "WinBuzzer",
+        "Digital Trends",
+        "MobileSyrup",
+        "The Information",
+        "The Verge",
+        "Reuters",
+        "Droid Life",
+        "Yahoo Finance",
+        "Chrome Unboxed",
+        "iPhone in Canada",
+        "Thurrott",
+        "Pulse 2.0",
+        "How-To Geek",
+        "RuntimeWire",
+        "TestingCatalog AI News",
+        "MacRumors"
+      ],
+      "related": [
+        {
+          "source": "Wired (a top story on Techmeme)",
+          "title": "Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        },
+        {
+          "source": "Google",
+          "title": "Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/google-launches-gemini-ai-agent-to-compete-with-meta-openai"
+        },
+        {
+          "source": "Android Police",
+          "title": "Google's Gemini Agent finally brings everything together",
+          "url": "https://www.androidpolice.com/google-rolls-out-gemini-agent/"
+        },
+        {
+          "source": "CNBC",
+          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Google Unveils Redesigned Personal Agent for Gemini",
+          "url": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?st=CVyH9B&reflink=desktopwebshare_permalink"
+        },
+        {
+          "source": "Semafor",
+          "title": "Google takes on Meta's Muse with Gemini AI assistant",
+          "url": "https://www.semafor.com/article/12/14/2026/google-takes-on-metas-muse-with-gemini-ai-assistant"
+        }
+      ],
+      "score": 27.1
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "published": "2026-12-14T18:16:12+00:00",
+      "author": "Victoria Song",
+      "handle": "",
+      "text": "Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.\nApple is delaying Siri Recap and Live Rewind\nThe features were originally supposed to arrive this year.\n“We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,” Apple spokesperson Nikki Rothberg said in an official statement sent to The Verge. A newsroom post from Apple also confirms the features will be still be available in the developer and public betas.\nOriginally slated to arrive this year, Siri Recap and Live Rewind are part of a suite of features referred to as Audio Intelligence. Siri Recap generates AI summaries of your conversations, whereas Live Rewind can display a transcript of the last 15 seconds on the Apple Watch. Both are opt-in features and require the latest hardware, as Apple’s privacy measures rely on a secure exclave found only in the S11 chip. The features are intended to jog memories and help users stay more present. Apple took measures to strip attribution from Siri Recap summaries, as well as play a chime and show an animation for Live Rewind to signal intent. Audio files are also immediately deleted after processing.\nNevertheless, the features sparked privacy debates online and in media coverage following backlash to surveillance technology like Flock cameras and smart glasses. Another issue is that currently, the features have a number of issues. In The Verge’s testing, Siri Recap could mistake broadcast audio from TikToks as conversations worth summarizing. Meanwhile, Live Rewind’s audio chime and animation can be easy to miss in loud surroundings.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Apple",
+        "Gadgets",
+        "News",
+        "Privacy",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Verge (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "Engadget",
+        "9to5Mac",
+        "shared on Bluesky by tomwarren.co.uk",
+        "Six Colors",
+        "Information Age",
+        "MacRumors",
+        "Bloomberg Law",
+        "PCMag",
+        "USA Today",
+        "iClarified",
+        "iThinkDifferent",
+        "iPhone in Canada",
+        "The Shortcut",
+        "CNBC",
+        "AppleInsider",
+        "Daring Fireball",
+        "ZDNET",
+        "Wall Street Journal",
+        "Digital Trends",
+        "Appleosophy",
+        "CNET",
+        "Gizmodo",
+        "Inc.com",
+        "Apple",
+        "9to5Mac on YouTube",
+        "The Apple Post",
+        "OS X Daily",
+        "Redmond Pie",
+        "MobileSyrup",
+        "Cult of Mac",
+        "Forbes",
+        "zollotech on YouTube",
+        "Thurrott",
+        "iDrop News",
+        "RuntimeWire",
+        "Brandon Butch on YouTube",
+        "How-To Geek",
+        "BGR",
+        "Apple Support",
+        "The Eclectic Light Company"
+      ],
+      "related": [
+        {
+          "source": "Six Colors",
+          "title": "Apple releases 27.3 updates with a new Health app and more, but no Siri Recap",
+          "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+          "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
+        },
+        {
+          "source": "Information Age",
+          "title": "Apple delays controversial watch AI listening features",
+          "url": "https://ia.acs.org.au/article/2026/apple-delays-controversial-watch-ai-listening-features.html"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+          "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "Apple Delays Its Controversial Smartwatch AI Listening Features",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-delays-its-controversial-smartwatch-ai-listening-features"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "watchOS 27.3 available now for Apple Watch, here's what's new",
+          "url": "https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new/"
+        },
+        {
+          "source": "PCMag",
+          "title": "Apple Delays Controversial Siri Recap, Live Rewind Features for WatchOS",
+          "url": "https://www.pcmag.com/news/apple-delays-controversial-siri-recap-live-rewind-features-for-watchos"
+        },
+        {
+          "source": "USA Today",
+          "title": "Apple delays AI watch listening features indefinitely",
+          "url": "https://www.usatoday.com/story/tech/news/2026/12/14/apple-watch-ai-features-delayed/93234335007/"
+        }
+      ],
+      "score": 20.15
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video",
+      "published": "2026-12-14T21:47:34+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Oracle Corp. reported cloud growth that topped analysts’ estimates, suggesting the company is successfully delivering on massive data center projects for customers like OpenAI. Sales in the closely watched cloud infrastructure business more than doubled to $10 billion in the quarter, which ended Nov. 30, the company said Monday in a statement. We get reaction from Anurag Rana, Senior Tech Analyst for Bloomberg Intelligence. (Source: Bloomberg)\n\n[From CNBC (a top story on Techmeme)'s report on the same story]\nOracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period. The stock rose in extended trading.\nHere's how the company performed relative to LSEG's consensus of estimates:\n- Earnings per share: $2.04 adjusted vs. $1.89 expected\n- Revenue: $22.1 billion vs. $21.32 billion\nRevenue increased 38% in the fiscal second quarter from $16.06 billion a year earlier, according to a statement. Net income slid to $4.96 billion, or $1.58 per share, from $6.14 billion, or $2.10 per share a year ago. Adjusted earnings per share in the quarter benefited from a $2.7 billion pre-tax gain on the sale of Oracle's stake in chip company Ampere to SoftBank Group.\nFor the current period, Oracle called for annual revenue growth of 36% to 40%, which would equal sales of about $23.72 billion at the midpoint of the range, topping the $23.35 billion average analyst estimate, according to LSEG. The company is calling for adjusted earnings of $2.03 to $2.11 per share, while analysts on average expected earnings per share of $2.03.\nThe software vendor's growth has accelerated in the past couple years due to an aggressive push into artificial intelligence infrastructure. Oracle has been acquiring costly chips and systems from Nvidia and renting out capacity to model builders such as OpenAI and SpaceX. That buildout has eaten into Oracle's cash pile while forcing it to borrow money as interest rates rise. Debt now approaches $135 billion.\n\"I think it's a good time to be fully funded as a company in this space,\" Oracle finance chief Hilary Maxson said during a media briefing. With the exception of refinancing existing debt, the company does not intend to raise additional capital through fiscal 2030, she said.\nOracle said it had $24.4 in negative free cash flow in the quarter, but it sees an improvement soon, with negative $5 billion for the second half of fiscal 2027 In October, the company said its free cash flow will turn positive again in the second half of the 2028 fiscal year.\nCloud revenue in the quarter soared 80% from a year ago to $14.3 billion, driven by a jump of 146% in cloud infrastructure. Analysts expected cloud sales of $13.39 billion, according to StreetAccount.\nOracle is forecasting cloud revenue of between 75% and 81%, equaling revenue of about $15.8 billion. Analysts were expecting guidance of $15.21 billion, based on StreetAccount estimates. Oracle said that new cloud infrastructure contracts from Google, Meta and other customers totaled $42 billion in the quarter.\nManagement reported $638 billion in remaining performance obligations (RPO), or revenue that hasn't yet been recognized. That was down about 4% from $664 billion in the previous quarter, and was below the $691.83 billion consensus among analysts polled by StreetAccount.\nThe company said early delivery of data center capacity pulled related capital spending forward. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "TechCrunch",
+        "Bloomberg",
+        "Oracle",
+        "Nikkei Asia",
+        "SiliconANGLE",
+        "The Information",
+        "Seeking Alpha",
+        "Implicator.ai",
+        "New York Post",
+        "Dow Jones Newswires",
+        "Wall Street Journal",
+        "Yahoo Finance",
+        "Proactive",
+        "CTech",
+        "The Coin Republic"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Oracle reports Q2 revenue up 38% YoY to $22.1B and cloud revenue up 80% to $14.3B, both above est., and forecasts Q3 revenue above estimates",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "source": "Oracle",
+          "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Oracle thumbs its nose at AI bears, says it's ‘fully funded’ through 2030 for its AI build out",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Oracle replaces China-linked cloud deals as revenue surges 38%",
+          "url": "https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+          "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+        },
+        {
+          "source": "The Information",
+          "title": "Oracle Burned $24.4 Billion In November Quarter But Says the Trend Will Reverse",
+          "url": "https://www.theinformation.com/briefings/oracle-burned-24-4-billion-november-quarter-says-trend-will-reverse"
+        },
+        {
+          "source": "Seeking Alpha",
+          "title": "Oracle projects FY2027 revenue of $90B+ and raises non-GAAP EPS outlook to $8.10+ as it expects ~(-$5B) free cash flow in 2H FY2027",
+          "url": "https://seekingalpha.com/news/4682395-oracle-projects-fy2027-revenue-of-90b-and-raises-non-gaap-eps-outlook-to-8_10-plus-as-it"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Oracle's Cloud Boom Drains $24.4 Billion of Cash",
+          "url": "https://www.implicator.ai/oracle-reports-q2-revenue-up-38-yoy-22-1b-cloud-revenue-up/"
+        }
+      ],
+      "score": 18.2
+    },
+    {
+      "source": "The Register",
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "published": "2026-12-14T21:15:00+00:00",
+      "author": "Jessica Lyons",
+      "handle": "",
+      "text": "Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw.\nThe attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw, according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions.\nAs of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said.\nBritish cybersecurity company Infrawatch, which has also been tracking the attacks, said a Chinese-speaking intruder used ARTEX, an agentic framework that has become massively popular with miscreants looking to carry out autonomous intrusions, to compromise at least 80-internet-facing US government websites in under 13 hours. These reportedly included seven federal agencies, including three with national security responsibilities; three US federal courts; 10 state agencies; and 45 municipal government bodies.\nInfrawatch declined to identify the affected agencies.\nAccording to Israeli cybersecurity company Hudson Rock, which also discovered a server exposing webshell access records and other attack artifacts, the files repeatedly referenced NemesIIS, and covered 91 distinct URL hostnames, 90 of them ending in .gov. An additional exposed file contained 137 recorded endpoint checks, including 57 short responses that show a Windows execution identity.\n“The clearest view of the apparent victim population comes from the 44 hostnames with a Windows identity in the retained responses,” Hudson Rock wrote on Friday. “Forty-three end in .gov; the remaining hostname belongs to an apparent foreign-ministry namespace.”\nLocal governments accounted for 32 of the 44 hostnames, the report added.\nBy Monday, Hudson Rock also uncovered exploitation attempts that appeared to target Indian government infrastructure, and disclosed those details to government officials, according to Hudson Rock CTO Alon Gal.\nWhen asked which US government agencies appeared in the attack server, Gal told The Register on Monday that Hudson Rock’s “recovered records contain particularly strong execution evidence for the Patent Office, National Park Service, and Mississippi Department of Health.\"\nGal also told us that Hudson Rock also found historical access records associated with the Department of Energy, Oak Ridge National Laboratory, and the Nevada National Security Site, a DOE complex that serves as a high-hazard testing and national security facility. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "cyber-crime"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Politico (a top story on Techmeme)",
+        "The Register",
+        "ET Tech (India)",
+        "Reuters",
+        "CNET",
+        "Business Standard",
+        "Mercury News",
+        "Legal Insurrection",
+        "Security Affairs",
+        "Inc",
+        "Insurance Business",
+        "The Daily Caller",
+        "Seoul Economic Daily"
+      ],
+      "related": [
+        {
+          "source": "Politico (a top story on Techmeme)",
+          "title": "Researchers: hackers used a Microsoft .NET flaw to target 80+ federal, state, and municipal government agencies in recent days, including NASA, DOE, and USPTO",
+          "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+        },
+        {
+          "source": "Reuters",
+          "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+          "url": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/"
+        },
+        {
+          "source": "CNET",
+          "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
+          "url": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/"
+        },
+        {
+          "source": "Business Standard",
+          "title": "Hackers exploit Microsoft software flaw to target US govt agencies",
+          "url": "https://www.business-standard.com/technology/tech-news/hackers-exploit-microsoft-software-flaw-to-target-us-govt-agencies-126121500089_1.html"
+        },
+        {
+          "source": "Mercury News",
+          "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+          "url": "https://www.mercurynews.com/2026/12/14/cyberattacks-government-agencies/"
+        },
+        {
+          "source": "Legal Insurrection",
+          "title": "Suspected Chinese Hackers Target NASA in Sweeping AI-Powered Cyberattack",
+          "url": "https://legalinsurrection.com/2026/12/suspected-chinese-hackers-target-nasa-in-sweeping-ai-powered-cyberattack/"
+        },
+        {
+          "source": "Security Affairs",
+          "title": "Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department",
+          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+        },
+        {
+          "source": "Inc",
+          "title": "Hackers Are Exploiting a Microsoft Flaw at ‘Unprecedented’ Speed. NASA Is One of More Than 80 Victims",
+          "url": "https://www.inc.com/chloe-aiello/hackers-are-exploiting-a-microsoft-flaw-at-unprecedented-speed-nasa-is-one-of-more-than-80-victims/91451222"
+        }
+      ],
+      "score": 16.8
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Claude has a clever new trick for your iPhone Home Screen",
+      "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+      "published": "2026-12-14T17:58:12+00:00",
+      "author": "Zac Hall",
+      "handle": "",
+      "text": "Anthropic has a new way to customize your iPhone and iPad Home Screen. You can now describe a widget to Claude and have the AI chatbot make it for you.\nMake your own iPhone widgets with Claude\nSay you want a widget that shows your next meeting, what you need to know going into it, and a button to join. Now you can just ask Claude.\nPrefer something a little less work-related? One of Anthropic’s examples is a retro scoreboard for tracking pickleball wins and losses.\nWidgets can pull information from an app you connect to Claude or websites you approve. You can also ask Claude to make changes to how your widget looks.\nAnthropic says widgets typically refresh every 15 to 60 minutes, even when the app is closed. Requests to Claude count toward your usage limits.\nCustom widgets follow the launch of Claude for Apple Watch and Claude Duet for CarPlay earlier this month.\nThe feature is available in beta for Pro, Max, and Ultra subscribers running iOS 26.4 or later. Android is also supported.\nRelated Claude Stories:\n- Anthropic just gave Claude users a new way to make Mac apps\n- Anthropic launches Explore for sharing Claude creations, claim your username\n- Anthropic upgrades Claude with new Personal Finance feature\nDo more with your Apple products\nAirPods 5 | Apple’s newest wireless headphones\nApple AirTag 2 | Add Find My tracking to keys, bags, bikes, more\nAirPods Pro 3 | Apple’s best wireless headphones",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Claude (a top story on Techmeme)",
+        "Engadget",
+        "9to5Mac",
+        "MacRumors",
+        "Android Police",
+        "iClarified",
+        "iPhone in Canada",
+        "SammyGuru",
+        "Mashable",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "Claude (a top story on Techmeme)",
+          "title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans",
+          "url": "https://claude.com/resources/articles/make-widgets"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
+          "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+        },
+        {
+          "source": "Android Police",
+          "title": "2026 was the year I finally stopped typing on my Android phone",
+          "url": "https://www.androidpolice.com/2026-year-i-finally-stopped-typing-android-phone/"
+        },
+        {
+          "source": "iClarified",
+          "title": "Claude Can Now Build Custom iPhone and iPad Home Screen Widgets [Video]",
+          "url": "https://www.iclarified.com/104442/claude-can-now-build-custom-iphone-and-ipad-home-screen-widgets-video"
+        },
+        {
+          "source": "iPhone in Canada",
+          "title": "Claude Can Now Build Custom Widgets for Your iPhone",
+          "url": "https://www.iphoneincanada.ca/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+        },
+        {
+          "source": "Engadget",
+          "title": "Claude can build widgets for iOS and Android devices",
+          "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/"
+        },
+        {
+          "source": "SammyGuru",
+          "title": "You Can Now Ask Claude to Build Widgets for Your Galaxy Phone",
+          "url": "https://sammyguru.com/claude-custom-home-screen-widgets-android-galaxy/"
+        },
+        {
+          "source": "Mashable",
+          "title": "You can now use Claude to make custom iPhone widgets",
+          "url": "https://mashable.com/tech/claude-custom-iphone-widgets"
+        }
+      ],
+      "score": 15.6
+    },
+    {
+      "source": "The Decoder",
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "published": "2026-12-14T16:07:19+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control\nDeepseek has released an update to its open-weight V4.1-Flash model. Parallel tool calls are designed to help it finish tasks much faster, and some benchmarks show big gains.\nDeepseek says the new model is available now on the web, in the app, and through the API. According to the model card on Hugging Face, the release builds on Deepseek-V4.1-Flash and Deepseek-V4.1-Flash-1017. The weights are available on Hugging Face and ModelScope. Both the repository and the weights are released under the MIT license.\nBenchmark scores jump, but Deepseek still trails Western frontier models\nThe main change is speed. Deepseek says the model can call several tools at once instead of one after another, which should cut down on intermediate steps and wait times. The company says the model's total output is about the same length as its predecessor's.\nDeepseek puts the model's overall performance on par with open-source models many times its size, but acknowledges that it still trails comparable proprietary models. The gap is significant, all the more so because Deepseek's update came relatively late this time, and OpenAI and Anthropic are already gearing up for a new generation of midrange models. With earlier releases, Deepseek narrowed the gap more quickly. Could US restrictions targeting China already be having an effect?\n| Benchmark | DS-V4.1-Flash-1214 | DS-V4.1-Flash-1017 | Minimax M4 | Kimi K3.1 Pro | GPT 6.2 Sol | Claude Opus 5.5 | \n|---|---|---|---|---|---|---|\n| Terminal-Bench 4.1 | 61,1 | 39,2 | 56,6 | 68,2 | 61,5 | 66,4 | \n| Terminal-Bench Science 0.1 | 46,5 | 11,3 | 42,9 | 38,1 | 67,1 | 63,3 | \n| SWE-sweep | 13,1 | 4,9 | 3,9 | 2,9 | 11,6 | 10,1 | \n| OSWorld V2.1 | 83,3 | 74,9 | 80,0 | 79,6 | 75,5 | 87,2 | \n| THU-ResearchMath* | 65,7 | 42,7 | 44,3 | 53,9 | 86,2 | 81,3 | \n* A private Tsinghua University benchmark with 65 research-level math problems.\nAccording to the model card, Deepseek used Claude Code as the harness for its agentic coding evaluations. The company also reports better results in much less time on coding tasks (DeepSWE v1.1) and longer-running tasks (Terminal-Bench 4.1).\nDeepseek targets longer computer tasks, 3D reconstruction, and self-improvement\nIn its announcement, Deepseek says V4.1-Flash-1214 is much better at controlling a computer over longer periods. With a suitable agent framework, the necessary permissions, and clear instructions, the company says the model can read the screen, operate the computer in the background, and complete complex tasks. Deepseek refers users to a setup guide.\nFor 3D vibe coding, Deepseek says the model can recreate complex, moving scenes from video with just a few references.\nDeepseek also says the model is getting better at two skills it needs for its own training: kernel development and framework design. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and China",
+        "AI in China",
+        "China",
+        "Deepseek"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Interconnects AI (a top story on Techmeme)",
+        "The Decoder",
+        "shared on Bluesky by natolambert.bsky.social",
+        "Hugging Face",
+        "Seoul Economic Daily",
+        "Axios",
+        "TestingCatalog AI News",
+        "Implicator.ai",
+        "The New Stack",
+        "ZeroHedge News",
+        "The Register"
+      ],
+      "related": [
+        {
+          "source": "Interconnects AI (a top story on Techmeme)",
+          "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an update that narrows the gap with top closed models in coding and shows steady progress on internal RSI tasks",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+        },
+        {
+          "source": "Hugging Face",
+          "title": "DeepSeek-V4.1-Flash-1214 … Across our benchmarks, DeepSeek-V4.1-Flash-1214 achieves overall performance …",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "DeepSeek Trains Top Model With Nvidia and Huawei Chips",
+          "url": "https://en.sedaily.com/world/2026/12/15/deepseek-trains-top-model-with-nvidia-and-huawei-chips"
+        },
+        {
+          "source": "Axios",
+          "title": "Wall Street bets on Anthropic widening its AI lead",
+          "url": "https://www.axios.com/2026/12/14/anthropic-wall-street-analyst"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+          "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "DeepSeek Mixes Huawei Chips Into Its Training Run",
+          "url": "https://www.implicator.ai/deepseek-huawei-ascend-nvidia-training-v4-1-flash/"
+        },
+        {
+          "source": "The New Stack",
+          "title": "DeepSeek's cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+          "url": "https://thenewstack.io/deepseek-flash-parallel-calls/"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "Recursive Learning? On Huawei Chips? Hidden Bombshell In DeepSeek's New Model",
+          "url": "https://www.zerohedge.com/ai/recursive-learning-huawei-chips-hidden-bombshell-deepseeks-new-model"
+        }
+      ],
+      "score": 14.55
+    },
+    {
+      "source": "404 Media",
+      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+      "published": "2026-12-14T15:51:10+00:00",
+      "author": "Jason Koebler",
+      "handle": "",
+      "text": "Newly unsealed court documents show how Meta made an emergency pivot from using torrented books and journal articles to train its AI models to trying to scan and destroy at least 3 million books at a “supersite” in Texas in what it described to executives as “October Max Surge” on its book scanning program last year. The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, telling executives that it had “maxed out” what the commercial book scanning industry was capable of doing and proposed doing much of this in-house.\nThe unsealed court documents give the clearest and most substantial explanation for why AI companies are buying books en masse, how they are doing it, and what the implications of it are for book sellers and scanning companies. Details of Meta’s “Project Vellum” book scanning project were first reported by Politico earlier Monday, but 404 Media has obtained the relevant court documents and is making them available to the public.\nAccording to an internal Meta presentation, the reason it did this was simple. In a copyright lawsuit against Anthropic, a judge had determined that pirating books for the purposes of AI training might be illegal, but the same court decision had suggested that buying and scanning books to train AI was legal. The full implications of that decision are now becoming clear: That judge’s decision has started an arms race in which millions of books are being acquired and destroyed by the world’s largest companies.\n“Training on books from piracy sites: Not okay,” a presentation slide called “Why Book Scanning?” reads. “Buying a book, cutting off the spine, scanning pages: Fine.”\nThe same slide says that “we have decided that we will no longer use Unsafe book datasets.” A separate presentation for Meta executives including Mark Zuckerberg says that deleting unsafe book datasets from its AI models (which included books taken from Anna’s Archive and LibGen, two huge pirate repositories of books) would make its AI models much worse: “The plan of record is to stop using all \"impacted book datasets\" effective immediately. This would mean that we lose the vast majority of our book data (~6.SM books), and nearly all high-quality STEM data,” the executive presentation reads. “We know that losing this data results in regressions across all major STEM and reasoning benchmarks. We have done three different ablations that consistently show regressions across these areas. We also expect regressions in other harder to quantify areas like language summarization and overall long-context coherence.”\n“In general, we have a lot less data than all of our competitors,” it adds. “We have indications that overall volume matters as well,” adding that 3 million books would be better than having 1.5 million books.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Meta",
+        "AI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Politico (a top story on Techmeme)",
+        "404 Media",
+        "The Register",
+        "Engadget",
+        "The Verge",
+        "CNET",
+        "Tubefilter",
+        "WinBuzzer",
+        "Digital Trends",
+        "Mashable"
+      ],
+      "related": [
+        {
+          "source": "Politico (a top story on Techmeme)",
+          "title": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI",
+          "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors"
+        },
+        {
+          "source": "The Verge",
+          "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "source": "CNET",
+          "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
+          "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/"
+        },
+        {
+          "source": "Tubefilter",
+          "title": "Meta allegedly planned to cut up millions of books for AI training",
+          "url": "https://www.tubefilter.com/2026/12/14/meta-project-vellum-books-for-ai-training/"
+        },
+        {
+          "source": "The Register",
+          "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+        },
+        {
+          "source": "WinBuzzer",
+          "title": "How Meta Turned Millions of Scanned Books Into AI Training Data",
+          "url": "https://winbuzzer.com/2026/12/15/how-meta-turned-printed-books-into-ai-training-data-xcxwbn/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Meta leak reveals plans to destroy millions of books for AI training at a scale that shook the global supply of scanners",
+          "url": "https://www.digitaltrends.com/cool-tech/meta-leak-reveals-plans-to-destroy-millions-of-books-for-ai-training-at-a-scale-that-shook-the-global-supply-of-scanners/"
+        },
+        {
+          "source": "Mashable",
+          "title": "Project Vellum was Meta's plan to buy and destroy 20 million books, report says",
+          "url": "https://mashable.com/tech/meta-project-vellum-book-buying-scanning-destruction"
+        }
+      ],
+      "score": 14.5
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
+      "published": "2026-12-14T17:00:00+00:00",
+      "author": "Alex Wickham",
+      "handle": "",
+      "text": "Prime Minister Andy Burnham called on world leaders to embrace guardrails for artificial intelligence as he warned that a dangerous incident involving the technology could be as little as “weeks away.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Washington Examiner (a top story on Techmeme)",
+        "Bloomberg",
+        "South China Morning Post",
+        "Reuters",
+        "Politico",
+        "Fox News",
+        "New York Times",
+        "Breitbart",
+        "USA Today",
+        "Forbes"
+      ],
+      "related": [
+        {
+          "source": "Washington Examiner (a top story on Techmeme)",
+          "title": "Source: Jensen Huang was invited to a dinner with President Trump on Monday at the G20 summit, but could not attend due to business",
+          "url": "https://www.washingtonexaminer.com/news/business/4833595/jensen-huang-excluded-mar-a-lago-g20-dinner-guest-list/"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nvidia CEO Jensen Huang skips Trump's Mar-a-Lago G20 dinner amid China export scrutiny",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump invites tech CEOs to G20 dinner but Jensen Huang will not attend, source says",
+          "url": "https://www.reuters.com/technology/trump-invites-tech-ceos-g20-dinner-jensen-huang-will-not-attend-source-says-2026-12-14/"
+        },
+        {
+          "source": "Politico",
+          "title": "Jensen Huang pulls out of Trump's G20 gathering",
+          "url": "https://www.politico.com/news/2026/12/14/jensen-huang-pulled-out-of-trumps-g20-gathering-at-the-last-minute-01210064"
+        },
+        {
+          "source": "Fox News",
+          "title": "Trump's Mar-a-Lago power dinner draws tech's biggest names, but one titan is notably absent",
+          "url": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent"
+        },
+        {
+          "source": "New York Times",
+          "title": "Nvidia Leader Won't Be Among the Billionaires at the G20 Dinner",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/billionaires-will-gather-at-trumps-mar-a-lago-g20-dinner.html"
+        },
+        {
+          "source": "Breitbart",
+          "title": "Report: Jensen Huang Skips Trump G20 Summit, Stays at California Office",
+          "url": "https://www.breitbart.com/politics/2026/12/14/jensen-huang-skips-trump-g20-summit-stays-california-office/"
+        },
+        {
+          "source": "USA Today",
+          "title": "Jensen Huang will not attend G20 dinner despite White House invite",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/14/jensen-huang-g20-dinner-white-house-mar-a-lago/93236268007/"
+        }
+      ],
+      "score": 14.2
+    },
+    {
+      "source": "Engadget",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "published": "2026-12-15T02:44:35+00:00",
+      "author": "staff@engadget.com (Mariella Moon)",
+      "handle": "",
+      "text": "UK orders Meta to open WhatsApp to third-party AI agents\nThe Competition and Markets Authority is investigating Meta over potential violations.\nThe UK's Competition and Markets Authority (CMA) has ordered Meta to allow AI agents other than Muse to operate on WhatsApp in the region, while it assesses whether the company violated competition rules. It's an interim measure the regulator is imposing on the company after launching an antitrust investigation against it earlier this month.\nIn its announcement, the CMA explained that its probe will focus on looking into whether Meta abused its dominant position by blocking third-party AI chatbots from being able to access WhatsApp and interact with their users through the messaging application. Since Meta's own Muse is \"readily accessible\" on the app, the CMA says it's concerned that the company is \"limiting the ability of UK users to choose which AI agents to use.\"\nFurther, the inability of Muse's rivals to access the biggest chat app in the world \"risks hindering the creation and growth of a competitive market for AI agents at a critical moment of launch and adoption,\" the regulator wrote. Giving developers the chance to compete with Muse could lead to improvements in AI services as a whole.\nThe UK regulator will gather evidence to determine if Meta broke any competition laws and will publish updates on its website. Similarly, Meta had to stop blocking rival AI chatbots on WhatsApp in the European Union back in June. The European Commission ordered the company to open the chat app to other AI agents in the bloc, as well, while it investigated Meta over potential antitrust violations.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Engadget",
+        "GOV.UK",
+        "Bloomberg",
+        "The Next Web",
+        "Anadolu Ajansı Güncel Haberler",
+        "CNBC",
+        "Telegraph",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app",
+          "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
+        },
+        {
+          "source": "GOV.UK",
+          "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Meta Ordered to Allow AI Rivals Access to WhatsApp by UK",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/meta-ordered-to-allow-ai-rivals-access-to-whatsapp-by-uk"
+        },
+        {
+          "source": "The Next Web",
+          "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+        },
+        {
+          "source": "Anadolu Ajansı Güncel Haberler",
+          "title": "UK competition watchdog orders Meta to keep rival AI agents on WhatsApp",
+          "url": "https://www.aa.com.tr/en/europe/uk-competition-watchdog-orders-meta-to-keep-rival-ai-agents-on-whatsapp/4159234"
+        },
+        {
+          "source": "CNBC",
+          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        },
+        {
+          "source": "Telegraph",
+          "title": "Meta's AI rivals get access to WhatsApp",
+          "url": "https://www.telegraph.co.uk/business/2026/12/14/metas-ai-rivals-get-access-to-whatsapp/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "UK regulator orders Meta to keep WhatsApp open to rival AI agents during probe",
+          "url": "https://runtimewire.com/article/uk-regulator-orders-meta-to-keep-whatsapp-open-to-rival-ai-agents-during-probe"
+        }
+      ],
+      "score": 13.0
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+      "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
+      "published": "2026-12-14T16:40:00+00:00",
+      "author": "Greg Otto",
+      "handle": "",
+      "text": "Akira ransomware gang’s infrastructure seized in 12-country crackdown\nPolice from 12 countries have carried out a law enforcement operation against the ransomware group Akira, arresting one person in Romania, and seizing or shutting down more than 300 servers and web domains.\nEuropol and Eurojust, two European Union agencies, led the operation. Ten other agencies, including the FBI and Department of Justice, also participated.\nAs of September 2025, Akira claimed more than $244 million in ransomware proceeds. The group primarily targets small- and medium-sized businesses, with many victims impacted in the manufacturing, education, IT, health care, financial and agriculture sectors.\nMembers of the financially motivated group, which initially appeared in March 2023, are associated with other threat groups, including Storm-1567, Howling Scorpius, Punk Spider, Gold Sahara, and may have connections with the disbanded Conti ransomware group, officials said. Akira uses a double-extortion model, encrypting systems after stealing data to amplify pressure on victims.\nA Europol release says the suspect arrested in Romania built and ran Akira’s bulletproof hosting service, which spanned over hundreds of servers in 25 countries worldwide. Investigators copied more than 750 servers, seized more than 3 million euros in cryptocurrency and traditional currency, and collected logs, wallets and messages as evidence.\n““The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” said Brett Leatherman, operations director of the FBI’s Cyber Branch. “Operation Dystopia shows that when international partners work together, we can impose real cost on cyber criminals.”\nThe investigation also tied Akira to other known gangs. Members and methods overlap with Conti, Karakurt and Schoolboys, all linked to a Russian-speaking hacking network called Wizard Spider.\nPrivate companies, including Bitdefender, Intel 471, Group-IB and Qintel, shared intelligence through a pilot program pairing security experts with police analysts.\n“The takedown of Akira’s ransomware operation is a major win for defenders, and we commend law enforcement and everyone involved,” said Alexandru Nicola Stoica, a senior threat researcher with Bitdefender DracoTeam. “This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CyberScoop (a top story on Techmeme)",
+        "Europol",
+        "US Department of Justice",
+        "Reuters",
+        "BleepingComputer",
+        "Cybersecurity Dive",
+        "Eurojust",
+        "NewsMax.com",
+        "Cyber Security News",
+        "The Daily Hodl",
+        "Infosecurity",
+        "Security Affairs",
+        "crypto.news",
+        "ABC17NEWS",
+        "CircleID",
+        "Hackread",
+        "The Register",
+        "Help Net Security"
+      ],
+      "related": [
+        {
+          "source": "Europol",
+          "title": "Ransomware group ‘Akira’ targeted in global operation",
+          "url": "https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation"
+        },
+        {
+          "source": "US Department of Justice",
+          "title": "U.S. and Foreign Partners Disrupt One of the World's Largest Ransomware Networks",
+          "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+        },
+        {
+          "source": "Reuters",
+          "title": "International police operation disrupts Akira ransomware network, UK police say",
+          "url": "https://www.reuters.com/legal/government/international-police-operation-disrupts-akira-ransomware-network-uk-police-say-2026-12-14/"
+        },
+        {
+          "source": "BleepingComputer",
+          "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        },
+        {
+          "source": "Cybersecurity Dive",
+          "title": "Akira ransomware group disrupted in global sweeping crackdown",
+          "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/"
+        },
+        {
+          "source": "Eurojust",
+          "title": "Targeted action against Akira: a global ransomware threat",
+          "url": "https://www.eurojust.europa.eu/news/targeted-action-against-akira-global-ransomware-threat"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "US, Allies Strike Major Ransomware Network",
+          "url": "https://www.newsmax.com/newsfront/doj-akira-ransomware/2026/12/14/id/1279495/"
+        },
+        {
+          "source": "Cyber Security News",
+          "title": "Authorities Disrupt 300+ Servers and Domains Used by Akira Ransomware Operators",
+          "url": "https://cybersecuritynews.com/authorities-disrupt-300-servers/"
+        }
+      ],
+      "score": 12.2
+    },
+    {
+      "source": "The Verge",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "published": "2026-12-14T23:29:12+00:00",
+      "author": "Emma Roth",
+      "handle": "",
+      "text": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) lacks the authority to impose the rule, which would override state gambling laws.\nState AGs sue to block federal rule governing sports betting on prediction markets\nThe CFTC’s new framework would override state gambling laws.\nFinalized earlier this month, the CFTC’s rule creates a framework for the agency to determine whether a particular event contract goes against the public interest — a change that would open the door to sports betting on prediction markets nationwide.\n“Betting money on sports is gambling, regardless of whether it happens in a casino or on a prediction market,” New York Attorney General Letitia James writes on X, adding that the rule “would allow sports betting through prediction markets, violating state gambling laws.” In response to James, Kalshi general counsel Yaakov Roth says he “fully agree[s] on the implications of this recent CFTC rule,” adding that it’s a “game-changer” for prediction markets.\nThough several states have tried to regulate prediction markets, the CFTC has filed lawsuits to stop their attempts, claiming it has “exclusive jurisdiction” over them.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News",
+        "Policy",
+        "Politics",
+        "Regulation",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNN (a top story on Techmeme)",
+        "The Verge",
+        "Reuters",
+        "CoinDesk",
+        "Bloomberg Law",
+        "Wisconsin Examiner",
+        "Washington Examiner",
+        "The Washington Sun",
+        "Cointelegraph",
+        "CNBC"
+      ],
+      "related": [
+        {
+          "source": "CNN (a top story on Techmeme)",
+          "title": "A bipartisan coalition of 24 states, led by Ohio and New York, sues the CFTC, claiming its new prediction market rules unlawfully permit sports betting",
+          "url": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans"
+        },
+        {
+          "source": "Reuters",
+          "title": "US states sue to block new federal rule governing prediction markets",
+          "url": "https://www.reuters.com/world/us-states-sue-block-new-federal-rule-governing-prediction-markets-2026-12-14/"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Twenty-four U.S. states sue CFTC over prediction markets ‘public interest’ rule",
+          "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting"
+        },
+        {
+          "source": "Wisconsin Examiner",
+          "title": "Wisconsin, 23 other states sue to block federal rule they say undermines anti-gambling laws",
+          "url": "https://wisconsinexaminer.com/2026/12/14/wisconsin-23-other-states-sue-to-block-federal-rule-they-say-undermines-anti-gambling-laws/"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Red and blue states unite to sue Trump administration over prediction market rules",
+          "url": "https://www.washingtonexaminer.com/news/justice/4834272/red-blue-states-trump-lawsuit-prediction-market-rules/"
+        },
+        {
+          "source": "The Washington Sun",
+          "title": "12 Republican-Led States Join Coalition Suing Trump Administration Over Prediction Markets",
+          "url": "https://www.washingtonsun.com/legal/republican-attorneys-general-sue-feds-prediction-markets-kalshi-polymarket"
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "US states sue to block CFTC's new prediction market rule",
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
+        }
+      ],
+      "score": 12.2
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Perplexity CEO Aravind Srinivas says the AI search startup closed a round “with substantial backing” from Nvidia at a $35B valuation, up from $20B in August",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+      "published": "2026-12-14T17:20:00+00:00",
+      "author": "Micah Barkley",
+      "handle": "",
+      "text": "Perplexity, an artificial intelligence search startup, has raised a new round of funding at a $35 billion valuation …\n\n[From SiliconANGLE's report on the same story]\nPerplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation\nThe artificial intelligence search engine Perplexity AI Inc.’s bold bet on autonomous agents appears to be paying off, as the company revealed a bumper funding round today and some impressive revenue numbers too.\nIn a post that was shared on X and LinkedIn, Perplexity Chief Executive Aravind Srinivas (pictured) said the startup had recently closed on a round that saw “substantial backing from Nvidia,” which brings its valuation to a cool $35 billion. He did not mention the size of the round, nor did he disclose how big a stake Nvidia Corp. has taken in the company.\nNonetheless, it’s a big deal for Perplexity, which last raised $200 million at a $20 billion valuation in September 2025, as it points to the growing traction not only of its core AI search engine, but also its recent bets on AI agents such as Portable Computer, which runs locally on user’s personal desktops.\nPerplexity already had a close relationship with Nvidia prior to this announcement. The company is notable for post-training its AI agents to perform business-related tasks, and several of them are powered by Nvidia’s open-weight Nemotron models. In fact, earlier this month, Nvidia named Perplexity one of its launch partners for Nemotron 4, alongside companies such as Mistral AI, BaseTenLabs Inc. and Naver Inc.\nAt the time, Nvidia explained that these partners are all contributing various tools, datasets and training environments for AI agents. Perplexity hasn’t explicitly said what it’s providing to Nvidia, though.\nNonetheless, it’s easy to see why Nvidia is interested in Perplexity, for it can potentially become one of Nemotron’s biggest users.\nUnlike frontier labs like Anthropic PBC and OpenAI Group PBC, Perplexity doesn’t develop its own foundation models. It simply takes third-party models from other providers and fine-tunes them for its own needs.\nFor instance, its core search experience is powered by a model called Sonar, which is based on Meta Platforms Inc.’s Llama. Perplexity has also released a customized version of DeepSeek Ltd.’s models, stripping out the Chinese censorship controls found in the original versions.\nFor its part, Nvidia has been promoting open-weight models for quite some time, investing in dozens of companies that either develop or make use of them. Notably, in September, it announced it’s going to buy the open-source model hosting platform Hugging Face Inc. for $12.9 billion, promising it will remain open to all kinds of models and computer chips. It’s a logical bet that the more powerful open-weights models there are, the more enterprises will be willing to consider running them themselves, likely on Nvidia’s compute hardware.\nSrinivas announced the latest round alongside some impressive numbers that reveal a healthy business. He said Perplexity has benefited greatly from its pivot to autonomous enterprise work. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechCrunch",
+        "SiliconANGLE",
+        "PYMNTS.com",
+        "San Francisco Business Times"
+      ],
+      "related": [
+        {
+          "source": "SiliconANGLE",
+          "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
+          "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Perplexity Secures $35 Billion Valuation as It Pivots to Enterprise Work Agents",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        },
+        {
+          "source": "San Francisco Business Times",
+          "title": "Daily Digest: Pacific Heights home sells $5.5 million above asking, Perplexity vaults valuation to $35 billion",
+          "url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/14/sfbt-digest-monday-2682-broadway-perplexity.html?page=all"
+        }
+      ],
+      "score": 11.8
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Disney partners with TikTok to add curated, fan-created TikTok videos to Disney+'s short-form feed Verts, starting with the upcoming Avengers: Doomsday movie",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "published": "2026-12-14T19:00:00+00:00",
+      "author": "Sarah Perez",
+      "handle": "",
+      "text": "TikTok content is coming to Disney’s streaming service, Disney+, later this week through the partnership between the two media companies announced earlier this year. Under the deal, a selection of curated, fan-created videos will appear on both TikTok and the streaming service’s short-form video content feed, dubbed “Verts.”\nDisney says the first set of videos will focus on the upcoming Marvel movie, “Avengers: Doomsday,” which hits theaters on December 18.\nMedia companies have been using social media platforms for years to market their films and TV shows, both directly and through creator partnerships. However, the TikTok-Disney partnership is focused on more direct collaboration between the influencers who can make or break a new movie or show.\nThis arrangement could help Disney get the word out about a new movie like “Avengers: Doomsday,” but it could also contribute to a social media ecosystem where Disney-focused creators are producing promotional content, rather than offering more unvarnished thoughts or critical reviews.\nFor participating creators, there’s a benefit to the arrangement, of course — the TikTok on Disney+ videos will be discoverable in the Verts section of Disney’s mobile app, giving them a new way to reach audiences.\nIn addition, Disney will invite select creators to its Disney Creator Ambassador Program, also run in partnership with TikTok. Participants will gain access to exclusive events and other career-development resources.\nThe TikTok partnership is just one aspect of Disney’s broader move to make its streaming app more than just a hub to watch movies and shows. The company is also using it to help fans connect with upcoming Disney films and features through podcasts, behind-the-scenes content, exclusive first looks, perks like digital comics or in-game rewards, and the ability to buy movie tickets directly in the app through Fandango.\nElsewhere in the Disney+ app, a new Games Creator Collection features creator content that’s inspired by games such as Disney Dreamlight Valley, Marvel Rivals, and Fortnite. (Disney has a $1.5 billion equity investment in Fortnite’s maker, Epic Games, as announced in 2024).",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "TechCrunch",
+        "The Walt Disney Company",
+        "CNET",
+        "Windows Report",
+        "Cord Cutters News",
+        "Reuters",
+        "ScreenRant",
+        "WDW News Today",
+        "TheEnergyMag",
+        "The Guardian",
+        "Bloomberg",
+        "Euronews",
+        "AppleInsider",
+        "iPhone in Canada",
+        "Gadgets & Wearables",
+        "Mobile World Live",
+        "iClarified",
+        "TheWrap",
+        "Los Angeles Times",
+        "TVBEurope",
+        "Tech.eu",
+        "Silicon Canals",
+        "The Sun",
+        "Axios",
+        "The Elec",
+        "Breitbart",
+        "Korea JoongAng Daily",
+        "The Korea Herald",
+        "TechCentral.ie",
+        "MoneyToday",
+        "New Scientist",
+        "Harvard Math",
+        "Wikipedia",
+        "Gizmodo",
+        "RedState",
+        "The Information",
+        "Global Times",
+        "Xinhua",
+        "South China Morning Post"
+      ],
+      "related": [
+        {
+          "source": "The Walt Disney Company",
+          "title": "TikTok on Disney+ Launches With Creator Content Inspired by Marvel Studios' ‘Avengers: Doomsday’",
+          "url": "https://thewaltdisneycompany.com/news/tiktok-on-disney-plus-launch/"
+        },
+        {
+          "source": "CNET",
+          "title": "TikTok Creators Bring ‘Avengers: Doomsday’ Videos to Disney Plus",
+          "url": "https://www.cnet.com/tech/services-and-software/tiktok-avengers-doomsday-videos-disney-plus/"
+        },
+        {
+          "source": "Windows Report",
+          "title": "TikTok videos are officially coming to Disney Plus app, starting later this week",
+          "url": "https://windowsreport.com/tiktok-videos-are-officially-coming-to-disney-plus-app-starting-later-this-week/"
+        },
+        {
+          "source": "Cord Cutters News",
+          "title": "TikTok & Disney+ Partnership Launches With Creator Content From by Marvel's ‘Avengers: Doomsday’",
+          "url": "https://cordcuttersnews.com/tiktok-disney-partnership-launches-with-creator-content-from-by-marvels-avengers-doomsday/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
+          "url": "https://www.reuters.com/technology/disney-tiktok-bring-short-form-creator-videos-disney-streaming-service-2026-12-14/"
+        },
+        {
+          "source": "ScreenRant",
+          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
+          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/"
+        },
+        {
+          "source": "WDW News Today",
+          "title": "TikTok on Disney+ to Launch This Week with ‘Avengers: Doomsday’ Creator Content",
+          "url": "https://wdwnt.com/2026/12/tiktok-on-disney-to-launch-this-week-with-avengers-doomsday-creator-content/?adt_ei=*|EMAIL|*"
+        },
+        {
+          "source": "TheEnergyMag",
+          "title": "Applied Digital Sues Nscale Executive Over Alleged AI Trade Secret Theft",
+          "url": "https://www.theenergymag.com/news/market-news/applied-sue-nscale-executive-ai-trade"
+        }
+      ],
+      "score": 11.5
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump Media's shareholders approve the company's merger with privately held nuclear fusion company TAE Technologies, expected to formally close by week's end",
+      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html?unlocked_article_code=1.X1E.m5Ze.QWvfUoNVsQTz&smid=url-share",
+      "published": "2026-12-14T17:55:00+00:00",
+      "author": "Matthew Goldstein",
+      "handle": "",
+      "text": "President Trump's company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.\n\n[From CNBC's report on the same story]\nShareholders of President Donald Trump's media company on Monday approved a merger with a cash-strapped nuclear fusion developer that has an accumulated deficit of $1.8 billion and has yet to develop a commercially viable reactor, two people with knowledge of the vote told CNBC.\nMore than 98.8% of votes cast backed the all-stock transaction with privately held TAE Technologies, the sources said, speaking on condition of anonymity to discuss the unannounced vote results. Reuters first reported the results of the vote.\nTrump Media & Technology Group shares closed down about 4% Monday.\nThe deal is Trump Media's latest attempt to find a profitable business, this time seeking to capitalize on booming electricity demand from artificial intelligence after its social media business struggled to generate revenue and its multibillion-dollar bitcoin bet soured.\n\"This [fusion deal] seems like sort of an attempt to just chase what's hot, you know, without a whole lot of strategy behind it,\" said Molly White, a cryptocurrency critic who has independently researched the family's crypto ventures and publishes the reader-funded newsletter Citation Needed.\nThe merger, valued at more than $6 billion when announced last December, would give the president a sizable financial stake in an emerging energy industry his administration is working to develop.\nBut a CNBC review of the companies' merger prospectus reveals the financial strains behind the unusual pairing.\nTAE's auditors have warned of \"substantial doubt about its ability to continue as a going concern,\" while Trump Media, which has lent the fusion developer $300 million, recently borrowed hundreds of millions of dollars to repay its own debt.\n\"Developing new technology takes sustained investment ahead of revenue,\" TAE said in a statement to CNBC. The company said the merger would improve its access to capital and accelerate the commercialization of its technology.\nTrump Media did not immediately respond to a request for comment. The White House referred CNBC's questions to the Trump Organization.\nNuclear fusion, the process that powers the sun, holds the promise of abundant, carbon-free electricity. Demand from AI data centers has helped fuel investment, with fusion companies raising a record $4.48 billion in the 12 months through July, according to the Fusion Industry Association.\nYet despite decades of research and recent scientific breakthroughs, no commercially viable fusion power plant exists.\nFounded in 1998, TAE has raised more than $1.7 billion from investors including Google, Chevron and Goldman Sachs but has never generated positive operating cash flow, according to the merger prospectus. It recorded a $201.3 million net loss in the fiscal year ended March 31, according to financial statements included in the prospectus. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Bloomberg",
+        "Reuters",
+        "CNBC",
+        "Sydney Morning Herald",
+        "Bloomberg Law",
+        "Barron's Online",
+        "NewsMax.com",
+        "Mashable",
+        "WTOP News",
+        "Bitcoin Magazine",
+        "Financial Times",
+        "Futurism",
+        "Coin Edition",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg",
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Firm",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump Media shareholders approve fusion energy merger, sources say",
+          "url": "https://www.reuters.com/legal/government/trump-media-shareholders-approve-fusion-energy-merger-sources-say-2026-12-14/"
+        },
+        {
+          "source": "CNBC",
+          "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+          "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+        },
+        {
+          "source": "Sydney Morning Herald",
+          "title": "‘Suspiciously nonsensical’: Trump's very strange deal gets the green light",
+          "url": "https://www.smh.com.au/business/companies/suspiciously-nonsensical-trump-s-very-strange-deal-gets-the-green-light-20261215-p61mh5.html"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
+        },
+        {
+          "source": "Barron's Online",
+          "title": "Will Trump Media Holders Give Its Nuclear Fusion Merger the Green Light?",
+          "url": "https://www.barrons.com/articles/trump-media-djt-nuclear-fusion-merger-33489626"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Trump Media's Merger With Nuclear Fusion Firm OK'd",
+          "url": "https://www.newsmax.com/finance/streettalk/trump-media-tae-technologies-nuclear-fusion/2026/12/14/id/1279510/"
+        },
+        {
+          "source": "Mashable",
+          "title": "Trump Media is merging with a nuclear fusion company. Yes, you read that correctly.",
+          "url": "https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger"
+        }
+      ],
+      "score": 10.3
+    },
+    {
+      "source": "TechCrunch",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "published": "2026-12-14T19:20:57+00:00",
+      "author": "Julie Bort",
+      "handle": "",
+      "text": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives.\nThe startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer.\nClickHouse offers a managed Postgres database service, as well as observability and security services. The company says its database and related services can store petabytes of data. Users can scour billions of rows of data per second to return queries in milliseconds, even as the database gets pounded by many AI agents working concurrently. The company says it does this at a fraction of the cost of legacy databases and big data systems.\nFollowing its last raise in January, the startup acquired Langfuse, the open source LLM observability platform that helps to trace, monitor, and evaluate the performance of AI agents.\nIn May, ClickHouse told TechCrunch that its annualized revenue run rate was $250 million and it had 4,000 customers. The company says that as of December, it has more than 5,000 customers, including big names like Cisco, Lovable, Meta, Ramp, Sierra, Tesla, and Visa.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Startups",
+        "Fundraising",
+        "ClickHouse",
+        "In Brief"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechCrunch",
+        "PYMNTS.com",
+        "ClickHouse",
+        "SiliconANGLE",
+        "Proactive"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg (a top story on Techmeme)",
+          "title": "Database management startup ClickHouse raised a $500M Series E at a $25.5B valuation and says it expects to pass $500M in annualized revenue by the end of 2026",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/clickhouse-lands-500-million-eyes-2028-ipo"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
+          "url": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/"
+        },
+        {
+          "source": "ClickHouse",
+          "title": "ClickHouse raises $500 million series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era",
+          "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+          "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
+        },
+        {
+          "source": "Proactive",
+          "title": "ClickHouse raises $500 million as CEO flags cost of AI queries",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103503/clickhouse-raises-500-million-as-ceo-flags-cost-of-ai-queries-1103503.html"
+        }
+      ],
+      "score": 8.3
+    }
+  ],
+  "recently_covered": [
+    "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+    "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+    "China Lifts Sanctions on German Company in ASML Supply Chain",
+    "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+    "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+    "India says messaging apps like WhatsApp must link new accounts to a phone's SIM card from January 1; the rules for existing users will also be tightened",
+    "Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access",
+    "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A",
+    "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+    "Leaked documents show Moscow-based fintech A7, which ran a Kremlin-backed money laundering network, moved $10B+ worth of USDT in the six months to August 2025",
+    "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "Why dim software factories are the way forward",
+    "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "[AINews] TRACE Act tracks Open Weights Downloads",
+    "Nathan Lambert: If you want to be able to have safe open models long term we need open models in the near term to do that research. Any ",
+    "How US and Chinese LLMs Build on Each Other",
+    "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "Ethan Mollick: So the Overhang between what the current models can do as of today & how long it will be until that full capability is a",
+    "🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+    "🔥 The bad news years of artificial intelligence",
+    "Advice for new people in ML"
+  ]
+}

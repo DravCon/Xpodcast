@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-15",
+  "version": 1,
+  "title": "ChatGPT Takes the Controls, Apple Hits Pause",
+  "summary": "OpenAI rolls out Skydive for Mac, Apple delays two Apple Watch listening features, and Google starts rolling out its free Gemini Agent. We separate OpenAI’s speed claims from its desktop benchmark results, then look at Oracle’s cloud earnings, the UK’s interim WhatsApp order, and two major cyber stories.",
+  "stories": [
+    {
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "headline": "Apple is delaying Siri Recap and Live Rewind",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+      "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    },
+    {
+      "headline": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video"
+    },
+    {
+      "headline": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    },
+    {
+      "headline": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+    },
+    {
+      "headline": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+    },
+    {
+      "headline": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "source": "404 Media",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    },
+    {
+      "headline": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-15/breaking-2026-12-15.mp3",
+  "bytes": 5679243,
+  "duration_s": 708.8,
+  "published_at": "2026-12-15T03:38:27.710541+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.29,
+      "links": []
+    },
+    {
+      "title": "ChatGPT Takes the Mac Controls",
+      "start_s": 34.29,
+      "end_s": 99.74,
+      "links": [
+        {
+          "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ]
+    },
+    {
+      "title": "Apple Pauses Watch Listening Features",
+      "start_s": 99.74,
+      "end_s": 166.76,
+      "links": [
+        {
+          "headline": "Apple is delaying Siri Recap and Live Rewind",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        }
+      ]
+    },
+    {
+      "title": "Google Rolls Out Gemini Agent",
+      "start_s": 166.76,
+      "end_s": 235.23,
+      "links": [
+        {
+          "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ]
+    },
+    {
+      "title": "Oracle Cloud Beats Expectations",
+      "start_s": 235.23,
+      "end_s": 316.66,
+      "links": [
+        {
+          "headline": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video"
+        }
+      ]
+    },
+    {
+      "title": "UK Keeps Rival Agents on WhatsApp",
+      "start_s": 316.66,
+      "end_s": 391.53,
+      "links": [
+        {
+          "headline": "UK orders Meta to open WhatsApp to third-party AI agents",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+        }
+      ]
+    },
+    {
+      "title": "Government Sites Targeted Through Microsoft Flaw",
+      "start_s": 391.53,
+      "end_s": 468.44,
+      "links": [
+        {
+          "headline": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+        }
+      ]
+    },
+    {
+      "title": "Police Disrupt Akira Ransomware Network",
+      "start_s": 468.44,
+      "end_s": 545.82,
+      "links": [
+        {
+          "headline": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+          "source": "CyberScoop",
+          "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+        }
+      ]
+    },
+    {
+      "title": "Court Records Reveal Meta’s Book Plan",
+      "start_s": 545.82,
+      "end_s": 612.61,
+      "links": [
+        {
+          "headline": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+          "source": "404 Media",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek Adds Parallel Tool Calls",
+      "start_s": 612.61,
+      "end_s": 683.61,
+      "links": [
+        {
+          "headline": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 683.61,
+      "end_s": 708.84,
+      "links": []
+    }
+  ]
+}

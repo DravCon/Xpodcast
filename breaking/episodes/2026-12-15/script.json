@@ -1,0 +1,519 @@
+{
+  "title": "ChatGPT Takes the Controls, Apple Hits Pause",
+  "summary": "OpenAI rolls out Skydive for Mac, Apple delays two Apple Watch listening features, and Google starts rolling out its free Gemini Agent. We separate OpenAI’s speed claims from its desktop benchmark results, then look at Oracle’s cloud earnings, the UK’s interim WhatsApp order, and two major cyber stories.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Tuesday, December fifteenth, twenty twenty-six. OpenAI says ChatGPT can work much faster on your Mac, Apple is delaying two Watch features that listen to conversations, and Google is rolling out a free Gemini Agent."
+    },
+    {
+      "speaker": "Leo",
+      "text": "OpenAI’s launch is all over the tech press today. But the big speed claim and the desktop benchmark don’t measure the same thing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "We’ll get into what ChatGPT can actually do on your Mac, why Apple is keeping those features in beta, and what Google’s assistant can tap into at launch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI is putting ChatGPT at the controls of your Mac, and this one is all over the tech press today. Axios reports Skydive is rolling out to Pro and Business Premium users on macOS."
+    },
+    {
+      "speaker": "Leo",
+      "text": "It's not just giving directions. The Verge reports it can click through apps, edit files, and work in your browser while taking voice or text instructions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And OpenAI says it's seventeen times faster."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Than its old system, not than you."
+    },
+    {
+      "speaker": "Ava",
+      "text": "My mouse was getting nervous."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Verge reports a separate desktop benchmark result: about two minutes per task versus eleven before. That's a real improvement in the test, but OpenAI says Skydive still has to wait for apps and websites to respond."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what can I see?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Verge says you can watch it work, and it can draw right on your screen to show where to click."
+    },
+    {
+      "speaker": "Ava",
+      "text": "It asks permission before sending a message or permanently deleting files, The Verge reports. And you can hit Stop on screen or press Escape twice."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you're building a desktop agent, test the stop control mid-task. Check whether people can tell what already happened and what they prevented."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Apple is delaying two listening features for the Apple Watch. The Verge reports that Siri Recap and Live Rewind were due this year, but Apple says they'll stay in developer and public betas for now."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So, delayed, not canceled."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Apple told The Verge it's refining the features and addressing feedback from customers and the broader community. It didn't single out the recording cue as the reason."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Verge says both features are opt-in on the Series 12 and Ultra 4. Siri Recap summarizes conversations. Live Rewind shows a transcript of the last 15 seconds."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fifteen seconds sounds tiny."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Until it's your 15 seconds. The watch wearer opts in. The person they're talking to might not even know the feature's on."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And that's where The Verge's testing comes in. It found that Live Rewind's chime and animation were easy to miss in loud surroundings. That's the outlet's finding, not Apple's explanation for the delay."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd watch for changes to that cue in beta. If you're building a recording feature, test it in a noisy room and ask the person being recorded, not just the person wearing the device, whether they noticed the cue."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google has started rolling out its free Gemini Agent in the Gemini app. Ars Technica reports it's starting in the U.S., Canada, Australia, and South Korea. This one's all over the tech press."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Free is nice. What's new?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Ars describes it as a proactive assistant built to work across apps and handle multi-step tasks. It can use the same Personal Intelligence connections as the rest of the Gemini app."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's the part I'd pay attention to. If you've already connected services to Gemini, the agent can draw on those same connections. It's not starting from scratch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Neither is Google. Remember Spark?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Briefly. Which seems fair."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Ars says Spark was Google's earlier stab at an agent. A couple of months later, it was reworked into the Tasks section of the Gemini app."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Google says chat and tasks will eventually merge. The idea is that Gemini will tell from context when you want it to do something, not just talk about it. That's future work, not part of this rollout."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's the test for this version?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Whether those existing connections help it finish a task across apps without you having to step in at every turn."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Oracle's cloud business beat expectations. CNBC reports that total revenue rose thirty-eight percent to twenty-two point one billion dollars, and Oracle's revenue forecast for the current quarter also topped Wall Street estimates."
+    },
+    {
+      "speaker": "Leo",
+      "text": "How much of that was cloud?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "CNBC puts total cloud revenue at fourteen point three billion dollars, up eighty percent. Inside that, not on top of it, is infrastructure. Bloomberg reports that those sales more than doubled to ten billion dollars."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. No double scoops."
+    },
+    {
+      "speaker": "Ava",
+      "text": "CNBC says adjusted earnings beat estimates at two dollars and four cents a share. But net income fell to just under five billion dollars from more than six billion a year earlier."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a beat, not a profit rebound. CNBC says adjusted earnings benefited from a two point seven billion dollar pre-tax gain on the sale of Oracle's stake in chipmaker Ampere."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And CNBC reports Oracle's backlog of contracted revenue fell to six hundred thirty-eight billion dollars. That's down about four percent from the previous quarter and below what analysts expected."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So cloud sales are coming in faster than analysts expected, but the backlog is smaller than they penciled in. Oracle says delivering some data center capacity early pulled spending forward. What I'd watch now is whether that capacity keeps lifting sales and whether cash flow improves as Oracle expects."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The UK’s competition watchdog has ordered Meta to let rival AI agents operate on WhatsApp in the UK while it investigates the company. Reuters and Bloomberg are both on this one."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The key word is interim."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. It’s an order, not a verdict."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Competition and Markets Authority says Meta’s own agent, Muse, is easy to access on WhatsApp. It’s looking at whether Meta abused its dominant position by blocking rival chatbots from reaching users through the same app."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what changes if I’m a WhatsApp user in the UK?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "The order keeps the door open for you to use an agent other than Muse without leaving WhatsApp. For rival developers, it means they can reach users where they’re already chatting."
+    },
+    {
+      "speaker": "Ava",
+      "text": "An open door. Not a red carpet."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. Access gives rivals a chance to compete. It doesn’t tell us whether people will actually use them. The watchdog’s concern is that shutting them out now could make it harder for that market to grow."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Engadget reports the European Commission took a similar step in June, ordering Meta to open WhatsApp to rival agents during its own investigation."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The UK watchdog says it’ll gather evidence and publish updates. The question it hasn’t answered yet is whether Meta broke competition law."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A critical Microsoft dot net Framework flaw has been used to target government sites, The Register reports. NASA and the Energy Department are among the reported targets."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Targets, not confirmed break-ins."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Security firm Infrawatch says an attacker used an AI framework to compromise at least eighty public-facing U.S. government websites in under thirteen hours. It didn't name the agencies."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's fast."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Hudson Rock gave The Register a shorter list. It says recovered records show particularly strong evidence that code ran at the Patent Office, the National Park Service, and Mississippi's Department of Health."
+    },
+    {
+      "speaker": "Leo",
+      "text": "It also found historical access records tied to the Energy Department and two of its facilities. That's not the same as showing this campaign got in. The AI label doesn't fill in the blanks."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And The Register says attackers planted backdoors on government servers a day after Microsoft issued its patch."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A patch release isn't a patch deployment. If you run the affected software, verify the update actually reached your servers and check for signs of intrusion. The patch won't kick out someone who's already in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the patch notes aren't a victory parade."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Hold the confetti. What I'd watch for is which agencies confirm a break-in, and what they say the attackers actually accessed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Police in twelve countries have disrupted the Akira ransomware network. CyberScoop reports that Europol and Eurojust led the operation, which seized or shut down more than three hundred servers and web domains. Police arrested one person in Romania."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Three hundred plus. That's a big sweep."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Europol alleges the person arrested built and ran Akira's so-called bulletproof hosting service. CyberScoop says investigators also copied more than seven hundred fifty servers and seized more than three million euros in cryptocurrency and traditional currency."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So much for 'bulletproof.'"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The name didn't age well. CyberScoop says Akira primarily targets small and midsize businesses, including manufacturers and health care organizations. The group steals data and then encrypts systems, putting two kinds of pressure on victims."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And for a smaller business, that's two problems at once: getting back to work and dealing with the fact that someone has your data. Taking away infrastructure can make it harder for Akira to do that to the next victim."
+    },
+    {
+      "speaker": "Ava",
+      "text": "But that's not the same as saying Akira is gone."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. The report tells us what police took down, not what Akira still has. The thing to watch is whether security researchers keep seeing new attacks tied to the group."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Newly unsealed court records reveal Meta’s plan to buy books, cut off their spines, and scan the pages to train its AI. Politico broke the story, and 404 Media obtained the documents."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, cut off the spines?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yep. According to 404 Media, Meta told executives it had maxed out commercial scanning capacity. It considered buying small book chains or private libraries and hiring contractors to scan at least three million books at a Texas supersite."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s not a book club."
+    },
+    {
+      "speaker": "Ava",
+      "text": "It’s also a target, not a tally. The documents describe what Meta wanted to scan, not how many books it actually got through."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So why switch?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "404 Media reports that Meta read a ruling in Anthropic’s copyright case as drawing a line between pirating books and buying and scanning them. Meta planned to drop the affected datasets, even though its own tests showed losses on science, math, and reasoning benchmarks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. That’s Meta’s reading of a ruling in a different company’s case, not a blanket green light to train on any book you buy. The open question is how much of that Texas plan Meta actually carried out."
+    },
+    {
+      "speaker": "Ava",
+      "text": "DeepSeek has updated its open-weight Flash model. The Decoder reports that the big change is parallel tool calls: the model can ask several tools to do something at once instead of waiting for each one to finish."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Less standing in line."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Even the software hates a queue."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But only if the jobs are independent. Say your coding assistant needs to look up documentation and search your codebase. Neither lookup needs the other’s answer, so you could wait for the slower one instead of waiting for both in sequence."
+    },
+    {
+      "speaker": "Ava",
+      "text": "DeepSeek says the update is live on the web, in the app, and through its A P I. The model card says the weights are available under the M I T license."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And DeepSeek reports better scores in much less time on some coding tasks. But faster doesn’t mean it’s caught up across the board."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Where does it still lag?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "On DeepSeek’s own Terminal Bench Science results, Flash scores forty-six point five. Claude Opus and G P T both clear sixty. On the regular Terminal Bench, though, Flash is almost level with G P T."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would convince you on speed?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Time the whole job on real developer workflows. If most steps need the previous result, there might not be much waiting to cut."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: TechCrunch reports that Disney Plus is bringing curated TikTok creator videos to Verts, its short-video feed, later this week. Disney says the first batch is built around Avengers: Doomsday, which opens Friday."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I’d look at where Disney puts those videos in the mobile app. Do they feel like something you’d open the app to watch, or mostly like a promo for the movie?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+      "headline": "Apple is delaying Siri Recap and Live Rewind",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+      "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+    },
+    {
+      "headline": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video"
+    },
+    {
+      "headline": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    },
+    {
+      "headline": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+    },
+    {
+      "headline": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+    },
+    {
+      "headline": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "source": "404 Media",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+    },
+    {
+      "headline": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "ChatGPT Takes the Mac Controls",
+      "line": 3,
+      "links": [
+        {
+          "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ]
+    },
+    {
+      "title": "Apple Pauses Watch Listening Features",
+      "line": 13,
+      "links": [
+        {
+          "headline": "Apple is delaying Siri Recap and Live Rewind",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+        }
+      ]
+    },
+    {
+      "title": "Google Rolls Out Gemini Agent",
+      "line": 21,
+      "links": [
+        {
+          "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ]
+    },
+    {
+      "title": "Oracle Cloud Beats Expectations",
+      "line": 31,
+      "links": [
+        {
+          "headline": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video"
+        }
+      ]
+    },
+    {
+      "title": "UK Keeps Rival Agents on WhatsApp",
+      "line": 39,
+      "links": [
+        {
+          "headline": "UK orders Meta to open WhatsApp to third-party AI agents",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+        }
+      ]
+    },
+    {
+      "title": "Government Sites Targeted Through Microsoft Flaw",
+      "line": 49,
+      "links": [
+        {
+          "headline": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+        }
+      ]
+    },
+    {
+      "title": "Police Disrupt Akira Ransomware Network",
+      "line": 59,
+      "links": [
+        {
+          "headline": "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+          "source": "CyberScoop",
+          "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/"
+        }
+      ]
+    },
+    {
+      "title": "Court Records Reveal Meta’s Book Plan",
+      "line": 67,
+      "links": [
+        {
+          "headline": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+          "source": "404 Media",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+        }
+      ]
+    },
+    {
+      "title": "DeepSeek Adds Parallel Tool Calls",
+      "line": 75,
+      "links": [
+        {
+          "headline": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 85,
+      "links": []
+    }
+  ],
+  "word_count": 1980,
+  "date": "2026-12-15",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

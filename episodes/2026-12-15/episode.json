@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-15",
+  "version": 1,
+  "title": "Faster Robots, Synthetic Doctors",
+  "summary": "A robotics preprint asks whether giving a model fewer ways to act can make it a better robot operator. We also look at how to tell whether a doctor’s AI clone is worth interviewing, what two federal proposals could mean for open models, and where impressive demos fall short of evidence.",
+  "stories": [
+    {
+      "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18627"
+    },
+    {
+      "headline": "The AI clone economy",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+    },
+    {
+      "headline": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+    },
+    {
+      "headline": "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery w",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n"
+    },
+    {
+      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16318"
+    },
+    {
+      "headline": "Emily M. Bender: LLM-mongers: Our systems can \"make mistakes\" don't rely on them for health advice. Also LLM-mongers: We'll make an ad in",
+      "source": "Emily M. Bender on Bluesky",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4of77uzuc2b"
+    },
+    {
+      "headline": "Polly is generally available everywhere you work in LangSmith",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga"
+    },
+    {
+      "headline": "Introducing Polly: Your AI Agent Engineer",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+    },
+    {
+      "headline": "The Runtime Behind Production Deep Agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents"
+    },
+    {
+      "headline": "Quoting Sarah Drasner",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-15/daily-brief-2026-12-15.mp3",
+  "bytes": 8355765,
+  "duration_s": 1043.1,
+  "published_at": "2026-12-15T03:33:51.475460+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 36.76,
+      "links": []
+    },
+    {
+      "title": "Fewer Controls, Faster Robots",
+      "start_s": 36.76,
+      "end_s": 167.24,
+      "links": [
+        {
+          "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18627"
+        }
+      ]
+    },
+    {
+      "title": "Would Your Clone Disagree?",
+      "start_s": 167.24,
+      "end_s": 299.66,
+      "links": [
+        {
+          "headline": "The AI clone economy",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+        }
+      ]
+    },
+    {
+      "title": "Two Bills, Two Pressure Points",
+      "start_s": 299.66,
+      "end_s": 457.16,
+      "links": [
+        {
+          "headline": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+        }
+      ]
+    },
+    {
+      "title": "Astra Spots Trouble From Above",
+      "start_s": 457.16,
+      "end_s": 594.75,
+      "links": [
+        {
+          "headline": "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery w",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n"
+        }
+      ]
+    },
+    {
+      "title": "Medical Benchmarks Aren’t Permission Slips",
+      "start_s": 594.75,
+      "end_s": 742.32,
+      "links": [
+        {
+          "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16318"
+        },
+        {
+          "headline": "Emily M. Bender: LLM-mongers: Our systems can \"make mistakes\" don't rely on them for health advice. Also LLM-mongers: We'll make an ad in",
+          "source": "Emily M. Bender on Bluesky",
+          "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4of77uzuc2b"
+        }
+      ]
+    },
+    {
+      "title": "Who Grades the Agent?",
+      "start_s": 742.32,
+      "end_s": 878.3,
+      "links": [
+        {
+          "headline": "Polly is generally available everywhere you work in LangSmith",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/polly-langsmith-ga"
+        },
+        {
+          "headline": "Introducing Polly: Your AI Agent Engineer",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+        },
+        {
+          "headline": "The Runtime Behind Production Deep Agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents"
+        }
+      ]
+    },
+    {
+      "title": "WebAssembly Gets a Second Look",
+      "start_s": 878.3,
+      "end_s": 1014.32,
+      "links": [
+        {
+          "headline": "Quoting Sarah Drasner",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 1014.32,
+      "end_s": 1043.09,
+      "links": []
+    }
+  ]
+}

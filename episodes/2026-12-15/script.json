@@ -1,0 +1,541 @@
+{
+  "title": "Faster Robots, Synthetic Doctors",
+  "summary": "A robotics preprint asks whether giving a model fewer ways to act can make it a better robot operator. We also look at how to tell whether a doctor’s AI clone is worth interviewing, what two federal proposals could mean for open models, and where impressive demos fall short of evidence.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Tuesday, December fifteenth, twenty twenty-six. We’ve got a robotics paper with a wonderfully counterintuitive idea: give the model fewer controls and it might get better at using the robot."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And we’ll ask whether an AI clone of a doctor knows what that doctor thinks, or just knows what a doctor tends to say. Those are very different things to pay for."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then, two proposals that could change who can download open models and who’s on the hook when someone modifies one."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yixian Zhang, the first author of a new robotics preprint, and colleagues asked a deceptively simple question: how many ways should an AI model be able to tell a robot what to do?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "My instinct is fewer. I've seen what happens when you give a developer forty settings."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You turn them all on."
+    },
+    {
+      "speaker": "Theo",
+      "text": "For science."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The team found that fewer only helps up to a point. Take away a motion the robot needs, or don't let the model see what happened after it moved, and it may have no way to fix a mistake. But give it overlapping commands or let it write arbitrary code, and with the same limited training data, it's harder to learn which action to take."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So what's enough?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Their sweet spot lets the model figure out which object you mean and where it is, move relative to it in three dimensions, then look again and correct course. Think of reaching for something in clutter. If it shifts, you want the robot to adjust, not just finish the move it started."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They built an open-weight model called Lento around that interface. They trained it on sixty-six hundred simulated trajectories, with no real-robot training data, and evaluated it on three physical robots. The preprint reports better results than other open-weight robot-use agents and performance approaching GPT Six Astra."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And here's where I'd slow down. They report point eight nine seconds end to end on real hardware, more than ten times faster than Astra. But that number excludes network time, and their runtime uses both cloud and edge acceleration. How long does a correction actually take when the robot needs an answer over your connection?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And I wouldn't credit the smaller command set with the whole speedup. The runtime is part of the system they measured."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Here's a test I'd run before adding another command. In a safe test setup, shift the object between moves and time how long the robot takes to recover on the network you'll actually ship with. If it recovers reliably, keep the smaller interface. If it can't, check whether it's missing a move or just can't see what changed."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Brian Michel, a semi-retired kidney doctor in New Jersey, got paid to help make an AI version of himself. He talked to MIT Technology Review about the experience. And the question their reporting raises is: does the clone think like Brian Michel, or does it just give you a pretty good guess at what a kidney doctor would say?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Those are very different products."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The startup, Brox, has brought on more than a thousand doctors. It pays them up to three thousand dollars to answer questions about how they think and what they prescribe. Then drug companies pay to interview the clones for market research, because they're cheaper and easier to reach than the actual doctors."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, a doctor who's never running forty minutes behind."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The reporter expected doctors to say their clones got a bunch of things wrong. Instead, one doctor said the summary of her views was so accurate that she used it in job applications to describe her outlook on medicine."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. I'd find that flattering for about a minute."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd be delighted. But sounding like me when you summarize things I've already told you isn't the same as knowing what I'd say to a new question."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Brox says its clones matched real people's answers to the same questions with eighty-seven percent accuracy in an internal study. What I want to know is how much of that match you'd get without the interview."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because as the piece points out, some studies find that a clone is barely better than a model that just knows your occupation, your gender, and where you live. That doesn't tell us how Brox would do in that comparison, but it's a real alternative explanation."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the misses might be the whole story. Say the real doctor wouldn't prescribe a pill version of a G L P one drug, but the clone says she would. That's exactly the kind of difference a drugmaker might be paying to learn about."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So if you're building a product around simulated customers, give the clone and a demographics-only model the same set of questions that weren't in the interviews. Ask the real people those questions too. Then check both models against the real answers, especially where someone disagrees with the typical response. That's where the interview data needs to earn its keep."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nathan Lambert, an AI researcher who studies open models and how they're tuned after training, is warning about two federal proposals. One changes who's on the hook when somebody modifies an open-weight model. The other changes what you have to disclose just to get the weights."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, start with who's on the hook."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The Safe AI Act is still a draft under discussion. Above a certain training-compute threshold, it would push liability for fine-tunes and other modifications back onto the original developer. It also calls for a mandatory safety framework that Lambert thinks could turn into a licensing regime."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hang on. I change the model, and the bill lands on your desk?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the shift Lambert's pointing to. He sees this as the more direct threat to open releases. If you're weighing whether to publish the weights, you're not just thinking about the model you tested. You're thinking about what someone else might turn it into."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And the Trace Act?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That one's been formally introduced in the House. It would require identity checks for open-weight downloads from places like Hugging Face and GitHub. Models from China and other countries of concern would automatically fall under that requirement."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the weights can stay openly licensed, but now the download button wants to see some ID. Very exclusive club for people who came to move a large file."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And while Lambert was getting ready to send out his newsletter, DeepSeek released another model under the MIT license. It's a five-hundred-and-fifty-billion-parameter mixture-of-experts model, and Lambert describes the gains across key benchmarks as moderate."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Moderate. A benchmark adjective we should invite back more often. But a release this week doesn't tell us what developers would do under either proposal."
+    },
+    {
+      "speaker": "Maya",
+      "text": "No, and Lambert thinks both are very unlikely to pass under the current administration. What worries him is that the appetite for controlling AI crosses party lines, and states could pick up similar ideas. He's already seeing influential observers jump from debating the trade-offs to assuming open weights will get banned."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a big jump. Making a download less anonymous isn't the same thing as making a release riskier for the developer. You'd want to know what each measure actually prevents."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's where Lambert wants open-model advocates to get specific. He doesn't think asking lawmakers for an exemption will be enough. Can they show how releasing weights can make the wider ecosystem safer before lawmakers decide that restricting access is the safer bet?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ethan Mollick gave Astra a bird’s-eye view of a construction site. Mollick’s a Wharton professor who studies how AI changes work and education, and he wanted to see what version six point three would do with drone footage."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Did he ask it to spot hazards?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "He went further. He asked it to determine what changes were needed to the site’s safety policies and annotate the video with the results. What surprised him was that the model added inset zooms to illustrate potential problems."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? It’s the difference between somebody saying, ‘Look over there,’ and actually pointing. With a wide shot, being able to see which bit of the picture the model wants you to look at makes the observation easier to check."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure. But a really convincing zoom is also how sports replays get me to argue about a rule I don’t understand."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You do get very confident by the third replay."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And there’s the trap. The zoom can show what the model is pointing at. It can’t establish that you’re looking at a hazard, let alone that the site needs a new rule."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That distinction matters here. Mollick was impressed by the visual understanding. But his post doesn’t give us a specific recommendation to judge, or tell us whether somebody responsible for safety at the site agreed with the model."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And even if it spotted a real problem, there’s a separate question: was the policy wrong, or was the existing policy not being followed? Those can look exactly the same from above."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Huh. Same footage, two very different fixes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. And I’d want a reviewer to flag what the model didn’t zoom in on, too. A nice set of annotations tells you where it looked, not whether it caught the things that mattered most."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I’d still be curious to sit a safety specialist down with both versions. Let them review the original footage first, then show them Astra’s annotations. Did any of those little windows send their eyes somewhere useful they hadn’t looked?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "That would tell me whether it’s good at getting a human to take a second look. To judge the policy advice, I’d want that specialist to check it against what was actually happening on site and what the rules already said. The inset gets my attention. It doesn’t get my signature."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The LingSante Team has an open-weight medical model called LingSante Three Point One Flash. In a new preprint, the team reports strong results on complex reasoning and tool-use tasks, both medical and general. The interesting bit is what they want it to do after it reads the case."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Decide what information to look up, use a tool to get it, and adjust what it does as the evidence changes. They train it first on medical and general text, then on things like case reports, diagnostic paths, and examples of tool use. Later, they train it on tasks where its reasoning or actions can be checked."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So not just, ‘Can it answer the question?’ but, ‘Does it know when it doesn't have enough information to answer?’ That's a much better question. It's also harder to score."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And the team tries to combine skills from several specialist models without forcing LingSante to copy exactly how those models solve a task. If it comes up with a different but valid solution, they want it to keep that option."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Credit for showing different work. My math teacher remains unconvinced."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Separately, Emily M. Bender, a University of Washington computational linguist who co-authored the ‘stochastic parrots’ paper, called out a contradiction on Bluesky. She says AI makers warn that their systems can make mistakes and shouldn't be relied on for health advice, then run an ad suggesting you can use one in a life-threatening situation."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And she's not reviewing this model. But her point makes me ask what kind of reliance those preprint results would actually justify."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd start with one narrow job. Say it's helping a clinician find relevant evidence in a record. Does the clinician catch more of what matters with the model than without it?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "And what do they miss because the model made the wrong thing look important? I'd want that comparison in the actual workflow, with incomplete records and conflicting information, and I'd want someone checking the errors on both sides."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Especially when the right move is to stop and ask somebody."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. It might earn trust for finding evidence without earning trust for recommending what to do about it. What I'd like to see is a study that can tell those two things apart."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain, the company behind two widely used frameworks for building AI agents, has made Polly generally available across LangSmith. It calls Polly an AI agent engineer. The pitch is that it can help you read messy traces, analyze conversations, compare experiments, and write evaluators."
+    },
+    {
+      "speaker": "Theo",
+      "text": "An agent to read the agent's homework. Does it also write the rubric?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the evaluator, so, yes, it can help draft one. But I like the trace part on its own. A trace is the record of what the agent did, step by step. If the final answer looks wrong, the trace is where you can look for the moment it went off course."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Assuming you know where to look."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that gets harder with the other thing LangChain is writing about: agents that work on tasks over longer stretches. The company argues those need a runtime built for the job: execution that can survive interruptions, memory, places for a human to step in, and ways to see what happened."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I buy that. But an agent can resume exactly where it left off and still be doing the wrong thing. Now it's just doing the wrong thing with impressive continuity."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sure. But say Polly helps you notice that the agent skipped a check before it acted. You could turn that observation into an evaluator that looks for the same skipped step in other runs. That's more useful than a neat summary of one bad afternoon."
+    },
+    {
+      "speaker": "Theo",
+      "text": "If the skipped check really was the problem."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, good point. Maybe the check ran but asked the wrong question."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. And now you've got a beautifully written evaluator that gives full marks for asking it. That's the bit the launch descriptions don't answer for me. Finding a plausible explanation and catching the actual failure aren't the same job."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So how would you tell if Polly helps with the second one?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd give people the same traces, with and without Polly, and see which failures they find that a human can verify. Then I'd take the evaluators they draft and try them on runs nobody saw while writing them. Do they catch real misses without flagging a bunch of perfectly good runs?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd still count it as a win if Polly gets you to the right part of a giant trace faster."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So would I. I just wouldn't call the agent better until the evaluator catches something we would've missed."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sarah Drasner thinks WebAssembly deserves a second look. Simon Willison, the creator of Datasette and a hands-on tester of AI tools, highlighted her argument: AI makes WebAssembly easier to build for while giving people more reasons to use it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Those are two different bets. I like one more than the other."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Let me guess. You like the one where the code goes in a box."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I love a box. I'm less sold on 'the AI assembled the box, so we're done.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. On the build side, Drasner points to the toolchain and the glue code that lets pieces written in different languages talk to each other. Her argument is that AI can absorb a lot of that fiddly work. If that's what made you give up on WebAssembly a couple years ago, it's worth checking whether it still would."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. But there's getting the glue to work once, and then there's being the person who has to figure out why it stopped working. I'd want to know which part got easier."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And on the demand side, she's pointing to fast, portable sandboxes. If an agent writes some code, you might want to run it without handing it the keys to the whole application. And portable means you want that same piece of code to run in more than one environment."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That part I buy. But 'we need a sandbox' isn't the same sentence as 'it should be WebAssembly.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "No. And agent code is only one of her examples. She also points to plugins, edge compute, and sharing logic across different clients. She's saying you don't need a Google-sized platform team for this to be worth considering."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Worth considering, yes. I'd still ask what the code needs to do outside the box. If a plugin needs to read something from the host application, who decides what it can read? Getting it to compile doesn't answer that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's the interesting test. Take one real plugin, not a toy that prints hello. See how much work it takes to get it running where you need it, and how much work it takes to give it only the access it needs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And do that against whatever you'd otherwise use. If AI gets you to a demo faster but you're still spending just as much time maintaining the integration, the demo got cheaper. That's not necessarily the same as WebAssembly getting cheaper."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: the Datasette alpha that includes Simon Willison’s new column extraction tool. He’s landed it, but hasn’t released it in an alpha yet. It lets you pull columns out into a separate, linked table from the interface."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d try it on a messy import. Can I turn repeated values into a lookup table without losing track of which rows point where? That’s the part I’d want to see."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. See you next time."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18627"
+    },
+    {
+      "headline": "The AI clone economy",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+    },
+    {
+      "headline": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+    },
+    {
+      "headline": "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery w",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n"
+    },
+    {
+      "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16318"
+    },
+    {
+      "headline": "Emily M. Bender: LLM-mongers: Our systems can \"make mistakes\" don't rely on them for health advice. Also LLM-mongers: We'll make an ad in",
+      "source": "Emily M. Bender on Bluesky",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4of77uzuc2b"
+    },
+    {
+      "headline": "Polly is generally available everywhere you work in LangSmith",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga"
+    },
+    {
+      "headline": "Introducing Polly: Your AI Agent Engineer",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+    },
+    {
+      "headline": "The Runtime Behind Production Deep Agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents"
+    },
+    {
+      "headline": "Quoting Sarah Drasner",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Fewer Controls, Faster Robots",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18627"
+        }
+      ]
+    },
+    {
+      "title": "Would Your Clone Disagree?",
+      "line": 15,
+      "links": [
+        {
+          "headline": "The AI clone economy",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+        }
+      ]
+    },
+    {
+      "title": "Two Bills, Two Pressure Points",
+      "line": 26,
+      "links": [
+        {
+          "headline": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+        }
+      ]
+    },
+    {
+      "title": "Astra Spots Trouble From Above",
+      "line": 39,
+      "links": [
+        {
+          "headline": "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery w",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4idcdhcns2n"
+        }
+      ]
+    },
+    {
+      "title": "Medical Benchmarks Aren’t Permission Slips",
+      "line": 53,
+      "links": [
+        {
+          "headline": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16318"
+        },
+        {
+          "headline": "Emily M. Bender: LLM-mongers: Our systems can \"make mistakes\" don't rely on them for health advice. Also LLM-mongers: We'll make an ad in",
+          "source": "Emily M. Bender on Bluesky",
+          "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4of77uzuc2b"
+        }
+      ]
+    },
+    {
+      "title": "Who Grades the Agent?",
+      "line": 65,
+      "links": [
+        {
+          "headline": "Polly is generally available everywhere you work in LangSmith",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/polly-langsmith-ga"
+        },
+        {
+          "headline": "Introducing Polly: Your AI Agent Engineer",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer"
+        },
+        {
+          "headline": "The Runtime Behind Production Deep Agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents"
+        }
+      ]
+    },
+    {
+      "title": "WebAssembly Gets a Second Look",
+      "line": 79,
+      "links": [
+        {
+          "headline": "Quoting Sarah Drasner",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 91,
+      "links": []
+    }
+  ],
+  "word_count": 2889,
+  "date": "2026-12-15",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
