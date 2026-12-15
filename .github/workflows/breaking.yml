@@ -8,8 +8,16 @@ on:
     - cron: "41 0 * * *"
     # Catch-up at 01:53 UTC (7:23 AM IST) in case GitHub skipped the first run; see the gate job.
     - cron: "53 1 * * *"
+    # More catch-ups (7:41-9:59 AM IST): GitHub sometimes drops every scheduled run of a morning.
+    - cron: "29 2 * * *"
+    - cron: "29 3 * * *"
+    - cron: "29 4 * * *"
   workflow_dispatch:
     inputs:
+      if_missing:
+        description: "Only make the episode if today's doesn't exist yet (used by the backup morning trigger)"
+        type: boolean
+        default: false
       date:
         description: "Episode date (YYYY-MM-DD). Leave empty for today."
         required: false
@@ -47,7 +55,7 @@ jobs:
       - uses: actions/checkout@v4
       - id: check
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "breaking/episodes/$(date -u +%F)/episode.json" ]; then
+          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; } && [ -f "breaking/episodes/$(date -u +%F)/episode.json" ]; then
             echo "Today's episode already exists; nothing to do."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
