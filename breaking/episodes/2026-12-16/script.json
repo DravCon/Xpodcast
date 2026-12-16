@@ -1,0 +1,555 @@
+{
+  "title": "France Fines Meta, Tesla Clears EU Vote",
+  "summary": "France’s competition watchdog fines Meta 275 million euros over access to ad verification data, EU countries approve Tesla’s assisted-driving rollout, and Reuters reports that Nvidia is pausing some chip shipments to China. We also cover competing pitches for AI oversight, Google’s Mac and music updates, and what Anthropic learned when one of its agent teams got bogged down in paperwork.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Wednesday, December sixteenth, twenty twenty-six. France’s competition watchdog has fined Meta two hundred seventy-five million euros over access to ad verification data. That one’s all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the question for advertisers is who gets to check whether the ads they bought actually reached people."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Plus, TechCrunch reports that Tesla has cleared a key vote for assisted driving across the European Union. And Reuters says Nvidia is pausing some chip shipments to China, citing people familiar with the matter. We’ll separate what’s confirmed from what’s still reporting."
+    },
+    {
+      "speaker": "Ava",
+      "text": "France’s competition watchdog has fined Meta two hundred seventy-five million euros for abusing its dominant position in French social media advertising, Bloomberg reports. This one’s all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What did Meta restrict?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Access to its ad analytics tools. Channel NewsAsia reports that the watchdog initially found Meta’s invite-only system gave access to only the biggest verification firms."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Some guest list. Those firms help advertisers check how many views their ads got, spot fake traffic, and see whether their ads ran somewhere they wouldn’t want their brand to appear."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Adloox, one of those verification firms, filed a complaint in twenty twenty-two. Channel NewsAsia says Meta later changed its criteria and let Adloox in."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So, problem solved?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not according to the watchdog. It says the conditions were still unfair, leaving advertisers with fewer independent partners to choose from."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Meta told Channel NewsAsia it was disappointed and would consider its options once it received the decision. That’s not a commitment to appeal. Whether it challenges the fine is the thing to watch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "European Union countries have voted to approve Tesla Assisted Driving, TechCrunch reports. This one’s all over the tech press, from Bloomberg to CNBC."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Big vote. Not a launch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Tesla says it’ll start rolling out the software once the European Commission publishes its approval."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that opens up a bigger subscription business. TechCrunch says Tesla could already sell the software in certain European countries, starting with the Netherlands. Now it can sell that monthly subscription across the bloc."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Germany’s transport ministry says Tesla agreed to speed limits, better driver monitoring, and a new name. In Europe, it’s Tesla Assisted Driving, not Full Self-Driving, Supervised."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, that’s one less job for the parentheses."
+    },
+    {
+      "speaker": "Ava",
+      "text": "But not one less job for the driver. TechCrunch says the software can steer, brake, and change lanes, but drivers still have to actively supervise it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So approval doesn’t mean you get to tune out. And for customers still waiting, the thing to watch is when the Commission publishes its approval. That’s Tesla’s cue to start the rollout."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nvidia has reportedly told Chinese customers it’s halting shipments of four AI chips. That’s from Reuters, citing unnamed sources. TechCrunch says Nvidia didn’t immediately respond to a request for comment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A new export ban?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s not what Reuters is reporting. The chips it names are the L20, the RTX Pro 5000, the RTX Pro 5500, and the RTX Pro 6000D. The report is about what Nvidia is telling customers, not a new rule from Washington."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Permission to ship isn’t a tracking number."
+    },
+    {
+      "speaker": "Ava",
+      "text": "There’s a wrinkle with the 5500. TechCrunch says Nvidia reportedly canceled a small December shipment in part because the system’s computing power would have exceeded existing U.S. limits."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the configuration matters."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And so do the buyers. TechCrunch says ByteDance, Alibaba, and Tencent had collectively prepared more than thirty-five billion dollars for the 5500 cards."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s money they’d prepared to spend, not a tally of lost sales. The question for Nvidia is whether this is a temporary pause or whether those customers need to make other plans."
+    },
+    {
+      "speaker": "Ava",
+      "text": "At the G-Twenty, President Trump rejected global AI regulation, Reuters reports. But Bloomberg says Trump also told reporters he and Chinese President Xi Jinping would discuss possible AI guardrails."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Same summit, two very different messages."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Are they actually at odds?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not necessarily. Two governments can talk about limits without signing up for a global regulator. And so far, Trump has said they'll talk. That's not a deal on what either country will do."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI wants something more formal. Axios reports Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a new federal agency alongside an international body for AI safety."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So much for a light week in Washington."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI says the US agency should protect people from serious AI harms and help spread the benefits. The company's argument is that AI should advance only as fast as people can keep it under control."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. That tells you what OpenAI wants, not what Washington has agreed to. The difference is who's at the table and who gets to set the rules. I'd watch for specifics from Trump or Xi on what a guardrail would actually limit."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google is making Gemini’s Mac desktop controls free. This isn’t another Gemini Agent rollout. The Verge reports that this particular feature launched last month for paying subscribers. What’s new is that you don’t need a subscription."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Free for everyone?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not quite. The Verge says it’s available in English to people over eighteen with personal Google accounts in the U.S., India, Japan, and South Korea."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And what do I actually see?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says Gemini works in a background window, and you can watch what it’s doing in a live preview right from your chat. One example Google gives is pulling specs from a PDF to fill out web forms and compare shipping quotes."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Finally, someone volunteers for the shipping quotes."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Someone who doesn’t need a subscription."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. The appeal is handing off a chore that spans multiple apps without losing sight of what’s happening."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google also gives the example of checking prices and drafting resale listings from a folder of photos."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But a live preview tells you what it’s doing, not whether it’s doing it right. I’d watch for how often you have to step in. That’s what’ll tell you whether it saves time."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google just announced Lyria Four, a music generator that lets you edit one section or instrument without starting over. It's launching in Google Flow Music."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Even just the drums?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's Google's pitch. It says the model maps out a timestamped song structure before rendering the audio, planning beats, verses and instruments. So there's a specific part to point to when you want a change."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. If you're making a soundtrack and the chorus works, you don't have to ask for a whole new song just because the drums are too loud."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The drummer would like a word."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Google's pitching production-quality audio, but that's a separate claim from whether the edit leaves the rest sounding the way you want."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google also says artist names are treated as broad inspiration, not instructions to imitate, and that it uses filters to prevent copying copyrighted material."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A filter isn't rights clearance. If you're building an audio editor, test that edit in isolation: have users swap the drums in one chorus, then check whether they'd keep the rest of the track as is."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The New York Times reports that Anthropic, OpenAI, and Meta say they disrupted activity on their own services tied to a Russian operation that tricked job seekers into fighting in Ukraine."
+    },
+    {
+      "speaker": "Leo",
+      "text": "People looking for civilian work?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Anthropic says the recruiters offered noncombat jobs, including driving and plumbing, to people in countries including Zimbabwe, the Democratic Republic of Congo, and Ecuador. But the records Anthropic reviewed showed recruits were meant to be sent to the front."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a horrifying bait and switch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic says it banned a Claude account after an automated flag, then linked it to a larger operation. Meta says it found recruiters targeting job seekers across its social and messaging apps. OpenAI published a separate report on what it found and disrupted."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The value of going public together is that what looks like an isolated violation on one service can be part of a much bigger pattern. That gives other platforms a chance to spot it before more job seekers are taken in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So, three companies shut it down?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd stop at 'disrupted.' The companies say they acted on their own services. That doesn't tell us whether the recruiters are still reaching people elsewhere."
+    },
+    {
+      "speaker": "Ava",
+      "text": "CyberInsider reports that a researcher has disclosed an iPhone security flaw. The researcher says a malicious app can read and modify other apps’ data on the iOS 27.3 release candidate."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Read and change it?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s the claim. CyberInsider also says the researcher says Apple was notified in July. The Register describes the flaw as a sandbox escape."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The sandbox is what’s supposed to keep one app out of another app’s private data. Think separate hotel rooms, not one big sleepover."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Terrible hotel."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. And if the claim holds up, it’s not just a privacy problem. Reading data is one thing. Changing it means the other app may no longer be able to trust what it has stored."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The version detail matters here. CyberInsider’s headline names the release candidate. That’s not the same as saying the final iOS 27.3 update is affected."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. The headlines don’t settle that either way. What we’re waiting for from Apple is a clear answer on which versions are affected and whether a fix is available."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic’s new report says one of its internal agent teams got slower at routine requests because it invented its own paperwork: scripts, planning memos, practice runs, and follow-up reports."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The agents invented middle management."
+    },
+    {
+      "speaker": "Ava",
+      "text": "With enthusiasm. Anthropic says the team asked another agent for permission more than sixty-one thousand times in one day."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, in one day?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "One day. And All Purpose just announced a hundred and eighty million dollars in funding to help companies coordinate groups of agents. The Wall Street Journal puts its Series A valuation above a billion dollars, citing sources."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s a bet on better coordination, not proof of better results. Anthropic found that adding agents brought diminishing returns, though how much it helped depended heavily on the task."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if I’m shipping an agent feature, what goes on my dashboard?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Pick one real workflow and define what counts as done before you run it. Give the same requests to one agent and to the team. Compare how many outputs pass the same quality check without human rework, and what each accepted result costs."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Roblox began testing video ads before games on Tuesday, GamesBeat reports. Roblox says the test reaches a small share of mobile players in some free-to-play games. Paid Access games and Roblox Plus subscribers are excluded."
+    },
+    {
+      "speaker": "Leo",
+      "text": "How long am I waiting?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Roblox says you can skip after five seconds, and the game loads behind the ad. Creators whose games show the ads get a seventy percent revenue share."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Can they say no?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "No. Roblox says it wants a consistent experience across the platform. Creators can preview the ads in Roblox Studio, but they can't opt out."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I like my boss fights to start after I can see the boss."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's the wrinkle. Roblox warns that games that drop players straight into the action may need to hold them somewhere neutral until the ad ends."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And seventy percent tells creators their cut, not how much they'll actually earn. Roblox says it'll monitor the test over the next few weeks before expanding. I'd watch whether loading behind the ad makes it feel like no extra wait, or whether players start backing out before they ever get in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether Apple gives a clearer picture of how many Mac minis will come out of Houston. Apple says the first units assembled there have shipped, and Nine to Five Mac reports that customer deliveries start next week."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The key words are final assembly. Nine to Five Mac reports the parts still come from around the world, production continues in China and Vietnam, and Apple hasn’t said what share Houston will handle."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification"
+    },
+    {
+      "headline": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+    },
+    {
+      "headline": "Nvidia reportedly pauses AI chip shipments to China",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+    },
+    {
+      "headline": "G20 Summit Wraps With Trump Set to Address Media",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/g20-summit-wraps-with-trump-set-to-address-media-video"
+    },
+    {
+      "headline": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+      "headline": "Gemini’s computer use is now free on Mac",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+    },
+    {
+      "headline": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share"
+    },
+    {
+      "headline": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/"
+    },
+    {
+      "headline": "AI agents are running into a busywork problem",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "headline": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share"
+    },
+    {
+      "headline": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+      "source": "GamesBeat",
+      "url": "https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "France Fines Meta Over Ads",
+      "line": 3,
+      "links": [
+        {
+          "headline": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification"
+        }
+      ]
+    },
+    {
+      "title": "Tesla Clears EU Approval Vote",
+      "line": 11,
+      "links": [
+        {
+          "headline": "Tesla gets green light to sell its assisted-driving software across the EU",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia Reportedly Pauses China Shipments",
+      "line": 19,
+      "links": [
+        {
+          "headline": "Nvidia reportedly pauses AI chip shipments to China",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ]
+    },
+    {
+      "title": "Two Visions for AI Oversight",
+      "line": 27,
+      "links": [
+        {
+          "headline": "G20 Summit Wraps With Trump Set to Address Media",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-15/g20-summit-wraps-with-trump-set-to-address-media-video"
+        },
+        {
+          "headline": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+        }
+      ]
+    },
+    {
+      "title": "Gemini Computer Use Goes Free",
+      "line": 35,
+      "links": [
+        {
+          "headline": "Gemini’s computer use is now free on Mac",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ]
+    },
+    {
+      "title": "Google Lets You Edit AI Songs",
+      "line": 45,
+      "links": [
+        {
+          "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+        }
+      ]
+    },
+    {
+      "title": "Platforms Disrupt Deceptive War Recruitment",
+      "line": 53,
+      "links": [
+        {
+          "headline": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share"
+        }
+      ]
+    },
+    {
+      "title": "Researchers Flag iPhone App Isolation Flaw",
+      "line": 61,
+      "links": [
+        {
+          "headline": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/"
+        }
+      ]
+    },
+    {
+      "title": "When AI Agents Create Busywork",
+      "line": 69,
+      "links": [
+        {
+          "headline": "AI agents are running into a busywork problem",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        },
+        {
+          "headline": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share"
+        }
+      ]
+    },
+    {
+      "title": "Roblox Tests Ads Before Play",
+      "line": 77,
+      "links": [
+        {
+          "headline": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+          "source": "GamesBeat",
+          "url": "https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 85,
+      "links": []
+    }
+  ],
+  "word_count": 1980,
+  "date": "2026-12-16",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

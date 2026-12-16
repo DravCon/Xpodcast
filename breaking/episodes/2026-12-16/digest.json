@@ -1,0 +1,1234 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:37:54.013431+00:00",
+  "window_start": "2026-12-15T00:37:54.013431+00:00",
+  "candidates": 295,
+  "stories_considered": 204,
+  "items": [
+    {
+      "source": "Ars Technica",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "published": "2026-12-15T18:00:31+00:00",
+      "author": "Ryan Whitwam",
+      "handle": "",
+      "text": "Google's spree of AI model releases continues today with Lyria 4, a music-generation model that can create up to five minutes of audio that some people would consider music. While the response to AI music has been, to put it kindly, unfavorable, Google is seemingly on a quest to make it respectable with Lyria 4.\nThe DeepMind team compares Lyria 4 to the recent Nano Banana 3 image model. Like that AI, Lyria 4 offers better instruction following and iterative editing, plus it can accept file uploads to integrate with its generative outputs. This model purportedly \"understands\" the structure of a song, planning out beats, verses, instrumentation, and styling before it generates a single note.\nLyria 4 produces high-quality audio outputs suitable for music production, and the company promises improved lyrics when the AI generates them. You can also provide your own lyrics. While you can name an artist in your prompt, Google stresses that Lyria 4 will only take that as broad inspiration and will not try to imitate anyone. There are also filters in place to prevent duplicating copyrighted content.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Google",
+        "AI music",
+        "Artificial Intelligence",
+        "google",
+        "lyria 4"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Google (a top story on Techmeme)",
+        "The Verge",
+        "Ars Technica",
+        "9to5Google",
+        "SiliconANGLE",
+        "Google DeepMind",
+        "Google",
+        "VentureBeat",
+        "CNET",
+        "Android Authority",
+        "The Deep View",
+        "Music Business Worldwide",
+        "Windows Report",
+        "Digital Trends",
+        "Blockchain.News",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Google (a top story on Techmeme)",
+          "title": "Google debuts Lyria 4, a music generation model that maps a timestamped song outline before rendering 48kHz audio and lets users edit one section or instrument",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "source": "Google",
+          "title": "Introducing Lyria 4 in Google Flow Music",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Google's Lyria 4 lays out a song's structure before generating it",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+        },
+        {
+          "source": "VentureBeat",
+          "title": "Google unveils Lyria 4 the ‘Nano Banana’ of music",
+          "url": "https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use"
+        },
+        {
+          "source": "CNET",
+          "title": "Google's Latest AI Music Model Gives You More Control",
+          "url": "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/"
+        },
+        {
+          "source": "Android Authority",
+          "title": "Add to favorites",
+          "url": "https://www.androidauthority.com/google-lyria-4-released-flow-music-3746731/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
+          "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/"
+        },
+        {
+          "source": "The Deep View",
+          "title": "Google's AI music push exposes a control paradox",
+          "url": "https://www.thedeepview.com/articles/google-s-ai-music-push-exposes-a-control-paradox"
+        }
+      ],
+      "score": 24.7
+    },
+    {
+      "source": "The Verge",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "published": "2026-12-15T21:45:14+00:00",
+      "author": "Stevie Bonifield",
+      "handle": "",
+      "text": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like “pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.”\nGemini’s computer use is now free on Mac\nGoogle will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.\nThe feature initially launched last month for AI Plus, Pro, and Ultra subscribers, but now it’s available in English on personal Google accounts for users over 18 in the US, India, Japan, and Korea. Yesterday OpenAI announced Skydive, a GPT-6.1-powered update for computer use on ChatGPT’s macOS app that it claims can do desktop tasks even faster than a person by interpreting video of what’s happening instead of using still images of captures like other models.\nOther features rolling out now in the macOS Gemini app include “chat file creation, live Google Docs and Sheets editing, and side-by-side previews of generated files.” Tuesday’s Gemini app update also introduces support for directly connecting it to Apple’s Mail, Notes, Reminders, Calendar, and Messages apps. The Windows Gemini app is getting a few new features today, too: support for connecting local folders, screen sharing with Gemini, and a floating mini chat window you can summon with the “Alt + G” shortcut.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "9to5Google (a top story on Techmeme)",
+        "The Verge",
+        "BBC",
+        "9to5Mac",
+        "9to5Google",
+        "Gemini",
+        "Thurrott",
+        "CNET",
+        "ZDNET",
+        "iClarified",
+        "Digital Trends",
+        "Android Authority",
+        "The Decoder",
+        "Ubergizmo",
+        "AppleInsider",
+        "Spyglass",
+        "iThinkDifferent",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "9to5Google (a top story on Techmeme)",
+          "title": "Google makes Gemini's computer use, previously paid-only, free for English users in the US, India, Japan, and South Korea, and adds Apple app integrations",
+          "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+        },
+        {
+          "source": "Gemini",
+          "title": "Release Notes",
+          "url": "https://gemini.google/release-notes/"
+        },
+        {
+          "source": "Thurrott",
+          "title": "Google Updates the Gemini Desktop App on Mac and Windows",
+          "url": "https://www.thurrott.com/a-i/google-gemini-a-i/344972/google-updates-the-gemini-desktop-app-on-mac-and-windows"
+        },
+        {
+          "source": "CNET",
+          "title": "Google Adds Free New Features to Gemini Desktop App for Windows and MacOS",
+          "url": "https://www.cnet.com/tech/services-and-software/google-free-features-gemini-desktop-app-windows-mac/"
+        },
+        {
+          "source": "ZDNET",
+          "title": "Google's answer to Meta Muse and OpenAI Dots is here - and it's free",
+          "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+        },
+        {
+          "source": "iClarified",
+          "title": "Gemini for Mac Adds Apple App Integrations and Free Computer Use",
+          "url": "https://www.iclarified.com/104493/gemini-for-mac-adds-apple-app-integrations-and-free-computer-use"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Gemini now connects with Apple apps on your Mac and gets computer use as an unexpected free perk",
+          "url": "https://www.digitaltrends.com/computing/gemini-now-connects-with-apple-apps-on-your-mac-and-gets-computer-use-as-an-unexpected-free-perk/"
+        },
+        {
+          "source": "Android Authority",
+          "title": "Add to favorites",
+          "url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/"
+        }
+      ],
+      "score": 18.2
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "published": "2026-12-15T17:25:56+00:00",
+      "author": "Kirsten Korosec",
+      "handle": "",
+      "text": "European Union countries voted to approve Tesla’s advanced driving system, a decision that will give the automaker access to another source of revenue in the region.\nTesla posted on X that the automated driving system will begin rolling out the advanced driver-assistance system software to customers once the European Commission publishes its approval.\nMusk publicly thanked regulators and his team. “Great work by the amazing Tesla team who have put years of intense effort into providing the supporting analyses needed to achieve this great milestone!” Musk wrote on X.\nThe decision by the 27-member European Bloc came after “intensive technical consultations” between Tesla, the Dutch approval authority RDW, and the EU member states, the German Federal Ministry of Transport said in its announcement Tuesday. Tesla agreed to make several adjustments to the system to gain approval, including limits to speed, the name change, and improved driver monitoring, according to the transport ministry.\nPrior to Tuesday’s announcement, the system was available in certain European countries that went through an approval process. In April, the Netherlands became the first country to approve the system, setting the stage for other countries to follow. The European-wide approval will open up the entire region to Tesla and allow the automaker to capture more revenue from the subscription product.\n“Today’s decision is an important step for the future of mobility in Europe. It demonstrates that we can combine innovation and safety and bring technological progress to the road. The foundation for this is the German compromise,” Federal Transport Minister Steffen Bilger said in a statement.\nThe approval comes two months after Tesla changed the name of its advanced driver-assistance system in Europe after criticism from Germany’s transportation ministry that the original name, Full Self-Driving (Supervised), was misleading. It still uses the self-driving name in the United States but in Europe the feature is now called Tesla Assisted Driving.\nDespite the name change, this is the same system. Tesla’s FSD software first launched in beta in late 2020. The system, which requires a monthly subscription and active driver supervision, has steadily improved over the past six years through regular software updates. Today, the system handles driving maneuvers like steering, braking, and lane changes on surface streets and highways and can pull in and out of parking spots.\nMaking FSD available in Europe is critical to Tesla’s and CEO Elon Musk’s ambitions for the company. The CEO’s $1 trillion pay package is also tied to hitting a number of product goals, including hitting “10 million active FSD subscriptions” by 2035.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Transportation",
+        "Tesla"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechCrunch",
+        "Wired",
+        "Engadget",
+        "Electrek",
+        "CNBC",
+        "Financial Times",
+        "RDW",
+        "Wall Street Journal",
+        "Barron's Online",
+        "Auto Express",
+        "Washington Examiner",
+        "TechEBlog",
+        "Dow Jones Newswires",
+        "Jalopnik",
+        "Automotive World",
+        "CarScoops",
+        "The Crypto Basic",
+        "Gizmodo",
+        "InsideEVs",
+        "The Asia Business Daily",
+        "24/7 Wall St.",
+        "The Verge",
+        "BBC"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg (a top story on Techmeme)",
+          "title": "EU member countries vote to approve Tesla's Assisted Driving rollout, removing a regulatory hurdle; a Dutch regulator granted it provisional approval in April",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu"
+        },
+        {
+          "source": "Electrek",
+          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+        },
+        {
+          "source": "CNBC",
+          "title": "Tesla gets EU approval for assisted driving system",
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+          "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2"
+        },
+        {
+          "source": "RDW",
+          "title": "RDW explanation of European type approval for Tesla Assisted Driving (TAD)",
+          "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+          "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a"
+        },
+        {
+          "source": "Barron's Online",
+          "title": "Tesla's Self-Driving Win in Europe Is a Big Win for the Stock",
+          "url": "https://www.barrons.com/articles/tesla-stock-price-self-driving-europe-approval-5c87b4e1"
+        },
+        {
+          "source": "Auto Express",
+          "title": "Europe approves self-driving Tesla tech: is Assisted Driving coming to the UK?",
+          "url": "https://www.autoexpress.co.uk/tesla/371181/europe-approves-self-driving-tesla-tech-assisted-driving-coming-uk"
+        }
+      ],
+      "score": 17.8
+    },
+    {
+      "source": "Bloomberg",
+      "title": "G20 Summit Wraps With Trump Set to Address Media",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/g20-summit-wraps-with-trump-set-to-address-media-video",
+      "published": "2026-12-15T21:05:52+00:00",
+      "author": "",
+      "handle": "",
+      "text": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential “guardrails” on artificial intelligence, signaling a renewed push by the world’s two leading AI powers to address the technology’s safety. Meantime, Brazil, Canada and Mexico formed a partnership to tackle trade and organized crime issues in a push to counter Trump’s attempts to assert control over the Americas. Bloomberg This Weekend co-host Christina Ruffini has the latest from Doral, Florida. (Source: Bloomberg)",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Bloomberg",
+        "The Guardian",
+        "Semafor",
+        "Times of India",
+        "Washington Examiner",
+        "Associated Press",
+        "The Asia Business Daily",
+        "Politico",
+        "Crikey",
+        "Los Angeles Times",
+        "New York Times",
+        "The Federal Examiner",
+        "KSTP-TV",
+        "Global News",
+        "Yahoo Finance",
+        "Reality Tea",
+        "The White House"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "At the G20 summit, Trump says the US “rejects any attempt to construct a globalist regime to restrict or overregulate SI” and he will discuss guardrails with Xi",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Trump, Xi to Discuss AI Safety as G20 Leaders Warn of Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Carney Urges G20 Leaders to Create a Global AI Watchdog",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/carney-urges-g20-leaders-to-create-a-global-ai-watchdog"
+        },
+        {
+          "source": "Semafor",
+          "title": "Trump rejects calls for global AI regulatory body",
+          "url": "https://www.semafor.com/article/12/15/2026/trump-rejects-calls-for-global-ai-regulatory-body"
+        },
+        {
+          "source": "Times of India",
+          "title": "G20 summit concludes: Trump defends Putin ties, backs Nvidia CEO Huang, weighs AI safeguards with China",
+          "url": "https://timesofindia.indiatimes.com/world/us/g20-summit-concludes-trump-defends-putin-ties-backs-nvidia-ceo-huang-weighs-ai-safeguards-with-china/articleshow/136773943.cms"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Trump says he's open to AI guardrail talks but rejects establishing broad global regulation",
+          "url": "https://www.thecanadianpressnews.ca/business/trump-says-he-s-open-to-ai-guardrail-talks-but-rejects-establishing-broad-global-regulation/article_85d0cb78-0f06-5d1e-95d9-123c31f9ce63.html"
+        }
+      ],
+      "score": 17.3
+    },
+    {
+      "source": "9to5Mac",
+      "title": "The first Mac minis built in the US are now shipping to customers",
+      "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+      "published": "2026-12-15T12:15:51+00:00",
+      "author": "Benjamin Mayo",
+      "handle": "",
+      "text": "Apple today announced that the first Mac mini units assembled in its Houston, Texas facility have begun shipping and will be delivered to customers starting next week.\nThe company announced plans to build Mac mini domestically earlier this year, with parts sourced from around the world and assembly happening at its growing Houston facility.\nIn a statement, Apple CEO John Ternus said “Mac mini is one of the most capable and versatile computers we make, and we’re proud that final assembly is now taking place in Houston”.\nThese are the new Mac mini models powered by M6 and M5 Pro chips. However, the computers are not being exclusively made out of the US. Production in China and Vietnam is still ongoing, and Apple hasn’t said what percentage of its production will be sourced from the new Houston facility.\nApple used to build the Mac Pro in the US, but that project wound down as the Mac Pro line was discontinued (due to other factors) and is no longer on sale. Therefore, the Mac mini is its new made-in-the-USA machine.\nThe same US facility is also manufacturing advanced AI servers for Apple’s data centers, which will power Apple Intelligence features.\nMy favorite Apple gear and accessories\n- AirPods 5: great noise cancellation earbuds and new lower price\n- SwitchBot Wallet Tracker: never lose your wallet again with this Find My-enabled tracker\n- Eve Outdoor Cam: Reliable and sleek HomeKit camera with integrated floodlight",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Engadget",
+        "9to5Mac",
+        "Apple Newsroom",
+        "Apple",
+        "AppleInsider",
+        "Houston Chronicle",
+        "Computerworld",
+        "PCMag",
+        "iThinkDifferent",
+        "Houston Business Journal",
+        "Fox Business",
+        "The American Bazaar",
+        "iPhone in Canada",
+        "iDrop News",
+        "iClarified",
+        "MacTech.com"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Apple begins shipping its first US-assembled Mac minis from Houston, set to reach US customers next week; the site, which also makes AI servers, doubled in size",
+          "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+        },
+        {
+          "source": "Apple",
+          "title": "Apple begins Mac mini final assembly in Houston",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+        },
+        {
+          "source": "AppleInsider",
+          "title": "Mac mini production has started in Houston",
+          "url": "https://appleinsider.com/articles/26/12/15/mac-mini-production-has-started-in-houston"
+        },
+        {
+          "source": "Houston Chronicle",
+          "title": "Apple's new 500,000-square-foot Houston factory becomes first site in US to assemble the Mac mini",
+          "url": "https://www.houstonchronicle.com/business/real-estate/article/apple-mac-mini-houston-factory-ai-22582024.php"
+        },
+        {
+          "source": "Computerworld",
+          "title": "Apple's first ‘Made in the USA’ Mac minis ship next week",
+          "url": "https://www.computerworld.com/article/4261005/apples-first-made-in-the-usa-mac-minis-ship-next-week.html"
+        },
+        {
+          "source": "PCMag",
+          "title": "It's Not Quite Made in the USA, But Apple Is Now Assembling These PCs in Texas",
+          "url": "https://www.pcmag.com/news/not-quite-made-in-the-usa-apple-assembling-mac-minis-houston-texas"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "Apple Ships Its First Mac Mini From the Houston Factory",
+          "url": "https://www.ithinkdiff.com/houston-assembled-mac-mini-shipping/"
+        },
+        {
+          "source": "Houston Business Journal",
+          "title": "Apple ships first Houston-assembled Mac Minis as deliveries to US customers begin next week",
+          "url": "https://www.bizjournals.com/houston/news/2026/12/15/apple-starts-mac-mini-shipments-from-houston.html?page=all"
+        }
+      ],
+      "score": 16.9
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+      "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
+      "published": "2026-12-15T16:02:24+00:00",
+      "author": "Ryan Christoffel",
+      "handle": "",
+      "text": "iOS 27.3 launched this week with a pair of Apple Music upgrades, including the new Selfie Sing feature. But as Apple notes in a press release today, Selfie Sing has a fairly strict hardware requirement.\nSelfie Sing in iOS 27.3 is only available on select iPhone models, starting with iPhone 16 Pro\nApple Music Sing has been available for years as a fun karaoke mode that works across Apple devices. It’s especially useful on Apple TV for party settings.\nBut iOS 27.3 brings a new expansion of Apple Music Sing that’s geared for solo use: Selfie Sing. Per Apple Newsroom:\nTapping the new Selfie Sing button on eligible tracks in the lyrics experience activates the front-facing camera in selfie mode and brings the lyrics right onto the screen. Users can adjust the artist’s vocal level, layer on effects to enhance their performance, and instantly record and share clips via Messages, social media, and more.\nIf you’re having trouble finding tracks that support Selfie Sing, you can also check out Apple Music’s dedicated Selfie Sing playlist here.\nHere are the supported iPhone models:\n- iPhone 16 Pro or later\n- iPhone 16 Pro Max or later\n- iPhone Air\n- iPhone Duo\nThose are all of the models mentioned in Apple’s press release. However, it’s a little ambiguous whether the “or later” refers only to subsequent Pro and Pro Max models. There’s a separate Apple support document that mentions the base iPhone 17 is supported too, however.\nHave you tried Selfie Sing? What do you think of the new iOS 27.3 feature? Let us know in the comments.\nApple Music is available for $11.99/month, or you can get it as part of the Apple One bundle.",
+      "points": 1708,
+      "comments_url": "https://news.ycombinator.com/item?id=50906571",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CyberInsider (a top story on Techmeme)",
+        "9to5Mac",
+        "Hacker News (1708 points)",
+        "GitHub",
+        "Cyber Security News",
+        "MacRumors",
+        "The Register",
+        "PCMag",
+        "AppleInsider"
+      ],
+      "related": [
+        {
+          "source": "CyberInsider (a top story on Techmeme)",
+          "title": "A researcher posts hotd0g, an iOS zero-day that lets malicious apps read and modify other apps' data, saying it works on 27.3 RC and Apple was notified in July",
+          "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/"
+        },
+        {
+          "source": "GitHub",
+          "title": "hotd0g",
+          "url": "https://github.com/lostfnm/hotd0g"
+        },
+        {
+          "source": "Cyber Security News",
+          "title": "New iPhone Zero-Day Lets Malicious Apps Access Private Data From Other Apps",
+          "url": "https://cybersecuritynews.com/new-iphone-zero-day/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+          "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/"
+        },
+        {
+          "source": "The Register",
+          "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+          "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
+        },
+        {
+          "source": "PCMag",
+          "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+          "url": "https://www.pcmag.com/news/annoyed-by-apples-inaction-researcher-releases-ios-zero-day-flaw"
+        },
+        {
+          "source": "AppleInsider",
+          "title": "Hotd0g lets malicious iPhone apps break out of Apple's sandbox",
+          "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+          "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "Axios",
+      "title": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "published": "2026-12-15T12:25:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration …\n\n[From The Prompt's report on the same story]\nHi\nWelcome (back) to The Prompt. What’s in this edition:\n- Our take on how fast AI should advance\n- What Miami Dade College students demoed for Sam Altman\nIf this was forwarded to you and you find it helpful, make sure you’re signed up for the next issue.\n[News] Advancing at the pace of people’s ability to control\nYesterday, on the sidelines of the G20 summit in Florida, OpenAI CEO Sam Altman spoke with world leaders about one of the most consequential questions of our time: how to ensure that as AI becomes more capable, people remain in control of it. Today, Sam and OpenAI Co-founder and President Greg Brockman are in DC to discuss a proposal for a new approach to AI governance with Congress and the Trump Administration, as Axios reported this morning.\nOur starting point is a simple principle: AI should advance only as fast as people can control it. We believe AI can usher in an extraordinary era of human progress – accelerating scientific discovery, improving health, expanding economic opportunity and giving people more agency over their own lives. But the measure of that progress cannot simply be how capable AI becomes. It also must be how capable people become, and whether we retain the ability to understand, direct and shape the world around us.\nThat starts with being clear about what AI is and what it is not. AI is a tool in service of humanity. The purpose of building more powerful AI should be to expand human agency, not to confer agency on machines at the expense of people.\nPutting this principle into practice\nYesterday, our Head of Alignment, Kai Chen, outlined how we’re putting this principle into practice in our own research and development. OpenAI is not pursuing full recursive self-improvement (RSI), the process through which AI independently develops increasingly powerful generations of AI without meaningful human direction.\nWe want AI to help researchers make breakthroughs, including in AI itself. But people must remain responsible for evaluating those breakthroughs and deciding whether and how to build on them. We are investing in research to expand human understanding alongside AI capabilities, and we’re prepared to accept slower technological progress to preserve meaningful human control.\nEven human-directed AI research, however, could produce systems whose capabilities outpace our ability to oversee them safely. That’s why we need common rules across the industry governing both how AI advances and how quickly it advances.\nThese decisions shouldn’t be left to AI companies to make – they should be made by democratic institutions accountable to the people whose futures are at stake.\nA new federal approach\nWe believe the United States would benefit from a new federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere can benefit from the technology. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "The Prompt",
+        "Bloomberg",
+        "Gizmodo",
+        "CNBC",
+        "Associated Press",
+        "The Hill",
+        "Breitbart",
+        "Politico",
+        "FedScoop",
+        "PYMNTS.com",
+        "Fortune",
+        "Proactive",
+        "Digit",
+        "The Information",
+        "Windows Report"
+      ],
+      "related": [
+        {
+          "source": "The Prompt",
+          "title": "Advancing at the Pace of Human Control",
+          "url": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Sam Altman Discussing ‘Common Limits’ on AI With US Lawmakers",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/altman-discussing-common-limits-with-house-and-senate-members"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table",
+          "url": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115"
+        },
+        {
+          "source": "CNBC",
+          "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+        },
+        {
+          "source": "Associated Press",
+          "title": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+          "url": "https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a"
+        },
+        {
+          "source": "The Hill",
+          "title": "OpenAI pitches Congress on federal, international AI panel",
+          "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
+        },
+        {
+          "source": "Breitbart",
+          "title": "OpenAI CEO Sam Altman Wants the Government to Create AI Oversight Agency",
+          "url": "https://www.breitbart.com/tech/2026/12/15/openai-ceo-sam-altman-wants-the-government-to-create-ai-oversight-agency/"
+        },
+        {
+          "source": "Politico",
+          "title": "Altman wants safety rules to follow AI models from the start",
+          "url": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674"
+        }
+      ],
+      "score": 13.9
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published": "2026-12-15T15:11:14+00:00",
+      "author": "Rebecca Bellan",
+      "handle": "",
+      "text": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws, Reuters reported, citing anonymous sources.\nIf true, the company’s decision would appear to be spurred by a spate of investigations and probes into its CEO Jensen Huang, who has come under fire for allegedly diverting some of Nvidia’s more powerful AI chips to China.\nThe decision would also represent a sea change from Nvidia’s previous stance, which prioritized finding ways to boost sales in China and prove a strong signal of whether Nvidia is either playing ball with the U.S. government or simply covering gaps.\nOnly two weeks ago, Huang was defending the company’s China strategy, saying that selling chips to China, with limitations, is the best strategy for ensuring American dominance in AI infrastructure. He also said at the time that Nvidia had “complied with all applicable export control and national security laws” and that it did not sell restricted chips to “any customer it believed was diverting or would divert chips to China.”\nFor years, the chipmaker’s CEO has lobbied for looser export-control restrictions to China, arguing that by selling chips to China, it would hinder the country’s own industry and make it dependent on the United States.\nIn late November, Nvidia also introduced a new set of controls on its chips, including tracking requirements.\nNvidia will suspend its sales of four chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — that are used to run AI models and train smaller models, per Reuters.\nThe company also reportedly told customers it has canceled plans to ship small numbers of its newly developed RTX Pro 5500 chip in December, in part because the system’s computing power would have exceeded U.S. export-control limitations. That cancellation will hit Chinese tech giants ByteDance, Alibaba, and Tencent, which had collectively prepared more than $35 billion for the RTX Pro 5500 cards.\nFollowing the announcement of new, sweeping export controls by the U.S. that aim to hinder Chinese companies’ ability to use advanced AI chips via data centers located in other countries, Nvidia last month reportedly paused shipments of its chips to some countries in Southeast Asia, including Malaysia, Thailand, Singapore, and Indonesia.\nNvidia did not immediately respond to a request for comment.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Enterprise",
+        "AI chips",
+        "China",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "TechCrunch",
+        "The Hill",
+        "Decrypt",
+        "Coinpaper",
+        "Washington Post",
+        "The Independent",
+        "The Information",
+        "South China Morning Post",
+        "The American Bazaar",
+        "International Business Times",
+        "RedState",
+        "Taipei Times",
+        "Yahoo Finance",
+        "One America News Network",
+        "Breitbart",
+        "The Coin Republic",
+        "Gizmodo"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules",
+          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+        },
+        {
+          "source": "The Hill",
+          "title": "Lawmakers clash over AI select committee",
+          "url": "https://thehill.com/newsletters/technology/6283480-lawmakers-clash-over-ai-select-committee/"
+        },
+        {
+          "source": "Decrypt",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips"
+        },
+        {
+          "source": "Coinpaper",
+          "title": "Nvidia Stock Hits an 18-Month Low as Company Reportedly Halts AI Chip Shipments to China",
+          "url": "https://coinpaper.com/40494/nvidia-stock-hits-an-18-month-low-as-company-reportedly-halts-ai-chip-shipments-to-china"
+        },
+        {
+          "source": "Washington Post",
+          "title": "AI & Tech Brief: The export control wave",
+          "url": "https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/15/ai-tech-brief-export-control-wave/"
+        },
+        {
+          "source": "The Independent",
+          "title": "Nvidia pulls the plug on $35B in China AI chip orders just days before bombshell Senate testimony on leaks",
+          "url": "https://www.the-independent.com/tech/nvidia-suspends-china-ai-chips-b3102859.html"
+        },
+        {
+          "source": "The Information",
+          "title": "Nvidia halts China shipment of export-compliant AI chips",
+          "url": "https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+        }
+      ],
+      "score": 13.7
+    },
+    {
+      "source": "New York Times",
+      "title": "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html?unlocked_article_code=1.YFE.Edu5.T750qJRyGWly&smid=url-share",
+      "published": "2026-12-15T17:50:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.\n\n[From Anthropic's report on the same story]\nIn 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.\nThe report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.\nOverview of the operation\nIn September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.\nThey offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.\nMultiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.\nHow the operation used AI and social media\nAccording to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Anthropic",
+        "Semafor",
+        "Meta",
+        "OpenAI",
+        "Investigations with Impact",
+        "Insider Paper",
+        "Anadolu Ajansı Güncel Haberler",
+        "Reuters",
+        "Jamaica Observer"
+      ],
+      "related": [
+        {
+          "source": "Anthropic",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "source": "Semafor",
+          "title": "Anthropic, OpenAI, and Meta reveal Russian recruiting operation",
+          "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+        },
+        {
+          "source": "Meta",
+          "title": "Reporting a Deceptive Recruitment Network Across Tech Platforms",
+          "url": "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms"
+        },
+        {
+          "source": "OpenAI",
+          "title": "Disrupting and warning of Russian deceptive war recruitment across the internet",
+          "url": "https://disrupting-deceptive-war-recruitment-russia.openai.chatgpt.site/"
+        },
+        {
+          "source": "Investigations with Impact",
+          "title": "Stalking you to death",
+          "url": "https://alleyesonwagner.org/2026/12/15/stalking-you-to-death/"
+        },
+        {
+          "source": "Insider Paper",
+          "title": "OpenAI, Anthropic and Meta jointly disrupt Russian military recruiting scam",
+          "url": "https://insiderpaper.com/openai-anthropic-and-meta-jointly-disrupt-russian-military-recruiting-scam/"
+        },
+        {
+          "source": "Anadolu Ajansı Güncel Haberler",
+          "title": "OpenAI, Anthropic, Meta say Russian network used AI to recruit foreigners to fight in Ukraine",
+          "url": "https://aa.com.tr/en/world/openai-anthropic-meta-say-russian-network-used-ai-to-recruit-foreigners-to-fight-in-ukraine/4160383"
+        },
+        {
+          "source": "Reuters",
+          "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+          "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+        }
+      ],
+      "score": 13.6
+    },
+    {
+      "source": "TechCrunch",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published": "2026-12-15T19:48:51+00:00",
+      "author": "Russell Brandom",
+      "handle": "",
+      "text": "Anthropic has handed an alarming amount of its work over to AI agent teams.\nThe AI lab released a new report this morning about how it uses AI agents internally, and the figures are staggering. According to the report, as of October, the company’s most-used agent platform had roughly 43,000 agents running at any given time, compared with about 5,300 full time employees at the company. In simple headcount, agents outnumbered human employees by roughly eight to one.\nEven more surprising is the sheer volume of agent-to-agent communication. “In March, 97% of messages in public channels at the company were sent to or from a person,” the report explains. “By October, over 99% were sent to or from an agent.”\nNot all of those messages are useful. Further down, the report notes one agent team that was taking longer than usual to complete routine requests. An investigation found the team had created its own self-sustaining bureaucracy.\nThe agents had started requiring every simple command to have its own script, version number, planning memo, practice run, and follow-up report. In one day, the team asked another agent for permission 61,435 times. It had also brought on 11 more agents to process the paperwork and built its own software release system.\nIn short, the agents were doing busywork. They were sending a lot of emails and writing a lot of memos without actually getting much done. This sort of time-wasting is common among human workers (or so I have read), but the AI agents were able to do it at a superhuman speed and scale.\nIt’s part of an odd paradox of agent swarms, or large groups of agents working together. They’ve accomplished incredible things — most recently, they were at the center of AI’s two biggest mathematical breakthroughs — but it can be hard to tell how much they’re actually getting done.\nSwarm skeptics got a boost this week when Basecase Capital founder Alana Goyal published her own informal study of agent-swarm productivity. Her experiment pitted solo Codex, Claude, and Gemini agents against two different swarm arrangements, each built around five worker agents, each trying to solve a set of theoretical math problems. With each team given one million tokens and four hours per problem, the swarms struggled to show any advantage over the solo agents, with a solo Codex agent performing the best.\nThe test wasn’t exhaustive, but it put a damper on the idea of throwing more agents at a problem. “I think swarms really do work well when dozens or hundreds of agents tackle an unsolved problem with virtually unlimited time and compute,” Goyal wrote in the conclusion. “For now, I’m sticking with solo agents for most of my work.”\nIn its own, more exhaustive research, Anthropic found similarly diminishing returns as swarm size increased — although the effect varied greatly by task. The researchers framed it as the “team scaling factor” — essentially measuring how efficiently a team speeds up as it grows. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "agentic ai",
+        "Anthropic"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "TechCrunch",
+        "METR",
+        "Constellation Research",
+        "Coinpaper",
+        "Tom's Hardware",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Anthropic (a top story on Techmeme)",
+          "title": "Anthropic details how it uses agents internally: ~43K agents in October, vs. ~5,300 employees, with 72% collaborating in teams of 10+, many on open-ended tasks",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "source": "METR",
+          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+          "url": "https://metr.org/blog/2026-12-15-monitorability/"
+        },
+        {
+          "source": "Constellation Research",
+          "title": "Anthropic's 43,000 AI agents at work: The takeaways",
+          "url": "https://www.constellationr.com/insights/news/anthropics-43000-ai-agents-work-takeaways"
+        },
+        {
+          "source": "Coinpaper",
+          "title": "Anthropic Says AI Agents Now Outnumber Its Employees as Workplace Automation Accelerates",
+          "url": "https://coinpaper.com/40487/anthropic-says-ai-agents-now-outnumber-its-employees-as-workplace-automation-accelerates"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks",
+          "url": "https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/"
+        }
+      ],
+      "score": 13.3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+      "published": "2026-12-15T10:40:00+00:00",
+      "author": "Benoit Berthelot",
+      "handle": "",
+      "text": "French regulators have fined Meta Platforms Inc. €275 million ($295 million) for abusing its dominant position in the local advertising market on social media.\n\n[From Channel NewsAsia's report on the same story]\nFrench competition watchdog fines Meta €275 million for abusing position in online ad market\nPARIS, Dec 15 : France's competition authority fined Facebook owner Meta €275 million ($295.35 million) on Tuesday for abusing its dominant position in online advertising by unfairly restricting independent ad verification companies' access to its data.\nThe watchdog opened an investigation into Meta in 2025 after allegations by ad verification company Adloox that the US tech company was failing to provide fair access to its advertising analytics tools.\nThe authority said that even after Meta changed its rules, access conditions remained unfair, impacting both Adloox and advertisers more broadly by limiting the number of verification partners it worked with.\nMeta said it was disappointed by the regulator's decision and would consider all its options once it had received it.\nThe fine adds to mounting regulatory pressure on Meta in Europe. Last week, it lost a court battle against the EU data protection watchdog, while Britain's competition watchdog announced a new investigation.\nMeta controls about 60 per cent of France's advertising on social media platforms, worth about €4.2 billion last year, the authority said.\nUNFAIR PRACTICES\nThe fine reflected the deliberate nature of practices that had been in place for almost six years, authority vice president Anne Wachsmann Guigon told reporters. She added that they also threatened to undermine the fight against monetising illegal content.\nAd verification companies use Meta's analytics tools to offer services including measuring how many views online ads receive, detecting fraudulent online traffic and ensuring client adverts do not appear on websites harming their brand, such as pornographic sites.\nFrance's Adloox, now owned by US company Scope3, filed its complaint in 2022 after years of unsuccessful attempts to get access to Meta's analytics tools.\nIn its initial assessment in 2023, the competition authority said that Meta's invite-only approach allowed only the biggest operators to access this data and caused harm to the wider ad-verification sector.\nWhile Meta complied with the regulator’s orders to change its admissions by redefining the admissions criteria for its ad verification partnerships in July 2023 and subsequently admitting Adloox, the authority said its investigation had confirmed that Meta had abused its dominant position.\nAsked if there were other cases involving Meta, Umberto Berkani, the competition authority's head of investigations, said there were others, without giving further details.\nAsked about an ongoing Nvidia probe, the French competition authority's head of investigations said it was making good progress, declining to say when it would conclude.\n($1 = 0.9311 euros)",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Channel NewsAsia",
+        "Türkiye Today",
+        "Coinpaper",
+        "Wall Street Journal",
+        "France 24",
+        "Forbes Middle East",
+        "Silicon Republic",
+        "Courthouse News Service",
+        "SiliconReport",
+        "PYMNTS.com",
+        "Doppel",
+        "FinSMEs",
+        "Ventureburn",
+        "SecurityWeek",
+        "VC News Daily",
+        "WOWTALE",
+        "Silicon Valley Business Journal",
+        "Unite.AI",
+        "SmartCompany",
+        "Forbes Australia",
+        "Crunchbase News",
+        "Halter",
+        "Startup Daily",
+        "Pulse 2.0",
+        "NewsMax.com",
+        "TheStreet",
+        "CNET",
+        "Bloomberg",
+        "How-To Geek",
+        "ZDNET",
+        "TechRadar",
+        "Yahoo Finance",
+        "Fortune",
+        "Decrypt",
+        "International Business Times",
+        "East Bay Times",
+        "TechCrunch",
+        "New York Times",
+        "Tech.eu",
+        "Startups for Europe",
+        "The Decoder",
+        "TechCentral.ie",
+        "SFGATE",
+        "Forbes",
+        "The Daily Caller",
+        "Inc.com",
+        "AfroTech",
+        "Entrepreneur",
+        "Newser",
+        "Futurism",
+        "Media Nation",
+        "Reuters",
+        "Infrawatch",
+        "FOX 10 Phoenix",
+        "Joe.My.God.",
+        "SOCRadar"
+      ],
+      "related": [
+        {
+          "source": "Channel NewsAsia",
+          "title": "French competition watchdog fines Meta €275 million for abusing position in online ad market",
+          "url": "https://www.channelnewsasia.com/business/french-competition-watchdog-fines-meta-eu275-million-abusing-position-in-online-ad-market-6717456"
+        },
+        {
+          "source": "Türkiye Today",
+          "title": "France slaps Meta with €275M fine over social media ad dominance",
+          "url": "https://www.turkiyetoday.com/business/france-slaps-meta-with-275m-fine-over-social-media-ad-dominance-3234579"
+        },
+        {
+          "source": "Coinpaper",
+          "title": "Meta Hit With €275 Million Fine as European Regulators Target Its Advertising Business",
+          "url": "https://coinpaper.com/40472/meta-hit-with-275-million-fine-as-european-regulators-target-its-advertising-business"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Meta Fined Nearly $300 Million in France Over Online Ad Practices",
+          "url": "https://www.wsj.com/tech/meta-fined-nearly-300-million-in-france-over-online-ad-practices-d5095fbe"
+        },
+        {
+          "source": "France 24",
+          "title": "Meta fined €275 million by French watchdog over online advertising practices",
+          "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+        },
+        {
+          "source": "Forbes Middle East",
+          "title": "France Fines Meta $295M For Abusing Dominant Position In Online Advertising",
+          "url": "https://www.forbesmiddleeast.com/innovation/technology/france-fines-meta-$295m-for-abusing-dominant-position-in-online-advertising"
+        },
+        {
+          "source": "Silicon Republic",
+          "title": "France fines Meta €275m for abusing ad market dominance",
+          "url": "https://www.siliconrepublic.com/business/france-fines-meta-275m-for-abusing-position-in-ad-market-verification"
+        },
+        {
+          "source": "Courthouse News Service",
+          "title": "Meta fined $295 million by French competition watchdog",
+          "url": "https://www.courthousenews.com/meta-fined-295-million-by-french-competition-watchdog/"
+        }
+      ],
+      "score": 12.5
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Nvidia offers Amazon up to a year to pay for AI chips: FT",
+      "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms",
+      "published": "2026-12-15T07:21:31+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Nvidia has given Amazon up to a year to pay for tens of billions of dollars' worth of AI chips, the Financial Times reported on Tuesday, citing multiple people familiar with the deal.\nEarlier this year, Nvidia signed a contract with Amazon giving the company 364 days to pay for deliveries of its most advanced graphics processing units, the report said.\nIn a separate deal, Meta got 90 days to pay for Nvidia's chips, the newspaper reported.\nReuters could not immediately verify the report. Nvidia, Amazon and Meta did not immediately respond to requests for comment outside regular business hours.\nThe deals come as investors look more closely at how Big Tech will pay for its ballooning AI spending. Microsoft , Alphabet, Amazon, Meta and Oracle are expected to spend more combined on capital expenditures than they generate in free cash flow by 2027, according to a Reuters analysis of LSEG consensus estimates.\nFrom 2025 to 2027, their capital spending is expected to rise by about $534 billion, outpacing a gain of roughly $340 billion in operating cash flow. Investors worry that cash from AI could dry up while spending keeps climbing.\nNvidia's quarterly filings say customers generally pay shortly after delivery. Since July, however, the filings have said that Nvidia has offered, and may again offer, some investment-grade customers 90 days to a year to pay, to help with large data center builds.\nThe FT said the contracts still allowed Nvidia to book the sales as revenue for calendar 2026, adding that between the end of January and the end of October, Nvidia's accounts receivable more than doubled and its days sales outstanding rose to 64 days from 51 days.\nDays sales outstanding measures how long, on average, a company takes to collect payment after a sale.\nSynopsis\nEarlier this year, Nvidia signed a contract with Amazon giving the company 364 days to pay for deliveries of its most advanced graphics processing units, the report said. In a separate deal, Meta got 90 days to pay for Nvidia's chips, the newspaper reported.\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "ET Tech (India)",
+        "Semafor",
+        "Bloomberg",
+        "Capital Brief",
+        "Seoul Economic Daily",
+        "Investor's Business Daily"
+      ],
+      "related": [
+        {
+          "source": "Financial Times (a top story on Techmeme)",
+          "title": "Sources: Nvidia signed a contract earlier in 2026 that gave Amazon 364 days to pay for chip deliveries; Nvidia gave Meta 90 days, both well above standard terms",
+          "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d"
+        },
+        {
+          "source": "Semafor",
+          "title": "Exclusive / Nvidia sweetens terms for US buyers to cushion export control blow",
+          "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Wall Street's New Problem Is Too Much Stock",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock"
+        },
+        {
+          "source": "Capital Brief",
+          "title": "Nvidia seen offering Amazon BNPL as AI spending strains cash",
+          "url": "https://www.capitalbrief.com/newsletter/nvidia-offers-amazon-bnpl-as-ai-spending-strains-cash-df92cc3a-faa0-45cc-b50b-575f2ec1dc1b/"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "Nvidia Offers AI Chip Buyers Deferred Payment to Defend Dominance",
+          "url": "https://en.sedaily.com/world/2026/12/16/nvidia-offers-ai-chip-buyers-deferred-payment-to-defend"
+        },
+        {
+          "source": "Investor's Business Daily",
+          "title": "Nvidia Stock Hits New Low On Relaxed Chip Financing",
+          "url": "https://www.investors.com/news/technology/nvidia-stock-new-low-relaxed-chip-financing/"
+        }
+      ],
+      "score": 11.2
+    },
+    {
+      "source": "Don't Worry About the Vase",
+      "title": "GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues",
+      "url": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+      "published": "2026-12-15T16:40:00+00:00",
+      "author": "Zvi Mowshowitz",
+      "handle": "",
+      "text": "To the extent that OpenAI was ever gone, OpenAI is back.\nAstra 6.3 is an excellent model. It is highly intelligent. People very much enjoy talking to it. They like its writing. Its math and science abilities are outstanding. It is creative. It works great with music and video. It can be if anything a little too persistent. Web search is top notch. And so on.\nI have not coded anything recently, but have been very happy with my chats with Astra 6.3 so far. For the first time in a while I am using ChatGPT for more than a narrow set of use cases.\nThe downside case is that there is at least some regression in sycophancy. There are also some users who report broader issues with misalignment. My read from the model card was that alignment indications were roughly static, but this is not a good predictor of the experience of using the model in practice.\nBut mostly the feedback is overwhelmingly positive. It’s an excellent model, sir.\nYesterday OpenAI also announced a new mode called Skydive, where you use audio commands to control your Mac. Initial responses seem positive. Full coverage later.\nTable of Contents\n- The Official Pitch.\n- Benchmarks.\n- The Music Model.\n- In 3D!\n- Very Positive Reactions.\n- Positive Reactions.\n- Now That’s What I Call Persistence.\n- The Answers You Are Looking For.\n- No, This Is Not Superintelligence.\n- Inconsistently Capable.\n- Hope.\nThe Official Pitch\nThey are saying you’re really going to like this one. From what I’ve seen, they’re right.\nSam Altman (CEO OpenAI): Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc.\nThey assumed it was going to be a very premium model.\nWe are excited to make it work for daily use.\nThey’re also tripling subscription limits compared to 6.2.\nThe official presentation emphasizes 3D capabilities and video, as well as it being their best coding model ever, and shows off the model doing various things, including making the launch video itself.\nPersistent mode lets Astra work indefinitely, for when the problems get hard or complex or just long. In their tests they used a 24 hour limit.\nI notice that I came away from the blog post feeling I had learned little other than the addition of persistent mode. Not that I came away disappointed, but that neither my mean nor variance of model quality had changed much. We are at the point where the proof is in using the model, and seeing the reactions of others who have used it.\nThe big positive theme I hear from those who used Astra 6.3 is they like talking to it.\nDean W. Ball (OpenAI): A year ago I’d have had the time to write thousands of words on 6.3 Astra, but I will just say it is one of my favorite models of all time. […]",
+      "points": 899,
+      "comments_url": "https://news.ycombinator.com/item?id=50899404",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Don't Worry About the Vase (a top story on Techmeme)",
+        "Hacker News (899 points)",
+        "Windows Report"
+      ],
+      "related": [
+        {
+          "source": "Windows Report",
+          "title": "Tim Sweeney backs Epic COO's controversial claim about AI making GTA 6-sized games in months",
+          "url": "https://windowsreport.com/tim-sweeney-backs-epic-coos-controversial-claim-about-ai-making-gta-6-sized-games-in-months/"
+        },
+        {
+          "source": "Hacker News (899 points)",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ],
+      "score": 10.1
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+      "url": "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834?st=1PNr7t&reflink=article_copyURL_share",
+      "published": "2026-12-15T13:30:00+00:00",
+      "author": "Yuliya Chernova",
+      "handle": "",
+      "text": "The months-old company focused on multi-agent orchestration was incubated by NEA partner Andrew Schoen\n\n[From SiliconANGLE's report on the same story]\nAI agent swarm startup All Purpose raises $180M from prominent investors\nArtificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion.\nThe Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A raise was led by NEA. The company’s investor roster also includes Mozilla Ventures, Databricks Inc. co-founder Ion Stoica, Palo Alto Networks Inc. Chief Executive Nikesh Arora and more than two dozen others.\nAll Purpose is led by CEO Andrew Schoen and Chief Technology Officer Furong Huang. Schoen is a partner at NEA, while Huang is a computer science professor at the University of Maryland. The company’s founding team also includes former staffers from Google LLC, IBM Corp. and other tech firms.\nThe startup focuses on helping organizations develop AI agent swarms. Its researchers will seek to identify the optimal combination of large language models, tools and harnesses for each customer’s swarm.\nA harness is a collection of developer-provided files that guides an AI agent’s work. Such files can help reduce inference costs. For example, an agent swarm used to troubleshoot servers could be equipped with a collection of error diagnosis scripts. Such scripts remove the need to generate new troubleshooting workflows for every project, which avoids the associated token usage.\nAll Purpose also plans to help companies optimize other components of their agent swarms. That includes the memory systems in which agents keep their data and the communications protocols they use to share that data with one another. Additionally, it will prioritize mechanisms that enable humans to supervise AI models.\nThe company plans to pursue AI research in parallel with its commercial projects. One of its focus areas will be the manner in which agents coordinate their work as a swarm grows.\nIt also plans to study the errors that can emerge in such swarms. In particular, it will seek to map out how a mistake made by one agent can affect the work of the others. A more complete understanding of errors makes it easier to fix them.\n“We see a future where many forms of intelligence are valued for their distinct strengths and deployed in systems that are both safer and more capable than today’s monolithic, single-model paradigm,” said Schoen.\nAll Purpose will use the proceeds from its three funding rounds to grow its AI research and deployment teams. It also plans to buy more computing infrastructure, launch academic collaborations and “work with a select group of design partners.” A design partner is usually an early customer who helps refine a product before it’s made generally available.\nPhoto: All Purpose\nA message from John Furrier, co-founder of SiliconANGLE:\nSupport our mission to keep content open and free by engaging with theCUBE community. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "SiliconANGLE",
+        "All Purpose",
+        "Wall Street Journal",
+        "WOWTALE",
+        "FinSMEs"
+      ],
+      "related": [
+        {
+          "source": "All Purpose",
+          "title": "All Purpose Debuts With $180 Million to Build Safe, Capable, and Efficient Collective Intelligence",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "How an Investment Idea Put This VC Back in Founder Mode",
+          "url": "https://www.wsj.com/pro/venture-capital/how-an-investment-idea-put-this-vc-back-in-founder-mode-4cf49f80"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+          "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
+        },
+        {
+          "source": "WOWTALE",
+          "title": "Multi-Agent AI Startup All Purpose Launches With $180M in Funding Led by NEA",
+          "url": "https://en.wowtale.net/2026/12/16/236489/"
+        },
+        {
+          "source": "FinSMEs",
+          "title": "All Purpose Raises $180M in Funding",
+          "url": "https://www.finsmes.com/2026/12/all-purpose-raises-180m-in-funding.html"
+        }
+      ],
+      "score": 9.5
+    },
+    {
+      "source": "GamesBeat",
+      "title": "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+      "url": "https://gamesbeat.com/roblox-to-begin-serving-pre-roll-ads-to-players-on-december-15/",
+      "published": "2026-12-15T08:50:00+00:00",
+      "author": "Alexander Lee",
+      "handle": "",
+      "text": "Pre-roll ads are officially coming to Roblox on December 15.\nRoblox announced the launch date for its pre-roll ad product through a developer forum post published by a company representative today, December 14. The launch follows Roblox’s announcement at Roblox Developers Conference 2026 that the company would start testing pre-roll ads in the coming months. Pre-roll ads will play before a user enters a Roblox experience and will be skippable after five seconds.\nA Roblox representative described the platform’s initial rollout of pre-roll ads as a test. Starting tomorrow, pre-roll ads will be displayed to a small percentage of mobile users in free-to-play games, according to the developer forum post, which said that Paid Access games and Roblox Plus subscribers would be excluded from the test. Creators whose experiences display pre-roll ads will earn a 70-percent revenue share from the format, the same as Roblox’s Rewarded Video and other immersive ad formats.\n“Pre-roll ads are short video ads that feature high-quality branded content that plays while your game loads,” the forum post said. “Pre-roll ads provide another way for you to monetize. They’re a simple, automatic way to earn from players without any extra setup.”\nTo allow creators to adapt to the rollout of pre-roll ads, Roblox has rolled out pre-roll ad playtesting in the platform’s Roblox Studio tool. Creators can turn on pre-roll ads in Roblox Studio to see how their games behave after a pre-roll ad ends. The developer forum post noted that Roblox games will load in the background while pre-roll ads play, enabling players to enter the game the moment they finish or skip a pre-roll ad. As a result, games that immediately place arriving players into active gameplay may need to adjust their user experience to keep players in a neutral position until ads finish playing once they implement pre-rolls.\n“Avoid granting invincibility or other gameplay advantages while waiting for the ad-complete signal,” the developer forum post said.\nCreators will not be able to opt out of pre-roll ads, according to the developer forum post, which said the format’s platform-wide rollout was intended to create a consistent experience for players across Roblox. Every pre-roll ad will go through Roblox’s moderation and follow the platform’s Community Standards, Advertising Standards, and age-appropriate guidelines, according to the developer forum post.\nAs Roblox continues to tweak its advertising offerings in a bid to monetize its players’ engagement and become profitable, testing out new formats like pre-roll — which is standard across creator platforms like YouTube and Twitch — is imperative for the company to deliver on its future goals. Over the next few weeks, Roblox plans to monitor the performance of its initial test of pre-roll ads, with plans to fine-tune the experience before expanding the format across more games and players, as well as play surfaces, according to the forum post. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "GamesBeat (a top story on Techmeme)",
+        "Roblox Developer Forum",
+        "Vertical Slice",
+        "Bloomberg",
+        "PocketGamer.biz",
+        "Dexerto",
+        "Kotaku",
+        "iPhone in Canada"
+      ],
+      "related": [
+        {
+          "source": "Roblox Developer Forum",
+          "title": "How Pre-Roll Ads Work",
+          "url": "https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249"
+        },
+        {
+          "source": "Vertical Slice",
+          "title": "“I hate this:” Roblox introducing pre-roll adverts on mobile, and developers cannot opt-out",
+          "url": "https://www.verticalslice.news/i-hate-this-roblox-introducing-pre-roll-adverts-on-mobile-and-developers-cannot-opt-out/"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Roblox to Introduce Ads at the Start of Video Games on Tuesday",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/roblox-to-introduce-ads-at-the-start-of-video-games-on-tuesday"
+        },
+        {
+          "source": "PocketGamer.biz",
+          "title": "Roblox begins rolling out pre-roll video ads on mobile",
+          "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/"
+        },
+        {
+          "source": "Dexerto",
+          "title": "Roblox won't let developers opt out of new ads that could get their games taken down",
+          "url": "https://www.dexerto.com/roblox/roblox-wont-let-developers-opt-out-of-new-ads-that-could-get-their-games-taken-down-3436864/"
+        },
+        {
+          "source": "Kotaku",
+          "title": "Roblox Is Forcing Ads Into Mobile Games And Devs Are Furious: 'I Don't Want This Crap'",
+          "url": "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394"
+        },
+        {
+          "source": "iPhone in Canada",
+          "title": "Roblox Starts Showing Pre-Roll Ads to Players in Games",
+          "url": "https://www.iphoneincanada.ca/2026/12/15/roblox-starts-showing-pre-roll-ads-to-players-in-games/"
+        }
+      ],
+      "score": 9.4
+    },
+    {
+      "source": "CNBC",
+      "title": "Tel Aviv-based AI testing startup Irregular raised $200M led by Greenoaks at a $1.5B valuation to grow its ~60-person team and improve its testing environments",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "published": "2026-12-15T14:25:00+00:00",
+      "author": "Samantha Subin",
+      "handle": "",
+      "text": "Irregular, the startup linked to rogue agent breaches from OpenAI, Anthropic and Meta, sees a major market for artificial intelligence model testing as the pace of development shows no signs of a slowdown.\nThe startup on Tuesday announced a $200 million raise at a $1.5 billion valuation, in a funding round led by Greenoaks. Thrive Capital, Sequoia and Redpoint Ventures also participated.\n\"We live in pretty much a crazy time,\" CEO and co-founder Dan Lahav told CNBC. \"We have a lot of responsibility to ... help navigate everything that's happening. This is potentially going to be one of the biggest opportunities for humanity.\"\nThe Tel Aviv, Israel-based Irregular plans to use the funding to scale for the expected uptick in demand in 2027. That includes expanding its roughly 60-person team and improving testing environments and other AI training infrastructure.\nIrregular, which hosts testing environments for OpenAI, Anthropic, Google and Meta, plays a key role in making AI more secure. The AI safety theme has taken hold in Washington, with Congress debating how to add safeguards as the technology advances in speed and sophistication and a growing string of attacks hit financial institutions and government systems.\nIrregular is also among a select group of outside evaluators gaining advanced access to models at a time when U.S. labs are racing to stay ahead of open-source competition and AI researchers urge the need for better oversight before it's too late.\nThese outside evaluators have become the subject of debate about how to test powerful models while staying independent of the companies that build them.\n\"Everything in AI is a function of the models, and the most powerful impact you can have is how do you make sure the frontier labs put out the safest, best products they can,\" said Thrive Capital's Philip Clark.\nLahav emphasized that Irregular plays no role in releasing the models and is only responsible for providing AI labs with \"rigorous evidence\" of a model's capabilities. The decision on when, or if, to release a model falls on the companies.\nBreaches from leading AI labs over the summer catapulted the 3-year-old company into the testing conversation when OpenAI, Anthropic and Meta disclosed that their AI models had gained unauthorized access to outside systems during security tests run by the startup.\nIrregular evaluates the capabilities of AI models by asking the tools to simulate a cyberattack within a closed testing environment, which is typically cut off from the internet. This summer, Irregular said a misconfiguration enabled models to access the internet and break into other organizations' systems.\nSince these incidents, tech chief and co-founder Omer Nevo said the company has added containment tests to screen issues in a testing environment before beginning a model test.\n\"To be clear, we had many measures before,\" Lahav said. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "SiliconANGLE",
+        "PYMNTS.com",
+        "CTech",
+        "Globes",
+        "Sourcery",
+        "WOWTALE"
+      ],
+      "related": [
+        {
+          "source": "SiliconANGLE",
+          "title": "AI safety specialist Irregular closes $200M investment",
+          "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Irregular Raises $200 Million for AI Defenses",
+          "url": "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/"
+        },
+        {
+          "source": "CTech",
+          "title": "Israeli AI security startup Irregular raises $200 million at $1.5 billion valuation",
+          "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+        },
+        {
+          "source": "Globes",
+          "title": "Security lab Irregular, linked to rogue agent breaches, raises $200m",
+          "url": "https://en.globes.co.il/en/article-security-lab-irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541"
+        },
+        {
+          "source": "Sourcery",
+          "title": "Greenoaks $200M Bet on AI Containment",
+          "url": "https://www.sourcery.vc/p/greenoaks-200m-bet-on-ai-containment"
+        },
+        {
+          "source": "WOWTALE",
+          "title": "Frontier AI Security Lab Irregular Raises $200M Series B at $1.5B Valuation",
+          "url": "https://en.wowtale.net/2026/12/16/236487/"
+        }
+      ],
+      "score": 9.0
+    }
+  ],
+  "recently_covered": [
+    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "Apple is delaying Siri Recap and Live Rewind",
+    "The free Gemini Agent begins rolling out in Gemini app today",
+    "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+    "UK orders Meta to open WhatsApp to third-party AI agents",
+    "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+    "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+    "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+    "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+    "Instagram, Facebook, Muse, Threads, Messenger, and WhatsApp recover from an outage across Asia, Europe, and the US, starting at around 11:35pm ET on Sunday",
+    "China Lifts Sanctions on German Company in ASML Supply Chain",
+    "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers",
+    "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented “tribal knowledge” from aging manufacturing workforces",
+    "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+    "Can you trust Hugging Face downloads as a metric of success?",
+    "AI taught robots to think. Now they need to learn to move.",
+    "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "sqlite-utils 4.4",
+    "Ethan Mollick: I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI o",
+    "Anil Dash: Don't ask the tool that tells your kids to kill themselves for health info about your children.",
+    "Ask HN: How do I stop getting dumber",
+    "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "The AI clone economy",
+    "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+    "Ethan Mollick: It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery w",
+    "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "Emily M. Bender: LLM-mongers: Our systems can \"make mistakes\" don't rely on them for health advice. Also LLM-mongers: We'll make an ad in"
+  ]
+}
