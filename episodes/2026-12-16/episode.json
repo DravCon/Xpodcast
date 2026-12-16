@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-16",
+  "version": 1,
+  "title": "Who Checks the Agent’s Work?",
+  "summary": "Yixiong Chen and colleagues put research agents to work on open physics problems, while Harbor cofounder Alex Shaw shows why the grader needs testing too. We separate Skydive’s reaction speed from its actual task time, then dig into misleading model download counts, how robots learn to recover, and what Simon Willison wants developers to learn from AI.",
+  "stories": [
+    {
+      "headline": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18501"
+    },
+    {
+      "headline": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/harbor/"
+    },
+    {
+      "headline": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+    },
+    {
+      "headline": "Can you trust Hugging Face downloads as a metric of success?",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+    },
+    {
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    },
+    {
+      "headline": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+    },
+    {
+      "headline": "sqlite-utils 4.4",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+    },
+    {
+      "headline": "Ethan Mollick: I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI o",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d"
+    },
+    {
+      "headline": "Anil Dash: Don't ask the tool that tells your kids to kill themselves for health info about your children.",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n4nmqjttbs2y"
+    },
+    {
+      "headline": "Ask HN: How do I stop getting dumber",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-16/daily-brief-2026-12-16.mp3",
+  "bytes": 8520765,
+  "duration_s": 1063.7,
+  "published_at": "2026-12-16T00:20:15.479153+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 37.22,
+      "links": []
+    },
+    {
+      "title": "Can Agents Advance Open Physics?",
+      "start_s": 37.22,
+      "end_s": 154.53,
+      "links": [
+        {
+          "headline": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18501"
+        }
+      ]
+    },
+    {
+      "title": "Who Grades the Agent Grader?",
+      "start_s": 154.53,
+      "end_s": 276.12,
+      "links": [
+        {
+          "headline": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/harbor/"
+        }
+      ]
+    },
+    {
+      "title": "Skydive Gets Faster at What?",
+      "start_s": 276.12,
+      "end_s": 400.46,
+      "links": [
+        {
+          "headline": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        }
+      ]
+    },
+    {
+      "title": "When Downloads Stop Meaning Adoption",
+      "start_s": 400.46,
+      "end_s": 533.62,
+      "links": [
+        {
+          "headline": "Can you trust Hugging Face downloads as a metric of success?",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+        }
+      ]
+    },
+    {
+      "title": "Robots Need Practice, Not Plans",
+      "start_s": 533.62,
+      "end_s": 661.09,
+      "links": [
+        {
+          "headline": "AI taught robots to think. Now they need to learn to move.",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        }
+      ]
+    },
+    {
+      "title": "A Small Hook for Datasette",
+      "start_s": 661.09,
+      "end_s": 785.79,
+      "links": [
+        {
+          "headline": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+        },
+        {
+          "headline": "sqlite-utils 4.4",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+        }
+      ]
+    },
+    {
+      "title": "Useful Doesn’t Have to Mean Default",
+      "start_s": 785.79,
+      "end_s": 911.87,
+      "links": [
+        {
+          "headline": "Ethan Mollick: I hate the “narrative violation” framing for posts, but this is an important one. People gain a lot of benefit from AI o",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d"
+        },
+        {
+          "headline": "Anil Dash: Don't ask the tool that tells your kids to kill themselves for health info about your children.",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n4nmqjttbs2y"
+        }
+      ]
+    },
+    {
+      "title": "Learn One Layer Down",
+      "start_s": 911.87,
+      "end_s": 1033.71,
+      "links": [
+        {
+          "headline": "Ask HN: How do I stop getting dumber",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 1033.71,
+      "end_s": 1063.69,
+      "links": []
+    }
+  ]
+}
