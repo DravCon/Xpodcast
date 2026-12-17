@@ -1,0 +1,541 @@
+{
+  "title": "Who Grades the Million-Token Agent?",
+  "summary": "LangChain claims it can grade million-token agent runs for a fraction of the cost of a frontier model, while Simon Willison shows what it looks like when an agent prepares a database change but a person applies it. Two preprints split interactive worlds into simulation and rendering, a shredded-paper demo tests the limits of a striking anecdote, and new takes on panoramic vision, research productivity, and local model adoption round out the show.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast. It’s Thursday, December seventeenth, twenty twenty-six."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain says it can grade an agent run that’s millions of tokens long and point you to the evidence for its verdict. And two research teams are asking what it takes for a generated world to keep going when you turn your back."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d like the grader to show its work, too."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. And Simon Willison has an agent that fills out the form for a bulk database change, then leaves the button to you."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain, the company behind the widely used LangChain and LangGraph agent frameworks, has built a model called Raven One. It grades agent runs up to five million tokens long and points to the evidence behind each answer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Five million? That's not a log. That's a box you find in the attic."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the thing you need might be one tool result buried in the middle. If you're deciding whether an agent actually finished a job, its final message might just be the agent telling you it did."
+    },
+    {
+      "speaker": "Theo",
+      "text": "An employee of the month award, nominated and presented by the employee."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So Raven One splits the work. A small projection model, with seventy million parameters, represents the run in a form the decision model can use. That second model is a trimmed-down mixture of experts. Think of it as a panel of specialists with some seats removed. It's the part that makes the call."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain says Raven One gets ninety percent of Opus Five Point Five's accuracy at one four-hundred-fiftieth of the cost."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That's ninety percent of another model's accuracy, not ninety percent correct. And the misses might be exactly the failures you built the grader to catch."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. But pointing to evidence gives you a way to check. Say the agent claims it saved a record. Does the cited tool response show the save succeeded, or does it just show that the agent requested it?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "And Opus isn't the answer key either. If the two graders agree but the cited evidence doesn't support the verdict, agreement isn't worth much."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So how would you check whether the savings are real for your product?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Before you swap graders, pull a batch of real runs, including long ones and ones that look successful but aren't. Label them by hand, run both graders, and check whether Raven One's citations actually justify its calls. Then compare the cost per verdict you'd trust, including the time you spend checking it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Canyu Zhao, first author of the Just-in-Time Worlds preprint, wants to build a world as you explore it. But the part I’m more excited about is what happens in the places you’ve already left."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. If I move a chair, walk away, and come back, is it still there? And if somebody else came through while I was gone, should it be?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s why Zhao’s team splits the job. A coding agent builds a rough three-dimensional layout out of boxes and writes programs for the characters. A world engine runs those programs and projects the boxes into two dimensions from wherever you’re looking."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the video model gets the seating chart, not the furniture."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. It gets those boxes and past clips retrieved based on camera position and orientation. Then it fills in what the scene actually looks like, down to the surfaces and motion."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And you can track two-dimensional boxes in ordinary videos. So they can train that handoff without reconstructing the original scenes in three dimensions. In their experiments, the authors report that interactions persist and events can keep happening out of sight."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But pulling up an old clip and running the world forward do different jobs. The clip tells you what the room looked like then. The engine has to tell you what’s true now."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Hao Ai, first author of the HiDream Video preprint, and his coauthors give you another way to make something true in the world. In HiDream A One, a coding agent builds an executable environment, and you can change an object’s state, a physical parameter, or a rule about how things behave."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, the rule itself?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. Those edits update a persistent world state. The system runs the environment forward to guide the video, and uses a memory tied to individual objects to help keep them looking consistent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So Zhao’s team asks whether the world can grow and keep ticking as you wander. Ai’s team asks whether you can change how it works and see the consequences. They built a benchmark for that, with thirty-eight families of tasks, including tests of what changes under a different intervention."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which gets us closer to causality than a clip that just looks physically plausible."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Closer, sure. But neither description tells me how reliably the video honors a change after a long absence, especially if it has an older view to draw on."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s the test I want. Same room, two runs. Change one rule while you’re away in just one of them. When you come back, can you tell which world you’re in from what happens, not just from what it looks like?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, the creator of Datasette and co-creator of Django, has a new trick for his Datasette Agent. Ask it to help change a table, and if there's an enrichment that fits, it'll fill in the form for you. You still hit Enrich Data."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, good. It stops at the button."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. An enrichment runs an operation on every row in a table, or every row that matches a filter. Geocoding is one example. The new release puts the form in a dialog, like Datasette's other editing tools. So the agent prepares the same form you'd use yourself."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I like that a lot more than a chat bubble that says, ‘Done!’ Done is a surprisingly stressful word when you haven't agreed on which rows we're talking about."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's the product choice I like here. You can save someone the work of setting up a bulk edit without treating ‘help me change this table’ as ‘go ahead and change it.’"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give you that. But if I can't tell which rows a filled-in form is about to touch, you've just made it easier for me to approve something I don't understand."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. And there's a related distinction in Willison's Datasette core release. Datasette keeps the two hundred most recent permission checks for debugging. But just loading a page can run dozens of those checks, for things like deciding whether to show you an Edit button."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, dozens?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "On a single page, potentially. Now Datasette marks a check as ‘used’ when it gates an action the user's actually performed, like updating or deleting a row. Plugins can get the list of those used checks for a request."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So if I'm debugging a deletion, I can focus on the check that governed the deletion. I don't have to wade through every time the page wondered whether I deserved a button."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. They're two separate changes, but I like putting them side by side. In one, you can see the difference between an edit being prepared and an edit being applied. In the other, you can see the difference between checking whether an action should be offered and checking permission when it actually happens."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Here's what I'd steal: for your first agent-assisted bulk edit, have the agent fill in the existing form and show the row filter before the user confirms. Then check permission on submit, and mark that check separately in your debug log from the one that decided to show the button."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Shawn Wang, the AI engineer who goes by swyx and co-hosts Latent Space, shared a demo from Thijs Simonian. Simonian says GPT six point three Astra put four shredded items back together in twenty minutes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "What'd he shred?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "A W-nine, a sample Social Security card, an invoice, and a photo of his dog, Albert. All through a cross-cut shredder. He gave Astra one overhead scan and says it recovered all four without being told what was in the pile or even how many things to look for."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Glad Albert pulled through."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What got me was the page count. It's like dumping four jigsaws on a table without telling someone they came from four boxes. Sorting out which pieces belong together is itself part of the puzzle."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And this used to be the kind of puzzle you'd put prize money on."
+    },
+    {
+      "speaker": "Maya",
+      "text": "DARPA did, in twenty eleven. Fifty thousand dollars to answer questions about five shredded handwritten documents. Nearly nine thousand teams signed up and got scans of more than ten thousand pieces. It took thirty-three days for one team to solve all five."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And that team used software. It suggested matches, and people checked them. Between writing the code and assembling the documents, they put in nearly six hundred person-hours."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which makes twenty minutes sound wild."
+    },
+    {
+      "speaker": "Theo",
+      "text": "It does. But don't divide thirty-three days by twenty minutes. We don't have a piece count for Simonian's demo, and a dog photo isn't a handwritten page. Those are two clocks timing two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. The shift I'm excited about is that the DARPA team built software for this puzzle. Simonian could take a scan to a general-purpose model and ask it to figure out what was there."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is impressive. It just doesn't tell us where the model hits a wall. ShredBench, a study from July, tested multimodal models on seven hundred fifty-six documents and found performance dropped substantially as the fragments got smaller."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So what would you want to see, besides the return of Albert?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Start with fresh piles where the answer's known to the person grading but not to the model. Then make the pieces smaller and see where it stops recovering what's actually on the page. That's the question the demo leaves open: how much can you take away before a convincing reconstruction stops being an accurate one?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yao Zhang and colleagues have a new preprint on a weird problem with panoramic vision. You can show a model the exact same thing, from the exact same spot, and just by tilting the panorama, make it worse at recognizing what's there."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The ceiling hasn't changed. The model is having a moment."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair, but look at what the model gets. Flatten a sphere into a rectangle, like a world map, and things near the poles stretch. Rotate the sphere and the same patch can wind up somewhere else on the grid, stretched a different way."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. The map changed, not the room."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's the trick. Since you're rotating around the same camera position, nothing gets newly hidden, and you don't need to know how far away anything is. You can calculate exactly where the same physical viewing direction lands in both versions."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So they take an existing vision encoder and train it on unlabeled panoramas. For a direction in the rotated version, it has to predict the internal representation a teacher model gives that same direction in the other version. Not the pixels. The features."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And when they separated how they represented the target from how they lined up the views, most of the gain came from lining up those already visible directions. The geometry seems to be doing the heavy lifting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They report better segmentation on rotated panoramas in fifteen out of sixteen pretrained models. But here's the pair of numbers I keep coming back to. On one result, the segmentation score was fifty-four point nine eight upright and fifty-four point four nine rotated."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Less than half a point apart. That's much more interesting than the title telling me latent prediction is all I need. I've heard that sales pitch before."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because the two scores ask a sharper question: can the model still label the same scene when up lands somewhere else on the map? On that test, it gets almost the same score. That's not the same as being right everywhere."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Or being unfazed when the camera actually moves. Now some things disappear behind others, and distance matters again. I'd want to see where that almost-closed gap opens back up once you leave the clean case that made the training signal possible."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ethan Mollick, the Wharton professor who studies how AI changes work and education, spotted an odd pairing in what scientists say about using AI. They're saving time, they're tackling questions that used to be out of reach, and more say AI is nudging them toward safer research than toward riskier research."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, all three?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what Mollick highlighted on Bluesky. Scientists using AI report saving an average of eight hours a week. Two thirds say it lets them tackle questions they previously considered impractical or impossible. And then there's that tilt toward safer work."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which doesn't mean most scientists report playing it safe. More said safer than riskier. We don't get the split in his post, or know whether the people branching out are the same people saying their work is getting safer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. But even for the same person, those answers could fit together. Imagine you've wanted to compare a pile of existing studies for years, and sorting through them would've taken more time than you had. Now it's doable. That's a new question for you, but you're still working with evidence you know you can get."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My favorite kind of scientific frontier. The files already exist."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You joke, but that's close to Mollick's hunch. He points to data availability as a likely reason for the tilt. If AI makes it easier to work with data that's already there, that could make projects built around those data more attractive than ones where you have to go collect something new."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Could. The eight hours aren't time someone clocked with a stopwatch, and feeling nudged isn't the same as changing which project you pick. You could save time on a safe project and spend it on a long shot. The post doesn't tell us where those hours went."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's the bit I want to know. I'd love to see what researchers actually pursue after they start using these tools. Not just the finished papers, either. What did they consider doing, and which ideas did they drop?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "And I'd want to know why they dropped them. If the projects that win out are the ones with data ready to go, that fits Mollick's hunch. But if the time saved is buying room to try ideas that might go nowhere, then the feeling of playing it safer might miss the most interesting change."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nathan Lambert says 2026 was the takeoff year for local open-model agents. He's an AI researcher focused on open models and post-training, and he writes Interconnects. In the same post where he reports record adoption numbers for local models, he flags that Hugging Face changed how it tracks downloads."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Well, that's inconvenient."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And he's not brushing it aside. He says his team is accounting for the tracking change in its analysis of open-model adoption. The post doesn't spell out how they did that, or how much growth they see once they account for it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part I want to see. If the old count and the new count don't mean the same thing, a jump where they meet could be people downloading more, or the system counting differently. It could be both."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And there's another jump hiding in the wording. Record numbers for local models and a takeoff for local agents aren't quite the same claim."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Nope. Downloading a model is not the same as putting it to work in an agent. By that logic, every cookbook on my shelf is a meal I've cooked."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I've seen your shelf. But I'm not ready to throw out downloads. If you can count them consistently, more downloads can tell you there's more interest, even if they can't tell you who stuck around."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give you interest. And the number can miss real use in the other direction. Imagine someone downloads a model once and runs an agent with it every day. That's a lot of use and still just one download."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's a good point."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So I'd start with the narrower question. Can you compare some stretch of time under the same counting rule? If the rise holds up there, I'd be more convinced the download growth is real. If it mostly disappears, the record tells us less than it sounds like."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And even if the rise does hold up, I'd want something separate that shows people actually running agents on those models and coming back to use them again. The download numbers might be pointing in the right direction. They just can't tell us that on their own."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. I'd love for Lambert to be right. First show me the growth survives the new ruler. Then show me we're measuring agents, not just downloads."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: what Google DeepMind shows next for Lyria Four. The lab calls it a move from music generation to co-production, but the title alone doesn’t tell us what that means in practice."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The demo I’d want to see is someone saying, ‘Keep that chorus, change the drums,’ and actually getting the same chorus back. Making something good and changing just the part you asked to change are two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for us. See you next time."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+    },
+    {
+      "headline": "raven-1: a model for evaluating agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+      "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22396"
+    },
+    {
+      "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22951"
+    },
+    {
+      "headline": "Datasette Enrichments (Datasette Advent Day 16)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    },
+    {
+      "headline": "datasette 1.0a49",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+    },
+    {
+      "headline": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+    },
+    {
+      "headline": "360°-JEPA: Latent Prediction Is All You Need",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+      "headline": "Ethan Mollick: I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of dat",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d"
+    },
+    {
+      "headline": "Nathan Lambert: I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research ",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Grading the Million-Token Agent",
+      "line": 4,
+      "links": [
+        {
+          "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+        },
+        {
+          "headline": "raven-1: a model for evaluating agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+        }
+      ]
+    },
+    {
+      "title": "Who Keeps the World Running?",
+      "line": 16,
+      "links": [
+        {
+          "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22396"
+        },
+        {
+          "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22951"
+        }
+      ]
+    },
+    {
+      "title": "The Agent Fills the Form",
+      "line": 31,
+      "links": [
+        {
+          "headline": "Datasette Enrichments (Datasette Advent Day 16)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        },
+        {
+          "headline": "datasette 1.0a49",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+        }
+      ]
+    },
+    {
+      "title": "Four Documents, One Shredder",
+      "line": 43,
+      "links": [
+        {
+          "headline": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+        }
+      ]
+    },
+    {
+      "title": "Teaching Vision Models Which Way Is Up",
+      "line": 57,
+      "links": [
+        {
+          "headline": "360°-JEPA: Latent Prediction Is All You Need",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22573"
+        }
+      ]
+    },
+    {
+      "title": "Faster Research, Safer Questions",
+      "line": 69,
+      "links": [
+        {
+          "headline": "Ethan Mollick: I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of dat",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d"
+        }
+      ]
+    },
+    {
+      "title": "Downloads Aren’t the Same as Adoption",
+      "line": 79,
+      "links": [
+        {
+          "headline": "Nathan Lambert: I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research ",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 91,
+      "links": []
+    }
+  ],
+  "word_count": 2889,
+  "date": "2026-12-17",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

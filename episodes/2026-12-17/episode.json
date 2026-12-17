@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-17",
+  "version": 1,
+  "title": "Who Grades the Million-Token Agent?",
+  "summary": "LangChain claims it can grade million-token agent runs for a fraction of the cost of a frontier model, while Simon Willison shows what it looks like when an agent prepares a database change but a person applies it. Two preprints split interactive worlds into simulation and rendering, a shredded-paper demo tests the limits of a striking anecdote, and new takes on panoramic vision, research productivity, and local model adoption round out the show.",
+  "stories": [
+    {
+      "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+    },
+    {
+      "headline": "raven-1: a model for evaluating agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+      "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22396"
+    },
+    {
+      "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22951"
+    },
+    {
+      "headline": "Datasette Enrichments (Datasette Advent Day 16)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+    },
+    {
+      "headline": "datasette 1.0a49",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+    },
+    {
+      "headline": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+    },
+    {
+      "headline": "360°-JEPA: Latent Prediction Is All You Need",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.22573"
+    },
+    {
+      "headline": "Ethan Mollick: I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of dat",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d"
+    },
+    {
+      "headline": "Nathan Lambert: I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research ",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-17/daily-brief-2026-12-17.mp3",
+  "bytes": 8161677,
+  "duration_s": 1018.9,
+  "published_at": "2026-12-17T06:17:42.665053+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.36,
+      "links": []
+    },
+    {
+      "title": "Grading the Million-Token Agent",
+      "start_s": 34.36,
+      "end_s": 152.09,
+      "links": [
+        {
+          "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+        },
+        {
+          "headline": "raven-1: a model for evaluating agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+        }
+      ]
+    },
+    {
+      "title": "Who Keeps the World Running?",
+      "start_s": 152.09,
+      "end_s": 311.36,
+      "links": [
+        {
+          "headline": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22396"
+        },
+        {
+          "headline": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22951"
+        }
+      ]
+    },
+    {
+      "title": "The Agent Fills the Form",
+      "start_s": 311.36,
+      "end_s": 451.9,
+      "links": [
+        {
+          "headline": "Datasette Enrichments (Datasette Advent Day 16)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        },
+        {
+          "headline": "datasette 1.0a49",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+        }
+      ]
+    },
+    {
+      "title": "Four Documents, One Shredder",
+      "start_s": 451.9,
+      "end_s": 586.66,
+      "links": [
+        {
+          "headline": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+        }
+      ]
+    },
+    {
+      "title": "Teaching Vision Models Which Way Is Up",
+      "start_s": 586.66,
+      "end_s": 729.04,
+      "links": [
+        {
+          "headline": "360°-JEPA: Latent Prediction Is All You Need",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22573"
+        }
+      ]
+    },
+    {
+      "title": "Faster Research, Safer Questions",
+      "start_s": 729.04,
+      "end_s": 858.85,
+      "links": [
+        {
+          "headline": "Ethan Mollick: I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of dat",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d"
+        }
+      ]
+    },
+    {
+      "title": "Downloads Aren’t the Same as Adoption",
+      "start_s": 858.85,
+      "end_s": 990.34,
+      "links": [
+        {
+          "headline": "Nathan Lambert: I had a striking moment reckoning with AI progress this week. A collaborator was telling me about their recent research ",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4qdx2pon62b"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 990.34,
+      "end_s": 1018.85,
+      "links": []
+    }
+  ]
+}
