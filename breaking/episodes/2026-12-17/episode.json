@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-17",
+  "version": 1,
+  "title": "Google’s Billion-Dollar AI Search Reversal",
+  "summary": "Google agrees to a record one-billion-dollar children’s privacy settlement and will let parents and schools use Search without AI Mode, Reuters reports. Google also unveils a restricted cybersecurity model, while four state attorneys general ask a court to halt frontier AI development pending independent safety verification. Plus, Samsung’s Texas chip expansion, Apple’s dwindling Vision Pro stock, and Adobe’s generative AI off switch.",
+  "stories": [
+    {
+      "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
+      "headline": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms"
+    },
+    {
+      "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "headline": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
+    },
+    {
+      "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+    },
+    {
+      "headline": "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+    },
+    {
+      "headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
+    },
+    {
+      "headline": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+    },
+    {
+      "headline": "Tell Your Story With New Muse Image and Video Features",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "headline": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+    },
+    {
+      "headline": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-17/breaking-2026-12-17.mp3",
+  "bytes": 5866715,
+  "duration_s": 732.2,
+  "published_at": "2026-12-17T06:36:04.430116+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 35.55,
+      "links": []
+    },
+    {
+      "title": "Google Reverses Course on AI Search",
+      "start_s": 35.55,
+      "end_s": 90.79,
+      "links": [
+        {
+          "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        }
+      ]
+    },
+    {
+      "title": "Google Restricts Gemini Titanium Access",
+      "start_s": 90.79,
+      "end_s": 165.16,
+      "links": [
+        {
+          "headline": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms"
+        }
+      ]
+    },
+    {
+      "title": "States Challenge Frontier AI Safety",
+      "start_s": 165.16,
+      "end_s": 233.65,
+      "links": [
+        {
+          "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ]
+    },
+    {
+      "title": "Samsung Expands Its Texas Chip Bet",
+      "start_s": 233.65,
+      "end_s": 306.06,
+      "links": [
+        {
+          "headline": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
+        }
+      ]
+    },
+    {
+      "title": "Vision Pro Pickup Nearly Disappears",
+      "start_s": 306.06,
+      "end_s": 365.55,
+      "links": [
+        {
+          "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+        }
+      ]
+    },
+    {
+      "title": "Lutnick Faces Chip Export Questions",
+      "start_s": 365.55,
+      "end_s": 430.23,
+      "links": [
+        {
+          "headline": "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+        },
+        {
+          "headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
+        }
+      ]
+    },
+    {
+      "title": "House Democrats Outline AI Rules",
+      "start_s": 430.23,
+      "end_s": 498.45,
+      "links": [
+        {
+          "headline": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta Gives Muse Longer Video",
+      "start_s": 498.45,
+      "end_s": 562.82,
+      "links": [
+        {
+          "headline": "Tell Your Story With New Muse Image and Video Features",
+          "source": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        }
+      ]
+    },
+    {
+      "title": "Gemini Talks While It Listens",
+      "start_s": 562.82,
+      "end_s": 627.55,
+      "links": [
+        {
+          "headline": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+        }
+      ]
+    },
+    {
+      "title": "Adobe Adds a Generative AI Switch",
+      "start_s": 627.55,
+      "end_s": 701.26,
+      "links": [
+        {
+          "headline": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 701.26,
+      "end_s": 732.24,
+      "links": []
+    }
+  ]
+}

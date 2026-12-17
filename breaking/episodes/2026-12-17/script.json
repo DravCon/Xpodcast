@@ -1,0 +1,553 @@
+{
+  "title": "Google’s Billion-Dollar AI Search Reversal",
+  "summary": "Google agrees to a record one-billion-dollar children’s privacy settlement and will let parents and schools use Search without AI Mode, Reuters reports. Google also unveils a restricted cybersecurity model, while four state attorneys general ask a court to halt frontier AI development pending independent safety verification. Plus, Samsung’s Texas chip expansion, Apple’s dwindling Vision Pro stock, and Adobe’s generative AI off switch.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Thursday, December seventeenth, twenty twenty-six. Google has agreed to pay one billion dollars to settle federal children’s privacy charges, and Reuters reports parents and schools will be able to use Google Search without AI Mode. This one is all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Google’s also rolling out a cybersecurity model to approved partners. We’ll look at what its early tests do and don’t tell us. And TechCrunch reports that former AI lab researchers have filed sworn statements in a lawsuit that seeks to halt frontier model development."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google has agreed to pay a billion dollars to settle federal children’s privacy charges. This one’s all over the tech press, from Reuters to The Verge, and the Federal Trade Commission says it’s a record penalty under its children’s privacy rule."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A billion. Wow."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Ars Technica reports that the FTC accused Google of deceptively rolling out Gemini to kids under thirteen and improperly collecting their data. Those are the allegations. Separately, Reuters reports Google agreed to let parents and schools use Search without AI Mode."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the reversal."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Ars says Google had called those school Search features non-negotiable."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, they negotiated."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Reuters says the full terms are still to come. What are you looking for?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Who gets the switch, and can a school turn AI Mode off across all student accounts at once? If you build for schools, make that a launch test: turn AI off as an admin, then sign in as a student and verify it’s actually off."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google has unveiled Gemini Titanium, a cybersecurity model built to find software flaws and help fix them. It’s all over the tech press today, but Google says only approved partners will get access at first."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So who gets in?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says critical infrastructure operators, allied governments, and authorized security researchers and testing providers are eligible through Fairwind Beacon. They’ll face additional checks and safeguards."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A guest list, not an open house."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Google says five outside researchers and research groups reported more than a hundred previously unknown flaws in critical internet systems within forty-eight hours. Those findings are going through responsible disclosure."
+    },
+    {
+      "speaker": "Leo",
+      "text": "In two days?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Google’s early test. Separately, Google says its Chrome team found a hundred and forty previously unknown Chromium flaws with Titanium. It also says Titanium produced better patches than other leading models in more than ninety-seven percent of cases tested."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Promising for defenders, but that’s a comparison on Google’s tests, not a guarantee that ninety-seven percent of fixes will hold up in production."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says it’ll open CodeMender and A P I access to more approved organizations. The thing to watch is who actually gets in as that rollout widens."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Four state attorneys general are asking a court to halt frontier A I development until independent experts can verify the models are safe, TechCrunch reports. This one's all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big ask."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And it's separate from what former researchers allege in sworn statements filed Wednesday. Former Anthropic researcher Mrinank Sharma says the company loosened a security requirement eight days before launching Claude Opus Four."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Eight days?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Sharma suspected launch pressure, but said he wasn't certain. At OpenAI, former researchers say they were told to put a positive spin on model misbehavior, and that launch teams signed off on their own safety cases."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a little like grading your own exam. But sworn allegations aren't court findings."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI didn't respond before TechCrunch published. Anthropic pointed to an earlier statement supporting strong government oversight but opposing the lawsuit. It didn't address the sworn statements."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the fight is over who gets to decide a model is safe enough, and whether that decision can stop development. Watch whether the court takes up the request for a halt."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Samsung says it's expanding its Texas chipmaking investment from thirty-seven billion dollars to as much as a hundred and thirty-three billion. CNBC reports the plan adds three plants in Taylor that’ll make chips at two nanometers or better."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, three more?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Three more. CNBC says the first Taylor plant is already running, and the second is under construction, with a goal of starting production by twenty thirty."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So five on paper, one making chips. I’m not ordering five ribbon cakes yet."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Save room for Tesla. CNBC says it’s the anchor customer under a sixteen-and-a-half-billion-dollar deal that runs through twenty thirty-three. And it’s still the only customer Samsung has publicly named for those advanced Texas plants."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What about Nvidia and AMD?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "CNBC cites Korean media reports that both could buy components for high-bandwidth memory. Samsung confirmed it’ll make those components in Taylor, not that either company is buying them."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the distinction. CNBC says Nvidia and AMD are competing for manufacturing capacity at TSMC, so another supplier could matter. But watch for production dates for those three new plants, and for Samsung to name another buyer."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Apple’s Vision Pro has nearly vanished from store pickup in the U.S. Bloomberg reports that only three of Apple’s 269 U.S. stores still offer pickup for online orders."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Three stores?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Bloomberg says even those stores are showing February pickup estimates. It also found little stock for walk-ins or delivery, so switching how you order might not help."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Verge notes you have to go through a virtual fit test just to check stock online."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd rather find out they have one before I find out it fits."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fair. If you don’t need a new one, The Verge points to discounted used units as an option. And some Apple retail staff told Bloomberg the headset feels like a dead product."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Feels like. That’s a read from the shop floor, not confirmation Apple’s ending it. Bloomberg’s reporting tells us a lot more about what you can buy today than what Apple plans to sell next year."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So watch whether pickup comes back at more stores, or whether those February estimates are as good as it gets."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Commerce Secretary Howard Lutnick faces the Senate Banking Committee today, and CBS News has a newly reported diplomatic cable that gives senators something specific to ask him about."
+    },
+    {
+      "speaker": "Leo",
+      "text": "How specific?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "CBS says State Department officials warned in June that networks in and around Taiwan had diverted at least one point two billion dollars’ worth of chips and other hardware to China over eighteen months. The cable called the operation industrial-scale."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that’s the cable’s estimate. The reason it matters, as CBS notes, is that those advanced Nvidia chips are considered key to America’s AI edge over China."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Politico reports that Lutnick’s prepared testimony says Commerce strengthened chip export controls. And Commerce told CBS that eighteen people had been charged across six investigations."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Okay. Show your work."
+    },
+    {
+      "speaker": "Ava",
+      "text": "You’re giving the secretary homework?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "The senators can. Charges tell you what prosecutors did, not whether Commerce acted on the warning. When did Commerce get the cable, what did it do about the companies flagged, and can it show that fewer chips got through?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Incoming House Speaker Hakeem Jeffries has released what Democrats call an AI Bill of Rights. CNBC reports it lays out ten priorities for the next Congress, from model safety to worker protections."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Binding rules?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not yet. Jeffries says the House will vote on a resolution early in the next Congress. The framework itself doesn't endorse any specific legislation."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the title's doing some heavy lifting."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A little. CNBC says the framework calls for frontier models to be reviewed before deployment, along with independent audits, ongoing checks and immediate disclosure of serious security incidents."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If that becomes law, developers of those models could face outside scrutiny before launch and checks after release. And if there's a serious security incident, the idea is to disclose it right away, not wait for the next audit."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right away?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's what the framework calls for. But the unresolved questions are who gets notified, what counts as serious and who has the authority to act on an audit."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So watch for the resolution vote Jeffries promised, then whether Democrats turn those principles into legislation that answers those questions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Meta is giving Muse longer video. The company says its new Muse Video Two model can generate a single clip up to thirty seconds long, with audio synced to what's happening on screen."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Per clip. That's the key."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. For a longer video, Meta says Muse can take one request, generate clips for several scenes, and stitch them together."
+    },
+    {
+      "speaker": "Leo",
+      "text": "My directorial debut can wait."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Maybe just start with a meme. Meta says creators can make and edit videos and images in Muse, share them across Meta's apps, and find the new models in Instagram, Edits, WhatsApp, and Messenger."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And developers don't have to leave their own workflow. Meta says both models are available through the Meta Model API and Muse Code."
+    },
+    {
+      "speaker": "Ava",
+      "text": "For advertisers, Meta says Muse Image Two will power image generation in Advantage Plus creative, and Muse Video Two will power video generation in Ads Creative Studio. Meta says the models are coming to more places across its apps, too."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The test for longer stories isn't the runtime. It's whether the same character still looks like the same character after a scene change."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google has two new voice models. Nine to Five Google reports that Gemini Live 1 replaces Gemini 4 Live just two weeks after it was announced. The other launch is Gemini Live Duplex 1."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Two weeks?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Google says Live 1 is built for voice agents already in production. The promise is clearer, more consistent speech on long calls and smoother narration while the agent works through a task."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Duplex is different. Google says it can keep listening and watching your camera or screen while it talks. You can say “mm-hmm” without stopping it, and it can jump in mid-thought if it spots a mistake."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Bold choice."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd call it helpful if I'm pointing at the wrong button. Less charming if I'm halfway through a joke."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nine to Five Google reports Duplex debuted at number one on the Artificial Analysis speech-to-speech index. Live 1 ranked third."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That index measures task completion, reasoning, and what people prefer. The ranking doesn't tell me whether users want Gemini to cut in during a pause or wait one more beat. That's the test I'd watch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Adobe is rolling out a switch to turn off generative AI in Photoshop and Lightroom. TechCrunch reports it’s coming to both desktop and web, and The Verge and CNET are on it too."
+    },
+    {
+      "speaker": "Leo",
+      "text": "All AI?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nope. TechCrunch says Generative Fill, Remove, and Expand are grayed out when you flip the switch. Subject Select and Masking still work."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Good. Selecting the cat isn’t the same as adding a cat."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Unless you ask the cat."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For freelancers, that distinction matters. TechCrunch says The New York Times asked its freelance photographers to avoid the latest Photoshop version with AI features. A switch lets them keep tools that help select parts of a photo without leaving tools that generate or alter image content enabled."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And it’s not a bodyscanner for your photo. TechCrunch says Adobe’s metadata can tell you a generative feature was used, but not which parts it changed."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Prevention, not proof."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Adobe says it’s working on switches for individual generative features and plans to give enterprise admins control across their organizations."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you build editing tools, test your off switch with a real workflow: users should still be able to select a subject, but they shouldn’t be able to run Generative Fill."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether Amazon and Microsoft get the same deadlines as the original signers of the White House’s voluntary AI safety accord. CNBC reports the two companies have joined, but President Trump didn’t say whether they’ll follow the same timetable."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The White House says the original signers agreed to publish plans for their internal safety controls by December thirty-first. That’s the date to check if the new signers take on the same commitments."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
+      "headline": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms"
+    },
+    {
+      "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+      "headline": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
+    },
+    {
+      "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+    },
+    {
+      "headline": "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+    },
+    {
+      "headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
+    },
+    {
+      "headline": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+    },
+    {
+      "headline": "Tell Your Story With New Muse Image and Video Features",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "headline": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+    },
+    {
+      "headline": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Google Reverses Course on AI Search",
+      "line": 2,
+      "links": [
+        {
+          "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        }
+      ]
+    },
+    {
+      "title": "Google Restricts Gemini Titanium Access",
+      "line": 10,
+      "links": [
+        {
+          "headline": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms"
+        }
+      ]
+    },
+    {
+      "title": "States Challenge Frontier AI Safety",
+      "line": 19,
+      "links": [
+        {
+          "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        }
+      ]
+    },
+    {
+      "title": "Samsung Expands Its Texas Chip Bet",
+      "line": 27,
+      "links": [
+        {
+          "headline": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
+        }
+      ]
+    },
+    {
+      "title": "Vision Pro Pickup Nearly Disappears",
+      "line": 35,
+      "links": [
+        {
+          "headline": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+        }
+      ]
+    },
+    {
+      "title": "Lutnick Faces Chip Export Questions",
+      "line": 44,
+      "links": [
+        {
+          "headline": "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+        },
+        {
+          "headline": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
+        }
+      ]
+    },
+    {
+      "title": "House Democrats Outline AI Rules",
+      "line": 52,
+      "links": [
+        {
+          "headline": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta Gives Muse Longer Video",
+      "line": 61,
+      "links": [
+        {
+          "headline": "Tell Your Story With New Muse Image and Video Features",
+          "source": "Meta",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        }
+      ]
+    },
+    {
+      "title": "Gemini Talks While It Listens",
+      "line": 69,
+      "links": [
+        {
+          "headline": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+        }
+      ]
+    },
+    {
+      "title": "Adobe Adds a Generative AI Switch",
+      "line": 77,
+      "links": [
+        {
+          "headline": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 87,
+      "links": []
+    }
+  ],
+  "word_count": 1991,
+  "date": "2026-12-17",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

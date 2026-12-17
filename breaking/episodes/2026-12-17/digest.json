@@ -1,0 +1,1312 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:31:58.648444+00:00",
+  "window_start": "2026-12-16T06:31:58.648444+00:00",
+  "candidates": 291,
+  "stories_considered": 208,
+  "items": [
+    {
+      "source": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "published": "2026-12-16T17:49:10+00:00",
+      "author": "Ashley Belanger",
+      "handle": "",
+      "text": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children’s data.\nAn FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school. Amid calls for AI moratoriums in public schools in major cities, Google insisted that the inclusion of the features was “non-negotiable,” but the FTC deal forced a reversal.\nGoogle will now “let parents and schools use its online search engine without AI mode,” Reuters reported.\nExact terms of the settlement will be filed later today, Reuters’ report said.\nIn a press release, the FTC confirmed “penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule” (COPPA). It prohibits Google from misrepresenting children’s access to AI tools and required Google to delete “any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools.”\nGoogle also agreed to implement a program to ensure its AI tools comply with COPPA.\nIn a statement, Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said that “parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”\nGoogle accused of using kids to boost AI\nFor Google, pressure to let kids opt out of AI in school didn’t come only from the FTC and parents—some of whom sued Google in a Texas federal court to halt the plan, Bloomberg reported. Its own employees protested the move, and dozens of lawmakers demanded probes into Google’s seeming bid to “strong-arm” schools into using its AI, Bloomberg reported.",
+      "points": 585,
+      "comments_url": "https://news.ycombinator.com/item?id=50921426",
+      "tags": [
+        "AI",
+        "Google",
+        "Policy",
+        "ai in schools",
+        "ai search",
+        "Artificial Intelligence"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "Ars Technica",
+        "New York Times",
+        "Engadget",
+        "SiliconANGLE",
+        "Hacker News (585 points)",
+        "Google",
+        "NBC News",
+        "Federal Trade Commission",
+        "Bloomberg",
+        "Wall Street Journal",
+        "Fortune",
+        "The Guardian",
+        "Associated Press",
+        "Fox Business",
+        "Implicator.ai",
+        "Digital Trends",
+        "Jerusalem Post",
+        "Pixel Envy",
+        "BBC",
+        "Daily Kos",
+        "Denver Gazette",
+        "K-12 Dive",
+        "NZ Herald",
+        "Yahoo Finance",
+        "TechCity",
+        "RTL Today",
+        "CNET",
+        "WPXI-TV",
+        "Washington Post",
+        "Deadline",
+        "Chicago Sun Times",
+        "TRT World",
+        "The Information",
+        "Politico",
+        "WBEZ",
+        "PC Gamer",
+        "Hindustan Times",
+        "Los Angeles Times",
+        "Al Jazeera",
+        "Futurism",
+        "Gizmodo",
+        "JusttheNews.com",
+        "Dexerto",
+        "Common Dreams",
+        "PCMag",
+        "CircleID",
+        "KEYE"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        },
+        {
+          "source": "Google",
+          "title": "Providing schools and parents controls for AI products",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+        },
+        {
+          "source": "NBC News",
+          "title": "Google to let schools turn off AI search results in $1B FTC settlement",
+          "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
+        },
+        {
+          "source": "New York Times",
+          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html?unlocked_article_code=1.YVE.iR05.hEOkDZE_qPnA&smid=url-share"
+        },
+        {
+          "source": "Federal Trade Commission",
+          "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+          "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?st=YGDYei"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        }
+      ],
+      "score": 30.0
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+      "published": "2026-12-17T06:00:24+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The model is designed to help cybersecurity teams identify software weaknesses, test whether they can be exploited and develop fixes before attackers can use them.\nDuring an early testing programme, external researchers using Titanium identified and reported more than 100 previously unknown vulnerabilities in critical systems across the internet within 48 hours, the company said in a blog post.\nGoogle said access to the model would initially be restricted to approved partners through a new, more tightly controlled tier of its Fairwind cyber defence programme.\nCalled Fairwind Beacon, the new tier will be available to approved critical infrastructure operators, allied governments and authorised cybersecurity researchers and testing providers, subject to additional checks and security safeguards.\nGoogle DeepMind Distinguished Research Scientist Raluca Ada Popa said the model was developed in response to the growing use of artificial intelligence by attackers to automate cyber operations.\n\"As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,\" Google said in its blog post.\nFive cybersecurity researchers and research groups participated in the early testing programme, with their findings now undergoing responsible disclosure, the company said.\nGoogle also said its Chrome security team used Titanium to identify 140 previously unknown vulnerabilities in Chromium. The model generated higher-quality security patches than other leading models tested in more than 97 per cent of cases, according to the company.\nTitanium is designed to support seven areas of cybersecurity, including vulnerability discovery, penetration testing, security patching, malware analysis, enterprise security operations and testing the safety of AI systems.\nThe launch comes amid growing concerns across the technology industry that advances in artificial intelligence could make cyberattacks faster, more sophisticated and easier to execute.\nIn August, Google, OpenAI, Microsoft, Amazon and more than 100 other companies called for stronger cybersecurity measures to protect critical infrastructure against AI-enabled threats.\nMore recently, OpenAI and Anthropic, on December 5, flagged weaknesses in existing cryptographic systems identified during testing of advanced AI models and called for faster adoption of post-quantum cryptography. Both companies said they had shared their findings with the US government.\nAnthropic also tightened safeguards on December 8, prohibiting the use of its Claude models to develop new methods to break widely used encryption systems.\nGoogle said it would gradually expand Titanium's availability through its cybersecurity partners, with access through CodeMender and its API being extended to additional approved organisations as the rollout progresses.",
+      "points": 673,
+      "comments_url": "https://news.ycombinator.com/item?id=50921547",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Google (a top story on Techmeme)",
+        "TechCrunch",
+        "9to5Google",
+        "ET Tech (India)",
+        "Google DeepMind",
+        "Google AI",
+        "Hacker News (673 points)",
+        "Business Standard",
+        "The Economic Times",
+        "CNBC",
+        "wiz.io",
+        "AIM",
+        "Implicator.ai",
+        "Digit",
+        "The Neuron",
+        "TWiT.tv",
+        "Wccftech",
+        "Seoul Economic Daily",
+        "Insurance Business",
+        "Inc",
+        "The Information",
+        "ZDNET",
+        "The Deep View",
+        "Wall Street Journal",
+        "Livemint",
+        "Security Boulevard"
+      ],
+      "related": [
+        {
+          "source": "Google (a top story on Techmeme)",
+          "title": "Google unveils Gemini Titanium, its new frontier cybersecurity model, available to approved partners through Fairwind Beacon, a new tier of its Fairwind Program",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        },
+        {
+          "source": "Business Standard",
+          "title": "Google releases Gemini Titanium model to take on GPT Astra, Claude Mythos",
+          "url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html"
+        },
+        {
+          "source": "9to5Google",
+          "title": "Gemini Titanium is Google's new frontier cybersecurity model",
+          "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
+        },
+        {
+          "source": "CNBC",
+          "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+          "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+        },
+        {
+          "source": "wiz.io",
+          "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+          "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+        },
+        {
+          "source": "AIM",
+          "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+          "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Google Walls Off Gemini Titanium, Its Strongest Hacking AI",
+          "url": "https://www.implicator.ai/google-gemini-titanium-vetted-defenders/"
+        },
+        {
+          "source": "Digit",
+          "title": "Google unveils Gemini Titanium cybersecurity AI model, CEO Sundar Pichai says it is built for hardest security tasks",
+          "url": "https://www.digit.in/news/general/google-unveils-gemini-titanium-cybersecurity-ai-model-ceo-sundar-pichai-says-it-is-built-for-hardest-security-tasks.html"
+        }
+      ],
+      "score": 29.8
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "published": "2026-12-16T20:21:56+00:00",
+      "author": "Stevie Bonifield",
+      "handle": "",
+      "text": "The Vision Pro is no longer available for pickup at nearly all of Apple’s US stores, Bloomberg reports, signaling Apple may be “scaling back” and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn’t launching any time soon, and people interested in cheaper access can snag a used model at a discount.\nApple Vision Pro availability has reportedly dried up at most of Apple’s stores\nAccording to Bloomberg, Apple store employees say the Vision Pro ‘feels like a dead product.’\nOnly three out of Apple’s 269 total US locations are still offering pickup for online Vision Pro orders with estimated pickup dates that aren’t until February, according to Bloomberg, along with little supply for walk-in customers or deliveries. Even checking the stock online requires going through a virtual fit test, and Apple Store employees told Bloomberg customers rarely ask for demos of the headset.\nApple reportedly laid off staff working on the Vision Pro earlier this year, with engineers reassigned to “higher-priority” projects like Siri AI or Apple’s rumored smart glasses. Bloomberg reporter Mark Gurman noted on the Decoder podcast this fall that despite passionate fans, the Vision Pro has been a failure, and that John Ternus taking over as CEO was timed to start with the iPhone Duo leading a new era of products.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Apple",
+        "Gadgets",
+        "News",
+        "Tech",
+        "Wearable"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "9to5Mac",
+        "MacRumors",
+        "Thurrott",
+        "AppleInsider",
+        "Digit",
+        "The Apple Post",
+        "WeRSM",
+        "Digital Trends",
+        "Yahoo Finance",
+        "TechRadar",
+        "PYMNTS.com",
+        "iThinkDifferent",
+        "Macworld",
+        "Gizmodo",
+        "Mashable",
+        "Reuters"
+      ],
+      "related": [
+        {
+          "source": "Bloomberg (a top story on Techmeme)",
+          "title": "Apple is scaling back Vision Pro sales, with online pickup unavailable at 99% of US stores; retail staff: Apple seems set to sell it only until supplies run out",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ0NDAyMiwiZXhwIjoxNzk4MDQ4ODIyLCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.3_Z_Ft0clYgU2AyHoFBYWwzajW6FJQRF26IbUIPlvLA"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Store Employees Say Vision Pro ‘Feels Like a Dead Product’",
+          "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Apple's Vision Pro “feels like a dead product” to its own retail staff",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+        },
+        {
+          "source": "Thurrott",
+          "title": "Apple May Not Restock Vision Pro Due to Weak Demand",
+          "url": "https://www.thurrott.com/hardware/345014/apple-may-not-restock-vision-pro-due-to-weak-demand"
+        },
+        {
+          "source": "AppleInsider",
+          "title": "Apple Vision Pro in very short supply at retail and online",
+          "url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online"
+        },
+        {
+          "source": "Digit",
+          "title": "Apple is reportedly winding down Vision Pro as John Ternus shifts focus to smart glasses and AI",
+          "url": "https://www.digit.in/features/wearable-devices/apple-is-reportedly-winding-down-vision-pro-as-john-ternus-shifts-focus-to-smart-glasses-and-ai.html"
+        },
+        {
+          "source": "The Apple Post",
+          "title": "Is Apple Vision Pro being discontinued? What existing owners need to know",
+          "url": "https://www.theapplepost.com/2026/12/17/74943/is-apple-vision-pro-being-discontinued-what-existing-owners-need-to-know/"
+        },
+        {
+          "source": "WeRSM",
+          "title": "Apple's Vision Pro Is Running Out Of Stock, But Not Because Of Demand",
+          "url": "https://wersm.com/apple-vision-pro-declining-sales-smart-glasses/"
+        }
+      ],
+      "score": 19.6
+    },
+    {
+      "source": "Meta",
+      "title": "Tell Your Story With New Muse Image and Video Features",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "published": "2026-12-16T10:00:38+00:00",
+      "author": "Facebook",
+      "handle": "",
+      "text": "Today, we’re introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2, our most capable models for creating and editing video and images.\nYou set the creative direction and Muse works as a creative partner, using advanced tools to help you create and edit. Describe what you want to create, from a meme to a longer-form narrative video. You can review its choices while Muse helps keep the details you love with each revision. Muse handles the complex work behind the scenes, working through edits with you as needed, so you can turn an idea into a finished piece even faster. \nRiff on a trend, turn a moment your friends can’t stop talking about into a video to share, or tell a story that unfolds across several scenes. If you have a style in mind, you can start with an image to show Muse the look you want. Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized to what’s happening on screen. For a longer story, Muse can turn a single request into a video by creating clips for multiple scenes and putting them together for you.\nWith Muse Video 2, you can extend a clip in Muse, generating new footage that carries forward the motion, lighting, and audio. When you ask Muse for a new scene, you can give it an image or video as a reference to help keep the same characters and style. Once your video is ready, you can share it straight to your chats and feeds across Meta’s apps.\nYou can browse the Ideas tab for presets to try, new looks to explore, or inspiration for a story, whether you’re making a quick clip or planning a longer video.\nImage generation and editing are new and improved in Muse and Meta AI, powered by Muse Image 2. Create portraits, products, posters, places, and illustrations with improved realism. As you edit your video, you can select a keyframe and tell Muse what you’d like to change at that specific timestamp. For example, “Make the lighting warmer here, then switch to a wide shot of the room.”\nCreators and small businesses can use these enhanced video and image tools to produce standout ads and content in Muse and then share across their channels. For advertisers, the models will power image generation in Meta Advantage+ creative and video generation in Ads Creative Studio, helping turn ideas and creative insights into high-quality campaigns faster.\nDevelopers can also use Muse Video 2 and Muse Image 2 through the Meta Model API and Muse Code to create and edit videos and images within their existing workflows. You can watch some of the films our early access partners created on our AI Research blog.\nMuse Video 2 and Muse Image 2 are now upgrading your creativity on Instagram, Edits, WhatsApp, and Messenger.\nSoon you’ll be able to create with our next-generation Muse video and image models in more places across our apps.\nWe’ve built safeguards into these models in line with their improved capabilities. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Meta",
+        "Recent News",
+        "Sidebar - Featured",
+        "Technology and Innovation",
+        "AI"
+      ],
+      "kind": "official",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Meta Newsroom (a top story on Techmeme)",
+        "TechCrunch",
+        "Meta",
+        "Meta AI Research",
+        "Moneycontrol",
+        "VentureBeat",
+        "Digit",
+        "Digital Trends",
+        "The Neuron",
+        "TestingCatalog AI News",
+        "RuntimeWire",
+        "The Verge"
+      ],
+      "related": [
+        {
+          "source": "Meta AI Research",
+          "title": "Introducing Muse Video 2 and Muse Image 2",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+        },
+        {
+          "source": "Moneycontrol",
+          "title": "Meta expands Muse AI with longer video generation, brings tools to Instagram and WhatsApp",
+          "url": "https://www.moneycontrol.com/technology/meta-expands-muse-ai-with-longer-video-generation-brings-tools-to-instagram-and-whatsapp-article-14105844.html"
+        },
+        {
+          "source": "VentureBeat",
+          "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
+          "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40"
+        },
+        {
+          "source": "Digit",
+          "title": "Meta launches Muse Image 2 and Video 2 AI models: 30-second videos to improved realism, check all enhancements",
+          "url": "https://www.digit.in/news/general/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements.html"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Muse Video 2 turns rough ideas into polished videos you can keep refining with Muse",
+          "url": "https://www.digitaltrends.com/computing/muse-video-2-turns-rough-ideas-into-polished-videos-you-can-keep-refining-with-muse/"
+        },
+        {
+          "source": "The Neuron",
+          "title": "Everything That Happened in AI Today (Thursday, December 17, 2026)",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/"
+        }
+      ],
+      "score": 19.1
+    },
+    {
+      "source": "9to5Google",
+      "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "published": "2026-12-16T20:43:51+00:00",
+      "author": "Abner Li",
+      "handle": "",
+      "text": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1. There’s also Gemini Live Duplex 1 today as Google’s “first full-duplex model that can see, listen, and talk at the same time.”\nGemini Live 1 and Gemini Live Duplex 1 “share an upgraded foundation from [Google’s] Gemini 4 Live model.” However, there is a new naming scheme that’s meant to mark a “new era of audio models as [the company’s] research in this area continues to accelerate.”\nGemini Live Duplex 1\nGemini Live Duplex 1 is meant to be a “real-time collaborator that actively listens, chimes in, and reacts live to what you show.”\nThis model lets you “think out loud, pause mid-sentence, or drop in quick acknowledgements without halting Gemini’s train of thought.”\nGemini stays engaged while you speak, offering brief cues like “mm-hmm,” “right,” or a quick laugh so you know it’s following along, and chiming in naturally when there’s an opening.\nNotably, Gemini Live Duplex 1 can perform “proactive, bidirectional interruption” mid-thought to catch a “mistake, push back in a live debate, or react in the moment while you brainstorm and critique ideas together.”\nGemini Live Duplex 1 can keep watching your camera or screen while it speaks, “so you can share what’s in front of you and react together in real time.”\nUnder the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down.\nGemini Live 1\nMeanwhile, Gemini Live 1 is “built for voice agents running in production at global scale,” including the agentic Gemini Live update announced on Monday. It offers “warmer, clearer, and more consistent speech through long conversations,” as well as smoother narration — no more “Let me look that up for you” — while reasoning and executing multi-step function calls.\nOn the Artificial Analysis Speech-to-Speech Index (a benchmark measuring audio dialogue models across task completion, reasoning, and human preference), Gemini Live Duplex 1 debuts at #1 and Gemini Live 1 climbs to #3.\n- “Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy.”\n- “Both models also lead on Hume’s overall Real World VoiceEQ leaderboard, which measures a model’s ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Google (a top story on Techmeme)",
+        "9to5Google",
+        "Google DeepMind",
+        "AI Studio",
+        "The New Stack",
+        "TestingCatalog AI News",
+        "Digital Trends",
+        "Digit",
+        "NPowerUser"
+      ],
+      "related": [
+        {
+          "source": "Google (a top story on Techmeme)",
+          "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "source": "AI Studio",
+          "title": "Gemini Live 1",
+          "url": "https://aistudio.google.com/docs/models/gemini-live-1"
+        },
+        {
+          "source": "The New Stack",
+          "title": "Google's Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+          "url": "https://thenewstack.io/gemini-live-duplex-voice/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Google releases Gemini Live Duplex 1 and Gemini Live 1",
+          "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Google just gave the Gemini app a voice upgrade to make conversations feel more human",
+          "url": "https://www.digitaltrends.com/computing/google-gemini-live-1-voice-upgrade/"
+        },
+        {
+          "source": "AI Studio",
+          "title": "Gemini Live Duplex 1",
+          "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+        },
+        {
+          "source": "Digit",
+          "title": "Google launches Gemini Live 1 and Live Duplex 1 AI models with real-time audio and video conversations: Check details",
+          "url": "https://www.digit.in/news/general/google-launches-gemini-live-1-and-live-duplex-1-ai-models-with-real-time-audio-and-video-conversations-check-details.html"
+        },
+        {
+          "source": "NPowerUser",
+          "title": "Google Launches Gemini Live Duplex 1 and Gemini Live 1, Its Top-Ranked Real-Time AI Voice Models",
+          "url": "https://nokiapoweruser.com/google-gemini-live-duplex-1-live-1-ai-voice-models/"
+        }
+      ],
+      "score": 16.7
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "author": "Rebecca Bellan",
+      "handle": "",
+      "text": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positive spin on evidence of AI misbehavior, while the teams responsible for launching models signed off on their own safety cases.\nThese allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors. They also suggest that commercial pressures, financial incentives, and the desire to win the AI race could have allegedly influenced those decisions.\nThe statements were filed Wednesday as part of a lawsuit from four state attorneys general who are suing AI firms to halt the development of frontier AI until the safety of their models can be independently verified by safety experts. OpenAI did not respond to a request for comment prior to publication. Anthropic directed TechCrunch to its previous statement, in which it agrees with states that AI needs strong government oversight but disagrees with this lawsuit. Anthropic didn’t address the sworn statements provided by the former workers.\nBoth Anthropic and OpenAI have made considerable investments in safety over the last year, but the researchers’ accounts raise a crucial question: Can AI companies be trusted to determine what constitutes acceptable risk?\nAccording to Mrinank Sharma, a former Anthropic researcher who left earlier this year, Anthropic revised its safety policy a little more than a week before the launch of Opus 4, removing sophisticated insiders, including those compromised by nation-states, from the list of threats it needed to defend against. The requirements were intended to protect the model weights from being stolen by those who might use them to develop biological weapons, per Sharma.\nSharma said he worried, though he wasn’t certain, that the company had changed its policy because it wanted to launch but couldn’t meet its own security requirements. In his statement, he cited an internal message from Anthropic CEO Dario Amodei saying that security was being held together with “bobby pins and duct tape.”\n“If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,” Sharma alleged in his sworn statement.\nAnthropic allegedly decided to launch despite unresolved questions about the model’s safeguards.\n“It felt like the decision was made on ‘vibes’ i.e., whether it ‘seemed’ ok,” Sharma alleged in his sworn statement.\nThat wouldn’t be the last time Anthropic revised its safety commitments. In February, the company revised its Responsible Scaling Policy, moving away from some safety commitments in favor of an approach that took into account competitors’ actions.\nWho decides what is safe? […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "TechCrunch",
+        "New York Times",
+        "BBC",
+        "living more whole",
+        "Axios",
+        "CNBC",
+        "Washington Post",
+        "The Information",
+        "NPR",
+        "South China Morning Post",
+        "Wall Street Journal",
+        "Yahoo Finance",
+        "Associated Press",
+        "The Register",
+        "ABC",
+        "The Asia Business Daily",
+        "The Hollywood Reporter",
+        "Truth on the Market",
+        "Futurism"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over “ultrahazardous activity”, seeking to halt new advanced AI models",
+          "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html?unlocked_article_code=1.YVE.h_oJ.3KVLEMxCn8M8&smid=url-share"
+        },
+        {
+          "source": "living more whole",
+          "title": "Why I Believe Anthropic Is Not Trustworthy",
+          "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+        },
+        {
+          "source": "Axios",
+          "title": "States sue AI companies, seeking halt to new models",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+        },
+        {
+          "source": "CNBC",
+          "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        },
+        {
+          "source": "Washington Post",
+          "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
+          "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+        },
+        {
+          "source": "The Information",
+          "title": "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators",
+          "url": "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms"
+        },
+        {
+          "source": "NPR",
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over ‘catastrophic’ risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "4 US states sue American and Chinese AI firms over ‘abnormally dangerous’ activity",
+          "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
+        }
+      ],
+      "score": 16.5
+    },
+    {
+      "source": "CBS News",
+      "title": "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "published": "2026-12-17T01:55:00+00:00",
+      "author": "Josh Boswell",
+      "handle": "",
+      "text": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China\nState Department officials in Taiwan were sounding alarms six months ago over what they deemed the failure by the Commerce Department to police \"industrial-scale\" smuggling of sensitive chip exports to China, a cable reviewed by CBS News reveals.\nThe June 2026 diplomatic communication was widely circulated and included a bluntly worded section titled: \"No U.S. Export Control Enforcement, No Fear.\" It described how checks on highly sensitive Nvidia chip exports had become so lax in the last two years that smugglers had grown emboldened and were running a \"systemic, industrial-scale diversion network.\"\nThe State Department officials wrote that there was evidence that \"at least $1.2 billion\" worth of smuggled chips and other hardware had reached China \"through networks based in and around Taiwan\" over the preceding 18 months. It involved dozens of companies, and these officials suspected technology worth several billions more was also being routed to China.\n\"Taiwan has become the epicenter of a systemic, industrial-scale diversion network of advanced semiconductors and technology necessary to advancing AI development,\" the memo said.\nThe policing of sensitive exports is the responsibility of the Commerce Department, which is led by Secretary Howard Lutnick. He is expected to testify before the Senate Banking Committee on Thursday about what his department did to protect the highly sensitive Nvidia chips, which are considered to be a crucial piece of America's edge over China in the realm of artificial intelligence.\nThe six-page memo cuts against messaging that Lutnick has been repeating over the last week – in particular, that under his leadership, the Commerce Department has strengthened its crackdown on the flow of sensitive AI chips to China.\n\"Under President Trump and Secretary Lutnick, the Commerce Department has built the toughest export enforcement record in its history,\" a Commerce spokesperson said in a statement. \"We requested the largest BIS enforcement budget ever put before Congress. We have done more to stop AI chip smuggling than any prior administration: 18 people charged across six investigations, including Super Micro, the largest chip smuggling investigation ever.\"\nLutnick has strongly denied allegations of any failure at his department as \"completely false and bogus\" and \"fake news\" and instead claimed in a social media post Tuesday that Commerce has a record of increased penalties, indictments and inspections. Lutnick has said that under his leadership, export enforcement produced substantially more indictments and penalties in 2025 than in the previous year.\n\"My Department of Commerce export control enforcement agents work every day to stop the illegal diversion of America's best chips,\" Lutnick wrote. \"There is not a single credible source attributed for the completely false and bogus allegations being published by the legacy media.\" […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CBS News (a top story on Techmeme)",
+        "New York Post",
+        "RedState",
+        "SFist",
+        "Newsmax",
+        "New York Times",
+        "Bloomberg",
+        "The Asia Business Daily",
+        "South China Morning Post",
+        "Council on Foreign Relations",
+        "Wall Street Journal",
+        "The Hill"
+      ],
+      "related": [
+        {
+          "source": "New York Post",
+          "title": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report",
+          "url": "https://nypost.com/2026/12/16/us-news/state-dept-officials-warned-ai-chips-were-being-smuggled-to-china-at-industrial-scale-report/"
+        },
+        {
+          "source": "RedState",
+          "title": "REPORT: Commerce Failed to Act on State Dept. Cable Documenting Massive China Chip Smuggling Network",
+          "url": "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566"
+        },
+        {
+          "source": "SFist",
+          "title": "Nvidia Chip Smuggling to China Has Reached Industrial Scale, US Officials Warn",
+          "url": "https://sfist.com/2026/12/16/us-officials-warn-of-industrial-scale-nvidia-chip-smuggling-to-china/"
+        },
+        {
+          "source": "Newsmax",
+          "title": "State Dept. Warned of Massive Nvidia Chip Smuggling to China",
+          "url": "https://www.newsmax.com/us/state-dept-warned-of-massive-nvidia-chip-smuggling-to-china/2026/12/16/id/1279818/"
+        },
+        {
+          "source": "New York Times",
+          "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Key Events That Led Up to Lutnick's Nvidia Testimony",
+          "url": "https://www.bloomberg.com/graphics/2026-lutnicks-nvidia-key-events/"
+        },
+        {
+          "source": "The Asia Business Daily",
+          "title": "Lutnick Under Fire Over Jensen Huang Scandal... Also Accused of Demanding 15% Stake in Samsung",
+          "url": "https://www.asiae.co.kr/en/article/2026121705435785368"
+        },
+        {
+          "source": "New York Post",
+          "title": "GOP sharpens knives ahead of Howard Lutnick Senate hearing over AI chip ‘loopholes’ that enriched China",
+          "url": "https://nypost.com/2026/12/16/us-news/gop-sharpens-knives-ahead-of-howard-lutnick-senate-hearing-over-ai-chip-loopholes-that-enriched-china/"
+        }
+      ],
+      "score": 14.9
+    },
+    {
+      "source": "The Verge",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published": "2026-12-16T18:30:00+00:00",
+      "author": "Stevie Bonifield",
+      "handle": "",
+      "text": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse’s name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you’re shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nYou can talk to Muse on Meta’s AI smart glasses now\nMuse is arriving on Meta’s glasses in beta, but not all of the features are ready to go.\nMeta says the beta is “starting with a focused set of experiences,” so there are some features that aren’t supported yet, including some music integrations, Live AI, autocapture, and navigation experiences. You can switch between Muse and Meta AI in your glasses settings if you need one of those features, but you can only have one of the AI assistants active at a time.\nThe Verge’s Victoria Song found the current Muse Spark AI model powering the Ray-Ban Meta Audio is alright for basic queries and tasks like setting reminders, but often gets confused by more complex commands. The fully-fledged Muse agent may be better at handling complicated or multi-step tasks, but we’ll have to try it out to see how much of an improvement it offers. In our earlier test runs with Muse, it was able to clear out emails and handle shopping requests, although the amount of data it can access has raised privacy concerns.\nThe Muse beta will be available on Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN, Oakley Meta Vanguard.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Gadgets",
+        "Meta",
+        "News",
+        "Tech",
+        "Wearable"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Engadget (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "Engadget",
+        "9to5Google",
+        "The Indian Express",
+        "WeRSM",
+        "CNET"
+      ],
+      "related": [
+        {
+          "source": "Engadget (a top story on Techmeme)",
+          "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet",
+          "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/"
+        },
+        {
+          "source": "The Indian Express",
+          "title": "Meta's Muse AI agent arrives on smart glasses, but there's a catch",
+          "url": "https://indianexpress.com/article/technology/tech-news-technology/metas-muse-ai-agent-arrives-on-smart-glasses-but-theres-a-catch-11009447/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "source": "9to5Google",
+          "title": "Muse is finally rolling out to Meta AI Glasses, and it's giving Meta AI a big upgrade",
+          "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/"
+        },
+        {
+          "source": "WeRSM",
+          "title": "Meta Brings Its Personal AI Agent Muse To Ray-Ban Smart Glasses",
+          "url": "https://wersm.com/meta-muse-ai-agent-ray-ban-smart-glasses/"
+        },
+        {
+          "source": "CNET",
+          "title": "Meta's Muse AI Is Now Running on Glasses in Beta",
+          "url": "https://www.cnet.com/tech/mobile/meta-muse-ai-agent-glasses-beta/"
+        }
+      ],
+      "score": 14.7
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "published": "2026-12-17T04:15:00+00:00",
+      "author": "Sarah Perez",
+      "handle": "",
+      "text": "After telling employees its massive systems outage was “necessary,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. In a new SEC filing, the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states.\n“Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the filing explained. The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers.\nThe company says it’s still investigating the “full scope, nature, and impact of the incident,” which are not yet known. Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition.\nAllstate agents may disagree with that assessment, having lost business due not only to the outages themselves but also to the customer frustrations and distrust arising from Allstate’s lack of transparency during the attacks. Customers were not informed as to whether Allstate was under attack or if their personal information was safe. Meanwhile, they couldn’t access their accounts and, when calling their agents, found their agents were in the dark as to what was going on as well.\nThe insurer says that it will remediate any losses that impacted customers, but agencies are still dealing with the fallout. In a recent internal meeting, details of which were shared with TechCrunch by sources, Allstate leadership acknowledged that agencies incurred operating expenses during the outage and offered them financial assistance. This ranges from a minimum of $500 per agent to a maximum of $15,000, with it averaging out to around $2,000 per agent.\nBy law, public companies are required to disclose material cybersecurity incidents in a Form 8-K filing with the SEC within four business days of determining that an incident is material — meaning it’s significant enough to matter to investors. Allstate didn’t file anything with the SEC until now and, despite its promised payouts, still says the impacts are immaterial.\nAllstate’s new filing also says that it’s working with law enforcement and is responding to inquiries from regulatory authorities.\nThe U.S.-based insurer is not alone in facing AI-driven cyberattacks as of late. The insurance giant Athene also said on Monday that hackers stole the personal information of a “substantial number” of people following a cyberattack. MetLife confirmed a data breach after a November cyberattack in November. And the U.S. insurer Principal Financial says it’s still recovering from a cyberattack last week. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "US Securities and Exchange Commission",
+        "Bloomberg",
+        "BleepingComputer",
+        "Quartz",
+        "SecurityWeek",
+        "Insurance Business",
+        "Insurance Journal",
+        "Joe.My.God.",
+        "TechRadar",
+        "Reuters",
+        "Tech Brew",
+        "Forbes",
+        "Business Insider",
+        "Help Net Security",
+        "PCMag",
+        "Crain's Chicago Business",
+        "Barron's Online",
+        "The Daily Hodl",
+        "PYMNTS.com"
+      ],
+      "related": [
+        {
+          "source": "US Securities and Exchange Commission",
+          "title": "FORM 8-K",
+          "url": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
+        },
+        {
+          "source": "BleepingComputer",
+          "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+        },
+        {
+          "source": "Quartz",
+          "title": "Allstate says AI-driven cyberattacks caused its November outage",
+          "url": "https://qz.com/allstate-ai-cyberattacks-november-outage-sec-filing-121626"
+        },
+        {
+          "source": "SecurityWeek",
+          "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+        },
+        {
+          "source": "Insurance Business",
+          "title": "Allstate blames AI for its outage as MetLife and Athene report breaches",
+          "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-blames-ai-for-its-outage-as-metlife-and-athene-report-breaches-601369.aspx"
+        },
+        {
+          "source": "Insurance Journal",
+          "title": "Allstate Says It Suffered AI-Driven Cyberattack in November",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm"
+        },
+        {
+          "source": "Joe.My.God.",
+          "title": "Allstate: Massive Outage Was AI-Driven Cyberattack",
+          "url": "https://www.joemygod.com/2026/12/allstate-massive-outage-was-ai-driven-cyberattack/"
+        }
+      ],
+      "score": 14.1
+    },
+    {
+      "source": "CNBC",
+      "title": "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "published": "2026-12-16T17:45:00+00:00",
+      "author": "Justin Papp",
+      "handle": "",
+      "text": "Incoming House Speaker Hakeem Jeffries, D-N.Y., on Wednesday laid out the most comprehensive vision to date of what a Democratic majority will prioritize in the next Congress as it tries to rein in artificial intelligence.\nThe so-called AI Bill of Rights was put together by the House Democratic Commission on AI and the Innovation Economy — a Democratic group Jeffries created in 2025 — and lists a series of broad priorities, while not explicitly endorsing any specific legislative proposals.\nThe framework lists AI safety, the protection of civil rights, strengthening worker protections, regulating data centers and enhancing cybersecurity among its 10 pillars.\nThe bill of rights was developed over the course of more than a year and after more than 100 meetings with interested parties, according to one top Democratic House member involved in its drafting, who asked not to be named to discuss private deliberations.\nThose meetings included Anthropic CEO Dario Amodei, OpenAI CEO Sam Altman, Meta CEO Mark Zuckerberg, members of academia, chipmakers, labor leaders and consumer protection advocates, the lawmaker said.\nBuy-in on specific proposals varied, but in general, the lawmaker said, there was \"a deep recognition that government needs to take action.\"\nJeffries said in a statement that the House will vote on an AI \"bill of rights\" resolution early in the 120th Congress.\n\"House Democrats are laser-focused on ensuring AI safety in an era of explosive development, shielding Americans against disruptive data centers, protecting jobs and putting people over machines,\" Jeffries said in his statement.\nThe framework comes at a time of heightened anxiety around the technology, as federal agencies have reported numerous AI-enabled cybersecurity incidents and tech industry leaders have raised alarms about how quickly frontier AI models are evolving. According to a Pew Research Center survey released Dec. 9, 72% of Americans said AI was advancing too quickly, up 9 percentage points from earlier this year.\nLawmakers in recent months have introduced a flurry of legislative proposals aimed at AI, taking a variety of approaches to ensuring safety — ranging from creating an independent federal agency to review and license new models, to a data center moratorium, to ensuring AI developers are held liable when their models cause harm.\nThe Democratic framework rejects private-sector self-regulation of the kind President Donald Trump has repeatedly advocated. Instead, it calls for pre-deployment review of frontier models and independent review and audit, continuous auditing and immediate disclosure of serious security incidents.\n\"The intentional decision by the Administration and House Republican leadership to let the AI industry run wild was a significant mistake. Democrats will not make that mistake next term,\" House Democratic Caucus Vice Chair Ted Lieu, D-Calif., said in a statement. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Congressman Hakeem Jeffries",
+        "The Information",
+        "Bloomberg",
+        "Reuters",
+        "Politico",
+        "Semafor",
+        "Roll Call",
+        "NewsMax.com",
+        "The Deep View",
+        "Nextgov/FCW",
+        "CoinDesk",
+        "Bloomberg Government"
+      ],
+      "related": [
+        {
+          "source": "Congressman Hakeem Jeffries",
+          "title": "SPEAKER-DESIGNATE JEFFRIES, HOUSE DEMOCRATIC COMMISSION ON AI AND THE INNOVATION ECONOMY RELEASE AI BILL OF RIGHTS",
+          "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+        },
+        {
+          "source": "The Information",
+          "title": "House Democrats Release AI Bill of Rights",
+          "url": "https://www.theinformation.com/briefings/house-democrats-release-ai-bill-rights"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Democrats Promote ‘AI Bill of Rights’ to Retain Human Control",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/democrats-promote-ai-bill-of-rights-to-retain-human-control"
+        },
+        {
+          "source": "Reuters",
+          "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+          "url": "https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/"
+        },
+        {
+          "source": "Politico",
+          "title": "House Democrats release principles for regulating AI",
+          "url": "https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787"
+        },
+        {
+          "source": "Semafor",
+          "title": "Jeffries set to release framework for Democratic AI legislation",
+          "url": "https://www.semafor.com/article/12/16/2026/jeffries-to-release-ai-principles-designed-to-guide-democratic-legislation"
+        },
+        {
+          "source": "Roll Call",
+          "title": "Jeffries unveils Democrats' AI ‘bill of rights’ framework",
+          "url": "http://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Jeffries Pushes AI Framework Ahead of House Takeover",
+          "url": "https://www.newsmax.com/newsfront/hakeem-jeffries-ai-regulation/2026/12/16/id/1279801/"
+        }
+      ],
+      "score": 13.5
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "published": "2026-12-16T14:30:00+00:00",
+      "author": "Ivan Mehta",
+      "handle": "",
+      "text": "Adobe said today that it is rolling out a new setting in Creative Cloud apps like Lightroom and Photoshop to turn off all generative AI features. This comes after The New York Times asked freelance photographers to refrain from using the latest Adobe Photoshop version with AI features.\nSeveral photographers and creatives started complaining about this on Threads and asked Adobe to provide a toggle to turn AI features off. At that time, the company’s community evangelist, Elise Swopes, said that the request is on the company’s radar.\nThe company is now letting users turn off generative AI features by unselecting “Enable generative AI features” in the Generative AI menu in Settings. The setting will be available across Photoshop on the web and desktop as well as Lightroom Classic and Lightroom on the desktop and web. Users will need to update to Photoshop 28.1, Lightroom Classic 16.1, and Lightroom 10.1.\nDoing this will disable features like Generative Fill, Generative Remove, and Generative Expand, and options for those features will be grayed out. However, users can still use AI-powered features like Subject Select and Masking that don’t use generative AI.\nThe issue with the generative AI-powered feature is there is no way to tell what parts of an image are altered using them. Adobe’s labeling and metadata only show that the image was edited using one of those features.\nThe company said that in January the setting will expand to Illustrator and InDesign, with plans to roll it out to Premiere and After Effects in the spring.\nAdobe said that in the coming months, it will make feature naming more consistent to signal which ones use generative AI. It will also make it easier to identify disabled features through improved indicators across tools. The company said it’s working on allowing users to disable select generative features rather than relying on a blanket setting. In the future, it will also allow enterprise admins to control these features across their organizations.\nThe company has received mixed reactions to its AI features. For instance, it says that a third of Lightroom users use generative AI features, and Generative Fill is one of the five most-used features in Photoshop. In a recent earnings call, Adobe CEO Anil Chakravarthy said that in creative professions, AI could be a headwind for the company.\n“In terms of individuals, we serve both creative professionals and creators for whom creativity is a part of what they do. And the impact of AI is different across these. We believe AI would be a net positive for us. But the impact of AI is different across different areas of our business,” Chakravarthy said.\n“In some areas, AI is a headwind for us, and we’re making sure that we are responding to that and making sure that we have the initiatives that we talked about to ensure that we are addressing that.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "The Verge",
+        "The Adobe Blog",
+        "Adobe Newsroom",
+        "MacRumors",
+        "CNET",
+        "Fast Company",
+        "Phandroid",
+        "Gizmodo",
+        "WeRSM",
+        "PCWorld"
+      ],
+      "related": [
+        {
+          "source": "The Verge",
+          "title": "Photoshop and Lightroom will let you disable generative AI",
+          "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+        },
+        {
+          "source": "The Adobe Blog",
+          "title": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+        },
+        {
+          "source": "Adobe Newsroom",
+          "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+          "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+          "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/"
+        },
+        {
+          "source": "CNET",
+          "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+          "url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/"
+        },
+        {
+          "source": "Fast Company",
+          "title": "Adobe just made it easier to opt out of AI",
+          "url": "https://www.fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai"
+        },
+        {
+          "source": "Phandroid",
+          "title": "Adobe Now Lets You Turn Off Generative AI in Photoshop and Lightroom",
+          "url": "https://phandroid.com/2026/12/16/adobe-now-lets-you-turn-off-generative-ai-in-photoshop-and-lightroom/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Adobe Is Giving Artists an Off Switch for Its AI Obsession",
+          "url": "https://gizmodo.com/adobe-is-giving-artists-an-off-switch-for-its-ai-obsession-2000853477"
+        }
+      ],
+      "score": 12.7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident",
+      "published": "2026-12-16T20:13:52+00:00",
+      "author": "Jimmy Jenkins",
+      "handle": "",
+      "text": "The US Justice Department said one of its “legacy” systems was impacted in a recent cybersecurity incident but that there had been no significant service disruption.\n\n[From Digit's report on the same story]\nUS Justice Department hit by AI backed cyberattack, hackers reportedly access federal employees' phone numbers and messages\nThe US Department of Justice (DOJ) has been targeted in an AI-powered cyberattack.\nHackers exploited a security flaw in Microsoft's Internet Information Services (IIS) web server.\nHackers reportedly accessed sensitive information about federal law enforcement personnel.\nThe US Department of Justice (DOJ) has been targeted in an AI-powered cyberattack that reportedly exposed sensitive information about federal law enforcement personnel. Hackers exploited a security flaw in Microsoft's Internet Information Services (IIS) web server to break into a government emergency communication system, according to Forbes. The attack is likely part of a wider campaign targeting several US government agencies over the past week. Cybersecurity researchers from Israeli company Gambit Security discovered evidence that attackers accessed databases containing employee phone numbers and text messages.\nThe attack targeted a system which is used to send emergency alerts to federal employees. It was hosted on an Amazon Web Services GovCloud server managed by the DOJ. Researchers found evidence of the attack after hackers accidentally left their activity logs on a server running Artex, a tool that uses multiple AI models to carry out cyberattacks.\nThe DOJ was informed about the incident late last week. The emergency communication service was then taken offline, as per the report.\nThe attack involved a vulnerability called NemesIIS in Microsoft's IIS web server. The flaw has reportedly been exploited by hackers to target government systems on a large scale. According to the report, Cybersecurity firm Infrawatch said a group of Chinese-speaking hackers targeted as many as 80 state and federal government servers within 13 hours at the end of last week.\nOther reported targets included NASA, the US Department of Energy and the Patent Office. Cybersecurity company SocRadar also reported that attackers had identified more than 500 internet-facing IIS servers across 56 countries as potential targets.\nA DOJ spokesperson said the department was investigating the incident and taking steps to address the vulnerability. Following the report, the department clarified that the attack affected a legacy system that was already being decommissioned. It added that the system had been taken offline and that there were no significant service disruptions.\nMicrosoft also acknowledged the growing threat from AI-powered hacking tools. Company spokesperson Ben Hope told Forbes that attackers were using publicly available agentic AI software such as Artex to find vulnerable systems and target them at scale.\n\"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity, increasing the need for layered, automated defences alongside timely patching,\" Hope was quoted as saying in the report. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Forbes (a top story on Techmeme)",
+        "Bloomberg",
+        "Cybersecurity Dive",
+        "Digit",
+        "Decrypt",
+        "The Coin Republic",
+        "Telegraph",
+        "Bitcoin Magazine"
+      ],
+      "related": [
+        {
+          "source": "Forbes (a top story on Techmeme)",
+          "title": "Gambit: hackers hit the DOJ as part of AI cyberattacks exploiting vulnerable Microsoft IIS servers; source: hackers stole data on law enforcement personnel",
+          "url": "http://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+        },
+        {
+          "source": "Cybersecurity Dive",
+          "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+          "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/"
+        },
+        {
+          "source": "Digit",
+          "title": "US Department of Justice hit by AI-powered cyberattack exploiting Microsoft flaw, hackers allegedly steal employee data",
+          "url": "https://www.digit.in/news/general/us-department-of-justice-hit-by-ai-powered-cyberattack-exploiting-microsoft-flaw-hackers-allegedly-steal-employee-data.html"
+        },
+        {
+          "source": "Decrypt",
+          "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+          "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+        },
+        {
+          "source": "The Coin Republic",
+          "title": "US Justice Department Hit by Massive AI-Powered Cyberattack",
+          "url": "https://www.thecoinrepublic.com/2026/12/16/us-justice-department-hit-by-massive-ai-powered-cyberattack/"
+        },
+        {
+          "source": "Telegraph",
+          "title": "Energy watchdog Ofgem targeted by cyber attack",
+          "url": "https://www.telegraph.co.uk/business/2026/12/16/energy-watchdog-ofgem-targeted-by-cyber-attack/"
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+          "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system"
+        }
+      ],
+      "score": 12.1
+    },
+    {
+      "source": "Reuters",
+      "title": "Nasdaq-listed Yatra Online agrees to sell up to 62.66% stake in Yatra India to Indian travel platform ixigo for ~$117.27M; ixigo will acquire 55.59% initially",
+      "url": "https://www.reuters.com/world/india/travel-agency-yatra-sell-controlling-stake-india-unit-ixigo-2026-12-14/",
+      "published": "2026-12-17T06:15:00+00:00",
+      "author": "Rodrigo Ramirez",
+      "handle": "",
+      "text": "Travel agency Yatra Online (YTRA.O) said on Monday it has agreed to sell up to 62.66% stake in Yatra India (YATR.NS) …\n\n[From Fortune India's report on the same story]\nYatra Online shares jump 10% as ixigo to acquire up to 62.66% stake in ₹1,081-crore all-cash deal\nShares of Yatra Online surged nearly 10% in early trade on Tuesday after travel technology platform ixigo announced plans to acquire a controlling stake of up to 62.66% in the company for ₹1,081.49 crore in an all-cash deal.\nReacting to the news, Yatra shares rose as much as 9.7% to ₹108 on the BSE in opening trade. At the time of reporting, the travel stock was trading 3.4% higher at ₹101.79, with a market capitalisation of around ₹1,597.25 crore.\nDeal values Yatra at around ₹1,726 crore\n\"Promoters of Yatra Online Limited announced on December 14, 2026 that they have signed a definitive share purchase agreement to sell a controlling stake (up to 62.66%) to Le Travenues Technology Limited (ixigo) for ₹110 per share in cash,\" Yatra said in a release today.\nUnder the agreement, Le Travenues Technology, the parent company of ixigo, will initially acquire a 55.59% stake in Yatra from its promoter, THCL Travel Holding Cyprus Limited, for ₹959.55 crore at ₹110 per share. Following the acquisition, Yatra will become a subsidiary of ixigo, which will take over as its promoter.\nThe offer price represents an 11.74% premium to Yatra’s closing price of ₹98.44 on the BSE on Monday, valuing the company at around ₹1,726 crore on a fully diluted basis.\nThe deal will also trigger a mandatory open offer to public shareholders for up to 26% of Yatra's expanded voting share capital at ₹110 per share. Depending on the number of shares tendered in the open offer, ixigo may acquire an additional stake of up to 7.06% from another promoter entity, Asia Consolidated DMC Pte. Ltd.\nAcquisition to strengthen ixigo's corporate travel business\nThe proposed acquisition will give ixigo a stronger foothold in the corporate travel market, where Yatra has a network of more than 1,300 large and mid-sized corporate clients. Yatra also has over 80,000 hotel listings, adding scale to ixigo's flights and hotels businesses.\n\"The proposed acquisition represents a strategic opportunity for ixigo to establish a strong foothold in the corporate travel segment by leveraging Yatra’s leading position in the Indian corporate travel market,\" the release noted.\nThe combined platform is expected to create opportunities for cross-selling, deeper customer engagement and operational efficiencies. Ixigo also plans to deploy its artificial intelligence capabilities to improve corporate travel management, including policy compliance, approvals and disruption management.\n“AI agents will help manage corporate travel policies and approvals, handle disruptions and automate workflows,” said Aloke Bajpai and Rajnish Kumar, co-founders of ixigo. They said their vision was to make planning, booking and managing business trips as seamless as leisure travel.\nYatra's leadership sees the deal as an opportunity to build on its corporate relationships while strengthening its technology capabilities. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Fortune India",
+        "Entrackr",
+        "Skift",
+        "VCCircle",
+        "Storyboard18",
+        "Inc42",
+        "MediaNama",
+        "Associated Press",
+        "Unite.AI",
+        "New Jersey Monitor",
+        "Reuters",
+        "PYMNTS.com",
+        "Business Wire",
+        "CoinGape",
+        "Pulse 2.0",
+        "AIM",
+        "Inc.com",
+        "Financial Times",
+        "Forbes",
+        "The Asia Business Daily",
+        "Bloomberg",
+        "AppLovin Corp",
+        "Digiday",
+        "Canadian Ad Insider",
+        "Investor's Business Daily",
+        "Proactive",
+        "CNN",
+        "The Guardian",
+        "Databricks",
+        "SiliconANGLE",
+        "San Francisco Business Times",
+        "Capital Brief",
+        "Ramp",
+        "TechCrunch",
+        "The Register",
+        "Scroll.in",
+        "Daily Mail",
+        "One America News Network",
+        "New York Post",
+        "Business Insider"
+      ],
+      "related": [
+        {
+          "source": "Fortune India",
+          "title": "Yatra Online shares jump 10% as ixigo to acquire up to 62.66% stake in ₹1,081-crore all-cash deal",
+          "url": "https://www.fortuneindia.com/markets/yatra-online-shares-jump-10-as-ixigo-to-acquire-up-to-6266-stake-in-1081-crore-all-cash-deal/175820"
+        },
+        {
+          "source": "Entrackr",
+          "title": "ixigo to acquire controlling stake in Yatra Online for Up to Rs 1,081 Cr",
+          "url": "https://entrackr.com/snippets/ixigo-to-acquire-controlling-stake-in-yatra-online-for-up-to-rs-1081-cr-12909473"
+        },
+        {
+          "source": "Skift",
+          "title": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
+          "url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/"
+        },
+        {
+          "source": "VCCircle",
+          "title": "Prosus-backed Ixigo To Buy Controlling Stake In Yatra",
+          "url": "https://www.vccircle.com/prosusbacked-ixigo-to-buy-controlling-stake-in-yatra"
+        },
+        {
+          "source": "Storyboard18",
+          "title": "ixigo to acquire controlling stake in Yatra for up to ₹1,081 crore; AI, corporate travel in focus",
+          "url": "https://www.storyboard18.com/brand-marketing/ixigo-to-acquire-controlling-stake-in-yatra-for-up-to-%E2%82%B91081-crore-ai-corporate-travel-in-focus-ws-l-116788.htm"
+        },
+        {
+          "source": "Inc42",
+          "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
+          "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%E2%82%B91408-cr/"
+        },
+        {
+          "source": "MediaNama",
+          "title": "ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal",
+          "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
+        },
+        {
+          "source": "Inc42",
+          "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
+          "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
+        }
+      ],
+      "score": 12.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+      "published": "2026-12-16T21:31:16+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee as lawmakers examine the Jensen Huang-Nvidia scandal, US semiconductor sales to China, and the enforcement of export controls. Jennifer Welch of Bloomberg Economics discusses the administration’s strategy of keeping China connected to US technology, concerns about advanced AI capabilities and the limits Beijing places on its own dependence on American chips. She speaks with Businessweek Daily hosts Carol Massar and Tim Stenovec. (Source: Bloomberg)\n\n[From Yahoo Finance's report on the same story]\nFacing a grilling in the US Senate on Thursday over his role in allowing advanced chips into China, Commerce Secretary Howard Lutnick has been pointing at an array of prominent figures to highlight their alleged roles in a saga that has consumed Washington.\nGina Raimondo, Lutnick's predecessor atop the Commerce Department, has been a prominent target. So has Treasury Secretary Scott Bessent.\n\"Why don't we get a few things straight from the horse's mouth. Not Dario's horse, of course,\" Lutnick posted Tuesday night on X, suggesting that Anthropic (ANT) CEO Dario Amodei was behind recent negative press coverage of him.\nThe post appeared to reference a claim among some of President Trump's allies that Amodei and his team are an orchestrator of sorts in the scandal that has consumed Lutnick and Nvidia CEO Jensen Huang. (Anthropic has repeatedly pushed back on the claims.)\nThe post came just days after a photographer captured Lutnick and Amodei interacting at a G20 Global Business Leaders Summit on Saturday in Florida.\nWashington has been gearing up for Thursday's hearing, where Lutnick will face questions from up to 24 Senators and where the outcome could determine whether he keeps his position in Trump's Cabinet.\nIn social media posts, private meetings, and White House events, Lutnick has previewed his defense by simultaneously taking credit for closing loopholes in semiconductor export controls and touting new indictments, while also arguing that oversight of chip smuggling is handled by others.\nThis pre-emptive defense is unlikely to spare him harsh scrutiny Thursday when he is scheduled to appear before the Senate's Banking panel at 9 a.m. ET after days of withering criticism from both Democrats and Republicans.\nOutgoing GOP Sen. Thom Tillis, who sits on the committee, said recently that Lutnick should \"immediately resign\" if he can't handle accountability.\nSen. Elizabeth Warren, the top Democrat on the panel, previewed her own line of questioning to reporters on Wednesday, saying Lutnick \"has had the power to shut down the flow of chips from the United States into China and potentially into the Chinese military, and yet, in the period of time he's been in control, billions of dollars worth of chips have made it into China.\"\nA wide-ranging defense from Lutnick\nLutnick has appeared in public frequently in recent days, appearing on stage with Trump at a G20 press conference on Tuesday and talking to reporters at the White House last week to tout an indictment of chip smugglers.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Politico (a top story on Techmeme)",
+        "Wall Street Journal",
+        "Bloomberg",
+        "Politico",
+        "Yahoo Finance",
+        "The Japan Times",
+        "Washington Examiner"
+      ],
+      "related": [
+        {
+          "source": "Politico (a top story on Techmeme)",
+          "title": "In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick says the Commerce Department “augmented and enhanced” chip export controls",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/howard-lutnick-testimony-senate-hearing-01217462"
+        },
+        {
+          "source": "Politico",
+          "title": "Chairman Scott, Ranking Member Warren, members of this Committee: thank you for the opportunity to address the full committee today. …",
+          "url": "https://www.politico.com/f/?id=000001a2-825e-d657-abae-e65eac050000"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Lutnick points fingers as he prepares for Senate grilling on Thursday",
+          "url": "https://finance.yahoo.com/markets/article/lutnick-points-fingers-as-he-prepares-for-senate-grilling-on-thursday-204153957.html"
+        },
+        {
+          "source": "The Japan Times",
+          "title": "Lutnick hearing to amplify calls for tougher U.S. chip curbs",
+          "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/lutnick-lfg-hearing-us-chip-curbs/"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Thursday's Nvidia hearing ‘could be a very bad day’ for Howard Lutnick",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4836010/thursdays-nvidia-hearing-could-be-a-very-bad-day-for-howard-lutnick/"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Sources: Trump officials leak damaging dossiers and information about Howard Lutnick to Senate offices ahead of his Senate Banking Committee hearing on Thursday",
+          "url": "https://www.wsj.com/politics/policy/lutnicks-enemies-turn-the-screws-ahead-of-high-stakes-congressional-hearing-ceef64d8?st=6cNMR4&reflink=desktopwebshare_permalink"
+        }
+      ],
+      "score": 12.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations",
+      "published": "2026-12-16T15:56:37+00:00",
+      "author": "Lynn Doan and Yoolim Lee",
+      "handle": "",
+      "text": "Samsung Electronics Co. plans to spend as much as $133 billion on new US chipmaking operations, more than tripling its previous investment commitment and handing President Donald Trump a victory in his campaign to revive American manufacturing.\n\n[From CNBC (a top story on Techmeme)'s report on the same story]\nSamsung is boosting its Texas buildout investment to up to $133 billion and will build three more chip fabrication plants, the company announced on Wednesday.\nThe new fabs will make advanced chips at the 2-nanometer node or better, the South Korean chipmaker said.\nThe new fabs mark a major expansion of Samsung's U.S. chipmaking ambitions, adding to its two advanced facilities already underway in Taylor, Texas.\n\"With this investment, we are opening a new chapter to facilitate our U.S. customers bring advanced technologies to market, strengthen the U.S. semiconductor supply chain and create lasting opportunities for the communities we call home,\" said Young Hyun Jun, vice chairman and CEO of Samsung's device solutions division.\nFive years ago, Samsung announced the first two Taylor fabs, its first for manufacturing advanced chips on U.S. soil. Fab 1 is now operational, and Fab 2 is under construction with a goal of starting production by 2030.\nSamsung is one of only three companies in the world capable of making the most advanced chips, and its Texas fabs could offer a much-needed alternative to Taiwan Semiconductor Manufacturing Company, where AI giants like Nvidia and Advanced Micro Devices are locked in a fierce battle for capacity.\nTesla is the anchor customer for Samsung's new chip fabs in Texas, under a $16.5 billion deal signed last year that runs through 2033.\nWhile Tesla remains the only publicly announced customer at Samsung's advanced Texas chip fabs, Korean media reports indicate both AMD and Nvidia will also be customers there, sourcing base dies for the crucial high-bandwidth memory chips that are facing a worldwide shortage.\nSamsung's announcement on Wednesday confirmed that it will make base dies for HBM in Taylor.\nTSMC has also picked nearby Brazos County, Texas, for a new $22.6 billion chip fab complex that will create more than 2,000 jobs in its first phase, Gov. Greg Abbott confirmed in a statement Tuesday.\nTexas has long been home to one of the oldest chip manufacturers, Texas Instruments, since before the integrated circuit was first created there in 1958. Now the state is rapidly becoming a hub for the country's most advanced chip fab buildouts, too.\nApple committed to making some iPhone chips at Texas Instruments' new $60 billion project, which includes five fabs in Texas.\nElon Musk's Terafab is also under construction in Grimes County, Texas, with plans to manufacture chips for Tesla, SpaceX and xAI. The massive campus will cost up to $119 billion, and Samsung competitor Intel has signed on to help with chip design, fabrication and packaging.\nSamsung has secured enough land in Texas to build 11 semiconductor fabs.\nMichael Jones, a vice president at Samsung, said at Nvidia's GTC conference in Washington, D.C., on Dec. 1 that Samsung \"has secured sites where it can build 11 semiconductor fabs.\"\n\"We are investing with a long-term view, and there will definitely be further announcements on this front.\" […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Bloomberg",
+        "The Korea Herald",
+        "Samsung Semiconductor Global",
+        "Korea JoongAng Daily",
+        "Breitbart",
+        "Seoul Economic Daily",
+        "The Daily Wire",
+        "The Register"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Samsung is expanding its Texas chip investment from $37B to $133B to build three new 2nm+ fabs, adding to its two facilities in Taylor, where Fab 1 is online",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+        },
+        {
+          "source": "The Korea Herald",
+          "title": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
+          "url": "https://www.koreaherald.com/article/10972847"
+        },
+        {
+          "source": "Samsung Semiconductor Global",
+          "title": "Samsung Electronics to Expand Advanced Semiconductor Manufacturing Investment in Texas to US$133 Billion",
+          "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
+        },
+        {
+          "source": "Korea JoongAng Daily",
+          "title": "Samsung boosts U.S. chip bet to $133 billion, plans 3 more Taylor fabs",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-boosts-us-chip-bet-to-133-billion-plans-3-more-taylor-fabs/13027417"
+        },
+        {
+          "source": "Breitbart",
+          "title": "Sec. Howard Lutnick Secures Additional $96 Billion Samsung Investment in U.S. Chip Manufacturing, Bringing Total to $133 Billion",
+          "url": "https://www.breitbart.com/politics/2026/12/16/sec-howard-lutnick-secures-additional-96-billion-samsung-investment-in-u-s-chip-manufacturing-bringing-total-to-133-billion/"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "Samsung to Invest 181 Trillion Won in Texas, Adding Three Advanced Chip Fabs",
+          "url": "https://en.sedaily.com/business/2026/12/17/samsung-to-invest-181-trillion-won-in-texas-adding-three"
+        },
+        {
+          "source": "The Daily Wire",
+          "title": "Lutnick's Commerce Department Touts Major Samsung Deal Ahead Of NVIDIA Hearings",
+          "url": "https://www.dailywire.com/news/lutnicks-commerce-department-touts-major-samsung-deal-ahead-of-nvidia-hearings"
+        },
+        {
+          "source": "The Register",
+          "title": "Merry Chipmas",
+          "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155"
+        }
+      ],
+      "score": 11.7
+    },
+    {
+      "source": "Reuters",
+      "title": "Trump says Amazon and Microsoft will be allowed to sign the White House's voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September",
+      "url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+      "published": "2026-12-17T01:15:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "US President Donald Trump said on Wednesday that Amazon (AMZN.O) and Microsoft (MSFT.O) will sign the White House Accord on Super Intelligence.\n\n[From CNBC's report on the same story]\nAmazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September after President Donald Trump said that he had given both companies the go-ahead to do so.\n\"The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World's most important Technology Companies in September, has been a resounding success,\" Trump said in a Truth Social post.\nTrump directed executive branch agencies in September to use \"super intelligence\" in place of \"artificial intelligence\" in official communications.\nAmazon said it supports the accord and plans to work with other signatories through the Frontier Model Forum to develop industry safety standards. Microsoft President and Vice Chair Brad Smith said that Microsoft had been added as a signatory and was committed to implementing the accord.\nDavid Zapolsky, Amazon's chief global affairs and legal officer, said in a statement to CNBC that the accord's focus on \"strong internal controls, independent assessment, and oversight builds on how we already work.\"\nGoogle, Anthropic, Meta, OpenAI and Nvidia signed the accord on Sept. 29, along with Elon Musk, who signed for SpaceX's AI unit. Trump described the pact at the time as \"morally binding.\"\nThe pact calls on companies developing advanced AI models to monitor them for safety risks during training and deployment, and set up internal teams to address problems.\nThe six original signatories agreed on Dec. 3 to set up internal safety teams, hire outside auditors and publish plans for implementing internal controls by Dec. 31, the White House said. They also committed to putting minimum internal control standards in place by Jan. 31 and said they would aim to have independent board committees meet by then to review compliance.\nTrump on Wednesday did not say whether Amazon and Microsoft would follow the same timetable.\nMicrosoft's Smith called on Congress on Dec. 8 to pass AI safety legislation in the first half of 2027. He proposed giving the federal government authority to delay the release of advanced AI models deemed too dangerous and said government testing should complement the safeguards outlined in the White House accord.\n\"This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence,\" said Trump on Truth Social.\nThe Super Intelligence Force, a federal AI task force chaired by Director of National Intelligence Jay Clayton, met with the accord's original signatories on Dec. 3 to discuss how they would carry out their safety commitments.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "ET Tech (India)",
+        "CNBC",
+        "Business Today",
+        "Hindustan Times",
+        "Washington Examiner",
+        "Trump's Truth",
+        "Anadolu Ajansı Güncel Haberler"
+      ],
+      "related": [
+        {
+          "source": "CNBC",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        },
+        {
+          "source": "Business Today",
+          "title": "US launches SI workforce hub with OpenAI, Google, Microsoft: What it says about AI & jobs",
+          "url": "https://www.businesstoday.in/technology/story/us-launches-si-workforce-hub-with-openai-google-microsoft-what-it-says-about-ai-jobs-573859-2026-12-17"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Trump says Amazon, Microsoft can sign White House Accord on Super Intelligence",
+          "url": "https://www.hindustantimes.com/world-news/us-news/president-donald-trump-says-amazon-microsoft-can-sign-white-house-accord-on-super-intelligence-101797471821810.html"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Trump allows Amazon and Microsoft to sign White House AI accord",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/"
+        },
+        {
+          "source": "Trump's Truth",
+          "title": "The Historic White House Accord on Super Intelligence, which was signed by me and the leaders …",
+          "url": "https://www.trumpstruth.org/statuses/43965"
+        },
+        {
+          "source": "Anadolu Ajansı Güncel Haberler",
+          "title": "Trump says Amazon, Microsoft to join White House AI accord",
+          "url": "https://aa.com.tr/en/americas/trump-says-amazon-microsoft-to-join-white-house-ai-accord/4162084"
+        },
+        {
+          "source": "ET Tech (India)",
+          "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+          "url": "https://economictimes.indiatimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms"
+        }
+      ],
+      "score": 9.9
+    }
+  ],
+  "recently_covered": [
+    "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022",
+    "Tesla gets green light to sell its assisted-driving software across the EU",
+    "Nvidia reportedly pauses AI chip shipments to China",
+    "G20 Summit Wraps With Trump Set to Address Media",
+    "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety",
+    "Gemini’s computer use is now free on Mac",
+    "Google announces Lyria 4 music AI with more \"creative control\"",
+    "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine",
+    "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+    "AI agents are running into a busywork problem",
+    "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+    "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "Apple is delaying Siri Recap and Live Rewind",
+    "The free Gemini Agent begins rolling out in Gemini app today",
+    "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+    "UK orders Meta to open WhatsApp to third-party AI agents",
+    "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+    "Europol and Eurojust led an operation against Akira ransomware group, arresting one person in Romania and seizing or shutting down 300+ servers and web domains",
+    "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+    "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+    "How we built raven-1 to evaluate million-token agent trajectories",
+    "raven-1: a model for evaluating agent trajectories",
+    "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "Datasette Enrichments (Datasette Advent Day 16)",
+    "datasette 1.0a49",
+    "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+    "360°-JEPA: Latent Prediction Is All You Need",
+    "Ethan Mollick: I really, really want Google Books to allow LLM access, at least for scholars. We are sitting on a treasure trove of dat"
+  ]
+}
