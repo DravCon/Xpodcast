@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-18",
+  "version": 1,
+  "title": "The AI Review Bottleneck",
+  "summary": "Hamel Husain questions whether public benchmarks should decide which model you buy, and Shawn Wang looks at what happens when coding agents produce more work than humans can review. We also dig into how LangChain scopes unattended agents, why a promising research lead isn't a confirmed finding, and what a robot safety benchmark can miss when it focuses on motion alone.",
+  "stories": [
+    {
+      "headline": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "Hamel Husain",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "headline": "Top 5 AI Software Development Trends of 2026",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    },
+    {
+      "headline": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/langchain-agents/"
+    },
+    {
+      "headline": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "headline": "Building a CLI for coding agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    },
+    {
+      "headline": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21936"
+    },
+    {
+      "headline": "Ethan Mollick: It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, b",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
+    },
+    {
+      "headline": "Anil Dash: It is *absolutely* possible to control AI's presence in our lives. EFF's new tool for stripping out the AI answers in se",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n4pzcwl7ys2g"
+    },
+    {
+      "headline": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-18/daily-brief-2026-12-18.mp3",
+  "bytes": 8087111,
+  "duration_s": 1009.5,
+  "published_at": "2026-12-18T05:45:57.429057+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.55,
+      "links": []
+    },
+    {
+      "title": "The Leaderboard Isn't Your Eval",
+      "start_s": 34.55,
+      "end_s": 143.4,
+      "links": [
+        {
+          "headline": "Lies, Damned Lies, and AI Benchmarks",
+          "source": "Hamel Husain",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        }
+      ]
+    },
+    {
+      "title": "The Software Factory Review Queue",
+      "start_s": 143.4,
+      "end_s": 275.53,
+      "links": [
+        {
+          "headline": "Top 5 AI Software Development Trends of 2026",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        }
+      ]
+    },
+    {
+      "title": "One Agent or Three?",
+      "start_s": 275.53,
+      "end_s": 388.49,
+      "links": [
+        {
+          "headline": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/langchain-agents/"
+        }
+      ]
+    },
+    {
+      "title": "A Lead Isn't a Discovery",
+      "start_s": 388.49,
+      "end_s": 522.08,
+      "links": [
+        {
+          "headline": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-claude-conjectures/"
+        }
+      ]
+    },
+    {
+      "title": "When Agents Become CLI Users",
+      "start_s": 522.08,
+      "end_s": 635.5,
+      "links": [
+        {
+          "headline": "Building a CLI for coding agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+        }
+      ]
+    },
+    {
+      "title": "Safe Motion, Unsafe Outcome",
+      "start_s": 635.5,
+      "end_s": 768.46,
+      "links": [
+        {
+          "headline": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.21936"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Say No?",
+      "start_s": 768.46,
+      "end_s": 876.59,
+      "links": [
+        {
+          "headline": "Ethan Mollick: It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, b",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
+        },
+        {
+          "headline": "Anil Dash: It is *absolutely* possible to control AI's presence in our lives. EFF's new tool for stripping out the AI answers in se",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n4pzcwl7ys2g"
+        }
+      ]
+    },
+    {
+      "title": "A Document With Live Data",
+      "start_s": 876.59,
+      "end_s": 981.33,
+      "links": [
+        {
+          "headline": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 981.33,
+      "end_s": 1009.55,
+      "links": []
+    }
+  ]
+}

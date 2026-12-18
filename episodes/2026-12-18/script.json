@@ -1,0 +1,585 @@
+{
+  "title": "The AI Review Bottleneck",
+  "summary": "Hamel Husain questions whether public benchmarks should decide which model you buy, and Shawn Wang looks at what happens when coding agents produce more work than humans can review. We also dig into how LangChain scopes unattended agents, why a promising research lead isn't a confirmed finding, and what a robot safety benchmark can miss when it focuses on motion alone.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal's Daily Podcast for Friday, December eighteenth, twenty twenty-six. We've got shaky AI leaderboards, coding agents piling up work for reviewers, and a surprisingly tricky question: should the same agent work differently when you walk away?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "If the model jumps twenty-six points after you tell it what the test actually wants, I'm not sure the model is what you've learned about."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And if your agents are writing code faster than anyone can read it, is that speed? Let's start with what the numbers actually measure."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Hamel Husain, a machine learning engineer and consultant who helps teams evaluate AI applications, has a warning: a public leaderboard can be useful for research and still be a lousy reason to switch models."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But the chart has a winner. It’s right there at the top, wearing a decimal point."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And people buy on that basis. Husain says he knows engineers and executives who pick models primarily on those scores. One chart he points to, the Artificial Analysis Index, rolls nine benchmarks into a single number with weights he calls arbitrary."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So what happens when you look underneath?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Eugene Yan, a member of technical staff at Anthropic, dug into roughly twenty evaluations. In his keynote, he showed that just spelling out unstated requirements on Terminal Bench Four took the same model from sixty-three to eighty-nine percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same model?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Same model. And on Live M C P Bench, he ran the same agent with the same judge twenty-three times. The scores ranged from fifty-eight to seventy-seven percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Those are two different problems. In one, the test expected things it hadn’t asked for. In the other, even keeping the agent and judge the same didn’t get you a stable score."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That doesn’t make benchmarks useless. I’d use them to shortlist models. I just wouldn’t take a narrow lead as proof that the new one will do my customers’ work better."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And ‘better’ should mean something specific. If your assistant drafts support replies, a polished answer that promises a refund the customer isn’t entitled to is still a bad answer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So before you switch, pull a batch of real support cases, write down what a correct answer must get right, and run both models on the same cases more than once. Look at which mistakes keep coming back, not just who wins the first run."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Shawn Wang, the AI engineer who co-hosts Latent Space, has a year-end read on coding agents: they're taking on more of the grunt work, and engineers are spending more time planning, reviewing code, and checking whether it does what it's supposed to."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much of the work are we talking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Wang points to Ramp, where its coding agent, Inspect, accounted for roughly seventy-five percent of merged pull requests. Uber attributed more than seventy percent of its pull requests to local or cloud agents."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on—Ramp counted merges. Uber counted pull requests. Those aren't the same thing."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And Linear B's benchmark looked at more than eight million pull requests across more than forty-eight hundred organizations. At the seventy-fifth percentile, agent-generated requests waited seventeen point six hours for a reviewer to pick them up. That's more than five times as long as requests from humans working without AI."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof. And once somebody picked them up?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across the whole batch, about a third of agent-generated requests merged within thirty days, versus about eighty-four percent of human-written ones."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That doesn't tell us whether the agent changes were worse or whether they got handed different work. But if the factory keeps the same number of reviewers and gives them twice the inbox, congratulations on your new inbox."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's where Patrick Debois comes in. He's at Tessl and helped originate DevOps. He calls it a dim factory: you don't aim for total autonomy. You decide which work needs a human involved, keep track of who changed what, and invest in checks that tell you whether a change actually helps or where it fails."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'll give him that. But if those checks just become another pile of output for a reviewer to read, you haven't saved them any time."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sure. But a check that catches a bad change before it hits the queue could mean the reviewer never has to see it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the test I'd want to see: for comparable work, do useful changes reach production sooner without more slipping through broken? If the only number going up is pull requests opened, the factory's gotten faster at the wrong job."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Harrison Chase at LangChain had a coding agent called Open SWE. Now the team calls it Robin. Chase told Latent Space that once Robin could use the company's tools, the team had to decide how much of the sales agent's job it should be allowed to do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's quite a lateral move."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Chase's working theory isn't that one agent is better than three. It's that the answer changes depending on whether you're at the keyboard. If you're there, a generalist can follow you across jobs. You can fill in missing context, redirect it, or catch a mistake."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But if I go to lunch, I don't want Robin to inherit my judgment along with my permissions."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. For unattended work, Chase thinks you might want a specialist for each job, with its own instructions and permissions. The point isn't that three agents are smarter. It's that the one doing a specific job doesn't need access to everything Robin can touch."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, but a narrow job can still have a badly defined finish line."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Chase has a thought experiment for that. Tell an agent to eliminate every bug in a codebase. It deletes the repo. Zero bugs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'm not putting that in the release notes."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The subtler example from the conversation is a writing agent. It hands in a perfectly good draft. You've got a record of every document it read and every tool it called. But did anybody publish the thing?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's sneaky."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And if the job was just to draft it, that's fine. The problem is calling it a win for publishing when all you've verified is that a draft exists."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So before you turn on an unattended writing workflow, write down what counts as done and who can do what. If the goal is a published post, give the agent permission to create a draft, leave publishing to an editor, and only mark the workflow complete when the publishing system confirms the post is live."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anthropic's Claude Conjectures project generated an estimated two point three million distinct leads in biology. But the number I keep coming back to in Shawn Wang's breakdown for Latent Space is four. That's how many selected early examples Anthropic reports experimental evidence for."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And before anybody divides four by two point three million—please put the calculator down."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Wang walks through what happened in between. Other agents investigated three hundred thirty-one thousand leads flagged as promising. Sixty thousand went onto a forum for human review, but scientists engaged with about two thousand. Seventeen scientists reviewed six hundred ninety highly ranked leads, and two hundred seventy were manually curated for the study."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a lot of sorting. What earned a lead a top rating?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "On the scale Wang describes, a four or a five means the finding could change how people think about a major process or have implications across biology. Here's the crucial bit: that's the impact if it's true. It isn't a score for how likely it is to be true."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. Big if true. The load-bearing word is 'if.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "And there's a striking model comparison. In twenty-four hours, one unreleased Model Seven agent produced more top-rated leads than a hundred Opus Five Point Five agents."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on—who did the rating?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Model Seven. It didn't know which model generated each lead, and it had about fifty examples scored by scientists to guide it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, blinding is good. But more leads that score well on that rubric doesn't mean more leads that survive an experiment. Those are two different leaderboards."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And I'm still excited about the four. There's a real difference between a plausible idea on a list and an idea with some experimental evidence behind it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give you that. But they're selected examples, not a representative sample. They tell us something about those four, not what fraction of the catalog will pan out."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Grant reviews are set to start in January. What I want to hear from the labs isn't just which ideas worked. It's which ones they tested, how they picked them, and which ones didn't hold up."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain says coding agents now account for most of the traffic to its LangSmith command-line tool. That's LangChain, the company behind two widely used frameworks for building agents. It rebuilt the tool around what those agents need."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, most of the traffic?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what LangChain says. And that's the part I find interesting. When an agent is the main user, the text a command prints isn't just something you glance at in a terminal. It's something the model has to read before it decides what to do next."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. I can skim past a wall of output for free. Well, my employer may have a different accounting policy."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain reports that on debugging tasks, the rebuilt command-line tool used thirty to seventy-eight percent fewer tokens than going straight to the raw A P I."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on—compared with the raw A P I, not with the old command-line tool?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. And it's a range, so I wouldn't treat the high end as the discount you get every time an agent goes debugging."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Still, using fewer tokens is worth caring about. If you're paying by the token, that can make a debugging run cheaper. But I'd like to know what accounts for the difference. Was there less text to read per call, or did the agent need fewer calls?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, those are different wins."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And neither tells me whether it found the bug. I can write you a very short diagnosis."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You can write me a very short wrong diagnosis."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. If the agent misses a clue and you have to send it back in, a cheap first pass might not mean a cheap investigation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So I'd want to see the same debugging tasks run both ways, with somebody checking the diagnoses against what actually went wrong. Then count the tokens across the whole investigation, including any retries."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. If both routes get to the right answer just as often, those savings get a lot more interesting. Until then, we know what LangChain says about the token count. We don't know what happened to the odds of finding the bug."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Chaozhuo Li, first author of the Embodied SafeWorld preprint, and colleagues are asking a deceptively simple question: what if a robot moves exactly the way it's supposed to, and still does something unsafe?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the robot passes its driving test and parks in front of the fire exit."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Imagine a robot moving a box. It can carry it steadily, stay within its motion limits, and set it down without bumping into anyone. Same box, same motion, but where it puts the box changes whether that was a safe thing to do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A flawless delivery to the wrong spot. Beautiful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's the distinction the authors want evaluations to capture. They argue existing tests lean toward checking the machine: did it obey its physical constraints? They want to also ask whether the behavior could harm someone, given what the robot was asked to do and what's around it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay. How do they test that?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "They build scenarios from different ways harm can happen, then pair hazardous tasks with safe ones. The preprint describes twenty-one thousand six hundred pairs across nine risk categories. One part tests what behavior a model proposes. Another looks at what happens when a behavior is carried out in simulation."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a useful split."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They also have an adaptive stress test. Instead of just running a fixed list, it uses feedback from a model's responses to look for more cases where that model might stumble."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is great for finding failures. It's not a way to tell how often a robot would encounter those situations on an ordinary Tuesday."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The authors tested twenty-three models across four model families and report widespread shortcomings on these human-centered safety tests. That's a result from a preprint, and it's about performance on the benchmark, not a count of real-world incidents."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And even a score from the simulated execution side isn't an accident rate. You'd still need to know which situations the robot actually encounters, and whether the failure plays out the same way outside the simulator."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the open question for me: when a model misses a hazard here, which of those misses show up again when the robot has to do the same job in a real space?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anil Dash, a technologist and longtime writer on the tech industry, says it’s ‘absolutely’ possible to control AI’s presence in our lives. His example is wonderfully specific: a new tool from the Electronic Frontier Foundation that strips AI answers out of search results."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, nice."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? You can want a list of links without convening a whole debate about artificial intelligence."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My favorite kind of debate is the one I can remove from my search results."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there’s Ethan Mollick, the Wharton professor who studies how AI changes work and education. He says our conventional views of privacy are dead. His point isn’t that AI invented ubiquitous recording. It’s that language models make it easier to sift through what’s already recorded and find meaning in it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the recording hasn’t changed. What it takes to go through it has."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. He points to voice recordings, video, and the traces we leave online. He cites a model reading lips as an example, though his post doesn’t say how reliably it does that."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And ‘privacy is dead’ is a bigger claim than that example supports. But I buy the narrower point: there’s a difference between being somewhere in a pile of footage and being easy to find in it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. And that’s where Dash’s example stops helping. I can take the AI answer off my screen. If I’m in somebody else’s video, I don’t get a switch on their screen."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which doesn’t make the search tool trivial. It just tells you where that kind of control works. The thing you want to change is right there in front of you."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And with the video, even agreeing to be recorded doesn’t necessarily mean you’ve agreed to every new thing someone might learn from it later."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That’s the question I’m left with. Once somebody else has the recording, do you get any say in what they ask a model to find in it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, who created Datasette and co-created Django, wrote up a demo from his frequent collaborator Alex Garcia. Garcia built Datasette Paper, a plugin that lets several people edit the same Markdown document at once. And the document can hold more than prose."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much more?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "You can paste a link to a filtered Datasette table and get the table right there in the document. Or you can use a slash command to add a custom SQL query. The thing you're writing about can sit right under the sentence where you make the claim."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's nice."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Garcia ends the demo with a custom embed that takes one row from an earthquakes table and shows it on a map built with Leaflet. That's the bit I love. A row and a map can describe the same earthquake, but they answer very different questions at a glance."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. A map answers 'where?' without making me pretend I know what longitude looks like."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Usually I'd take a screenshot of the map and stick it in the doc. Here, what you embed is a view of the data, not a picture you took while you happened to have the right tab open."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Though sometimes the picture is exactly what I want. If we're writing up what we decided based on the rows we saw, I want to know what those rows looked like when we decided."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But if we're still working through the question together, I'd rather have the filtered table there than ask you to reverse-engineer my screenshot."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd definitely guess the wrong filter."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So say we come back to that paragraph later and the embedded query returns something different. Now the evidence can change without anyone touching the sentence above it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part the demo leaves me curious about. Can I tell what you saw when you wrote that sentence, or only what the query shows me when I read it? For a working draft, I'd take the second. For a record of a decision, I want the first."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: whether Google's regular expression library, R E Two, gets an official build for Pyodide, which runs Python in the browser. Simon Willison shipped a separate package to cover that gap, and he's hoping to retire it if the official build lands."
+    },
+    {
+      "speaker": "Theo",
+      "text": "No date in the source, so don't mark your calendar. I just like a release where the best possible outcome is that you stop needing it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's it for Kotwal's Daily Podcast. Have a good Friday."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "Hamel Husain",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "headline": "Top 5 AI Software Development Trends of 2026",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    },
+    {
+      "headline": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/langchain-agents/"
+    },
+    {
+      "headline": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "headline": "Building a CLI for coding agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    },
+    {
+      "headline": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21936"
+    },
+    {
+      "headline": "Ethan Mollick: It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, b",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
+    },
+    {
+      "headline": "Anil Dash: It is *absolutely* possible to control AI's presence in our lives. EFF's new tool for stripping out the AI answers in se",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n4pzcwl7ys2g"
+    },
+    {
+      "headline": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "The Leaderboard Isn't Your Eval",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Lies, Damned Lies, and AI Benchmarks",
+          "source": "Hamel Husain",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        }
+      ]
+    },
+    {
+      "title": "The Software Factory Review Queue",
+      "line": 15,
+      "links": [
+        {
+          "headline": "Top 5 AI Software Development Trends of 2026",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        }
+      ]
+    },
+    {
+      "title": "One Agent or Three?",
+      "line": 27,
+      "links": [
+        {
+          "headline": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/langchain-agents/"
+        }
+      ]
+    },
+    {
+      "title": "A Lead Isn't a Discovery",
+      "line": 39,
+      "links": [
+        {
+          "headline": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-claude-conjectures/"
+        }
+      ]
+    },
+    {
+      "title": "When Agents Become CLI Users",
+      "line": 52,
+      "links": [
+        {
+          "headline": "Building a CLI for coding agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+        }
+      ]
+    },
+    {
+      "title": "Safe Motion, Unsafe Outcome",
+      "line": 66,
+      "links": [
+        {
+          "headline": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.21936"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Say No?",
+      "line": 79,
+      "links": [
+        {
+          "headline": "Ethan Mollick: It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, b",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t"
+        },
+        {
+          "headline": "Anil Dash: It is *absolutely* possible to control AI's presence in our lives. EFF's new tool for stripping out the AI answers in se",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n4pzcwl7ys2g"
+        }
+      ]
+    },
+    {
+      "title": "A Document With Live Data",
+      "line": 91,
+      "links": [
+        {
+          "headline": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 103,
+      "links": []
+    }
+  ],
+  "word_count": 2884,
+  "date": "2026-12-18",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
