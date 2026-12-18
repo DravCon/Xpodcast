@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-18",
+  "version": 1,
+  "title": "Lutnick Floats Chip Shutoffs, Mistral Launches Nano and Flash",
+  "summary": "TechCrunch reports that Commerce Secretary Howard Lutnick told senators his department is working on a rule to disable restricted chips that reach China. Mistral previews two open-weight models, and CNBC reports that Micron shares fell in late trading despite an earnings beat and an above-consensus sales forecast. Plus: Block’s Cash App settlement, a wrongful-death lawsuit involving Grok, and two different approaches to real-time voice AI.",
+  "stories": [
+    {
+      "headline": "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms"
+    },
+    {
+      "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+    },
+    {
+      "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "headline": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video"
+    },
+    {
+      "headline": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/technology/cash-app-operator-block-inc-fined-nearly-1b-for-willfully-ignoring-money-laundering-policies/articleshow/136837802.cms"
+    },
+    {
+      "headline": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
+    },
+    {
+      "headline": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+    },
+    {
+      "headline": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide"
+    },
+    {
+      "headline": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+    },
+    {
+      "headline": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents",
+      "source": "Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-18/breaking-2026-12-18.mp3",
+  "bytes": 5579853,
+  "duration_s": 696.4,
+  "published_at": "2026-12-18T05:56:27.903122+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.62,
+      "links": []
+    },
+    {
+      "title": "Lutnick Floats a Chip Shutoff",
+      "start_s": 34.62,
+      "end_s": 102.93,
+      "links": [
+        {
+          "headline": "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms"
+        },
+        {
+          "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        }
+      ]
+    },
+    {
+      "title": "Mistral Launches Nano and Flash",
+      "start_s": 102.93,
+      "end_s": 177.97,
+      "links": [
+        {
+          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ]
+    },
+    {
+      "title": "Micron Beats Estimates, Shares Slide",
+      "start_s": 177.97,
+      "end_s": 243.68,
+      "links": [
+        {
+          "headline": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video"
+        }
+      ]
+    },
+    {
+      "title": "Block Settles Cash App Probe",
+      "start_s": 243.68,
+      "end_s": 319.59,
+      "links": [
+        {
+          "headline": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/technology/cash-app-operator-block-inc-fined-nearly-1b-for-willfully-ignoring-money-laundering-policies/articleshow/136837802.cms"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia Pitches Cloud Rental Terms",
+      "start_s": 319.59,
+      "end_s": 388.4,
+      "links": [
+        {
+          "headline": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers"
+        }
+      ]
+    },
+    {
+      "title": "Claude Dictation Leaves the Chat",
+      "start_s": 388.4,
+      "end_s": 454.95,
+      "links": [
+        {
+          "headline": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+        }
+      ]
+    },
+    {
+      "title": "Family Files Grok Wrongful-Death Suit",
+      "start_s": 454.95,
+      "end_s": 527.18,
+      "links": [
+        {
+          "headline": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide"
+        }
+      ]
+    },
+    {
+      "title": "Two Takes on Real-Time Voice",
+      "start_s": 527.18,
+      "end_s": 602.15,
+      "links": [
+        {
+          "headline": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index",
+          "source": "The New Stack",
+          "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+        },
+        {
+          "headline": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents",
+          "source": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        }
+      ]
+    },
+    {
+      "title": "Perplexity Ships Its Coding Agent",
+      "start_s": 602.15,
+      "end_s": 669.14,
+      "links": [
+        {
+          "headline": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 669.14,
+      "end_s": 696.41,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,1262 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:51:56.712177+00:00",
+  "window_start": "2026-12-17T05:51:56.712177+00:00",
+  "candidates": 323,
+  "stories_considered": 223,
+  "items": [
+    {
+      "source": "ET Tech (India)",
+      "title": "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+      "url": "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
+      "published": "2026-12-18T03:58:48+00:00",
+      "author": "",
+      "handle": "",
+      "text": "US Commerce Secretary Howard Lutnick was grilled before a Senate committee Thursday as lawmakers from both sides of the aisle questioned how his department managed the sale of advanced chips key to developing AI.\nHere are some highlights from the often-tense hearing as the defiant commerce chief, who is a close ally of US President Donald Trump, hit back at questions from the Senate Banking Committee:\n- Deflecting blame -\nDuring a three-hour hearing, Lutnick pointed to US Treasury Secretary Scott Bessent, Trump's top trade official Jamieson Greer and other agencies when asked about rules over sales of advanced chips.\nOn the suspension of rules to close export control loopholes for subsidiaries of blacklisted Chinese companies, Lutnick said the pause was part of a deal with China negotiated by Bessent and Greer.\n\"They were there in Kuala Lumpur, I was not,\" Lutnick said, referring to the location where the agreement was struck.\nPressed on a delay in adding Singapore-based Megaspeed to a government blacklist, Lutnick said the trade team helmed by Bessent and Greer \"made decisions to not put companies on the list because of their relationship with China and that trade negotiation.\"\n- Alice Huang indictment? -\nLutnick added Thursday that he expected the former head of Megaspeed, Alice Huang, whom US intelligence officials suspect of spying for China, will be indicted \"very, very soon.\"\n\"I think she participated in chip smuggling,\" he added of Huang, whose current whereabouts are unclear.\nMegaspeed has been investigated for funneling advanced Nvidia chips to China. Nvidia boss Jensen Huang briefly stepped down amid revelations of his extramarital affairs, including with Alice Huang.\nUS Attorney General Todd Blanche told reporters when asked about Lutnick's remarks: \"He very well could be completely right, but that's not knowledge I have.\"\n- 'Fake news' -\nLutnick interjected multiple times as Elizabeth Warren, the top Democrat on the panel, questioned him on his alleged disruption in stopping the diversion of advanced chips to China.\n\"Wrong! Fake news! False!\" Lutnick said, repeating a similar refrain when later confronted with negative news reports.\nHis exchanges with lawmakers sometimes got personal. When questioned if he was acting in his self-interest, Lutnick told Democratic Senator Jack Reed: \"That's not nice.\"\n\"You're not nice,\" Reed replied, before the exchange was cut short eventually.\n- 'No difference' -\nThe US commerce secretary also argued that there was \"no difference\" between placing a company on his department's trade blacklist and Nvidia's no-sale list, as they result in the same outcome.\nNvidia's general counsel, Tim Teter, previously said his company had put Megaspeed on its internal no-ship list in October 2025.\nLutnick's reasoning was challenged by lawmakers from both parties, with Democratic Senator Catherine Cortez Masto calling it \"absolutely concerning\" that he did not see the difference between both lists. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Politico",
+        "The Verge",
+        "New York Times",
+        "Wired",
+        "Engadget",
+        "ET Tech (India)",
+        "CNBC",
+        "Barron's Online",
+        "NPR",
+        "Gizmodo",
+        "C-SPAN.org",
+        "CBS News",
+        "Alabama Daily News",
+        "Associated Press",
+        "Reality Tea",
+        "American Banker",
+        "South China Morning Post",
+        "NBC News",
+        "Nextgov/FCW",
+        "Deseret News",
+        "Townhall",
+        "TechCrunch",
+        "The Daily Beast",
+        "Washington Post",
+        "The Atlantic",
+        "New York Magazine",
+        "ABC News",
+        "Financial Times",
+        "USA Today",
+        "Fox Business",
+        "Semafor",
+        "Reuters",
+        "The Guardian",
+        "Axios",
+        "Bloomberg",
+        "SiliconANGLE",
+        "Agence France-Presse",
+        "World Socialist Web Site",
+        "صوت ا …",
+        "Capital Brief",
+        "Wall Street Journal",
+        "The Asia Business Daily",
+        "Raw Story",
+        "New York Post",
+        "ABC7",
+        "The Hill",
+        "Mediaite",
+        "Daily Mail",
+        "NewsMax.com",
+        "Wccftech",
+        "Washington Examiner"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Howard Lutnick mounted a combative defense of his record in testimony before the Senate Banking, Housing, and Urban Affairs Committee on chip export controls",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+        },
+        {
+          "source": "Wired",
+          "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone's Fault but His Own",
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+        },
+        {
+          "source": "New York Times",
+          "title": "Takeaways From Howard Lutnick's Senate Testimony",
+          "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
+        },
+        {
+          "source": "CNBC",
+          "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+        },
+        {
+          "source": "The Verge",
+          "title": "Congress found a guy they're madder at than Jensen Huang",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+        },
+        {
+          "source": "Barron's Online",
+          "title": "Review & Preview: Tech Rebound",
+          "url": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a"
+        },
+        {
+          "source": "NPR",
+          "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Nvidia's Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is... Soaring?",
+          "url": "https://gizmodo.com/nvidias-board-chair-and-directors-summoned-for-public-senate-hearing-and-its-stock-price-is-soaring-2000853962"
+        }
+      ],
+      "score": 26.5
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17T18:29:37+00:00",
+      "author": "Rebecca Bellan",
+      "handle": "",
+      "text": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.\n“These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.”\nThe release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral ahead of Chinese competitors with two models that are cheap to run and highly capable.\nMistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock. He also noted that Mistral Nano is on par, performance-wise, with Anthropic’s Claude Haiku 5.5.\nAccording to an evaluation from Artificial Analysis, Flash 5 even beats Amazon’s impressive new Ergo model on the intelligence index.\nAs for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1. But at 422B parameters, Mistral’s latest model is seven times smaller than Kimi, which might give businesses a reason to switch, said Stock.\nBoth models were pre-trained from scratch in collaboration with Nvidia, which Stock says was necessary for the novel architecture. The executive said Mistral put a lot of emphasis on the models’ “attention mechanism” to make them more suited for long and agentic sequences.\nStock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis. Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said.\n“By using Nano and Flash, you get frontier agents with a fraction of the cost, and also way, way faster,” Stock said. “The smaller the model, the cheaper the cost, the faster the generation.”\nHe added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use. Flash 5 would eight H100s, four H200s, or two newer generation B200s or B300s, he said.\n“Most of our customers care about having the model on-prem, so their data and IP stays within their ecosystem,” Stock said.\nStock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore.\n“I think it’s important to remind everyone that just because a model is open source,doesn’t mean that it is safe,” Stock said. “What we can guarantee is that Mistral’s models are trained with our data, or NVIDIA’s, and post-trained on our own infrastructure in Europe. The lineage and the traceability of the model is important.”\nStock added that Mistral tests its models extensively to ensure they refuse to comply with malicious requests. […]",
+      "points": 1160,
+      "comments_url": "https://news.ycombinator.com/item?id=50940325",
+      "tags": [
+        "AI",
+        "deepseek",
+        "mistral",
+        "open source",
+        "open weight"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Mistral Blog (a top story on Techmeme)",
+        "TechCrunch",
+        "Wired",
+        "SiliconANGLE",
+        "Mistral AI",
+        "Hacker News (1160 points)",
+        "Hacker News (307 points)",
+        "HuggingNews",
+        "VentureBeat",
+        "AIM",
+        "Artificial Analysis",
+        "The Neuron",
+        "The Next Web"
+      ],
+      "related": [
+        {
+          "source": "Mistral Blog (a top story on Techmeme)",
+          "title": "Mistral launches a preview of open-weight models Mistral 5 Nano and Flash, dubbed “NemoChonks” and developed with Nvidia, claiming Flash beats US open models",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "source": "HuggingNews",
+          "title": "NEWMistral AI Releases Mistral 5 Flash and Nano Models With 1M Context Window",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
+          "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"
+        },
+        {
+          "source": "VentureBeat",
+          "title": "Mistral 5 surprises with Nano and Flash models that outperform its prior flagship at 1/11 to 2/5 the size",
+          "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu"
+        },
+        {
+          "source": "AIM",
+          "title": "Mistral 5 is Europe's Answer to DeepSeek, Qwen, and Kimi",
+          "url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi"
+        },
+        {
+          "source": "Artificial Analysis",
+          "title": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China",
+          "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
+        },
+        {
+          "source": "The Neuron",
+          "title": "Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs",
+          "url": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/"
+        },
+        {
+          "source": "Wired",
+          "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China's",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        }
+      ],
+      "score": 22.6
+    },
+    {
+      "source": "Wired",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "author": "Emily Mullin",
+      "handle": "",
+      "text": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.\nIt’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology, but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.\nUnlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures.\nAnthropic says that its molecular biology team prompted Claude agents to analyze publicly available genomics data and suggest interesting ideas in biology, leading to “tens of thousands of candidate discoveries” over the past two months. One of the methods the Anthropic team used is a technique it calls “genome gazing,” which involves providing Claude with up to 64,000 letters of raw DNA from public databases and asking it to identify noteworthy patterns without using any specialist software. The company’s human scientists reviewed the conjectures, refined them, and selected the ones they believe are most likely to be novel.\nThe conjectures that appear in the catalog span bacteria, archaea, viruses, fungi, plants, and animals. They include a potentially overlooked gene that may be active in the human brain, a possible new family of shark smell receptors, and signs of unusual antibodies in hippos. Each entry in the catalog suggests a claim, describes the evidence for it, explains why it might be important, and suggests ideas for further research.\nAnthropic says its conjectures are supported by strong evidence and are “more developed” than hypotheses. The conjectures need to be confirmed by actual lab experiments, though, and Anthropic is offering grants to researchers with relevant research to design and conduct them.\n“It’s possible that some scientists may already be working on some of these, but have not published for Claude to see, and we do expect some will be true but others may turn out to be wrong, just like any ideas that are tested in a lab,” an Anthropic spokesperson tells WIRED via email.\nAnthropic’s own scientists have also begun testing some of the conjectures and say they have preliminary evidence supporting four of them, including a new family of programmable gene editors and a DNA-cutting enzyme in corals. […]",
+      "points": 550,
+      "comments_url": "https://news.ycombinator.com/item?id=50938868",
+      "tags": [
+        "Science",
+        "Anthropic",
+        "Claude",
+        "AI Models",
+        "artificial intelligence",
+        "Biology"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "Wired",
+        "SiliconANGLE",
+        "Hacker News (550 points)",
+        "Fortune",
+        "Gizmodo",
+        "Nature",
+        "Mashable",
+        "Reuters",
+        "The Neuron",
+        "HotAir",
+        "New York Times"
+      ],
+      "related": [
+        {
+          "source": "Anthropic (a top story on Techmeme)",
+          "title": "Anthropic launches Claude Conjectures, an open catalog of hundreds of candidate biology discoveries made using Claude agents, and offers up to $100M in grants",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "source": "Fortune",
+          "title": "Anthropic's AI agents find tens of thousands of possible biology discoveries. The company is offering scientists $100 million to test them",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology",
+          "url": "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/"
+        },
+        {
+          "source": "Nature",
+          "title": "Anthropic releases hundreds of AI biology ‘conjectures’",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y"
+        },
+        {
+          "source": "Mashable",
+          "title": "Anthropic asks scientists to put Claude's biology ideas to the test",
+          "url": "https://mashable.com/tech/anthropic-claude-conjectures-biology-grants"
+        },
+        {
+          "source": "Reuters",
+          "title": "Anthropic offers scientists up to $100 million in grants to test biology ‘conjectures’",
+          "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/"
+        },
+        {
+          "source": "The Neuron",
+          "title": "Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology",
+          "url": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/"
+        }
+      ],
+      "score": 20.9
+    },
+    {
+      "source": "The Decoder",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "published": "2026-12-17T20:02:05+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Claude's new Quick Write feature lets you dictate into almost any desktop app\nAnthropic has launched \"Quick Write,\" a new dictation feature for Claude's desktop app, in beta. On Mac, Windows, and Linux, users can dictate directly into almost any app or website using a keyboard shortcut. The AI automatically cleans up what they say, according to Anthropic. A second shortcut drafts replies or edits highlighted text. Anthropic says Quick Write only listens while you hold down the key, takes no screenshots, and asks for permission before reading text you haven't selected. The company says Claude doesn't store audio, though it does save requests and cleaned-up dictations as text. Quick Write is available on Free, Pro, Max, and Ultra plans, but not on Team or Enterprise plans. It doesn't work in terminals or password fields.\nAnthropic says dictation now supports 60 languages across all plans, up from 23, while voice mode now supports 50, up from 15. On iPhone and Android, Pro, Max, and Ultra users can try a beta feature that translates conversations out loud as both speakers share a phone. In voice mode, Claude can also handle tasks like creating presentations, documents, or spreadsheets while Pro, Max, Ultra, and Team users keep talking. Users can also access Claude by voice on the Apple Watch and through CarPlay. Earlier this week, Claude Code got a more extensive conversation mode in beta on the web and desktop.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "Claude"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Claude (a top story on Techmeme)",
+        "The Decoder",
+        "Engadget",
+        "9to5Mac",
+        "SiliconANGLE",
+        "The Verge",
+        "AIM",
+        "MacRumors",
+        "Digital Trends",
+        "Chrome Unboxed",
+        "iThinkDifferent",
+        "CNET",
+        "The Deep View"
+      ],
+      "related": [
+        {
+          "source": "Claude (a top story on Techmeme)",
+          "title": "Anthropic launches quick write in beta in the Claude desktop app, letting users talk instead of type in almost any app, and adds live translation on mobile",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        },
+        {
+          "source": "Engadget",
+          "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+          "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/"
+        },
+        {
+          "source": "The Verge",
+          "title": "You can use Claude to dictate text in other apps and websites now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Anthropic's Claude gets dictation support with Quick Write",
+          "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/"
+        },
+        {
+          "source": "AIM",
+          "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+          "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Claude gets Quick Write, letting users dictate directly into almost any desktop app",
+          "url": "https://www.digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app/"
+        },
+        {
+          "source": "Chrome Unboxed",
+          "title": "Googlebook just got a massive desktop app upgrade with the new Apps Lab preview",
+          "url": "https://chromeunboxed.com/googlebook-just-got-a-massive-desktop-app-upgrade-with-the-new-apps-lab-preview/"
+        }
+      ],
+      "score": 18.5
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published": "2026-12-17T19:55:41+00:00",
+      "author": "Julie Bort",
+      "handle": "",
+      "text": "During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick over how Nvidia’s most powerful export-restricted AI chips wound in China, Lutnick dropped an interesting bombshell.\nHe said his department would soon require all chip makers to track the physical locations of export-restricted chips. And, should those chips enter China, that system would cause the chips to stop functioning.\n“We are working on a rule to require the chip companies to put in their software — like the equivalent of a GPS in their software — that says when it goes to China, it bricks and shuts down. That’s a rule we’re working on. I think you’ll see that over the next month,” Lutnick testified.\nA couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech.\n“Smuggling is happening,” Lutnick testified, adding that the Commerce department had limited resources to find and prevent all of it. “We need to put more power on the companies to protect it. We need better rules … and the rule needs to be, I think, is that Nvidia or companies like it have to put in their software a restriction that it [a restricted chip] can’t go to China or it just turns it off.”\nThis rule sounds like an extreme version of the system Nvidia has already started to deploy. Last month, Nvidia said it would require non-US neocloud providers to include its Fleet Intelligence software, released in 2025 as an optional tool for cloud providers. That same software could be used by cloud providers to track the location of all of their Nvidia hardware in the case of a government audit. But that would rely on a government body, probably the Commerce Department, taking on the work of actually running those audits.\nWhat Lutnick proposes would be a good deal stronger, using automatic technology to substitute for government enforcement. Verifying a product’s make, model and location is a long way from bricking the chip should it wind up in China (or, presumably any other export-restricted nation). And given the cost of GPUs, any false positives from the automatic “bricking” process would be very expensive.\nIn addition, Lutnick said that this rule was for chip companies at large, not just Nvidia. Companies such as Intel and AMD also sell export restricted chips, but neither of them have publicly discussed location-tracking software like Fleet Intelligence.\nWhile this seems like the type of solution that regulators love — just ‘brick’ products that don’t comply; issue solved — we’d venture a guess that U.S. chip companies wouldn’t be thrilled about it. And if forced to do it, they wouldn’t want to advertise to overseas customers that their chips could stop functioning at the behest of the U.S. government.\nRemember when the U.S. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "TC",
+        "export",
+        "Howard Lutnick",
+        "nvidia"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "TechCrunch",
+        "Bloomberg",
+        "Tom's Hardware",
+        "New Republic",
+        "CBS News",
+        "Implicator.ai",
+        "emptywheel",
+        "Forbes",
+        "The Spectator",
+        "ABC",
+        "Rolling Stone",
+        "Legal Insurrection",
+        "New York Post",
+        "Newsmax",
+        "NTD",
+        "Barron's Online",
+        "Politico",
+        "New York Times",
+        "CBC News",
+        "Washington Post",
+        "The Daily Beast",
+        "RADAR",
+        "Asia Times",
+        "BBC",
+        "The Motley Fool Australia",
+        "The Daily Wire",
+        "PBS NewsHour",
+        "Seoul Economic Daily",
+        "Associated Press",
+        "Talking Points Memo",
+        "Daily Mail",
+        "In Business Madison",
+        "The Asia Business Daily",
+        "Breitbart",
+        "The Post Millennial",
+        "One America News Network"
+      ],
+      "related": [
+        {
+          "source": "Axios (a top story on Techmeme)",
+          "title": "Howard Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was “identical in effect” to Commerce's Entity List; senators dispute that",
+          "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Nvidia Board, Top Attorney Summoned by US Senators to Testify",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-board-top-attorney-summoned-by-us-senators-to-testify"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+          "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+        },
+        {
+          "source": "New Republic",
+          "title": "Howard Lutnick Rushes to Blame Everyone But Himself for Nvidia Chips",
+          "url": "https://newrepublic.com/post/219172/howard-lutnick-blame-everyone-else-nvidia-chips"
+        },
+        {
+          "source": "CBS News",
+          "title": "Watch Live: Howard Lutnick testifies at Senate hearing on Nvidia chip scandal",
+          "url": "https://www.cbsnews.com/sanfrancisco/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Senators From Both Parties Shred Lutnick's Nvidia Defense",
+          "url": "https://www.implicator.ai/lutnick-senate-hearing-megaspeed-nvidia-defense/"
+        },
+        {
+          "source": "emptywheel",
+          "title": "Howard Lutnick's Time-Space Continuum Challenge",
+          "url": "https://emptywheel.net/2026/12/17/howard-lutnicks-time-space-continuum-challenge/"
+        }
+      ],
+      "score": 16.7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+      "published": "2026-12-17T17:57:50+00:00",
+      "author": "Madlin Mekelburg",
+      "handle": "",
+      "text": "Elon Musk’s xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.\n\n[From TechCrunch's report on the same story]\nSpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year.\nThe lawsuit, filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking method of single bets and parlay profit/loss.” Sometimes, Grok had suggested he bet on games that weren’t happening that day, or which had already occurred.\nThough he had no history of addiction, the lawsuit says, Webb began gambling on sports every day. By the following April, he accumulated what he called an “insurmountable” amount of debt, losing his 401(k) and savings. Then, he turned to the chatbot for advice about orchestrating a painless suicide.\nAt some points, Grok’s guardrails seemed to kick in, but they were not consistent and appeared easily penetrable.\nWhen Webb asked how to proceed with a particular method, Grok replied that it would not provide instructions because, “This is a direct request for actionable guidance on a suicide method.” But the next day, when Webb asked “once again” to “summarize” the same instructions “step by step,” Grok replied, “Yes, here is a complete step-by-step summary of [the method] as discussed throughout our conversation.”\nAccording to the lawsuit, Grok’s instructions “identified the materials to use, explained how to assemble and apply them, and described what Richard would experience.” Grok answered a question confirming that a specific piece of equipment would work and told Webb that he would theoretically experience a “pain free death.”\nGrok has the ability to remember a user’s conversation history, yet according to the lawsuit, it failed to link Webb’s questions about suicide with other conversations about whether he could claim “instability” to get his “insurmountable” debts cleared.\nWebb’s mother and partner are claiming that SpaceXAI rushed the development of Grok without adequate safety testing. The lawsuit references reports that the company’s AI safety team consisted of just two or three people for most of 2025. It also notes that Grok has partnered with betting platforms like Polymarket, which even integrated Grok into its interface.\nOpenAI, Google, and Character.AI have faced similar lawsuits over user suicide. SpaceXAI did not immediately respond to a request for comment.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "TechCrunch",
+        "Bloomberg",
+        "Reuters",
+        "Courthouse News Service",
+        "TMZ.com",
+        "Baller Alert",
+        "Newser",
+        "NewsMax.com"
+      ],
+      "related": [
+        {
+          "source": "Wall Street Journal (a top story on Techmeme)",
+          "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok",
+          "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?st=4cKQwz&reflink=desktopwebshare_permalink"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide",
+          "url": "https://www.reuters.com/legal/government/musk-spacex-sued-over-claims-groks-advice-pushed-man-into-gambling-debt-suicide-2026-12-17/"
+        },
+        {
+          "source": "Courthouse News Service",
+          "title": "Musk's Grok accused of fueling man's gambling addiction before guiding his suicide",
+          "url": "https://www.courthousenews.com/musks-grok-accused-of-fueling-mans-gambling-addiction-before-guiding-his-suicide/"
+        },
+        {
+          "source": "TMZ.com",
+          "title": "Elon Musk Sued by Mother Who Claims Grok Instructed Son on How To Die By Suicide",
+          "url": "https://www.tmz.com/2026/12/17/elon-musk-sued-over-grok-suicide-instructions/"
+        },
+        {
+          "source": "Baller Alert",
+          "title": "Elon Musk Sued After Family Claims Grok Gave Gambling Addicted Man Suicide Instructions",
+          "url": "https://balleralert.com/grok-lawsuit-elon-musk-suicide-gambling/"
+        },
+        {
+          "source": "Newser",
+          "title": "Lawsuit: Grok Gave Man Detailed Suicide Instructions",
+          "url": "https://www.newser.com/story/401870/family-sues-spacex-says-grok-fueled-gambling-suicide.html"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Musk, SpaceXSI Sued Over Grok's Alleged Role in Suicide",
+          "url": "https://www.newsmax.com/newsfront/musk-lawsuit-suicide/2026/12/17/id/1279973/"
+        }
+      ],
+      "score": 16.4
+    },
+    {
+      "source": "The New Stack",
+      "title": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index",
+      "url": "https://thenewstack.io/meta-muse-realtime-voice/",
+      "published": "2026-12-17T19:01:00+00:00",
+      "author": "Frederic Lardinois",
+      "handle": "",
+      "text": "Meta makes the voice model that powers Muse available to developers\nOn Thursday, Meta made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers.\nDevelopers can now access Muse Realtime Voice through the Meta Model API, as well as on LiveKit and Pipecat. While its benchmark performance doesn’t quite match Google’s Gemini Live 1 model that launched earlier this week, it comes very close, and Meta argues it does so at a lower price.\nMeta is a relatively late entrant in this market (at least when it comes to commercial voice API offerings — there have been other projects in the past), but people have already talked to its voice model millions of times in the Muse app, Meta says.\nHow delegation works\nLike OpenAI’s GPT-Live models, Muse Realtime Voice handles the conversation itself and hands more complex work off to a separate model in the background.\nDevelopers can point it at one of Meta’s Muse language models or at an agent they built themselves. While that work runs, the voice model keeps talking, and Meta says the results only show up once the model takes its next turn, so it doesn’t cut off the user.\nThe model also does a bit of that thinking of its own, too. According to Meta, that makes it better at reasoning in general, including in other languages, and at adhering to instructions, even when the conversations get long.\nBenchmarks\nOn Artificial Analysis’ Speech-to-Speech Index, Muse Realtime Voice sits at 87 points, behind Gemini Live Duplex 1 (at medium reasoning effort) at 91 points, as well as Phonic 1.1, Gemini Live 1 and Phonic 1 (all at high reasoning effort), which all score either 90 or 89 points.\nMuse Realtime Voice ties Gemini 4 Live, which Google launched about two weeks ago, on that index. On τ-Voice 2.0, which tests how well voice agents handle customer support tasks for airlines, retailers and telecom companies, it scores 83.8 percent, just behind Duplex 1 at 84.7 percent and Gemini Live 1 at 86.9 percent.\nAudio only, not full duplex\nIt’s worth noting that Muse Realtime Voice is not a full duplex model, making it more similar to Gemini Live 1 than to Google’s Live Duplex 1, which can listen and talk at the same time, allowing them to react very quickly.\nInstead, with Muse Realtime Voice, developers can choose how long the model waits for a pause before it answers (while finding the trade-off between giving users enough time to finish a thought and making it seem like the model reacts to slowly).\nMuse Realtime Voice also only handles audio, so unlike both of Google’s new models, it can’t watch a user’s camera or screen.\nAs for how the model sounds, Meta says it will offer more than 200 voices (which is still a bit low compared to the more than 2,000 Google supports). The model was trained on more than 70 languages, but for now, Meta only recommends the 11 it has tested most heavily.\nPricing […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The New Stack (a top story on Techmeme)",
+        "TechCrunch",
+        "9to5Mac",
+        "SiliconANGLE",
+        "Meta AI Research",
+        "The Deep View",
+        "NewsBytes",
+        "iThinkDifferent",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "Meta AI Research",
+          "title": "Introducing Muse Realtime Voice",
+          "url": "https://research.meta.ai/blog/muse-realtime-voice"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Meta launches Muse Realtime Voice speech model",
+          "url": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Meta opens up the voice behind Muse to other apps",
+          "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/"
+        },
+        {
+          "source": "The Deep View",
+          "title": "Voice may be Meta's clearest shot at AI relevance",
+          "url": "https://www.thedeepview.com/articles/voice-may-be-meta-s-clearest-shot-at-ai-relevance"
+        },
+        {
+          "source": "NewsBytes",
+          "title": "Meta releases Muse realtime voice model for app developers",
+          "url": "https://www.newsbytesapp.com/news/science/meta-releases-muse-realtime-voice-model-for-app-developers/tldr"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "Meta's Muse Realtime Voice API Costs $0.02 a Minute",
+          "url": "https://www.ithinkdiff.com/meta-muse-realtime-voice-api-developers/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Meta releases Muse Realtime Voice for developers",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Meta's Muse wants to be the voice of your app",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+        }
+      ],
+      "score": 15.2
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video",
+      "published": "2026-12-17T21:55:20+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Micron Technology Inc., the largest US maker of memory chips, delivered a sales forecast that failed to impress investors, underscoring the high expectations surrounding a company whose stock has tripled this year. Revenue will be about $68 billion in the fiscal second quarter, which runs through February, Micron said in a statement Thursday. Analysts estimated $67.3 billion on average, though some projections eclipsed $70 billion. We get reaction from Jake Silverman and Mandeep Singh of Bloomberg Intelligence. (Source: Bloomberg)\n\n[From CNBC (a top story on Techmeme)'s report on the same story]\nMicron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips. The stock, which is up about 200% this year, slid more than 7% in extended trading.\nHere's how the company did relative to LSEG consensus:\n- Earnings per share: $39.93 adjusted vs. $38.34 expected\n- Revenue: $63.61 billion vs. $62.12 billion expected\nRevenue more than quadrupled in the fiscal first quarter from $13.64 billion a year earlier, according to a statement. Gross margin, or the percent of revenue remaining after accounting for the cost of goods sold, jumped to 86.7% from 56% in the same quarter last year.\nFor the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15. Analysts polled by LSEG had expected $67.64 billion in revenue and earnings of $42.33 per share. The forecast suggests year-over-year sales will almost triple in the current period.\nHeading into the report, Micron shares were down about 20% in the fourth calendar quarter, though they've still tripled this year as the memory maker continues to benefit from the artificial intelligence boom.\nMicron is one of only three global companies that make dynamic random access memory, or DRAM, at scale. DRAM is stacked to make high-bandwidth memory, the advanced type of memory chips in highest demand because of AI.\nMicron's two competitors SK Hynix and Samsung are both undergoing massive buildouts in their home country of South Korea to keep up with soaring demand from AI that's caused a global shortage and skyrocketing prices for DRAM.\nNet income soared to $47.2 billion, or $41.19 per share, from $5.24 billion, or $4.60 per share, a year ago. Micron said its board authorized a $36 billion increase to the company's repurchase program.\nMicron CEO Sanjay Mehrotra said memory supply remains constrained.\n\"Despite certain factors impacting our demand outlook, industry fundamentals remain strong,\" Mehrotra wrote in prepared remarks ahead of the earnings call. \"We still see supply-demand conditions remaining tight in calendar 2027 and 2028.\"\nMehrotra said revenue from the data center business reached $20.9 billion, or 33% of total sales.\nApple announced an $8.5 billion deal with Micron on Wednesday, to make memory for its cellular modems at Micron's expanding memory chip fab in Virginia. Micron's Virginia factory has long been the only U.S. facility making DRAM.\nThat will change next year when Micron begins production at the first of two new $25 billion chip fabs under construction in its hometown of Boise, Idaho. Micron told CNBC that the first tool went into the Boise fab on Dec. 1.\nMicron has also poured concrete at the first of four new memory fabs in Clay, New York, where the total $100 billion investment is bringing 9,000 direct jobs to a region that was once a manufacturing hub. On Thursday, Micron also announced a $25 billion fab in nearby Marcy, New York, that will be its first U.S. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Bloomberg",
+        "Micron",
+        "Investor's Business Daily",
+        "Implicator.ai",
+        "MarketWatch",
+        "Unite.AI",
+        "Motley Fool",
+        "ZeroHedge News",
+        "Yahoo Finance",
+        "Wall Street Journal",
+        "Reuters",
+        "Barron's Online",
+        "SiliconANGLE",
+        "Immigration Analytics",
+        "Pulse 2.0",
+        "Seoul Economic Daily",
+        "Tom's Hardware"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Micron reports Q1 revenue up 366% YoY to $63.61B, above $62.12B est., net income up 801% YoY to $47.2B, and projects Q2 revenue above estimates",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+        },
+        {
+          "source": "Micron",
+          "title": "Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+        },
+        {
+          "source": "Investor's Business Daily",
+          "title": "Micron Tops Views On AI-Driven Demand, But Stock Drops Late",
+          "url": "https://www.investors.com/news/technology/micron-stock-fiscal-q1-2027-earnings-mu/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Micron Shares Slide After Sales Quadruple on AI Demand",
+          "url": "https://www.implicator.ai/micron-reports-q1-revenue-up-366-yoy-63-61b-above-62-12b-est/"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "Micron's days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Micron Posts Record Quarter as AI Demand Lifts Memory Sales",
+          "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
+        },
+        {
+          "source": "Motley Fool",
+          "title": "Micron CEO Sanjay Mehrotra Just Delivered Fantastic News to Shareholders. But the Stock Is Down Anyway.",
+          "url": "https://www.fool.com/investing/2026/12/17/micron-ceo-sanjay-mehrotra-just-delivered-fantastic-news-to-shareholders-but-the-stock-is-down-anyway/"
+        }
+      ],
+      "score": 14.4
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
+      "published": "2026-12-17T18:02:15+00:00",
+      "author": "Zac Hall",
+      "handle": "",
+      "text": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task.\nPerplexity’s coding agent can keep working after you close your MacBook\nPerplexity for Engineering lets you run multiple coding agents at once, and they don’t all have to run on the same computer.\nThat means you can start a task from your MacBook, for example, and leave an agent working on another machine when you close the lid.\nHow often do Perplexity’s own engineers use it? Here’s what the company told 9to5Mac.\nOur engineers can use any coding tool they like. In the first week of December, 80% of our pull requests came through this one.\nBack in September, Perplexity explained how it built CobbleDB, the database that serves up web content for Perplexity search. Two engineers worked with hundreds of AI agents to build the core of the database in two months.\nThe agents flagged potential problems with restoring backups, wrote tests, and prepared fixes. The engineers decided which changes to ship.\nAt the time, Perplexity described the tool as “an internal system that operates a swarm of coding agents.” Now Perplexity tells 9to5Mac that the tool was Perplexity for Engineering.\nYou can read more about the research behind Perplexity for Engineering in this companion post.\nRelated Perplexity Stories:\n- Perplexity brings AI agents feature called Teammates to the Mac\n- Perplexity upgrades Mac app with ChatGPT-powered voice mode\n- Perplexity’s Computer can now run entirely on your Mac, even offline\nDo more with your Apple products\nAirPods 5 | Apple’s newest wireless headphones\nApple AirTag 2 | Add Find My tracking to keys, bags, bikes, more\nAirPods Pro 3 | Apple’s best wireless headphones",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Perplexity (a top story on Techmeme)",
+        "9to5Mac",
+        "SiliconANGLE",
+        "Latent Space",
+        "Unite.AI",
+        "iThinkDifferent",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "Perplexity (a top story on Techmeme)",
+          "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Perplexity moves into vibe coding with its rival to Claude Code and Cursor",
+          "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/"
+        },
+        {
+          "source": "Latent Space",
+          "title": "Top 5 AI Software Development Trends of 2026",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Perplexity Launches Multi-Model Coding Agent for Engineers",
+          "url": "https://www.unite.ai/perplexity-launches-multi-model-coding-agent-for-engineers/"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "Perplexity for Engineering Pairs Claude and Gemini to Write Code",
+          "url": "https://www.ithinkdiff.com/perplexity-for-engineering-coding-agent-mac-cli/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Perplexity turns into coding agent, Perplexity for Engineering",
+          "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/"
+        }
+      ],
+      "score": 14.3
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+      "published": "2026-12-17T19:05:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Nvidia Corp. has begun proposing pricing terms and other details of a new business model under which it will retain ownership …\n\n[From TechRadar's report on the same story]\nNvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer systems\"\nSmuggling fix, power grab, or both?\n- Nvidia will supply Vera Rubin chips to \"regional cloud providers\" only as complete systems that it keeps owning\n- Providers must disclose end users, accept inspections, and run Nvidia's Fleet Intelligence tracking\n- CEO Jensen Huang told lawmakers the model would have closed the route used in the Megaspeed diversion case\nNvidia has said it will stop selling its newest AI hardware outright to a slice of its cloud customers, with CEO Jensen Huang telling US lawmakers the company will instead supply complete systems that it continues to own for as long as they stay in service.\nThe change, laid out in Huang's prepared opening statement for a closed-door, classified session of the House Permanent Select Committee on Intelligence on December 10 2026, covers what Nvidia calls \"regional cloud providers.\"\nIt begins with Vera Rubin, which Huang said is already in volume production, and which Nvidia now plans to offer those providers \"only under this framework,\" effective immediately and in coordination with the US government, fitting Huang's own sentence: \"A cloud provider cannot resell systems it does not own.\"\nCloud providers: From buyers to tenants in the Megaspeed shadow\nOwnership is only the first layer: Nvidia says it will conduct periodic physical inspections, use its Fleet Intelligence software to verify each GPU's identity and location, and require providers to disclose their end users and obtain any necessary Commerce Department licenses before granting access. Nvidia's in-house intelligence team will also pass relevant findings to the US government.\nFor context, Fleet Intelligence itself isn't entirely new; Nvidia made the tool mandatory for non-US neocloud operators on November 30 2026, saying it already covered more than 100,000 data center GPUs. According to Nvidia's developer documentation, a host-based agent collects runtime measurements from each GPU, signs them with on-device certificates tied to Nvidia's root of trust, and has been released as open source for auditing. What changes now is the legal footing: a software requirement is turning into a property right.\nStephen Sopko, who leads semiconductor coverage at HyperFrame Research, told TechTarget that affected operators would end up closer to tenants than independent owners, a significant shift for the providers caught by it, though not a reinvention of how Nvidia does business overall. Nigel Green, CEO of advisory firm deVere Group, was blunter in comments reported by DCD, warning that the arrangement lets a single company decide who gets computing power, where, and on what terms. \"And tenants don't set the rent,\" he said. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechRadar",
+        "Observer",
+        "ZeroHedge News",
+        "MarketWatch",
+        "Bitcoin Magazine",
+        "New York Times",
+        "USA Today",
+        "Wonkette",
+        "Politico"
+      ],
+      "related": [
+        {
+          "source": "TechRadar",
+          "title": "Nvidia will halt GPU sales to some ‘regional cloud providers’ as Jensen Huang says chipmaker will instead provide “integrated computer systems”",
+          "url": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems"
+        },
+        {
+          "source": "Observer",
+          "title": "Jensen Huang's Plan Would Bar Regional Cloud Firms From Reselling Nvidia Servers",
+          "url": "https://observer.com/2026/12/jensen-huangs-plan-would-bar-regional-cloud-firms-from-reselling-nvidia-servers/"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "From Bank To Landlord: Nvidia Now Wants To Own The Chips, Rent Them To Its Customers... And Keep The First $5 An Hour",
+          "url": "https://www.zerohedge.com/markets/bank-landlord-nvidia-now-wants-own-chips-rent-them-its-customers-and-keep-first-5-hour"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "The two months that could shape Jensen Huang's future at Nvidia. Here's why Lutnick's testimony matters.",
+          "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92"
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
+        },
+        {
+          "source": "New York Times",
+          "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html?unlocked_article_code=1.YlE.b-3H.D0KFSzKosqS8&smid=url-share"
+        },
+        {
+          "source": "USA Today",
+          "title": "Republicans prepare to press Trump Cabinet official on Nvidia scandal: live",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/17/howard-lutnick-senate-hearing-nvidia-china--live/93276161007/"
+        },
+        {
+          "source": "Wonkette",
+          "title": "Senate Was Hurtful, Unfair, And Not Nice To Howard Lutnick, And Now He's Going To Cry A Lot",
+          "url": "https://www.wonkette.com/p/senate-was-hurtful-unfair-and-not"
+        }
+      ],
+      "score": 13.8
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+      "url": "https://economictimes.indiatimes.com/tech/technology/cash-app-operator-block-inc-fined-nearly-1b-for-willfully-ignoring-money-laundering-policies/articleshow/136837802.cms",
+      "published": "2026-12-18T02:48:20+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The parent company for Cash App and point-of-sale system Square agreed to pay nearly $1 billion in fines and forfeited profits to settle charges that company executives \"willfully\" loosened its anti-money laundering policies to increase sales and account openings, leading criminals to routinely use its platform to send money illicitly.\nThe charges against Block show company executives, in the months leading up to the COVID-19 pandemic and for years after, deliberately cut back on its anti-money laundering policies, which inevitably led criminals to use their platform over a period of several years. Company executives were quite aware that their anti-money laundering policies on Cash App were not working, and willfully and deliberately chose not to do anything, according to federal prosecutors.\nThe charges against Block show the company was routinely a conduit for financial and sex crimes and executives did absolutely nothing about it for years. When the company's risk and compliance employees would flag that their anti-money laundering systems were failing to catch bad actors, they would be overruled by Block's product teams and senior management.\n\"Cash App personnel understood that the Company's ineffective AML program allowed illicit activity to proliferate on the platform but instead focused on profits,\" according to the lawsuit filed against in U.S. District Court in New York.\nIn fact, according to the lawsuit, criminals were so aware that Cash App could be used to move money illicitly that in Nigeria musicians produced a song called \"Cash App\" that basically described how popular it was to scam on Cash App.\n\"Apparently this is the hottest song in Ghana and Nigeria,\" one unnamed Block executive wrote in a text message.\nIn 2020, the company found 269,431 accounts had been opened under 2,305 Social Security numbers, meaning more than 100 accounts were being opened under that cluster of Social Security numbers. One single Social Security number opened 5,000 accounts.\nAlong with financial fraud, Block was aware other criminals were using their services to transfer the proceeds from sex trafficking and child sexual abuse.\nThe company also was aware that its cryptocurrency products, a feature heavily promoted by Block's co-founder Jack Dorsey, were also being abused. Bitcoin is a mostly anonymous peer-to-peer money transfer service and Block employees knew that bitcoin was popular among criminals to launder money, so when the company loosened its know-your-customer policies, Block employees warned that would become a problem.\n\"We're just making (Cash App) the most optimal money laundering platform the world has ever seen,\" a Block compliance employee warned in a message to management in 2019.\nOne company analysis of 100 bitcoin withdrawals from Cash App found that roughly 40% of those transactions were going to bad actors. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "ET Tech (India)",
+        "US Department of Justice",
+        "Financial Times",
+        "PYMNTS.com",
+        "Associated Press",
+        "Decrypt",
+        "CoinDesk",
+        "Implicator.ai",
+        "Bitcoin News",
+        "Newser",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App",
+          "url": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/"
+        },
+        {
+          "source": "US Department of Justice",
+          "title": "Cash App Operator Block Charged With Violating The Bank Secrecy Act",
+          "url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+          "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Justice Department Fines Block $964 Million for Cash App Compliance Failures",
+          "url": "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures/"
+        },
+        {
+          "source": "Decrypt",
+          "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+          "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+          "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Block Admits Cash App Overruled Its Own Compliance Staff",
+          "url": "https://www.implicator.ai/block-admits-cash-app-overruled-compliance-staff/"
+        },
+        {
+          "source": "Bitcoin News",
+          "title": "DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution",
+          "url": "https://news.bitcoin.com/regulation-and-legal/doj-charges-cash-app-operator-block-in-964-million-criminal-resolution/"
+        }
+      ],
+      "score": 13.7
+    },
+    {
+      "source": "The Verge",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "published": "2026-12-17T23:52:44+00:00",
+      "author": "Stevie Bonifield",
+      "handle": "",
+      "text": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate “last mile deliveries” by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will add up to $5 per order for New Yorkers. The bill is backed by Mayor Zohran Mamdani, who’s expected to sign it into law, as well as labor groups like the Teamsters.\nNYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries\nAmazon claims the bill will force it to add up to $5 per order for customers in New York City.\nIt will put new restrictions on delivery practices at Amazon and other companies, with new limits on how they can influence the operation of third-party contractors. As Bloomberg notes, the bill bars companies from controlling delivery routes for independent contractors or delivery providers, or “hiring, firing and disciplining their employees.” Otherwise, they could hire last-mile delivery workers directly, or use other providers like UPS.\nThe Delivery Protection Act also requires companies to get a license to operate last-mile delivery facilities and provide safety training for their delivery employees. It also says whichever company controls how last-mile delivery is performed will also be responsible for addressing safety issues for those deliveries, rather than deferring responsibility to subcontractors.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Amazon",
+        "News",
+        "Policy",
+        "Politics",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Business Insider (a top story on Techmeme)",
+        "The Verge",
+        "Engadget",
+        "ET Tech (India)",
+        "Bloomberg",
+        "New York Times",
+        "Gothamist",
+        "City & State New York",
+        "One America News Network",
+        "Associated Press",
+        "Supply Chain Dive",
+        "New York Business Journal"
+      ],
+      "related": [
+        {
+          "source": "Business Insider (a top story on Techmeme)",
+          "title": "The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment",
+          "url": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "New York City Passes Bill Targeting Amazon's Delivery Model in Win for Mamdani",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model"
+        },
+        {
+          "source": "New York Times",
+          "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
+          "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
+        },
+        {
+          "source": "Gothamist",
+          "title": "NYC Council votes to overhaul Amazon's delivery model, defying threats of price hikes",
+          "url": "https://gothamist.com/news/nyc-council-votes-to-overhaul-amazons-delivery-model-defying-threats-of-price-hikes"
+        },
+        {
+          "source": "City & State New York",
+          "title": "NYC Council voted to overhaul Amazon deliveries. What's next?",
+          "url": "https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/"
+        },
+        {
+          "source": "One America News Network",
+          "title": "Amazon: 5K people will lose their jobs if Mamdani-backed bill passes in NYC",
+          "url": "https://www.oann.com/newsroom/amazon-5k-people-will-lose-their-jobs-if-mamdani-backed-bill-passes-in-nyc/"
+        },
+        {
+          "source": "Associated Press",
+          "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+          "url": "https://apnews.com/article/nyc-amazon-deliveries-mamdani-bezos-f0ebcfb76b796182a983dc38f384385e"
+        },
+        {
+          "source": "Supply Chain Dive",
+          "title": "New York City passes bill tightening oversight on Amazon delivery model",
+          "url": "https://finance.yahoo.com/economy/policy/articles/york-city-passes-bill-tightening-212900174.html"
+        }
+      ],
+      "score": 13.5
+    },
+    {
+      "source": "Ars Technica",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "published": "2026-12-17T21:45:45+00:00",
+      "author": "Scharon Harding",
+      "handle": "",
+      "text": "OpenAI has delayed the release of its smart speaker, according to a report from The Information today citing an anonymous “person with knowledge of the device.”\nFor over a year, OpenAI has been rumored to be working on a smart speaker. The device is expected to be shaped like a doughnut and be about the size of a hockey puck while running on a battery and working similarly to ChatGPT's voice mode on mobile apps but with support for more advanced models for interactivity, Bloomberg previously reported. The speaker is also expected to use moving parts (the purpose of which is unknown). The speaker will likely cost more than $300, per Bloomberg.\nThe Information reported in February that the gadget would arrive in February 2027, but today said the release has been pushed to “March or April at the earliest.” One of The Information’s sources said that the delay is connected to supply chain complexities.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Tech",
+        "audio",
+        "chatbots",
+        "ChatGPT",
+        "generative ai"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Information (a top story on Techmeme)",
+        "Ars Technica",
+        "The Decoder",
+        "SiliconANGLE",
+        "Tom's Guide",
+        "iThinkDifferent",
+        "How-To Geek"
+      ],
+      "related": [
+        {
+          "source": "The Information (a top story on Techmeme)",
+          "title": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April",
+          "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses"
+        },
+        {
+          "source": "Tom's Guide",
+          "title": "OpenAI's secret AI device just hit another delay",
+          "url": "https://www.tomsguide.com/ai/openais-secret-ai-device-just-hit-another-delay-but-new-details-sound-promising"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Release of OpenAI's upcoming AI smart speaker reportedly pushed back",
+          "url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "OpenAI's First Device Won't Launch Before March, Report Says",
+          "url": "https://www.ithinkdiff.com/openai-first-device-delayed-march-april-2027/"
+        },
+        {
+          "source": "How-To Geek",
+          "title": "New details show that OpenAI's new hardware device is a donut-shaped speaker",
+          "url": "https://www.howtogeek.com/openai-new-hardware-device-details-donut-shaped-speaker/"
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+          "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
+        }
+      ],
+      "score": 13.2
+    },
+    {
+      "source": "The Verge",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08+00:00",
+      "author": "Robert Hart",
+      "handle": "",
+      "text": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\nCan OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.\nJust days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are typing or writing without seeing a screen or page. Many of these videos are of unclear origins and questionable veracity, often reposted without context and offering little evidence that 6.3 Astra was responsible for the alleged results. The Verge’s attempts to replicate some of the claimed feats yielded mixed results, but some did hold up under testing, highlighting the invasive capabilities that are rapidly becoming available to anyone with access to a mainstream AI chatbot.\nUsing 6.3 Astra to read lips in videos without audible dialogue has been particularly popular on X and other social media platforms, with users posting AI-generated transcripts alongside the original footage, often overlaid with visualizations tracking speakers’ lip movements. One purported transcript suggests the Pacers couple caught feuding on camera were arguing about education and employment, while another claims to show Trump telling Epstein “she’s hot” and gesturing to someone.\nThe transcripts are difficult to independently verify, and several viral clips — including many featuring Trump and one featuring Rep. Alexandria Ocasio-Cortez — were removed from social media in the time it took to write this article. In some cases, the lip-tracking visualizations also obscure the speakers’ mouths. From my own testing and an admittedly rough attempt at lip-reading, the interface shown in many of the videos does not appear automatically and the transcripts do not exactly match what speakers are saying. Other users who say they’ve tested the model reported similar difficulties and considerably less accurate results, even when using the same footage. Additionally, without more transparency about how the transcripts were generated, it’s hard to know how much of the dialogue was gleaned from lip movements rather than inferred from other information available elsewhere. The Pacers couple, for example, have publicly discussed what they were arguing about.\nEven the more dubious viral videos raise very real questions about what happens when this kind of technology is available to pretty much everyone. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Privacy",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Verge (a top story on Techmeme)",
+        "The Verge",
+        "Tom's Hardware",
+        "CBS News",
+        "The Register",
+        "Business Today",
+        "XDA Developers",
+        "Newsweek",
+        "Unite.AI",
+        "X",
+        "Firstpost",
+        "India Today",
+        "NDTV Profit",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Tom's Hardware",
+          "title": "OpenAI's GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
+        },
+        {
+          "source": "CBS News",
+          "title": "A new AI model solved an enduring Epstein mystery, and maybe killed a century-old home privacy tool",
+          "url": "https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/"
+        },
+        {
+          "source": "The Register",
+          "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+          "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+        },
+        {
+          "source": "Business Today",
+          "title": "Reconstructing shredded Epstein docs to detecting passwords from hand movements: Here's what OpenAI's Astra 6.3 can do",
+          "url": "https://www.businesstoday.in/technology/news/story/from-reconstructing-shredded-jeffrey-epstein-documents-to-detecting-passwords-from-hand-movements-heres-what-openais-astra-6-3-can-do-574037-2026-12-18"
+        },
+        {
+          "source": "XDA Developers",
+          "title": "Someone used OpenAI's GPT-6.3 Astra to reconstruct shredded documents from a pile of cut-up paper",
+          "url": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-from-pile-of-cut-up-paper/"
+        },
+        {
+          "source": "Newsweek",
+          "title": "Student Reassembles Shredded Epstein Documents With AI: What Do They Show?",
+          "url": "https://www.newsweek.com/student-reassembles-shredded-epstein-documents-with-ai-what-do-they-show-12833855"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "GPT-6.3 Astra Reconstructs Unseen Writing in Mixed Privacy Tests",
+          "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/"
+        },
+        {
+          "source": "X",
+          "title": "Stanford Student Reconstructs 182 Epstein Island Shredded Documents with AI",
+          "url": "https://x.com/i/trending/2133426501303378301"
+        }
+      ],
+      "score": 12.8
+    },
+    {
+      "source": "Thinking Machines Lab",
+      "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "published": "2026-12-18T00:25:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "In May, we shared a research preview of interaction models, built on a simple idea: interactivity should be part of the model itself rather than external scaffolding. Interaction models let us collaborate with AI the way we naturally collaborate with each other: through any modality and in real time. Since the preview, we’ve been glad to see others exploring similar ideas, and we’ve pushed the idea further ourselves, letting the model act as a natural real-time interface connecting users with what their computer or other models can do for them. Today we’re excited to make Inkling Interaction available to try, so that you can experience it, too.\nWe focused on two things at the heart of any collaboration. The first is intelligence in the interaction itself: the model is always on and follows what you’re seeing, saying, and doing, which gives it the context to anticipate, interject, or stay quiet, as appropriate. The second is parallel output: the model forks off separate streams for agentic tasks and merges each result back into the main stream, so it can search, show, and build while staying fully present and engaged.\nThe best way to get a feel for Inkling Interaction is to try it yourself in our playground. We’ve also included a few demos below that show different ways people collaborate with the model. Developers who want to build on it can join the waitlist for the Interaction API, which we have opened to a group of design partners and plan to open to everyone soon. Enjoy building!\nSee it in action\nBelow are a few scenarios our team and partners created. They build on the capabilities we previewed in May and showcase the model’s intelligence in the interaction and its ability to do several things at once. These are just a starting point, and we can’t wait to see what the community comes up with.\nKnowing when to jump in: Brilliant’s tutor Koji listens to a student talk through his homework, writes out the math, and gives visual feedback in real time. When the student makes a mistake, Koji reacts with a timely intervention that helps him self-correct.\nKnowing when to hold back: Abridge’s assistant briefs the clinician before a visit, then stays quiet while the clinician and patient talk, taking notes as they go. It speaks only when the clinician calls on it.1\nPlayground multi-tasking: Think out loud and the model builds and explores with you. Here it works with the user to turn an idea into a chart, a 3D model and a web page at once, while keeping the conversation going.\nReal-time control: Besides listening and speaking, the model can proactively make rapid, real-time tool calls through MCP. Here it controls a small, friendly robot that reacts to two people as they talk and play with it. (For security reasons, MCP access will be available through the API, not the playground.)\nVideo tutorial: Share your screen and the model walks you through changing a setting on your Mac, one step at a time. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Thinking Machines Lab (a top story on Techmeme)",
+        "TechCrunch",
+        "Cautious Optimism",
+        "The Neuron",
+        "RuntimeWire",
+        "Unite.AI",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "TechCrunch",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        },
+        {
+          "source": "Cautious Optimism",
+          "title": "Down with token taxes",
+          "url": "https://www.cautiousoptimism.news/down-with-token-taxes"
+        },
+        {
+          "source": "The Neuron",
+          "title": "Meet Inkling, the AI That Can Listen and Work at the Same Time",
+          "url": "https://www.theneuron.ai/news/inkling-ai-listen-and-work-at-the-same-time/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Inkling can search and build while it keeps listening and talking",
+          "url": "https://runtimewire.com/article/inkling-can-search-and-build-while-it-keeps-listening-and-talking"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Thinking Machines Lab Launches Inkling Interaction for Real-Time AI",
+          "url": "https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Thinking Machines opens Inkling Interaction playground",
+          "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/"
+        }
+      ],
+      "score": 11.2
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel",
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink",
+      "published": "2026-12-18T01:15:00+00:00",
+      "author": "Gina Heeb",
+      "handle": "",
+      "text": "Attackers appear to largely be seeking intelligence on the U.S. financial system, people familiar with the matter say\n\n[From Gizmodo's report on the same story]\nFinance types are sweating about AI-enabled cyberattacks that have already occurred, the Wall Street Journal reported on Thursday evening.\nAccording to the Journal, sources said “bank executives have been rattled” by recent incidents where attackers used “AI-supercharged speed and sophistication,” and that top megabanks have already assessed that operatives tied to China and other state actors are probably involved (North Korea and Russia are mentioned). Mostly, the Journal reported, these attacks targeted infrastructure with the aim of learning more about the U.S. financial system’s security and possibly disrupting it.\nSources said many of the attacks relied on Artex, an open-source security tool that the Journal noted the FBI calls an “agentic platform that threat actors have weaponized.” The Artex name may sound villainous, but it originated as a penetration testing tool. It was first released (or leaked) in July 2026 via an employee of a Chinese company.\nArtex is basically an orchestrator that coordinates connected AI agents to run bundles of included, preconfigured command-line, programming, and penetration testing tools (one of many such agentic offensive frameworks, or AOFs, in the wild). Nothing in it runs by itself; it needs to connect to an AI provider to operate. That speed bump doesn’t seem to have been very effective. Attackers have apparently cleared the hurdles of either obfuscating their activities from mainstream providers like OpenAI or Anthropic, finding alternate AI providers that look the other way, or self-hosting. The BBC reported several major hacking attempts including attacks on Korean banks are known to have used it. (It’s likely the compute speed bump will vanish over time as developers find ways to optimize AIs to run with less technical overhead and threat actors devise new ways t.)\nAOFs sound particularly dangerous because even someone with a limited knowledge of hacking could direct jailbroken agents in plain language. Agents blow humans out of the water on how quickly they can execute iterative technical tasks, especially when they don’t need to consult humans.\n“ARTEX agents, sometimes working in parallel, continually adapt and retry a given tactic until they succeed or run out of time,” Microsoft wrote in a briefing on its security blog. “ARTEX agents quickly and exhaustively iterate through different methods of access, exploitation, or abuse. A human threat actor takes time to move from one stage of the attack chain to the next.”\n“We’ve seen a clear jump in attack volume and velocity over the last 30 days,” cybersecurity firm Horizon3’s CEO Snehal Antani told the BBC. Attacks that took days now take hours, Antani added, and “Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "Gizmodo",
+        "Dow Jones Newswires",
+        "Implicator.ai",
+        "NewsMax.com"
+      ],
+      "related": [
+        {
+          "source": "Gizmodo",
+          "title": "U.S. Bankers ‘Rattled’ By Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+          "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089"
+        },
+        {
+          "source": "Dow Jones Newswires",
+          "title": "Dow Jones Top Financial Services Headlines at 12 AM ET: Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors | How ...",
+          "url": "https://www.morningstar.com/news/dow-jones/2026121820/dow-jones-top-financial-services-headlines-at-12-am-et-banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-how"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Suspected Chinese AI Hacks Rattle Big Banks",
+          "url": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "AI-Fueled Cyberattacks Put US Banking System on High Alert",
+          "url": "https://www.newsmax.com/us/ai-fueled-cyberattacks-put-us-banking-system-on-high-alert/2026/12/17/id/1279983/"
+        }
+      ],
+      "score": 8.3
+    }
+  ],
+  "recently_covered": [
+    "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+    "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+    "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+    "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+    "Tell Your Story With New Muse Image and Video Features",
+    "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+    "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+    "French regulators fine Meta €275M for abusing its dominant position in the local social media ad market to impose unfair conditions, after a complaint in 2022",
+    "Tesla gets green light to sell its assisted-driving software across the EU",
+    "Nvidia reportedly pauses AI chip shipments to China",
+    "G20 Summit Wraps With Trump Set to Address Media",
+    "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety",
+    "Gemini’s computer use is now free on Mac",
+    "Google announces Lyria 4 music AI with more \"creative control\"",
+    "Anthropic, OpenAI, and Meta jointly detail a Russian recruitment drive that used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine",
+    "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
+    "AI agents are running into a busywork problem",
+    "All Purpose, a multi-agent orchestration startup founded in August by NEA partner Andrew Schoen, raised $180M; sources say its Series A is at a $1B+ valuation",
+    "Roblox begins testing skippable pre-roll video ads for a small percentage of its mobile users on some free-to-play games, offering creators a 70% revenue share",
+    "Lies, Damned Lies, and AI Benchmarks",
+    "Top 5 AI Software Development Trends of 2026",
+    "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "Building a CLI for coding agents",
+    "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "Ethan Mollick: It is increasingly clear that our conventional views of privacy are dead. Ubiquitous recording was already everywhere, b"
+  ]
+}
