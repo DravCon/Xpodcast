@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-19",
+  "version": 1,
+  "title": "Nvidia’s Board Letter, Gemini Helium, and Live Video in ChatGPT",
+  "summary": "The New York Times reports what Nvidia’s board told Congress about Jensen Huang’s return, and Reuters reports a new round of U.S. trade restrictions over chip diversion concerns. Google and OpenAI launch new models, while a split Polymarket verdict and an FAA whistleblower disclosure raise questions about how existing safeguards hold up.",
+  "stories": [
+    {
+      "headline": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?unlocked_article_code=1.ZFE.Qe3F.RFNMGIAdww3D&smid=url-share"
+    },
+    {
+      "headline": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/"
+    },
+    {
+      "headline": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "source": "9to5Mac",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+      "headline": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    },
+    {
+      "headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+    },
+    {
+      "headline": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share"
+    },
+    {
+      "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
+    },
+    {
+      "headline": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "headline": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms"
+    },
+    {
+      "headline": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+    },
+    {
+      "headline": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance"
+    },
+    {
+      "headline": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-19/breaking-2026-12-19.mp3",
+  "bytes": 5585202,
+  "duration_s": 697.1,
+  "published_at": "2026-12-19T05:45:52.634756+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 33.47,
+      "links": []
+    },
+    {
+      "title": "Nvidia’s letter and the chip blacklist",
+      "start_s": 33.47,
+      "end_s": 103.7,
+      "links": [
+        {
+          "headline": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?unlocked_article_code=1.ZFE.Qe3F.RFNMGIAdww3D&smid=url-share"
+        },
+        {
+          "headline": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "title": "Google replaces Hydrogen with Helium",
+      "start_s": 103.7,
+      "end_s": 164.57,
+      "links": [
+        {
+          "headline": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+          "source": "9to5Mac",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT watches while it talks",
+      "start_s": 164.57,
+      "end_s": 217.9,
+      "links": [
+        {
+          "headline": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+        }
+      ]
+    },
+    {
+      "title": "A split verdict for Polymarket bets",
+      "start_s": 217.9,
+      "end_s": 285.27,
+      "links": [
+        {
+          "headline": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+        }
+      ]
+    },
+    {
+      "title": "An FAA controller sounds the alarm",
+      "start_s": 285.27,
+      "end_s": 348.35,
+      "links": [
+        {
+          "headline": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share"
+        }
+      ]
+    },
+    {
+      "title": "AI labs rethink research oversight",
+      "start_s": 348.35,
+      "end_s": 412.23,
+      "links": [
+        {
+          "headline": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
+        },
+        {
+          "headline": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "title": "A DeepMind safety lead steps down",
+      "start_s": 412.23,
+      "end_s": 473.61,
+      "links": [
+        {
+          "headline": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms"
+        }
+      ]
+    },
+    {
+      "title": "Meta brings more coding power local",
+      "start_s": 473.61,
+      "end_s": 537.47,
+      "links": [
+        {
+          "headline": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+          "source": "The New Stack",
+          "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+        }
+      ]
+    },
+    {
+      "title": "FBI names fake recruiter CITA Lab",
+      "start_s": 537.47,
+      "end_s": 603.34,
+      "links": [
+        {
+          "headline": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance"
+        }
+      ]
+    },
+    {
+      "title": "Muse interests feed Meta’s ads",
+      "start_s": 603.34,
+      "end_s": 668.94,
+      "links": [
+        {
+          "headline": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 668.94,
+      "end_s": 697.08,
+      "links": []
+    }
+  ]
+}

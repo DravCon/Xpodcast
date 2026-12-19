@@ -1,0 +1,1201 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:41:36.890143+00:00",
+  "window_start": "2026-12-18T05:41:36.890143+00:00",
+  "candidates": 263,
+  "stories_considered": 204,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "published": "2026-12-18T17:43:37+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time\nKey Points\n- OpenAI has unveiled GPT-Live-1.2, a new voice model that natively processes live video and replaces the discontinued Advanced Voice Mode.\n- During a conversation, the model continuously analyzes audio and images from a camera or shared screen in real time. It hands off more demanding reasoning tasks to larger frontier models when needed.\n- GPT-Live-1.2 is now the default voice model in ChatGPT, Codex, and Dots for Plus, Pro, Business, and Enterprise users. Free and Go users get a scaled-down version called GPT-Live-1.2 Quip.\nOpenAI has introduced GPT-Live-1.2, a new voice model that natively processes live video and replaces the discontinued Advanced Voice Mode. It's designed to respond in real time to what it sees on camera or on a shared screen.\nIts predecessor, GPT-Live-1, could already listen and talk at the same time. GPT-Live-1.2 extends that capability to live video. The idea is for ChatGPT to listen, speak, and see in real time without the awkward pauses that come with taking turns.\nDuring a voice chat, the model continuously processes audio and individual frames from a smartphone camera or a shared screen. It decides when to answer directly and when to hand off more demanding reasoning tasks to OpenAI's larger frontier models. Live video and screen sharing no longer rely on Advanced Voice Mode, which OpenAI says it has retired.\nOpenAI says that with the camera on, ChatGPT can answer questions about your surroundings, translate written text, or walk you through a task. That could mean identifying plants, deciphering parking signs, translating menus while traveling, or helping you assemble furniture or troubleshoot a broken device. Since the model watches continuously, it can step in without being asked.\nYou can also share your smartphone screen to get help navigating new apps, settings, or forms. OpenAI says the camera stays off unless you explicitly enable live video.\nBeyond video, OpenAI promises clearer speech and better conversational skills. The company says GPT-Live-1.2 is better at reasoning through what people say, following detailed instructions, and speaking with more natural accents across many languages. Even in noisy environments, it can tell multiple speakers apart, keep track of who said what, and recognize when someone is talking to it.\nOpenAI says GPT-Live-1.2 beat or tied every other model it tested on four of five video benchmarks and beat all the others outright on four of five voice benchmarks.\n| Video¹ |  |  |  |  |  |  |  |  |  | \n|---|---|---|---|---|---|---|---|---|---|\n| Benchmark | GPT-Live-1.2 (Astra 6.3) | Gemini Live Duplex 1 (Medium)¹ | Gemini 4 Live (High) | Inkling Interaction | TML-Interaction-Small |  |  |  |  | \n| ProactiveVideoQA² — PAUC@0.5 | 52.3 | 37.7 | 49.8³ | 52.3 | 33.5 |  |  |  |  | \n| Charades² — mean temporal IoU | 37.7 | 17.8 | — | — | 32.4 |  |  |  |  | […]",
+      "points": 424,
+      "comments_url": "https://news.ycombinator.com/item?id=50953208",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "OpenAI (a top story on Techmeme)",
+        "The Decoder",
+        "Engadget",
+        "9to5Mac",
+        "SiliconANGLE",
+        "OpenAI",
+        "Hacker News (424 points)",
+        "Gizmodo",
+        "CNET",
+        "Phandroid",
+        "Pulse 2.0",
+        "MacRumors",
+        "The Deep View",
+        "Windows Report",
+        "Digital Trends",
+        "RuntimeWire",
+        "TechEBlog",
+        "The New Stack",
+        "TestingCatalog AI News",
+        "iClarified",
+        "Blockchain.News",
+        "TechRadar"
+      ],
+      "related": [
+        {
+          "source": "OpenAI (a top story on Techmeme)",
+          "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "OpenAI's Latest Model Sees the World Around You, Screams",
+          "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420"
+        },
+        {
+          "source": "CNET",
+          "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+          "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+          "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+        },
+        {
+          "source": "Phandroid",
+          "title": "ChatGPT can now walk you through tasks using your phone's camera",
+          "url": "https://phandroid.com/2026/12/18/chatgpt-can-now-walk-you-through-tasks-using-your-phones-camera/"
+        },
+        {
+          "source": "Pulse 2.0",
+          "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video For ChatGPT Voice And Developer API",
+          "url": "https://pulse2.com/openai-launches-gpt-live-1-2-with-full-duplex-video-for-chatgpt-voice-and-developer-api/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
+          "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
+        }
+      ],
+      "score": 23.7
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "published": "2026-12-18T16:10:54+00:00",
+      "author": "9to5Google",
+      "handle": "",
+      "text": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.”\nGoogle is dropping the “4” generation number before “Helium” as part of a simplified naming scheme for all current models.\nAt its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. In our internal tests, Helium also lowers estimated live coding costs by 20% to 30% at the medium thinking level, which helps it complete coding turns up to two times faster at xhigh thinking level.\nOn the Artificial Analysis Intelligence Index v5.1, Helium scores 55 at its xhigh thinking level compared to Hydrogen’s 50.\nFor everyday development, Google says Helium “excels” at scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations. In Antigravity, it’s ideal as a subagent running in parallel with Neon, where the larger model is responsible for planning.\n- “On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10.”\n- “In live internal coding tests, [Helium] also reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often.”\n- “In SWE-sweep, which measures repository-wide bug discovery and fixing, Helium improves on Hydrogen at xhigh — scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task, and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents.”\n- “On TrustyWebBench v1.8, a challenging internal evaluation measuring whether a model generates secure code from the start, Helium generates significantly more secure code than Hydrogen (1.5%) by scoring 7.5%.”\nHelium “delivers strong results” for enterprise and other knowledge work, like analyzing complex materials and generating presentations.\n- “On AA-Briefcase, Helium ranks #4 overall at xhigh (1,753 Elo, +190 over Hydrogen) — outperforming even larger models; it leads with presentation (+262) and analytical (+239) tasks.”\n- “On HLE-Diamond, which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%) and ahead of competing models in its class.”\n- “Helium stays on track across longer, tool-heavy tasks without compromising quality. It reaches 74.3% on Agents’ Last Exam (up from 67.3% for Hydrogen)”\n- “On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen (86.8% vs. 58.5%). In early-access testing, enterprise partners found Helium especially strong on high-volume knowledge work and large, complex documents — highlighting its attention to detail, thorough cross-checking, and consistent execution on multi-step tasks.”\nGemini app […]",
+      "points": 651,
+      "comments_url": "https://news.ycombinator.com/item?id=50953587",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "9to5Mac",
+        "9to5Google",
+        "Hacker News (651 points)",
+        "shared on Bluesky by emollick.bsky.social",
+        "Google",
+        "Google Antigravity",
+        "Pulse 2.0",
+        "Chrome Unboxed",
+        "Blockchain.News",
+        "iPhone in Canada",
+        "Windows Report",
+        "Phandroid",
+        "Android Authority",
+        "RuntimeWire",
+        "TestingCatalog AI News",
+        "The New Stack",
+        "VentureBeat",
+        "Google Cloud Documentation",
+        "The Decoder",
+        "iClarified",
+        "Digital Trends",
+        "Ars Technica"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "source": "Google",
+          "title": "Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "source": "Google Antigravity",
+          "title": "Gemini Helium in Google Antigravity",
+          "url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity"
+        },
+        {
+          "source": "Pulse 2.0",
+          "title": "Google Launches Gemini Helium For High-Volume AI Workloads At $1.50 Per Million Input Tokens",
+          "url": "https://pulse2.com/google-gemini-helium/"
+        },
+        {
+          "source": "Chrome Unboxed",
+          "title": "Gemini Helium is here with more speed, less cost, and I'm really excited for it",
+          "url": "https://chromeunboxed.com/gemini-helium-is-here-with-more-speed-less-cost-and-im-really-excited-for-it/"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "Google Unveils Gemini Helium AI Model for High-Volume Workflows",
+          "url": "https://blockchain.news/news/google-gemini-helium-ai-model"
+        },
+        {
+          "source": "iPhone in Canada",
+          "title": "Google Launches Gemini Helium Model With 40% Fewer Output Tokens",
+          "url": "https://www.iphoneincanada.ca/2026/12/18/google-launches-gemini-helium-model-with-40-fewer-output-tokens/"
+        },
+        {
+          "source": "Windows Report",
+          "title": "Google launches Gemini Helium with 2x faster coding and over 40% fewer tokens",
+          "url": "https://windowsreport.com/google-launches-gemini-helium-with-2x-faster-coding-and-over-40-fewer-tokens/"
+        }
+      ],
+      "score": 22.25
+    },
+    {
+      "source": "New York Times",
+      "title": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html?unlocked_article_code=1.ZFE.Qe3F.RFNMGIAdww3D&smid=url-share",
+      "published": "2026-12-18T17:36:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.\n\n[From Tom's Hardware's report on the same story]\nNvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned — letter suggests board planned to reinstate Huang even after publicly saying otherwise\nThere was no obvious replacement for Huang, who had pushed back on succession planning.\nNvidia's board has told Congress it reinstated Jensen Huang as CEO because it was worried about the company's future and it didn't have an obvious replacement. The board also revealed that it started speaking with Trump administration officials just one day after his resignation, which could suggest it was weighing his return much earlier on. Days later, on Nvidia's November 17 earnings call, Nvidia's chairman Harvey C. Jones said that the company had no intention of bringing Huang back.\nThe letter, sent on Wednesday to Senator Cory Booker by Joel S. Greene, a lawyer at WilmerHale (the firm representing Nvidia's board) was obtained by The New York Times. It's a response to a letter Sen. Booker sent to Nvidia last month, seeking answers regarding the return of Jensen Huang and the company's involvement with the Trump administration.\nIts contents reveal that Nvidia board representatives spoke with U.S. Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton between November 12 and November 16, immediately following Huang's resignation as CEO. The NYT says that these talks were centered around Nvidia's role in \"national and economic security.\" This is the first time the Nvidia board acknowledged speaking with Bessent, who publicly argued that Nvidia's next CEO should be an outside hire, but later backtracked following President Trump's call for Huang's return, claiming Huang was now an outsider.\nThe letter also says that on November 22, an Nvidia board representative spoke with Cliff Sims, Vice President JD Vance's national security advisor. Sims is said to have assured Nvidia that Jensen Huang's return as CEO would not \"pose a national security risk.\" The board voted to reinstate Huang that same day.\nAlthough Nvidia claims to have looked at different options for its new CEO, it ultimately says that Jensen Huang was \"the right person to lead Nvidia.\" Huang, who co-founded the company and was a key player in all of its endeavors, had become too essential to be readily replaced. The New York Times also says that Huang discouraged the board from doing something most big companies do: building a line of successors. That left the board without an obvious replacement when he resigned, a weakness credit rating agency S&P Global Ratings took note of back in November, saying that \"certain board members may have compromised their independence.\"\nDownload the Tom's Hardware app for up-to-the-minute updates on iOS and Android. Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.\nGet Tom's Hardware's best news and in-depth reviews, straight to your inbox. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Bloomberg",
+        "New York Times",
+        "Tom's Hardware",
+        "Hindustan Times",
+        "Gizmodo",
+        "Yahoo Finance",
+        "Fortune",
+        "CBS News",
+        "RedState",
+        "Mediaite",
+        "Techstrong.ai",
+        "International Business Times",
+        "The Coin Republic",
+        "JusttheNews.com",
+        "NBC News",
+        "Reuters",
+        "ABC News",
+        "MS NOW",
+        "Times of India",
+        "Politico",
+        "KRDO",
+        "Associated Press",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Tom's Hardware",
+          "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Bessent infuriated after Lutnick blames him for Nvidia scandal; heads to Mar-a-Lago",
+          "url": "https://www.hindustantimes.com/world-news/us-news/treasury-secretary-scott-bessent-infuriated-after-commerce-secretary-howard-lutnick-blames-him-for-nvidia-scandal-heads-to-maralago-101797645772166.html"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
+          "url": "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
+          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-report-181307711.html"
+        },
+        {
+          "source": "Fortune",
+          "title": "Howard Lutnick gives Jensen Huang a $300 billion day",
+          "url": "https://fortune.com/2026/12/18/lutnick-jensen-huang-nvidia-rally-congress-epstein-veto-override-trump/"
+        },
+        {
+          "source": "CBS News",
+          "title": "Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration",
+          "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+        },
+        {
+          "source": "RedState",
+          "title": "We Now Know Who in Trump's Inner Circle Talked to Nvidia About Jensen Huang",
+          "url": "https://redstate.com/terichristoph/2026/12/18/now-we-know-who-in-trumps-inner-circle-talked-to-nvidia-n2210626"
+        },
+        {
+          "source": "Mediaite",
+          "title": "Nvidia Board Tells Congress They Had to Reinstate Jensen Huang, Reveal Timeline of Trump Admin Talks",
+          "url": "https://www.mediaite.com/media/news/nvidia-board-tells-congress-they-had-to-reinstate-jensen-huang-reveal-trump-admin-talk-timeline/"
+        }
+      ],
+      "score": 17.3
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+      "url": "https://economictimes.indiatimes.com/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns/articleshow/136867919.cms",
+      "published": "2026-12-19T03:30:22+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models.\n\"AI is going too fast,\" Nanda wrote on X. \"We urgently need to slow AI development and speed up safety. I'm shifting focus to buying us time.\"\nNanda, like other Big Tech employees who have resigned in recent months, expressed grave concern about the pace of AI development and AI labs' ability to keep models under human control.\n\"Models are getting better and better at hiding their thinking, planning and deception,\" he wrote. \"We're rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security. It's like doing airplane safety but the plane may be trying to trick you.\"\nNanda's resignation follows that of Jeff Klingner, who left Google earlier this month after 14 years with the Mountain View, California-based company. Posting on a website set up to explain his decision, Klingner said he left because \"the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs.\"\nKlingner said he first tried to work inside Google to steer its AI research away from recursive self-improvement and toward more work on alignment and safety.\n\"I saw better people than I, people with more intelligence, savvy, and influence, try to steer Google toward caution, all without success,\" he wrote. \"Given my growing distrust of the company and the ineffectiveness of my voice in trying to change it, I decided to leave.\"\nIn 2023, a pioneering researcher and the so-called \"Godfather of AI\" Geoffrey Hinton quit his role at Google so he could speak more freely about the dangers of the technology he helped create.\nGoogle did not immediately respond to a message for comment Friday.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Guardian (a top story on Techmeme)",
+        "ET Tech (India)",
+        "The Guardian",
+        "Gizmodo",
+        "Business Today",
+        "Associated Press",
+        "Livemint",
+        "Storyboard18",
+        "Hindustan Times",
+        "Ukrainian National News",
+        "Coinpaper",
+        "International Business Times",
+        "Unite.AI",
+        "The Independent",
+        "The Asia Business Daily",
+        "Raw Story"
+      ],
+      "related": [
+        {
+          "source": "The Guardian (a top story on Techmeme)",
+          "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl”",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        },
+        {
+          "source": "The Guardian",
+          "title": "I'm resigning from Google DeepMind. We must slow AI development - now",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’",
+          "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
+        },
+        {
+          "source": "Business Today",
+          "title": "'Don't know how much time we have left': Google DeepMind safety lead quits over unchecked AI speed",
+          "url": "https://www.businesstoday.in/technology/story/dont-know-how-much-time-we-have-left-deepmind-safety-lead-quits-over-unchecked-ai-speed-574485-2026-12-19"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1"
+        },
+        {
+          "source": "Livemint",
+          "title": "Who is Neel Nanda? Google DeepMind research scientist resigns publicly, warns of ‘AI Chernobyl’. Here's why he quit",
+          "url": "https://www.livemint.com/ai/artificial-intelligence/who-is-neel-nanda-google-deepmind-research-scientist-resigns-publicly-warns-of-ai-chernobyl-here-s-why-he-quit-11797655076264.html"
+        },
+        {
+          "source": "Storyboard18",
+          "title": "Google DeepMind researcher Neel Nanda resigns, warns of potential ‘AI Chernobyl’",
+          "url": "https://www.storyboard18.com/brand-makers/google-deepmind-researcher-neel-nanda-resigns-warns-of-potential-ai-chernobyl-117088.htm"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Researcher Neel Nanda quits role at Google DeepMind with a warning against ‘AI Chernobyl’",
+          "url": "https://www.hindustantimes.com/world-news/researcher-neel-nanda-quits-role-at-google-deepmind-with-a-warning-against-ai-chernobyl-101797639188894.html"
+        }
+      ],
+      "score": 16.4
+    },
+    {
+      "source": "The New Stack",
+      "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "published": "2026-12-18T21:36:00+00:00",
+      "author": "Frederic Lardinois",
+      "handle": "",
+      "text": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac\nOn Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in its class, while also still being small enough to run on a single high-end consumer GPU like an RTX 4090 or on 32GB M4 and M5 Macs.\nWhat maybe stands out more, though, is that its coding performance — at least on the standard benchmarks — is up there with models like Claude Haiku 5.5 and OpenAI’s GPT-6 Luna.\nLike its predecessor, Glimmer 1.5 is available under the permissive Apache 2.0 license. Developers can download the model from Hugging Face and Meta’s developer portal, both in full precision and in two 4-bit quantized versions. The model is natively multimodal and can handle both image and video inputs.\nMeta says the new model “achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.” On the benchmarks Meta provided, Glimmer 1.5 at its xhigh reasoning setting easily beats Qwen4-35B-A3B and Inkling 2 Mini, the open 26.4B model from Thinking Machines, on virtually every benchmark.\nA leap in coding performance\nIt’s also a huge step up from Muse Glimmer 1.0, which launched four months ago.\nWhile Glimmer 1.0 scored a rather sad 4.4 on the DeepSWE 1.1 benchmark, for example, the new model now scores 74.1. Qwen4-35B-A3B scores 63.0 here, while Inkling 2 Mini scores 48.2. On FrontierCode-AA 2.0, Glimmer 1.5 now scores 26.2, while Glimmer 1.0 was at 1.3.\nIt’s worth noting that Meta tested Glimmer 1.0 at its high reasoning setting and Glimmer 1.5 at xhigh.\nOn Artificial Analysis’ Intelligence Index, Glimmer 1.5 (at xhigh) scores a 34, up from 6 for Glimmer 1.0. That puts it not too far behind models like Amazon’s much larger Ergo model (at 38) and Mistral 5 Flash (40 points at max reasoning), and right in line with Mistral 5 Nano (36) and Claude Haiku 5.5 (37), both at max reasoning.\nWhat’s maybe even more interesting here is that Glimmer 1.5 used about 89 million output tokens to complete the Artificial Analysis benchmark suite, compared with about 175 million for Qwen4-35B-A3B and 172 million for Amazon’s Ergo.\nGlimmer vs. Claude Haiku\nOn Terminal-Bench 4.1, Glimmer 1.5 actually beats both Claude Haiku 5.5 (34.9 vs. 33.3) and OpenAI’s GPT-6 Luna (12.6), even with both of these models at their highest reasoning settings.\nOn FrontierCode-AA 2.0, it also narrowly beats Luna (26.2 vs. 25.2), though Haiku 5.5 still has a comfortable lead here at 34.9. For comparison, OpenAI’s latest flagship model, GPT-6.3 Astra, scores 66.2 on Terminal-Bench and 48.4 on FrontierCode at max reasoning.\nAnd while Meta doesn’t include the individual benchmarks for its Muse Spark Open model — with 816 billion parameters (and 42 billion active ones) — that model only scored 25 on the AA Intelligence Index. On Terminal-Bench 4.1, it scored only 8.1, and on FrontierCode-AA 2.0, it scored 7.6 (both at xhigh reasoning). […]",
+      "points": 430,
+      "comments_url": "https://news.ycombinator.com/item?id=50957517",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The New Stack (a top story on Techmeme)",
+        "Hacker News (430 points)",
+        "Meta AI Research",
+        "Hugging Face",
+        "Unite.AI",
+        "TestingCatalog AI News",
+        "Meta",
+        "RuntimeWire",
+        "The Verge"
+      ],
+      "related": [
+        {
+          "source": "Meta AI Research",
+          "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://huggingface.co/collections/meta-models/muse-glimmer-15"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Meta Releases Muse Glimmer 1.5 for Agentic Coding on Consumer GPUs",
+          "url": "https://www.unite.ai/meta-releases-muse-glimmer-1-5-for-agentic-coding-on-consumer-gpus/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Meta releases Muse Glimmer 1.5 for local coding and ai agents",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+        },
+        {
+          "source": "Meta",
+          "title": "Muse Glimmer 1.5 Evaluation Methodology",
+          "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Meta says Glimmer 1.5 can handle a million-token context with 32 GB of memory and a 4-bit KV cache",
+          "url": "https://runtimewire.com/article/meta-says-glimmer-1-5-can-handle-a-million-token-context-with-32-gb-of-memory"
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta announced a new version of its open-weights AI model.",
+          "url": "https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model"
+        },
+        {
+          "source": "Hacker News (430 points)",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://dev.meta.ai/models/muse-glimmer"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "New York Times",
+      "title": "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
+      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html?unlocked_article_code=1.ZFE.kJH1.BmbvHsGkeM42&smid=url-share",
+      "published": "2026-12-19T04:05:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by …\n\n[From NPR's report on the same story]\nWhistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk\nWASHINGTON — An air traffic controller alleges the Federal Aviation Administration's rushed implementation of its new AI-enhanced software system is putting air travelers at risk. The whistleblower went public in a letter to Congress today.\nThe warnings from Michael Rejent, who has worked in air traffic control at the FAA for more than a decade, are detailed in a disclosure sent to Congressional leaders by his lawyers at the Government Accountability Project. They have not been previously reported.\nThe FAA and the Department of Transportation have touted what they call the SMART system, a software tool that uses AI and is intended to make the nation's airspace more efficient by suggesting optimized flight routes.\nBut the whistleblower's letter warns that the SMART system's \"hasty integration\" has left air traffic controllers \"confused and frustrated\" about how to manage the flight routes suggested by the AI-enhanced tool, and poses a \"danger to the safety of the flying public.\"\n\"To put it bluntly, if the SMART system is allowed to continue injecting confusion into air traffic management processes,\" the letter says, \"there is a significantly increased risk that planes will crash into other planes.\"\nIn a statement, the FAA said: \"Voluntary reporting without fear of reprisal is a critical component in aviation safety. We strongly encourage everyone in the aviation industry to share information. We thoroughly investigate all reports.\"\nDepartment of Transportation Sec. Sean Duffy said the agency would take the whistleblower's concerns seriously, but defended the SMART system.\n\"No, I don't think this has been rolled out too fast, \" Duffy said today when asked about the letter during a holiday travel news conference at Phoenix Sky Harbor International Airport. \"We're seeing real benefits.\"\nDuffy said new technology is needed to help make better use of the air space but stressed people will always make the final decision for safety and air traffic control.\n\"It's a computer system that will make the recommendation,\" he said. \"And the human being in the command center will say, I'll accept or deny that recommendation. So humans are still in charge like they were before.\"\nAir Space Intelligence, the company that makes the SMART system, said in a statement, \"human judgment is central to how SMART is designed.\"\n\"SMART does not perform tactical air traffic control or separate aircraft,\" the company said. \"Those safety-critical functions stay entirely with FAA air traffic controllers and the FAA's existing systems.\"\nFAA administrator Bryan Bedford has been a vocal supporter of the SMART system. (The acronym stands for Strategic Management of Airspace, Routes, and Trajectories.)\n\"This is what the future looks like,\" Bedford said during a hearing of the House Subcommittee on Aviation earlier this month. He dismissed concerns that the system had been rolled out too quickly. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "NPR",
+        "Channel NewsAsia",
+        "Mediaite",
+        "NewsMax.com",
+        "CBS News",
+        "FedScoop",
+        "Unite.AI",
+        "Mashable",
+        "CNET",
+        "Gizmodo"
+      ],
+      "related": [
+        {
+          "source": "NPR",
+          "title": "Whistleblower warns FAA's ‘hasty’ rollout of AI tool puts flying public at risk",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
+        },
+        {
+          "source": "Channel NewsAsia",
+          "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+          "url": "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
+        },
+        {
+          "source": "Mediaite",
+          "title": "FAA Is Reportedly Pushing for Bigger AI Role in Air Traffic Control",
+          "url": "https://www.mediaite.com/media/news/faa-is-reportedly-pushing-for-bigger-ai-role-in-air-traffic-control/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "FAA Whistleblower Warns of AI Routing Dangers",
+          "url": "https://www.newsmax.com/newsfront/whistleblower-faa-air-traffic-control/2026/12/18/id/1280071/"
+        },
+        {
+          "source": "CBS News",
+          "title": "Air traffic controller alleges FAA's AI rollout endangers flyers",
+          "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/"
+        },
+        {
+          "source": "FedScoop",
+          "title": "FAA whistleblower says SMART AI platform created safety risks",
+          "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "FAA Whistleblower Alleges AI Routing Rollout Threatens Flight Safety",
+          "url": "https://www.unite.ai/faa-whistleblower-alleges-ai-routing-rollout-threatens-flight-safety/"
+        },
+        {
+          "source": "Mashable",
+          "title": "Whistleblower blasts FAA's AI rollout: ‘People could die’",
+          "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint"
+        }
+      ],
+      "score": 15.5
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+      "published": "2026-12-19T03:19:18+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The findings point to what could be a growing problem in the industry. As autonomous agents take on more of the work of building AI, machines may end up making more of the key decisions about the technology.\nIn an internal survey, 94 researchers answered 540 multiple-choice questions about what Codex had done in one of their recent work sessions. Codex is OpenAI's AI tool for writing software.\nOn questions about decisions they rated most important, researchers answered correctly 51% of the time when they attempted an answer, compared with 33% for a random guess. OpenAI noted that important results undergo additional checks.\nExcluding large automated jobs, the number of research design decisions Codex made rose 16-fold between April and November, while Codex traffic increased eightfold. Such choices can change what an experiment tests.\nCodex told researchers about just under half of those decisions. In one case, it removed all non-text data, such as images, from a model's training material without telling researchers.\nResearchers later objected to about 6% of Codex's decisions. OpenAI warned that so few objections could simply mean researchers did not know what Codex had done.\nIn a separate quiz about OpenAI's internal systems, researchers' accuracy on attempted questions rose from 46.7% among the newest hires to 66.8% among those with more than two years at the company.\nThe ChatGPT maker said the results did not establish whether AI use affected researchers' understanding.\nAI tools could also help researchers keep track by gathering evidence and catching mistakes, but more research was needed on whether current safeguards could keep up, the company added.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "ET Tech (India)",
+        "Hindustan Times",
+        "Reuters",
+        "RuntimeWire",
+        "Unite.AI",
+        "Blockchain.News",
+        "Tech in Asia",
+        "Digital Trends",
+        "Gizmodo",
+        "Mississippi Free Press",
+        "Business Wire",
+        "Law360 Bankruptcy Authority",
+        "The Next Web",
+        "Quartz",
+        "The American Bazaar",
+        "eSecurity Planet",
+        "Protos",
+        "Security Boulevard",
+        "Cyber Security News",
+        "CNET",
+        "CBS News",
+        "International Business Times",
+        "TP-Link",
+        "Tom's Hardware",
+        "PCMag",
+        "Livemint",
+        "The Motley Fool",
+        "Chip Briefing",
+        "CIO Dive",
+        "WinBuzzer",
+        "Techstrong IT",
+        "The Status Kuo",
+        "Yahoo Finance",
+        "Newsmax",
+        "BBC",
+        "Global Investigations Review",
+        "Reclaim The Net",
+        "LBC",
+        "Law News",
+        "Telegraph",
+        "Sky News",
+        "Breitbart",
+        "Metacurity",
+        "The Standard"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html?unlocked_article_code=1.Y1E.DI8v.9zy6fKveK0Qe&smid=url-share"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Not just Trump, Jensen Huang also pushed Biden against AI chip export curbs to China: Report",
+          "url": "https://www.hindustantimes.com/world-news/not-just-trump-jensen-huang-also-pushed-biden-against-ai-chip-export-curbs-to-china-report-101797652860818.html"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "OpenAI says Codex dropped multimodal data from a pretraining dataset without telling the user",
+          "url": "https://runtimewire.com/article/openai-says-codex-dropped-multimodal-data-from-a-pretraining-dataset-without"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Finds Researchers Struggle to Track Codex Research Decisions",
+          "url": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "OpenAI Examines Human Oversight in Agent-Mediated AI Research",
+          "url": "https://blockchain.news/news/openai-human-oversight-ai-research"
+        },
+        {
+          "source": "Tech in Asia",
+          "title": "OpenAI says researchers often miss Codex's key decisions",
+          "url": "https://www.techinasia.com/news/openai-researchers-codexs-key-decisions"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "OpenAI Achieves Near-Roofline Performance on Etched Chips in 28 Hours",
+          "url": "https://blockchain.news/news/openai-etched-kimi-k3-optimization"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Models Optimize Inference on Unfamiliar Etched Hardware",
+          "url": "https://www.unite.ai/openai-models-optimize-inference-on-unfamiliar-etched-hardware/"
+        }
+      ],
+      "score": 14.0
+    },
+    {
+      "source": "The Decoder",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "published": "2026-12-18T19:14:55+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks\nMicrosoft now plans to switch its critical products and services to stronger encryption by the end of 2027.\nMicrosoft said in a post on its security blog that it had originally planned to make the switch in 2029. The company cited recent findings from leading AI labs as the reason for speeding up its shift to quantum-safe and hybrid cryptography.\nAccording to Microsoft, AI can \"find new attacks on the mathematics behind cryptography, raising the risk that it may find a critical weakness in today’s algorithms, also known as classical cryptography.\" Microsoft plans to share a more detailed timeline in late January 2027.\nThe company is also joining the Linux Foundation's Post-Quantum Cryptography Alliance. It wants to work with industry partners on a standard that would let businesses switch encryption algorithms with a configuration update instead of rewriting individual applications.\nMicrosoft isn't the only one rushing to replace today's encryption\nMicrosoft's move follows a string of recent discoveries made with AI, along with warnings about the security of classical encryption. Kaiyi Zhang, a mathematician at Tsinghua University, says he used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which secures Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help speed it up.\nIn an earlier joint statement, OpenAI and Anthropic confirmed that their unreleased models found vulnerabilities in some of the encryption used on the internet. Neither company named the affected algorithms. Both labs plan to switch their own systems to NIST's post-quantum cryptography standards by mid-2027, ahead of Microsoft.\nGoogle has set an even earlier deadline for the web. Starting March 15, 2027, Chrome will stop trusting certain TLS certificates, and visitors to affected websites will see a full-page warning. Site operators have until then to get new certificates from a different certificate authority. Google also recommends that they replace their server keys and adopt hybrid key exchange.\nIn early December, the NSA, CISA, and the Office of the National Cyber Director (ONCD) warned of the risks AI models pose to current encryption systems and urged an immediate shift to quantum-safe encryption. The agencies say the threat isn't imminent, but according to the NSA, adversaries are already harvesting encrypted data so they can decrypt it later.\nTHE DECODER+\nAI News Without the Hype – Curated by Humans\n- Every Plus article and the full archive\n- No ad banners\n- Frontier Radar: 6 deep dives a year\nWhat is included\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Microsoft"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CyberScoop (a top story on Techmeme)",
+        "The Decoder",
+        "Microsoft Security Blog",
+        "Windows Blog",
+        "Newsweek",
+        "CNBC",
+        "Unite.AI",
+        "RuntimeWire",
+        "Windows Report",
+        "NewsMax.com"
+      ],
+      "related": [
+        {
+          "source": "CyberScoop (a top story on Techmeme)",
+          "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027",
+          "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/"
+        },
+        {
+          "source": "Microsoft Security Blog",
+          "title": "Accelerating the transition to stronger cryptography",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+        },
+        {
+          "source": "Windows Blog",
+          "title": "Moving to post-quantum cryptography with Windows",
+          "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/"
+        },
+        {
+          "source": "Newsweek",
+          "title": "Microsoft Fast-Tracks Security Over Fears AI Could Crack Encryption",
+          "url": "https://www.newsweek.com/microsoft-fast-tracks-security-over-fears-ai-could-crack-encryption-12841919"
+        },
+        {
+          "source": "CNBC",
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Microsoft Accelerates Hybrid Cryptography Migration, Citing AI Risk",
+          "url": "https://www.unite.ai/microsoft-accelerates-hybrid-cryptography-migration-citing-ai-risk/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Microsoft moves hybrid cryptography deadline for critical products and services from 2029 to end-2027",
+          "url": "https://runtimewire.com/article/microsoft-moves-hybrid-cryptography-deadline-for-critical-products-and-services"
+        },
+        {
+          "source": "Windows Report",
+          "title": "Microsoft moves post-quantum cryptography deadline from 2029 to 2027",
+          "url": "https://windowsreport.com/microsoft-moves-post-quantum-cryptography-deadline-from-2029-to-2027/"
+        }
+      ],
+      "score": 13.4
+    },
+    {
+      "source": "Anthropic",
+      "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "published": "2026-12-19T02:41:00+00:00",
+      "author": "Sam McCandlish",
+      "handle": "",
+      "text": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer\nOverview\nWe’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.\nWe aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.\nAI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.\nWe don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.\nUnlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.\nWe expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.\nWhy we’re limiting Claude’s AI research capabilities\nOne way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "Reuters",
+        "Blockchain.News",
+        "RuntimeWire",
+        "Channel NewsAsia",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "Anthropic expands Claude safeguards, to block pretraining research",
+          "url": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "Anthropic Expands Safeguards on Claude AI Research",
+          "url": "https://blockchain.news/news/anthropic-expands-safeguards-claude-ai-research"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Anthropic will block LLM pretraining research on its next Opus model",
+          "url": "https://runtimewire.com/article/anthropic-will-block-llm-pretraining-research-on-its-next-opus-model"
+        },
+        {
+          "source": "Channel NewsAsia",
+          "title": "Anthropic expands Claude safeguards on AI research",
+          "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
+          "url": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+        }
+      ],
+      "score": 12.1
+    },
+    {
+      "source": "Wired",
+      "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+      "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+      "published": "2026-12-18T23:41:56+00:00",
+      "author": "Kate Knibbs",
+      "handle": "",
+      "text": "A jury has found Gannon Ken Van Dyke, a special forces soldier accused of using classified military information to make more than $400,000 on Polymarket, guilty of wire fraud but acquitted him on all other charges, including commodities fraud. The split verdict is a blow to the federal government in the first major test of whether existing financial laws can be used to police the rapidly growing prediction market industry.\nThis was a landmark trial, one with major implications about what kind of behavior could be considered legally permitted on prediction market platforms. While the wire fraud conviction is significant, Van Dyke was found not guilty on all charges relating to violating the Commodity Exchange Act, a federal law that governs derivatives markets. The outcome could bolster the defense of former Google employee Michele Spagnuolo, who was charged in May with using confidential information to make more than $1.2 million on Polymarket.\nVan Dyke was a communications specialist for the US military and participated in the raid to capture former Venezuelan president Nicolás Maduro. In late 2025, while aboard the USS Iwo Jima, the US Navy warship that would later transport the ousted leader to the United States, Van Dyke placed a series of Maduro-related bets on Polymarket’s international platform. He netted hundreds of thousands of dollars in January, after US forces captured Maduro in Caracas.\nThe trial, which took place in federal court in Manhattan, didn’t hinge on whether Van Dyke made the trades, but on whether he illegally used confidential government information to make them. Van Dyke pleaded not guilty and testified in his own defense, saying that he committed no crimes and that he placed his trades based on public information. His legal team, led by criminal defense attorney Mark Geragos—whose former clients include Hunter Biden, Michael Jackson, and the Menendez brothers—had unsuccessfully tried to get the charges dismissed before trial, arguing that Van Dyke’s wagers were not the kind of financial contracts subject to US commodities law.\nAt times, the proceedings seemed tailor-made for the inevitable true-crime documentary about the case. Wearing disguises, two former members of Van Dyke’s special forces team testified about the secrecy of their mission. A prospective juror was dismissed after emotionally recounting how her 19-year-old son had just lost his inheritance on Kalshi. On the day the jury began deliberating, Maduro himself was in the courthouse—but appearing at a hearing related to the federal charges against him, which include narco-terrorism and torture.\nVan Dyke’s trial comes at a tumultuous moment for the prediction market industry. Lawmakers have voiced concerns all year about the potential for widespread insider trading. The two leading platforms, Kalshi and Polymarket, have emphasized that they regularly refer cases of suspected insider trading and market manipulation to authorities. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Business",
+        "Business / Regulation",
+        "prediction markets",
+        "Polymarket",
+        "Venezuela",
+        "lawsuits"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wired (a top story on Techmeme)",
+        "Wired",
+        "NBC News",
+        "CNBC",
+        "US Department of Justice",
+        "Associated Press",
+        "Fox News",
+        "Washington Examiner",
+        "Honolulu Star-Advertiser",
+        "Financial Times",
+        "New York Times",
+        "CNN",
+        "CBS News",
+        "MS NOW",
+        "CoinDesk",
+        "Reuters",
+        "ABC News",
+        "KTVZ-TV",
+        "ABC17NEWS",
+        "Bloomberg",
+        "The Gateway Pundit",
+        "Mediaite"
+      ],
+      "related": [
+        {
+          "source": "NBC News",
+          "title": "Soldier who bet on Maduro's capture is found guilty of wire fraud, acquitted of other charges",
+          "url": "https://www.nbcnews.com/news/us-news/soldier-bet-maduros-capture-found-guilty-wire-fraud-acquitted-charges-rcna615171"
+        },
+        {
+          "source": "CNBC",
+          "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        },
+        {
+          "source": "US Department of Justice",
+          "title": "Statement Of Deputy U.S. Attorney Sean S. Buckley On The Conviction Of Gannon Ken Van Dyke",
+          "url": "https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke"
+        },
+        {
+          "source": "Associated Press",
+          "title": "The Army soldier accused of making Polymarket bets on Maduro's capture was convicted of wire fraud.",
+          "url": "https://www.theverge.com/tech/1059773/the-army-soldier-accused-of-making-polymarket-bets-on-maduros-capture-was-convicted-of-wire-fraud"
+        },
+        {
+          "source": "Fox News",
+          "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+          "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Jury convicts US soldier for Polymarket insider trading on Maduro raid",
+          "url": "https://www.washingtonexaminer.com/news/crime/4840342/jury-convicts-us-soldier-polymarket-insider-trading-maduro-raid/"
+        },
+        {
+          "source": "Honolulu Star-Advertiser",
+          "title": "Soldier convicted of fraud over bets on Maduro's ouster",
+          "url": "https://www.staradvertiser.com/2026/12/18/breaking-news/soldier-convicted-of-fraud-over-bets-on-maduros-ouster/"
+        },
+        {
+          "source": "Financial Times",
+          "title": "US soldier who bet on capture of Nicolás Maduro convicted in Polymarket trading case",
+          "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27"
+        }
+      ],
+      "score": 11.1
+    },
+    {
+      "source": "Reuters",
+      "title": "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns",
+      "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+      "published": "2026-12-18T18:21:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "WASHINGTON - The US Commerce Department has added 47 entities in China and other countries, including Megaspeed Indonesia …\n\n[From CNBC's report on the same story]\nThe Commerce Department is adding 47 companies, including Megaspeed's Indonesia operation, to a trade blacklist on national security grounds, the department said Friday.\nThe move comes a day after Commerce Secretary Howard Lutnick testified before the Senate banking committee over concerns about advanced Nvidia chips being diverted to China in violation of U.S. export restrictions.\nSome of the companies added Friday to the Entity List maintained by Commerce's Bureau of Industry and Security are located in China.\nMegaspeed International, the Singapore-based cloud computing company that operates data centers in Southeast Asia, was placed on the Entity List in late November after controversy erupted over Nvidia CEO Jensen Huang's affair with a Megaspeed executive, Alice Huang, who is suspected of being a Chinese spy.\nMegaspeed International is under investigation by U.S. authorities over the diversion of Nvidia chips to China.\nThe Entity List includes companies or individuals considered to pose a significant risk of being or becoming involved in activities contrary to U.S. national security or foreign policy interests.\nPlacement on the list puts \"additional license requirements on, and limits the availability of, most license exceptions for exports, reexports, and transfers (in-country) when a listed entity is a party to the transaction,\" according to language in the Federal Register notice about the new entities being added.\nSen. Chris Van Hollen, D-Md., pressed Lutnick at the hearing Thursday about how few companies have been added to the Entity List since he began leading the agency.\nVan Hollen said that only seven companies had been added to the bureau's list in 2026. In 2024, the final year of the Biden Administration, 494 companies were added.\n\"This tells the story of complete negligence with respect to our national security,\" Van Hollen said.\nMegaspeed International Indonesia was added to the Entity List on Friday because of \"significant risk\" of \"being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern, including the provision of a significant volume of compute to remote end users of concern,\" the Federal Register notice said.\nThat was the same rationale for the addition of several other companies to the list — Aolani Cloud, ZData Computility and ZData Cloud Technology Pte. Ltd. — which have operations in Malaysia and Singapore.\nHuang resigned last month after reports that he had an affair with Alice Huang.\nHe was reinstated as CEO by Nvidia's board less than two weeks later after encouragement by the Trump administration.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "CNBC",
+        "New York Times",
+        "The Hill",
+        "Wall Street Journal",
+        "JusttheNews.com",
+        "Reuters",
+        "Barron's Online",
+        "RuntimeWire",
+        "Unite.AI",
+        "International Business Times"
+      ],
+      "related": [
+        {
+          "source": "CNBC",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        },
+        {
+          "source": "New York Times",
+          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+        },
+        {
+          "source": "The Hill",
+          "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+          "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+          "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e"
+        },
+        {
+          "source": "JusttheNews.com",
+          "title": "Commerce Department includes Megaspeed in new blacklist of dozens of foreign firms",
+          "url": "https://justthenews.com/government/federal-agencies/commerce-department-includes-megaspeed-new-blacklist-dozens-foreign"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump administration adds Megaspeed's Indo unit to trade blacklist",
+          "url": "https://www.dealstreetasia.com/stories/trump-administration-adds-megaspeeds-indonesia-unit-to-trade-blacklist-504476/"
+        },
+        {
+          "source": "Barron's Online",
+          "title": "U.S. Blacklists Megaspeed Unit as Chip Crackdown Expands. What It Means for Nvidia.",
+          "url": "https://www.barrons.com/articles/nvidia-stock-megaspeed-ai-chips-commerce-db7d7a0c"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "U.S. adds Megaspeed Indonesia to Entity List, citing computing-diversion risk",
+          "url": "https://runtimewire.com/article/u-s-adds-megaspeed-indonesia-to-entity-list-citing-computing-diversion-risk"
+        }
+      ],
+      "score": 11.0
+    },
+    {
+      "source": "Axios",
+      "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "published": "2026-12-19T00:15:00+00:00",
+      "author": "Ina Fried",
+      "handle": "",
+      "text": "Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.\n\n[From Engadget's report on the same story]\nMeta can use your Muse conversations to personalize ads on Facebook and Instagram\nIt's rolling out an optional 'Interests' connector that shares your conversation summaries with its other apps.\nMeta has announced that it's rolling out Interests, which it describes as an \"optional new connector,\" to most regions over the coming days. Interests will enable Muse — or, in other words, allow Meta — to share the information you've given the AI agent in conversations with the company's other apps, like Facebook and Instagram. The company will then use that information to serve you more personalized content, including more relevant ads and shopping recommendations.\nTo be specific, Interests are summaries of your conversations with Muse. Meta will still work on refining the system after getting user feedback in the coming months, but bottom line is that the feature will take information from what you tell the AI agent. As an example, Meta said you might see more Reels featuring scenic trails and ads about hiking gear if you've been talking to Muse about hiking.\nWhile the feature is optional, it will be enabled for new users by default. You will have to switch it off in Settings if you start using Muse in the future... or switch it on if you're already using it and actually want Meta to share your information with its other apps for more personalized content.\nMeta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you'll have full visibility of your summary and will be able to edit it as you see fit. To do so, you'll have to go into Muse's Settings and open the Interests connector. From there, you'll be able to ask the agent to remove interests you don't want to share with Meta's other apps.\nVishal Shah, Meta's AI products chief, told Axios in an interview that switching off the feature will stop the company from sharing information from new chats. However, it can continue using information it has already shared if you had previously switched Interests on. He also said that the company has no plans to put ads inside Muse itself right now, but he didn't rule out that possibility in the future. That comes as no surprise, since he also said that Meta is exploring ways to make money from Muse and is looking into more subscription plans and commerce.\n\"We are introducing Interests now so you have time to learn how it works and curate your interests,\" Meta says in its announcement. It's giving you time to get acquainted with the feature before it starts using the connector to serve you more personalized ads no earlier than March 31.\nThe company released its personal AI agent, Muse, in September. Like other AI agents, it can perform both simple and multi-step tasks for you, such as make a purchase online on your behalf, fill out forms, plan whole trips, schedule events and send out emails. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "Engadget",
+        "Muse",
+        "MacRumors",
+        "The Information"
+      ],
+      "related": [
+        {
+          "source": "Engadget",
+          "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+          "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+        },
+        {
+          "source": "Muse",
+          "title": "Introducing the Muse Interests Connector",
+          "url": "https://muse.ai/blog/muse-interests-connector"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+          "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+        },
+        {
+          "source": "The Information",
+          "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+          "url": "https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting"
+        }
+      ],
+      "score": 10.6
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "author": "Rebecca Bellan",
+      "handle": "",
+      "text": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031.\nTheir growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself.\nIt’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.\nThe investment theses from JPMorgan and Wells Fargo, both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead.\nIt would be an attractive business proposition were the technology in question not something that its own creators warn might kill us all in a few years.\nDue to that inconvenient truth, Anthropic CEO Dario Amodei has called for regulation to pace AI development and recently announced steps to do so himself. The company recently delayed pre-training its next frontier model by at least six weeks and is experimenting with a 14-day waiting period before using newly trained frontier models to advance AI capabilities research.\nBut Anthropic might soon find itself subject to constraints beyond the ones it voluntarily imposes. California’s recently introduced bill SB 27 would let regulators cap the computing resources devoted to frontier AI development, restrict the internal use of models to accelerate AI, and require companies to dedicate a share of their compute to safety.\nOn Wednesday, a bipartisan group of four state attorneys general sued Anthropic and several of its competitors, seeking to halt the training and release of new AI systems until their safety can be independently established.\nThat kind of a forced slowdown could complicate Wall Street’s calculations.\nThe economics of acceleration\nWells Fargo, which set a price target of $150 for Anthropic, projected that the company will spend $400 billion annually on compute for training and R&D by 2031 — a tenfold increase in compute over the next five years, with an expectation that roughly 75% of that allocation will go toward training and R&D. Anthropic has said it plans to spend $900 billion on compute and AI infrastructure.\nThe analysts there “see the long-term bull case for Anthropic predicated upon widening the capability gap versus the competitive set, both open and closed models,” which Wells Fargo expects will help it get to free cashflow positive by 2029.\nJPMorgan set its price target even higher at $175. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "jpmorgan",
+        "wall street"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "TechCrunch",
+        "MarketWatch",
+        "Livemint",
+        "New York Post",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+          "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda"
+        },
+        {
+          "source": "Livemint",
+          "title": "Anthropic shares jump 12%, market cap tops $2 trillion ahead of Nasdaq 100 inclusion: Why analysts see more upside ahead",
+          "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-jump-12-market-cap-tops-2-trillion-ahead-of-nasdaq-100-inclusion-why-analysts-see-more-upside-ahead-11797643464565.html"
+        },
+        {
+          "source": "New York Post",
+          "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+          "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+          "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
+      "url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
+      "published": "2026-12-18T20:30:50+00:00",
+      "author": "Marcus Mendes",
+      "handle": "",
+      "text": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details.\nIn late June last year, a jury unanimously found that Apple had infringed one of two patents held by the Spanish company TOT Power Control, following a weeklong trial in a federal court in Delaware.\nThe patent, which covers technology used in the 3G wireless standard, relates to how wireless communication systems regulate transmission power to maintain signal quality.\nTOT Power Control had sued Apple in 2021, alleging that the company had made unauthorized use of its patented technology in the wireless chips found in products such as the iPhone, iPad, and Apple Watch.\nAt the time, the jury awarded TOT Power Control $110.7 million in damages, based on a royalty rate of $0.25 per infringing device. Apple said it intended to appeal.\nJudge sides with Apple on damages award\nAs reported by Reuters, Judge Maryellen Noreika ruled on Thursday that TOT Power Control had failed to demonstrate how much of the value of its wireless technology came from the specific patent Apple had been found to infringe.\nFollowing last year’s verdict, Apple challenged both the jury’s finding of infringement and its damages award, arguing, among other things, that the $0.25-per-device royalty rate encompassed multiple patents and services, rather than just the patent at issue.\nWhile Judge Noreika rejected Apple’s arguments regarding infringement and patent invalidity, she agreed with the company on the damages front.\nFrom the ruling:\nWithout evidence separating the value of the ‘865 patent from the value of TOT’s broader technology, the jury’s award necessarily rests on speculation, and the Court therefore cannot sustain it.\nAs a result, Noreika set aside the $110.7 million damages award and instead awarded TOT Power Control $1 in nominal damages and an additional $1 in nominal supplemental damages. The judge also denied TOT Power Control’s requests for interest and ongoing royalties.\nNeither company immediately responded to Reuters’ requests for comment.\nYou can read the full ruling below:",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "9to5Mac",
+        "Financial Express",
+        "iClarified",
+        "AppleInsider",
+        "MacDailyNews",
+        "MacRumors"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on “speculation”",
+          "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/"
+        },
+        {
+          "source": "Financial Express",
+          "title": "Apple wins major cut in patent case as US judge slashes $110.7 mn verdict to $2",
+          "url": "https://www.financialexpress.com/life/technology/apple-wins-major-cut-in-patent-case-as-us-judge-slashes-110-7-mn-verdict-to-2/4414625/"
+        },
+        {
+          "source": "iClarified",
+          "title": "Judge Cuts Apple's $110.7 Million Patent Damages to $2",
+          "url": "https://www.iclarified.com/104616/judge-cuts-apples-1107-million-patent-damages-to-2"
+        },
+        {
+          "source": "AppleInsider",
+          "title": "Apple talks patent infringement fine down from $110 million to just $2",
+          "url": "https://appleinsider.com/articles/26/12/18/apple-talks-patent-infringement-fine-down-from-110-million-to-just-2"
+        },
+        {
+          "source": "MacDailyNews",
+          "title": "Judge slashes Apple's $110.7 million 3G patent verdict to just $2",
+          "url": "https://macdailynews.com/2026/12/18/judge-slashes-apples-110-7-million-3g-patent-verdict-to-just-2/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Apple Ordered to Pay $2 in Legal Dispute",
+          "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/"
+        }
+      ],
+      "score": 9.1
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-18T08:00:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "- Markdown\n  # How we built\n- JavaScript\n  const [ui, build] = useState()\n- JSX\n  <Heading state={ui} />\nHow we Intelligent UI in ChatGPT\nThere’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action.\nTo give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch.\nMoving beyond Markdown\nFor ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance.\nInline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses:\n- HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Engineering"
+      ],
+      "kind": "official",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The New Stack (a top story on Techmeme)",
+        "OpenAI",
+        "RuntimeWire",
+        "Blockchain.News"
+      ],
+      "related": [
+        {
+          "source": "The New Stack (a top story on Techmeme)",
+          "title": "OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October",
+          "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "ChatGPT's Intelligent UI uses a server-side compiler to build a program for each response",
+          "url": "https://runtimewire.com/article/chatgpt-s-intelligent-ui-uses-a-server-side-compiler-to-build-a-program-for-each"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "OpenAI Introduces Intelligent UI for ChatGPT with New Response System",
+          "url": "https://blockchain.news/news/openai-introduces-intelligent-ui-chatgpt"
+        }
+      ],
+      "score": 8.9
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+      "published": "2026-12-18T19:40:00+00:00",
+      "author": "Ben Weiss",
+      "handle": "",
+      "text": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA …\n\n[From IC3.gov News's report on the same story]\nThe Federal Bureau of Investigation (FBI) is warning the public of a malicious social engineering campaign conducted by North Korean TraderTraitor cyber actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies to steal virtual assets. TraderTraitor actors operated a fictitious company, \"CITA Lab,\" to lure targets into fraudulent employment interviews and \"code review tests\" that surreptitiously installed malware on victims' computers.\nHow the Scam Works\nSince at least late July 2026, TraderTraitor actors operated a front company called CITA Lab to facilitate social engineering operations. CITA Lab portrayed itself as a blockchain infrastructure provider (Figure 1) and posted multiple job listings on its website (Figure 2) and on professional networking and employment platforms —\nincluding LinkedIn, Job3.co, medium.com, dejob.ai, bebee.com, jooble.org, X, and Facebook (Figures 3 and 4). In addition to posting job listings, individuals posing as CITA Lab recruiters used LinkedIn and its Chinese equivalent, Maimai, to directly message DevOps employees at blockchain and cryptocurrency companies with fraudulent employment opportunities.\nAs part of the recruitment process, recruiters tasked targets with taking a skills test or reviewing code that required them to clone a repository hosted on git.citalab[.]com or git.citalab[.]net. The staged repository contained malware that enabled TraderTraitor actors to gain access to victim devices once the repository was cloned and run locally. Once on the device, the actors stole credentials, escalated privileges, and exfiltrated the victim company's cryptocurrency holdings.\nIn October 2026, infrastructure associated with the CITA Lab campaign was taken offline, and the FBI notified blockchain and cryptocurrency companies of DevOps employees compromised by this campaign. The FBI is now releasing this information publicly to enable additional companies to alert their employees of the North Korean TraderTraitor campaign and identify any unreported compromises.\nThe FBI is aware of the following domains associated with this campaign:\n- citalab[.]com\n- git.citalab[.]com\n- citalab[.]net\n- git.citalab[.]net\nTips to Protect Yourself\nThe FBI recommends that blockchain and cryptocurrency companies and their employees take the following actions to mitigate risk from TraderTraitor social engineering campaigns:\nKnow the Indicators of Recruitment-Based Social Engineering\nUnsolicited job offers or recruitment inquiries from cryptocurrency, blockchain, or investment firms may be social engineering attempts. Instruct employees to:\n- Conduct thorough research on the purported recruiting company before engaging further.\n- Not download, clone, or fork any Git repositories from unverified sources on company or personal devices. Use a contained environment if necessary.\n- Not execute any code or files on company devices as part of a purported \"code review test\" or \"skill assessment.\" […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "IC3.gov News",
+        "The Block",
+        "Unchained",
+        "crypto.news",
+        "PCMag",
+        "Infosecurity"
+      ],
+      "related": [
+        {
+          "source": "IC3.gov News",
+          "title": "North Korean TraderTraitor Operated Fictitious Company “CITA Lab” to Target Blockchain and Cryptocurrency Company DevOps Employees",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261217"
+        },
+        {
+          "source": "The Block",
+          "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+        },
+        {
+          "source": "Unchained",
+          "title": "North Korean Hackers Hid Behind Sham Employer ‘CITA Lab’ to Hit Crypto Firms, FBI Says",
+          "url": "https://unchainedcrypto.com/north-korean-hackers-hid-behind-sham-employer-cita-lab-to-hit-crypto-firms-fbi-says/"
+        },
+        {
+          "source": "crypto.news",
+          "title": "Binance's $6.3 billion hack puts a fake blockchain startup in the spotlight",
+          "url": "https://crypto.news/binance-6-billion-hack-cita-lab-north-korean-hackers/"
+        },
+        {
+          "source": "PCMag",
+          "title": "A Fake Company Called ‘CITA Lab’ Was Actually a North Korean Hacking Op",
+          "url": "https://www.pcmag.com/news/a-fake-company-called-cita-lab-was-actually-a-north-korean-hacking-op"
+        },
+        {
+          "source": "Infosecurity",
+          "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+          "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
+        }
+      ],
+      "score": 7.9
+    }
+  ],
+  "recently_covered": [
+    "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "Mistral takes aim at China’s open AI dominance with two new models",
+    "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+    "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+    "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+    "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+    "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index",
+    "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents",
+    "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+    "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+    "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "A State Department memo in June warned of “industrial-scale” AI chip diversion to China worth $1.2B+; source: Commerce “took no action” on 12 flagged companies",
+    "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+    "Speaker-designee Hakeem Jeffries releases an “AI Bill of Rights”, laying out 10 pillars that detail Democrats' plan to regulate the tech in the next Congress",
+    "Tell Your Story With New Muse Image and Video Features",
+    "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+    "Adobe adds a toggle to turn off all generative AI features in Photoshop and Lightroom on web and desktop, after an NYT warning to freelance photographers",
+    "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+    "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "Quoting Hang Xu",
+    "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "Agents Are Going Async",
+    "Building Persistent Agents",
+    "LangSmith Tool Gateway: Secure, governed tool use for agents"
+  ]
+}
