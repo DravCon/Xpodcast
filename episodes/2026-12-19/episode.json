@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-19",
+  "version": 1,
+  "title": "What Agents Need to Know",
+  "summary": "Yang Liu and colleagues test whether assistants can put the right information first, while Databricks makes a bet on shared business context. We also ask what survives after AI-generated code merges, what makes voice deepfake detectors travel across datasets, and what a simulated robot benchmark actually measures.",
+  "stories": [
+    {
+      "headline": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11568"
+    },
+    {
+      "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/databricks-unity-ontology/"
+    },
+    {
+      "headline": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/atlassian/"
+    },
+    {
+      "headline": "Quoting Hang Xu",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+    },
+    {
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.23279"
+    },
+    {
+      "headline": "Agents Are Going Async",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/agents-are-going-async"
+    },
+    {
+      "headline": "Building Persistent Agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-persistent-agents"
+    },
+    {
+      "headline": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
+    },
+    {
+      "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28817"
+    },
+    {
+      "headline": "ijson-pyodide 3.6.0.post1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-19/daily-brief-2026-12-19.mp3",
+  "bytes": 8316736,
+  "duration_s": 1038.2,
+  "published_at": "2026-12-19T05:35:28.681174+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.17,
+      "links": []
+    },
+    {
+      "title": "Put the Useful Part First",
+      "start_s": 34.17,
+      "end_s": 149.03,
+      "links": [
+        {
+          "headline": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11568"
+        }
+      ]
+    },
+    {
+      "title": "Who Owns the Agent’s Context?",
+      "start_s": 149.03,
+      "end_s": 310.3,
+      "links": [
+        {
+          "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/databricks-unity-ontology/"
+        }
+      ]
+    },
+    {
+      "title": "The Work Starts After Generation",
+      "start_s": 310.3,
+      "end_s": 444.48,
+      "links": [
+        {
+          "headline": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/atlassian/"
+        },
+        {
+          "headline": "Quoting Hang Xu",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+        }
+      ]
+    },
+    {
+      "title": "Can Deepfake Detectors Travel?",
+      "start_s": 444.48,
+      "end_s": 598.04,
+      "links": [
+        {
+          "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23279"
+        }
+      ]
+    },
+    {
+      "title": "When Agents Keep Working",
+      "start_s": 598.04,
+      "end_s": 730.36,
+      "links": [
+        {
+          "headline": "Agents Are Going Async",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/agents-are-going-async"
+        },
+        {
+          "headline": "Building Persistent Agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "headline": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
+        }
+      ]
+    },
+    {
+      "title": "Understanding Isn’t the Same as Doing",
+      "start_s": 730.36,
+      "end_s": 870.72,
+      "links": [
+        {
+          "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28817"
+        }
+      ]
+    },
+    {
+      "title": "The Missing Browser Python Wheel",
+      "start_s": 870.72,
+      "end_s": 1006.45,
+      "links": [
+        {
+          "headline": "ijson-pyodide 3.6.0.post1",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 1006.45,
+      "end_s": 1038.23,
+      "links": []
+    }
+  ]
+}

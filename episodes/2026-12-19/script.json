@@ -1,0 +1,577 @@
+{
+  "title": "What Agents Need to Know",
+  "summary": "Yang Liu and colleagues test whether assistants can put the right information first, while Databricks makes a bet on shared business context. We also ask what survives after AI-generated code merges, what makes voice deepfake detectors travel across datasets, and what a simulated robot benchmark actually measures.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Saturday, December nineteenth, twenty twenty-six. We’re starting with a study that asks a deceptively simple question: what if the answer is right, but the useful bit is halfway down?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Then the assistant has given me a second job. I get to edit the answer I asked it for."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Then we’ll look at why Databricks wants to open up the layer that gives its agent business context."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And Atlassian gives us a better question than how much code AI wrote: how much of it stuck around?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yang Liu and colleagues have a new preprint about a surprisingly annoying kind of AI answer: the one that's right, but makes you dig for the part you need."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah, the answer with a lobby."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They looked at more than forty thousand real conversation turns. To figure out what mattered to the user, they checked what the user explicitly picked up on in their next message. In nearly half the turns, that point came before the end of the assistant's answer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And did users pick up anything new after that point?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Less than one percent of that new material got picked up unprompted. That doesn't mean nobody read it. It means they rarely took it up on their own."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Reading isn't the same as using."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then, in controlled experiments, the researchers limited how much of each reply could be taken in. Task success went down. But when they moved the bit the user needed to the front, without rewriting the answer, conversations took fewer turns and task completion recovered."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because it's not necessarily a case for shorter answers. The rest can still be there. It's a case for putting the thing that lets someone take their next step where they'll actually encounter it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure, but your product doesn't get to read the user's next message before it answers. How good were models at guessing which bit to move?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "On those turns where the focus was partway through the answer, every model they tested got its first guess right less than forty-six percent of the time. More capable models weren't reliably better at it. Profiles and long-term memory didn't help much either."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So I'd test the placement before investing in the guessing. Pick one workflow where the next step is already explicit, like a user asking what they need to fix before submitting a form. Put the blocking issue first for one group and leave it in its usual spot for another. Keep the wording identical and measure who fixes it without another round of chat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Databricks has released an initial open-source implementation of Unity Ontology, the context layer behind its enterprise agent, Genie. Shawn Wang, the AI engineer who co-hosts Latent Space, interviewed Genie product lead Ken Wong. And Wong’s morning routine makes this sound a lot less abstract."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How abstract are we starting?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Well, Databricks calls it a governed context layer. Wong calls what he does with Genie every morning a vibe check. Genie can look at Databricks’ product usage data alongside Slack conversations, including internal channels and discussions with customers."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the usage data tells you what people did. Slack might tell you why they cared."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Wong says that over roughly three months, Genie developed an understanding of how those conversations map to the people and topics he cares about. It drafts emails and Slack messages for him to send to different groups about what’s coming up."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "He joked that it’s more articulate than he is, but his bigger claim is that it has a more complete view of the business than he does. I can see why. A usage chart doesn’t tell you who’s already talking to a customer about what you’re seeing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure, but a more complete view isn’t necessarily a more accurate one. I’ve seen Slack threads where the person with the most messages was the person asking everyone else what happened."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which is why the relationships matter. Databricks chief technology officer Matei Zaharia argues that context is increasingly the bottleneck for enterprise AI, and that companies need to be able to extend it themselves. The initial implementation is on a branch of Unity Catalog, Databricks’ open-source governance platform."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on—open code and portable context aren’t the same thing."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Databricks plans to support importing and exporting ontologies in several formats. But Wong’s story shows why you’d want to move the context. It doesn’t show that another agent could pick it up and use it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d want to see someone export the ontology and give a different agent access to the same underlying data. Could it connect a usage change to the same relevant customer discussion without somebody rebuilding those relationships by hand? And would it still know which conversations that user isn’t allowed to see?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It doesn’t have to write the same Slack message. It just has to know why that thread matters, and whether it’s allowed to bring it up."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. If that works, you’ve moved something more valuable than a file. If it doesn’t, what part of Wong’s morning routine can actually leave Genie?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Atlassian CEO Mike Cannon-Brookes isn't buying the idea of dark factories for software. The title of his Latent Space interview puts it more bluntly: “Dark Factories Are Total Bullshit.”"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Well, that clears up where he stands."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it's not that Atlassian has nothing to show. The interview features its Story Factory and a pixel-perfect replica of Loom. That's an impressive demo. But there's a difference between getting software that looks right and knowing what your team should ship."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. A replica has an answer key. The product you're trying to figure out doesn't."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which is why I liked this observation from Hang Xu, highlighted by Simon Willison, the Django co-creator who spends a lot of time testing coding agents. Xu says that instead of starting with a small first version and building it up, AI design tools tend to start broad and complex. The designer has to scale it back."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, I've seen that movie."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Xu calls designers de-constructors. Instead of asking which feature to add, you're looking at a screen full of stuff and asking which bits deserve to stay."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd still call that building. Though admittedly it's harder to brag that you shipped one fewer settings tab."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd brag. And the interview asks a version of that question about code. It cites DX data putting AI's share of merged code at seventy percent in October. Then it asks: how much of it stuck around?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the better question. A merge tells me the code made it in. It doesn't tell me whether we kept it, rewrote it, or ripped it out once we saw how people actually used the feature."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But surviving isn't exactly a gold star either. Sometimes nobody wants to touch the thing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Fair. And a useful experiment can get thrown away on purpose. I'd use survival to start a conversation, not to rank teams."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So try this on your next AI-generated prototype: write down the one thing a user needs to accomplish before you generate anything. Then, at the next review, walk through that task and mark which generated pieces you'd keep, cut, or rewrite. For each one you keep, say what it does for the user. If you can't answer that, looking finished isn't a reason to ship it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Kirill Borodin and his fellow researchers have a new preprint about a deceptively simple question: can a speech deepfake detector still spot a fake when the voice comes from a generator it’s never heard before?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "The exam is open book. The world has not read the book."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Their detector, AASIST Four, got a pooled equal error rate of four point oh five percent across fifteen public benchmarks. The best previously released detector scored across all fifteen got sixteen point three percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that’s a real gap. But what exactly are we counting?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "You can make a detector stricter, but then you start calling more real recordings fake. Equal error rate is the point where the rate of false alarms matches the rate of missed fakes. And pooled means that’s one score across those benchmarks, not a promise about each one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So what bought them the improvement? A clever new detector, or a much bigger pile of audio?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "They trained more than eighty models to tease that apart. The front end, the bit that turns audio into features the detector can work with, mattered most among the design choices. But the researchers credit the training data, not the architecture, for the gap over released systems. That’s twenty-six thousand hours from forty-two collections in more than forty languages."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. The fancy part gets the name. The dataset gets the credit."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it's not just the size of the pile. When they took out training augmentation, where you vary the audio the model learns from, the pooled error rate rose by fifty-nine percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. But handling a noisy recording and recognizing a fake from a whole new family of generators are two different tests."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The paper reports that the detector held up under strong noise and time stretching. But the authors still flag unseen generator families and commercial voices as hard cases. The pooled score doesn't tell you how often it’ll miss a fake from a commercial voice you haven’t tested."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That’s the number I’d want before calling this solved."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They’ve also released an open leaderboard, the Speech Anti-Spoofing Arena, with seventy-six systems across thirty-four datasets. That gives people a place to compare detectors across a wider range of tests."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the test I’d like to see is one the training team couldn’t study for: freeze the detector, bring in a new generator family, and show me its score on that family before you fold it into the average."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain, the company behind the widely used LangChain and LangGraph agent frameworks, published three pieces about what happens when an agent keeps working after you've moved on. One's about background workers, one's about persistent goals, and one's about a tool gateway that's now in public beta."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Those sound like three different answers to 'Wait, what's it doing now?'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Pretty much. In Deep Agents, a coordinator can hand a long task to a background worker, so the main agent stays responsive. You can keep talking to it instead of waiting for that one job to finish. LangChain describes notifications and approvals as part of that setup."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? The conversation doesn't have to be the waiting room. But LangChain's second piece goes further. It's not just 'finish this task while we talk.' It's 'keep working toward this goal,' potentially across teams and tools, even when nobody's in the chat."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is where I'd like to know whether 'always on' comes with a very obvious 'off.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd settle for knowing where to look first. Is it still working? Is it waiting for me? Did it finish the thing I asked for, or is it still pursuing the bigger goal?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Those are different questions. A notification can tell me a worker finished. It doesn't necessarily tell me what the agent is going to do with the result."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's where the LangSmith Tool Gateway fits. LangChain says it handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces. So there's a place to govern what the agent can do through its tools and a record of those calls."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on, though. A trace helps me look back. An approval can let me intervene before an action. Neither one, by itself, tells me whether the goal the agent's pursuing still makes sense."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Say I give it a goal, walk away, and then the team changes its mind. I want to come back and see what already happened, what's waiting for approval, and what I can still stop."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And I'd want to know whether stopping one worker stops the work, or whether the coordinator still thinks it has a job to finish."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the demo I'd want. Don't show me the agent doing exactly what I asked. Show me what happens when I change my mind halfway through."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Haoyuan Chen and colleagues have a new preprint that asks two questions we tend to lump together: Can an agent figure out what you want, and can it actually do it in a simulated three-dimensional world?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I understand what a backflip is. That's where my qualifications end."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Their benchmark, ARC AGI Three D, has forty-eight tasks. Each comes with two prompts, one standard and one more abstract. The starting setup and what counts as success stay the same, so they can see what changes when the agent has to infer more of the goal."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And in the high-level track, the agent gets two views, moves in discrete steps, and can interact based on its position and orientation. There's an energy budget, too. So it still has to decide where to go and what to do, but it doesn't have to work out how to move every joint."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And even with that simpler control scheme, the best agent solved forty-four of ninety-six variants, just under forty-six percent. The humans got about eighty-eight percent across their runs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What I found interesting is that looking around narrowed the gap between the two kinds of prompts. But even for the stronger agents, that didn't eliminate the trouble they had carrying out the tasks."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And the score isn't a mind reader. Failing a task doesn't automatically tell you the agent understood the goal and then botched the plan. But the prompt comparison gives you more to go on than a single pass or fail."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's the native track, where the interface exposes the robot's base, joints, gripper, and sensors. The paper reports successful replay on all forty-eight tasks from fixed starting positions."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. Replay."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep. They replayed successful runs using privileged information from the simulator. That shows the tasks can be completed under those conditions. It doesn't show a robot using its own sensors to decide what to do and work out the motions on its own."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a useful check. You don't want to grade a robot on a task the simulator won't actually let it finish. But my backflip is also going to look pretty good if you're playing footage of somebody else's."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So that's the open test: give an agent the abstract goal and the native controls, and see what it can figure out and carry through using only what the robot can sense."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison just published a stopgap package for ijson, a Python library that reads JSON as it comes in instead of waiting for the whole thing. The reason? The library doesn't yet have a Pyodide wheel on the Python Package Index."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the parser exists. The package you can install in browser Python doesn't."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. A wheel is a ready-to-install package. Pyodide lets Python run in the browser through WebAssembly, and the wheel has to be packaged for that environment."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a very unglamorous place for the browser demo to stop."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's why Willison keeps finding these. Datasette plugins now work in Datasette Lite. But getting the plugin system to run is one job. Getting the libraries a plugin asks for to install in the browser is another."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah, the guest list."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "You invited the plugin. It brought dependencies."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And for this particular guest, Willison supplied the missing wheel. He calls it ijson-pyodide, and his example shows how to use it without making everyone switch packages."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, how's that work?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "In the project's dependency list, he puts in two entries with conditions. If the platform is Emscripten, which is what the browser build reports here, install ijson-pyodide. Otherwise, use the regular ijson package."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's neat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. It's a choice the installer makes from the dependency list, not a choice you have to put into the plugin's parsing code."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But it's not a fix for every plugin. It's a fix for the ones that need this parser. If the next plugin depends on something else without a wheel, you've got the same problem with a different name."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which is already part of the pattern. He points to another package, R E two Pyodide, from the other day. Once the plugin system works, trying real plugins gives you a way to find out which ordinary dependencies still aren't packaged for the browser."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the nice ending for this one isn't that ijson-pyodide becomes a permanent second package everybody has to remember."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Willison calls it a stopgap. The thing to watch is whether ijson starts shipping its own Pyodide wheel. Then the regular package can do the job, and that little fork in the dependency list can go away."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: Latent Space reports that partners are due to get access to Google’s CodeMender with Gemini Titanium in the coming weeks. I’m curious what they’ll say about the patches it proposes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Google’s benchmark asks whether a patch fixes the flaw and keeps the existing tests passing. Fair bar. I’d also want to know how much work maintainers still have to do before they’re comfortable shipping it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. Enjoy your Saturday, and we’ll catch you next time."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11568"
+    },
+    {
+      "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/databricks-unity-ontology/"
+    },
+    {
+      "headline": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/atlassian/"
+    },
+    {
+      "headline": "Quoting Hang Xu",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+    },
+    {
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.23279"
+    },
+    {
+      "headline": "Agents Are Going Async",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/agents-are-going-async"
+    },
+    {
+      "headline": "Building Persistent Agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-persistent-agents"
+    },
+    {
+      "headline": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
+    },
+    {
+      "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28817"
+    },
+    {
+      "headline": "ijson-pyodide 3.6.0.post1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Put the Useful Part First",
+      "line": 4,
+      "links": [
+        {
+          "headline": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11568"
+        }
+      ]
+    },
+    {
+      "title": "Who Owns the Agent’s Context?",
+      "line": 16,
+      "links": [
+        {
+          "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/databricks-unity-ontology/"
+        }
+      ]
+    },
+    {
+      "title": "The Work Starts After Generation",
+      "line": 30,
+      "links": [
+        {
+          "headline": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/atlassian/"
+        },
+        {
+          "headline": "Quoting Hang Xu",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+        }
+      ]
+    },
+    {
+      "title": "Can Deepfake Detectors Travel?",
+      "line": 43,
+      "links": [
+        {
+          "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.23279"
+        }
+      ]
+    },
+    {
+      "title": "When Agents Keep Working",
+      "line": 57,
+      "links": [
+        {
+          "headline": "Agents Are Going Async",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/agents-are-going-async"
+        },
+        {
+          "headline": "Building Persistent Agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "headline": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
+        }
+      ]
+    },
+    {
+      "title": "Understanding Isn’t the Same as Doing",
+      "line": 70,
+      "links": [
+        {
+          "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28817"
+        }
+      ]
+    },
+    {
+      "title": "The Missing Browser Python Wheel",
+      "line": 83,
+      "links": [
+        {
+          "headline": "ijson-pyodide 3.6.0.post1",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 100,
+      "links": []
+    }
+  ],
+  "word_count": 2879,
+  "date": "2026-12-19",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
