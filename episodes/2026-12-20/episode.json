@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-20",
+  "version": 1,
+  "title": "Live AI, Local Models, and Who Gets to Research",
+  "summary": "Shawn Wang breaks down what changes when a voice assistant can keep listening while another model does the work. Nathan Lambert challenges Anthropic’s limits on model research, and a preprint makes an eye-catching claim about how big a model can run on a phone. We also dig into cheaper long context, the economics of AI video calls, and why coding and writing can leave people with such different views of AI.",
+  "stories": [
+    {
+      "headline": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+      "headline": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    },
+    {
+      "headline": "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n"
+    },
+    {
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+      "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+    },
+    {
+      "headline": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-615"
+    },
+    {
+      "headline": "Quoting Maciej Cegłowski",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    },
+    {
+      "headline": "Quoting Gilad Edelman",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "headline": "Ethan Mollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
+    },
+    {
+      "headline": "Anil Dash: lol I just got another pitch from an AI company asking me my rate for pushing their platform on my blog. (My about page ",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n4xhyuahsc2b"
+    },
+    {
+      "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    },
+    {
+      "headline": "Simon Willison: If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-20/daily-brief-2026-12-20.mp3",
+  "bytes": 8069251,
+  "duration_s": 1007.3,
+  "published_at": "2026-12-20T05:28:21.947452+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 35.59,
+      "links": []
+    },
+    {
+      "title": "The Voice Agent Keeps Listening",
+      "start_s": 35.59,
+      "end_s": 150.0,
+      "links": [
+        {
+          "headline": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Study Frontier AI?",
+      "start_s": 150.0,
+      "end_s": 298.44,
+      "links": [
+        {
+          "headline": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+        },
+        {
+          "headline": "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n"
+        }
+      ]
+    },
+    {
+      "title": "Big Models on Small Devices",
+      "start_s": 298.44,
+      "end_s": 429.89,
+      "links": [
+        {
+          "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29160"
+        }
+      ]
+    },
+    {
+      "title": "Long Context Without Full Attention",
+      "start_s": 429.89,
+      "end_s": 573.18,
+      "links": [
+        {
+          "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+        }
+      ]
+    },
+    {
+      "title": "When the AI Call Gets Cheaper",
+      "start_s": 573.18,
+      "end_s": 705.78,
+      "links": [
+        {
+          "headline": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-615"
+        }
+      ]
+    },
+    {
+      "title": "Why Code and Prose Feel Different",
+      "start_s": 705.78,
+      "end_s": 851.04,
+      "links": [
+        {
+          "headline": "Quoting Maciej Cegłowski",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        },
+        {
+          "headline": "Quoting Gilad Edelman",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+        },
+        {
+          "headline": "Ethan Mollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
+        },
+        {
+          "headline": "Anil Dash: lol I just got another pitch from an AI company asking me my rate for pushing their platform on my blog. (My about page ",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n4xhyuahsc2b"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Eats Its Own Cooking",
+      "start_s": 851.04,
+      "end_s": 976.83,
+      "links": [
+        {
+          "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+        },
+        {
+          "headline": "Simon Willison: If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 976.83,
+      "end_s": 1007.32,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "title": "Live AI, Local Models, and Who Gets to Research",
+  "summary": "Shawn Wang breaks down what changes when a voice assistant can keep listening while another model does the work. Nathan Lambert challenges Anthropic’s limits on model research, and a preprint makes an eye-catching claim about how big a model can run on a phone. We also dig into cheaper long context, the economics of AI video calls, and why coding and writing can leave people with such different views of AI.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Sunday, December twentieth, twenty twenty-six — we’ve got voice agents that can listen while they work, a fight over who gets to study frontier models, and a preprint that puts a surprisingly big model on a phone."
+    },
+    {
+      "speaker": "Theo",
+      "text": "On the voice thing: if I say ‘wait,’ does it stop talking, stop doing the task, or just make a very convincing listening noise?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Those are three different things, which is exactly why I wanted to start there. And yes, we’ll ask what ‘runs on a phone’ actually means."
+    },
+    {
+      "speaker": "Maya",
+      "text": "OpenAI’s new GPT Live one point two can keep watching and listening while it talks, and hand work off to a separate model. Shawn Wang, the AI engineer who co-hosts Latent Space, broke down what that changes. The big shift is that the agent doesn’t have to wait for you to finish a turn."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is great, provided it doesn’t take that as permission to become the loudest person in the meeting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "There’s actually a setting for how eager it is to speak. The live model decides several times a second whether to talk, keep listening, or pause. And it can hand off a request based on what it sees, even if you haven’t said anything."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? Imagine showing it a settings screen. You can point something out, correct yourself mid-sentence, or talk through what you’re seeing while the backend looks into your question. You don’t have to narrate the whole screen and then wait in silence."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But say I interrupt with ‘wait.’ Did I stop the work, or did I just get the voice to stop talking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Those are separate. The voice model doesn’t call tools directly, and the backend can keep working through an interruption. Your app decides whether to cancel. ‘Hang on, what did you say?’ isn’t the same as ‘Hang on, don’t do that.’"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. A very reassuring ‘sure’ is not a cancellation receipt."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that’s why I like the testing advice Wang highlighted from OpenAI’s course: score conversation quality separately from task completion. A voice can interrupt at just the right moment and still get the job wrong. Or it can get the job right and be miserable to talk to."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So here’s a test I’d put in before shipping. Start the same backend task twice. In one run, interrupt with a clarification and check that the task still finishes correctly. In the other, say ‘stop that task’ and verify in the backend that it actually stopped. Then score how natural both exchanges felt, separately. Don’t let a pleasant voice pass the backend’s test."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anthropic says its next Opus model will block research on pretraining, the first stage of building a large language model. And Nathan Lambert, an AI researcher who studies open models and how they're trained after that first stage, thinks this could make AI less safe, not more."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. Is that a ban on doing AI research with Claude?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "No. Sam McCandlish, Anthropic's co-founder and responsible scaling officer, posted the update. Anthropic says coding and machine learning work on things like recommendation systems or fraud prevention aren't targeted. The new block is specifically on pretraining research."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay. So the fraud model can come in. The training recipe needs to show ID."
+    },
+    {
+      "speaker": "Maya",
+      "text": "There's also a separate measure. Anthropic says it's made targeted changes to how it trains its public models since Claude Fable five point two, to slow their improvement at language-model research and development. The aim is to keep them from getting substantially better at that work than Claude Opus five point five."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the concern isn't just what one person does with an answer. It's what happens when a discovery gets passed around."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Anthropic says much of the danger comes from discoveries spreading. Lambert's reply in his Interconnects newsletter is basically: safety discoveries spread too. A technique that makes training cheaper or more efficient can push capabilities forward, but it can also let more researchers take on ambitious safety experiments."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Both can be true, though. A discovery can help someone study a risk and make that same risk harder to contain. Saying 'open science' doesn't settle which effect is bigger."
+    },
+    {
+      "speaker": "Maya",
+      "text": "No, but Lambert's asking who gets to do the work in the first place. He argues that an open platform can spread safety and security improvements faster than a frontier lab can through a program that gives access to selected researchers."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part I'd want to test."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Me too. And I wouldn't take Lambert's reading that Anthropic trusts only itself as the company's stated position. What it's actually saying here is that it wants to limit what its public models can do in this area."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which leaves a practical question: can it draw that line without stopping useful work on both sides of it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd want to see what independent safety researchers can still investigate and verify once the restriction is in place."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And I'd want to know what dangerous work actually got harder. A refusal tells you the model withheld an answer. It doesn't tell you which research lost more."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Zhixuan Liu, first author of a new preprint on local AI assistants, and colleagues say they ran a seven hundred forty-eight billion parameter model on a phone with twelve gigabytes of memory."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. Ran it, or fit it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ran it. The distinction is the whole trick. They spread the model’s weights across different layers of storage and memory, rather than trying to keep the whole thing in the fastest memory at once."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So, a stockroom, not a bigger countertop."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. They keep pieces of the model that are likely to be needed again close at hand, and move other pieces while the device is still doing calculations. They also break up the input so the device can process it in chunks."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And they apply the same idea to the conversation. On a follow-up, they reuse work from the previous turn instead of chewing through the same context again. The paper reports bringing the wait for the first token on a follow-up down from three seconds to under a tenth of a second."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a nice number. It’s also the wait for the answer to start, not the speed of the answer. My kettle clicks immediately. I don’t call that boiling."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But there’s a reason to want this on the phone in the first place. An assistant could work with sensitive personal data without sending it to the cloud for inference. Their design also uses a sandbox to limit what it can access to what the user authorizes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And I’d love to see what that phone does through a whole session. Give it a cold start, a string of follow-ups, then a subject change so it can’t just coast on the same cached work. Show me how fast it keeps generating after the first few minutes."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And battery drain across that same session. Overlapping data movement with computation can hide the wait, but the phone still has to move the data."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That’s the test for me. If it stays responsive without chewing through the battery or slowing down as the phone warms up, that’s a much bigger deal than the parameter count. The preprint says how big a model they got through the door. I want to see how long it can hold a conversation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sebastian Raschka, a machine learning researcher and author of Build a Large Language Model From Scratch, rounded up ten open-weight model architectures from October. And in his broader survey, he spotted a shift: the models he looked at from the second half of twenty twenty-six don't use full attention in every layer. Not one of them."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, not even one?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Not in his sample. In twenty twenty-five, plenty still used full attention throughout. By the first half of twenty twenty-six, more were mixing full attention with other approaches. In the second half, his survey splits fifty-fifty: half use full attention in some layers, and half have no dense global attention layers at all."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And no full attention doesn't mean no attention. The word doing the work there is full."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Full attention means a word fragment near the end can look back at every earlier fragment in that layer. That's useful, but the longer the input gets, the more comparisons you're asking the model to make. And if every layer does it, you're paying for that wide view over and over."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Like rereading the entire meeting transcript every time someone says, 'Sorry, quick question.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which is never a quick question."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Never. So what replaces the wide view?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "There isn't one answer. A sliding window looks at nearby text instead of the whole thing. Sparse attention can look farther back without checking every position. And there are hybrids: Raschka points to a Nemotron model that mixes another kind of layer with just eight attention layers."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's clever. But I don't want to confuse cheaper long inputs with better use of long inputs. Those are two different results."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. Say you give a model a stack of meeting notes and ask what the team finally decided. Can it find the one line buried halfway through that reverses the decision? And can it connect that line to the later note explaining who the exception applies to?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd move that reversal around and keep the question the same. If the answer flips just because I moved a sentence from the end to the middle, the model's taking the whole input, but it's not using it reliably."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And full attention isn't a guarantee either. Having a direct line to every detail doesn't mean the model picks the right one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Raschka's roundup shows where the architectures are going. What it doesn't tell us is whether the cheaper designs can keep getting that buried exception right as the input gets longer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Duolingo's chief executive told investors an AI video call went from costing roughly thirty cents to well under one cent, mainly by switching to open-weight models. And he said lower AI costs lifted Duolingo's gross margin."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, under a penny?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Well under, he says. Azeem Azhar, the technology analyst who founded Exponential View, sees that as a clue that GPU time and tokens are starting to trade more like commodities. His team's seeing the strongest signs in compute rental and models below the frontier, even though shortages are keeping prices high."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'm sold on 'one company cut a cost.' I'm not yet sold on 'models are interchangeable.' A cheap call and a good call aren't necessarily the same unit."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And we don't get a side-by-side quality comparison here. But Azhar's bet is that the biggest winners are the buyers building something distinctive. If people come for the experience you've built, you don't have to pay for the most capable model. You have to pay for one that can deliver that experience."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which sounds wonderfully obvious until someone has to define 'deliver.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Okay, what would you actually check for a language practice call?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd start with the moments where the model has to do more than keep chatting. Does it pick up what the learner meant after a false start? Does it give a useful correction without derailing the conversation? And does it respond quickly enough that the learner doesn't start saying, 'Hello? Can you hear me?'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ah, the most authentic video call experience."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Now, say the cheaper model handles routine calls fine but needs a retry or a pricier model to take over when someone gets stuck. That might still be a great deal. You just can't compare the price of the first attempt with the price of a call that actually worked."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So Duolingo gives you a reason to run the test, not a savings figure to put in your budget."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Before you switch, take a set of representative calls, including the messy ones, and score both models against the same pass criteria without telling reviewers which is which. Then divide each setup's total serving cost, including retries and fallbacks, by the number of calls that pass. That's the number I'd put in the budget."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Maciej Cegłowski spotted a split at an AI summit: people who'd used AI to write code or wrangle data were convinced it was transformative. People in the humanities and social sciences were more likely to see an overhyped machine for turning copyright violations into bad student writing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same summit. Possibly two different planets."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, who co-created Django, built Datasette, and tests AI tools hands-on, pulled that passage from Cegłowski's summit notes. My favorite bit is that Cegłowski found it hard to argue across the divide without sounding either condescending or like a cult member."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A promising start to any panel discussion."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's Ethan Mollick, the Wharton professor who studies how AI changes work and education. He gave Gemini Helium an old video he'd made of a pretend game called Piranesi City Builder. In one shot, it turned the video into a little playable toy. He shared the video and the result."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's cool."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? There's a before and an after, and you can actually play the after."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is better evidence than somebody telling me the model had a profound understanding of cities. But one playable toy doesn't tell us how often it works, or how much work it'd take to turn that toy into a game."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And you can try a short story by reading it. But as Willison's excerpt from Gilad Edelman's essay points out, whether the prose reads well isn't the only thing at stake. Edelman's worried that writers who choose their own words lose a shot at an audience to someone who prompted ChatGPT."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And that readers stop trusting the journals and publishers that chose the work. You can judge the sentences on the page. You can't necessarily tell how they got there."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which cuts both ways. Anil Dash, a technologist and longtime tech writer, pushed back on the idea that marginalized writers haven't been targeted in AI witch hunts. His post doesn't tell us how widespread that is. But a false accusation can damage the very writer you're claiming to protect."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. Being confident isn't the same as having evidence."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what makes the game demo feel so different. I want to know whether I can play it, and I can go find out. If an editor says a writer didn't write their own story, what would count as evidence? And what happens to the writer while everybody argues about it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison has a behind-the-scenes tour of the Datasette website, and the neat part is that the site runs on Datasette. He walks through how the Advent calendar works and how he puts together the video transcript pages with MacWhisper and Claude Code."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The demo booth is made out of the thing they're selling. I respect the commitment."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And he points readers to the site's code and to an architectural pattern he calls Baked Data. I like that he's showing the publishing work, not just the finished calendar. You watch a video about Datasette, then you can look at how the page around that video was made."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And Claude Code being in the transcript workflow doesn't mean Claude Code runs the website. Those are two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The plugins from the day before make the database side of it click for me. One searches government open data portals for datasets. The other takes a link to a CSV or JSON file and imports the data into Datasette as a table."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a nice pairing."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah! The search gets you to the file, but the import gets you to something you can actually ask questions of. And if you already have the link, you don't need the search plugin at all."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Although I reserve the right to grumble when that lovely new table has three different spellings of the same town."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Granted. Getting the data in isn't the same as cleaning it up. But there's another piece in the calendar: guest presenter Alex Garcia demos Datasette Paper, a collaborative Markdown editor that works with your existing tables."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. So the document and the data don't have to live in separate tools."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. And those are separate demos, not one big automated pipeline. But put them side by side and you can see why Willison running the site on Datasette matters. He's showing what it looks like to publish with the same tool he's showing people how to use."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd like to see someone start with a real question and a government portal they don't know. Can they find the right file, get it into a table, and write up what they found without leaving Datasette? I'd watch that episode, especially if the town has three spellings."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: Google says partners will get CodeMender access in the coming weeks. I’m curious what those teams will report about the patches, not just how many bugs the system finds."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. I’d like to know how often a proposed fix actually resolves the issue, keeps the existing tests passing, and gets through human review. A patch suggestion isn’t the same thing as a patch you’d ship."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for this Sunday. Thanks for listening to Kotwal’s Daily Podcast. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+      "headline": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects (Nathan Lambert)",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    },
+    {
+      "headline": "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n"
+    },
+    {
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+      "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+    },
+    {
+      "headline": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/ev-615"
+    },
+    {
+      "headline": "Quoting Maciej Cegłowski",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    },
+    {
+      "headline": "Quoting Gilad Edelman",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+    },
+    {
+      "headline": "Ethan Mollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
+    },
+    {
+      "headline": "Anil Dash: lol I just got another pitch from an AI company asking me my rate for pushing their platform on my blog. (My about page ",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n4xhyuahsc2b"
+    },
+    {
+      "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    },
+    {
+      "headline": "Simon Willison: If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "The Voice Agent Keeps Listening",
+      "line": 3,
+      "links": [
+        {
+          "headline": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Study Frontier AI?",
+      "line": 13,
+      "links": [
+        {
+          "headline": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "source": "Interconnects (Nathan Lambert)",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+        },
+        {
+          "headline": "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zw5io7ip2n"
+        }
+      ]
+    },
+    {
+      "title": "Big Models on Small Devices",
+      "line": 27,
+      "links": [
+        {
+          "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.29160"
+        }
+      ]
+    },
+    {
+      "title": "Long Context Without Full Attention",
+      "line": 39,
+      "links": [
+        {
+          "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+        }
+      ]
+    },
+    {
+      "title": "When the AI Call Gets Cheaper",
+      "line": 53,
+      "links": [
+        {
+          "headline": "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/ev-615"
+        }
+      ]
+    },
+    {
+      "title": "Why Code and Prose Feel Different",
+      "line": 65,
+      "links": [
+        {
+          "headline": "Quoting Maciej Cegłowski",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        },
+        {
+          "headline": "Quoting Gilad Edelman",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+        },
+        {
+          "headline": "Ethan Mollick: In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t"
+        },
+        {
+          "headline": "Anil Dash: lol I just got another pitch from an AI company asking me my rate for pushing their platform on my blog. (My about page ",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n4xhyuahsc2b"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Eats Its Own Cooking",
+      "line": 78,
+      "links": [
+        {
+          "headline": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+        },
+        {
+          "headline": "Simon Willison: If, like me, you've ever pondered if the Brecon Beacons in Wales might fit entirely in the Grand Canyon in Arizona I now",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 90,
+      "links": []
+    }
+  ],
+  "word_count": 2883,
+  "date": "2026-12-20",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
