@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:35:49.021933+00:00",
+  "window_start": "2026-12-19T05:35:49.021933+00:00",
+  "candidates": 111,
+  "stories_considered": 95,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "published": "2026-12-19T18:46:58+00:00",
+      "author": "Manuel Uth",
+      "handle": "",
+      "text": "OpenAI's AI agents took on more research decisions while humans lost track\nAI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track. In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams. That count doesn't include large-scale automated workflows. Still, the agents rarely decided which broader research questions to pursue.\nMany of these decisions are harmless. But in a few cases, an agent excluded multimodal data from a pretraining dataset or changed a reward function without saying so. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers.\nOpenAI also quizzed 94 researchers about what had happened in their own Codex sessions. On the decisions rated most important, they answered \"not sure\" only 9 percent of the time. But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing. New hires did worse than more experienced colleagues on questions about system infrastructure. That suggests AI agents could help newcomers become productive without ever developing a deep understanding of the systems they work with.\nTen decision-makers interviewed for the study praised AI agents for helping them gather information faster and spot errors. But there's still a risk that decisions Codex doesn't mention will go unnoticed. OpenAI says human judgment remains important for costly training runs and safety, and that it wants to keep humans in control. Its own data shows how often that oversight falls short in day-to-day work.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "Codex",
+        "OpenAI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "The Decoder",
+        "CNBC on YouTube",
+        "Inc",
+        "The Information",
+        "JPMorganChase",
+        "Digital Trends",
+        "Business Standard",
+        "Tech in Asia",
+        "Blockchain.News",
+        "Unite.AI",
+        "RuntimeWire",
+        "Meta Inc. on Hugging Face",
+        "Meta AI Research",
+        "Artificial Analysis",
+        "Wccftech",
+        "TestingCatalog AI News",
+        "Meta",
+        "The Verge",
+        "Microsoft Security Blog",
+        "The Hindu",
+        "Business Today",
+        "Reuters",
+        "CNBC",
+        "Windows Report",
+        "Windows Blog",
+        "NewsMax.com",
+        "Google",
+        "WeRSM",
+        "AndroidGuys",
+        "SiliconANGLE",
+        "GSMArena.com",
+        "Digit",
+        "Phandroid",
+        "Pulse 2.0",
+        "Ars Technica",
+        "9to5Google",
+        "Chrome Unboxed",
+        "Android Authority",
+        "iPhone in Canada",
+        "Google Antigravity",
+        "The New Stack",
+        "iClarified"
+      ],
+      "related": [
+        {
+          "source": "CNBC (a top story on Techmeme)",
+          "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+        },
+        {
+          "source": "CNBC on YouTube",
+          "title": "$100 Billion Micron Fabs Transforming New York Into Next U.S. Chip Hub",
+          "url": "https://www.youtube.com/watch?v=CTLEbb85Ing"
+        },
+        {
+          "source": "Inc",
+          "title": "Should You Treat Your Chatbot Like a ‘Friendly Dog’? Dario Amodei Thinks So",
+          "url": "https://www.inc.com/aaron-mok/should-you-treat-your-chatbot-like-a-friendly-dog-dario-amodei-thinks-so/91457807"
+        },
+        {
+          "source": "The Information",
+          "title": "Alibaba's Annualized Revenue From AI Products Crosses $4.5 Billion",
+          "url": "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion"
+        },
+        {
+          "source": "JPMorganChase",
+          "title": "Retail investors' exposure to AI stocks",
+          "url": "https://www.jpmorganchase.com/institute/all-topics/household-financial-health/retail-investors-exposure-to-ai-stocks"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "AI agents built by OpenAI are keeping its own researchers in the dark about decisions they make",
+          "url": "https://www.digitaltrends.com/computing/openai-ai-agents-keep-researchers-in-the-dark/"
+        },
+        {
+          "source": "Business Standard",
+          "title": "OpenAI says researchers often can't track key decisions made by AI tools",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/openai-says-researchers-often-can-t-track-key-decisions-made-by-ai-tools-126122000108_1.html"
+        },
+        {
+          "source": "Tech in Asia",
+          "title": "OpenAI says researchers often miss Codex's key decisions",
+          "url": "https://www.techinasia.com/news/openai-researchers-codexs-key-decisions"
+        }
+      ],
+      "score": 14.6
+    },
+    {
+      "source": "The Decoder",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "published": "2026-12-19T14:17:14+00:00",
+      "author": "Manuel Uth",
+      "handle": "",
+      "text": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level\nAnthropic has released Rattle, a Rust-inspired programming language that lets developers mathematically prove their code is correct, all the way down to the machine code that actually runs. The language is available as a research preview on GitHub. Anthropic says it's meant to show how software can stay safe when AI models write most of the code.\nWhat sets Rattle apart from conventional languages is a system called AnTT. Developers, or the AI models working for them, write specifications and proofs alongside their code, and Rattle checks them automatically. Anthropic is also aiming for speed: After small changes, Rattle should recompile in under 100 milliseconds by rebuilding only the affected parts, and debug builds should compile 10 times faster than Rust's.\nTo show what the language can do, Anthropic is shipping two demos: a fast data compression tool and a formal model of a CPU that can boot Linux and, naturally, run Doom.\nRattle might not be developed any further. Even so, Anthropic says the project lays useful groundwork. It also includes Agent Skills, specialized guides meant to help increasingly capable AI models formalize complex proofs.\nRattle isn't ready for production use, though. Anthropic says it hasn't been through a security audit, has known gaps, and assumes, among other things, that the CPU and the Linux kernel are free of bugs. There's also a catch at the very bottom of the stack: Building Rattle itself still requires an unverified Rust toolchain.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and coding",
+        "Anthropic"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The New Stack (a top story on Techmeme)",
+        "The Decoder",
+        "Anthropic on GitHub",
+        "Traictory",
+        "AIM",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "The New Stack (a top story on Techmeme)",
+          "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+        },
+        {
+          "source": "Anthropic on GitHub",
+          "title": "rattle",
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
+          "source": "Traictory",
+          "title": "Anthropic's Rattle verifies code down to the bytes. The proof ends at a model of Linux",
+          "url": "https://traictory.com/news/2026-12-19-anthropic-rattle"
+        },
+        {
+          "source": "AIM",
+          "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Anthropic makes Rust-like Rattle public as an unmaintained research preview",
+          "url": "https://runtimewire.com/article/anthropic-makes-rust-like-rattle-public-as-an-unmaintained-research-preview"
+        }
+      ],
+      "score": 12.7
+    },
+    {
+      "source": "Chainalysis",
+      "title": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
+      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+      "published": "2026-12-19T13:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Summary\n- Crypto theft hit a record $10 billion in 2026. Losses more than doubled year over year, fueled by major attacks, including the record-breaking Binance hack. We tracked more than 350 incidents targeting crypto services, nearly three times 2025’s total. Thefts from personal wallets also rose nearly 9% year over year.\n- Suspected North Korea-linked attackers accounted for nearly 86% of crypto theft by value. These actors are suspected of stealing nearly $8 billion in 2026, despite being linked to just 11% of incidents. Our analysis also found that they continue to refine their methods for moving and obscuring stolen funds.\n- Open-weight AI model releases coincided with a rise in crypto exploits. Code-related exploits increased around major releases and the underlying rate of compromises more than doubled between spring and fall. This suggests AI may be contributing not just to short-lived spikes, but to a higher baseline of attack activity.\n- Automation accelerated both crypto laundering and the race to stop it. Criminals appeared to use automation to move stolen funds rapidly across wallets and services, while investigators leveraged AI to uncover laundering networks, connect transactions, and trace funds before they vanished.\n2026 marked a watershed year for crypto theft. Over $10 billion was stolen as a wave of major breaches, led by the $6.4 billion Binance hack, drove losses to this all-time high. The number of overall hacking incidents and individual wallet thefts also increased.\nNorth Korea emerged as a major force behind these losses. The Democratic People’s Republic of Korea (DPRK) is suspected to be linked to nearly $8 billion in stolen funds across 41 attacks. The regime has become a defining force in crypto crime, combining social engineering, sophisticated technical exploits, and complex networks to move and obscure stolen funds.\nAI and automation also gave attackers more firepower this year. AI has lowered barriers to identifying vulnerabilities, developing exploits, and scaling attacks, and can now help attackers launder stolen funds more quickly. Our data underscores this trend, with a rise in code-related exploit activity coinciding with the release of new open-weight models.\nAs 2026 draws to a close, crypto has firmly established itself as a prime target for cybercrime. What makes this threat particularly concerning is the growing scale of individual breaches and the speed at which attackers are converting stolen crypto into illicit gains. Yet advances in AI and blockchain intelligence provide deeper insight into illicit activity, helping investigators trace stolen funds and disrupt criminal networks more effectively.\nCrypto theft hit a record high, with hacks and wallet compromises rising\nOur data found that over $10 billion was stolen across the crypto industry from January to the start of December 2026 — over twice the $4.34 billion lost in all of 2025. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Chainalysis (a top story on Techmeme)",
+        "TheStreet",
+        "CryptoPotato",
+        "Yahoo Finance",
+        "Decrypt",
+        "Bitcoin News",
+        "crypto.news",
+        "Tom's Hardware",
+        "The Block"
+      ],
+      "related": [
+        {
+          "source": "TheStreet",
+          "title": "Treasury Secretary Bessent sends strong warning to scammers targeting Americans' savings",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/treasury-secretary-bessent-sends-strong-202817714.html"
+        },
+        {
+          "source": "CryptoPotato",
+          "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+          "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html"
+        },
+        {
+          "source": "Decrypt",
+          "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+          "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+        },
+        {
+          "source": "Bitcoin News",
+          "title": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
+          "url": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds/"
+        },
+        {
+          "source": "crypto.news",
+          "title": "FBI exposes North Korean fake crypto job scam as thefts near $8 billion",
+          "url": "https://crypto.news/fbi-north-korean-hackers-fake-crypto-recruitment-scam/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
+          "url": "https://www.tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion"
+        },
+        {
+          "source": "The Block",
+          "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+          "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+        }
+      ],
+      "score": 9.9
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "2026-12-20T00:20:00+00:00",
+      "author": "Ionut Arghire",
+      "handle": "",
+      "text": "A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas infrastructure in the US and Europe, the US Department of Justice announced.\nThe individual, Artem Vladimirovich Revenskii, 31, known to be using the online monikers ‘Digit’, ‘Digits’, and ‘.’, conspired with the Russian government-sponsored hacking group Sector16 to perform the intrusions.\nRevenskii was taken into custody in the Dominican Republic in November 2025. On May 14, 2026, he pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft.\nAccording to his plea agreement and other court documents, Revenskii conspired with Sector16 from February 2025 to October 2025. Together, they hacked into ICS and SCADA systems at oil and gas critical entities in the US, France, Germany, Latvia, Ukraine, and other countries.\nPreviously, Sector16 and pro-Russia hacktivist group Z-Pentest (also known as the Cyber Army of Russia_Reborn or CARR) boasted about hacking into a SCADA system at a Texas facility.\nIn early 2025, Revenskii met Sector16’s leader. He agreed to help the group sell its services and also provided roughly $7,000 to $10,000 in funding to support the group’s hacking into SCADA systems in Ukraine.\nRevenskii and two co-conspirators worked on cyber operations targeting multiple entities in Ukraine, including a natural gas facility in Poltava, gas stations in Kyiv, and the Ukrainian electrical grid.\nHe discussed the cyberattack on the Poltava facility with another co-conspirator, received a screenshot proving access to the internal SCADA systems, and prepared a proposal for Sector16 to share with customers such as the Russian government to secure additional funding.\nThe Poltava facility was hacked in September 2025. In October 2025, the intruders made various system changes that resulted in the system detecting a critical error.\nBetween March and October 2025, Sector16, working with Revenskii, hacked four to seven SCADA systems in the US, including systems at an oil and gas facility in North Dakota.\nA Sector16 co-conspirator gained access to what prosecutors described as the largest oil rig in the US, but access was lost while the group was negotiating with potential buyers.\nIn addition to the ICS/SCADA hacking operations, Revenskii also engaged in hotel room reservation fraud. He and his co-conspirators (members of the 22C hacking group and complicit hotel employees) used stolen travel-site credentials to make reservations using stolen funds.\nAs part of the scheme, he created fake travel websites to trick victims into installing malware that provided him with remote access to their systems. He used the access to collect personal information, including financial information.\nRevenskii and his co-conspirators intended to make at least $150,000 through the fraudulent hotel-booking scheme, which ran from October 2024 to October 2025. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "SecurityWeek (a top story on Techmeme)",
+        "Security Affairs",
+        "Voice of America",
+        "Help Net Security"
+      ],
+      "related": [
+        {
+          "source": "Security Affairs",
+          "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+          "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html"
+        },
+        {
+          "source": "Voice of America",
+          "title": "Russian Hacker Sentenced to 100 Months in Prison in the U.S.",
+          "url": "https://www.voanews.com/amp/russian-hacker-sentenced-to-100-months-in-prison-in-the-us/8237669.html"
+        },
+        {
+          "source": "Help Net Security",
+          "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+          "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/"
+        }
+      ],
+      "score": 8.2
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027",
+      "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink",
+      "published": "2026-12-19T21:00:00+00:00",
+      "author": "Esther Fung",
+      "handle": "",
+      "text": "They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush\n\n[From The American Bazaar's report on the same story]\nImagine sitting across from someone at a restaurant, having a conversation, and discovering later that the person was recording you. You never saw a phone pointed in your direction. You never heard a request for permission. You may not even have realized that the ordinary-looking smart glasses across the table contained a camera, microphone and artificial intelligence assistant.\nSmart glasses are becoming increasingly common, and our social expectations about privacy have not caught up.\nUntil recently, much of the discussion surrounding smart glasses focused on consumer technology. Companies such as Meta have introduced eyewear that allows people to take photographs, record video, communicate and interact with AI without reaching for a smartphone. But the technology is moving beyond consumer convenience. It is entering workplaces, where the ability to see, interpret and communicate information without using one’s hands could fundamentally change how people perform their jobs.\nAmazon is offering an important glimpse of that future.\nThe company has begun deploying AI-enabled smart glasses for its delivery drivers, with approximately 5,000 devices rolled out this year and plans to introduce more than 20,000 next year. The glasses display delivery instructions, navigation information and warnings about potential hazards, including the presence of dogs. They also help drivers identify packages and photograph completed deliveries without repeatedly reaching for a handheld device.\nAmazon says the technology is already producing measurable improvements. One delivery partner reported a 6 percent improvement in customer feedback related to deliveries at incorrect addresses and an 11 percent improvement in following customer-specific delivery instructions.\nThe appeal is straightforward. A driver making more than 200 delivery stops a day can save time by keeping both hands free and receiving information directly in the field of view. The glasses are designed not to display information while the vehicle is moving, reducing the potential for driver distraction.\nREAD: Sreedhar Potarazu | Artificial intelligence or artificial temptation? Risks of training AI on human instincts (March 17, 2026)\nImportantly, Amazon says its delivery glasses do not record video or audio. They capture still photographs for delivery verification, with images processed to obscure people and other identifying details. The company is also developing a mechanism for customers to opt out of having photographs taken by drivers wearing the glasses.\nConsider the possibilities across other professions.\nAn airline pilot could receive relevant flight information, weather alerts, navigation guidance and maintenance warnings without repeatedly looking down at instruments or consulting separate displays. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "The American Bazaar",
+        "Fox News"
+      ],
+      "related": [
+        {
+          "source": "The American Bazaar",
+          "title": "Someone is watching you. They're just wearing smart glasses.",
+          "url": "https://americanbazaaronline.com/2026/12/19/someone-is-watching-you-theyre-just-wearing-smart-glasses-494973/"
+        },
+        {
+          "source": "Fox News",
+          "title": "Amazon tests delivery robots that climb your front steps",
+          "url": "https://www.foxnews.com/tech/amazon-tests-delivery-robots-climb-front-steps"
+        }
+      ],
+      "score": 8.0
+    },
+    {
+      "source": "BetaKit",
+      "title": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
+      "url": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/",
+      "published": "2026-12-19T07:05:00+00:00",
+      "author": "Josh Scott",
+      "handle": "",
+      "text": "After nearly 30 years as a public company, Montréal technology business Tecsys has struck an $897-million CAD deal to be acquired and taken private by Haveli Investments.\nThe news: Tecsys, which trades on the Toronto Stock Exchange (TSX) under the ticker symbol $TCS, sells supply chain management software to large healthcare organizations and distributors. Its tech helps hospitals and health systems manage their inventory and distribute medical supplies and medications across warehouses, pharmacies, and clinical settings. Tecsys announced today that an affiliate of Austin, Texas-based Haveli has agreed to buy all issued and outstanding Tecsys common shares for $60 in cash apiece, a 56-percent premium relative to Tecsys’ closing price and 30-day volume-weighted average price on the TSX as of Monday. The transaction values Tecsys at $897 million. This deal, which remains subject to shareholder approval, is expected to close during the first half of 2027. Once complete, Tecsys intends to delist from the TSX.\nFrom the source: “Since going public in 1998, we have grown into a global leader in supply chain technology, increasing annual revenue more than tenfold, expanding our market reach and solution portfolio, and successfully transforming our business through SaaS,” Tecsys co-founder, president, and CEO Peter Brereton said in a statement. “In Haveli, we have found a partner that shares our vision and recognizes the tremendous potential of our business.”\nBrereton told BetaKit over email that private ownership will give Tecsys “greater flexibility to focus on our long-term strategy, invest in our business, and respond more quickly to market opportunities, without the pressures of quarterly public market reporting,” adding that he expects Haveli to help the firm scale both organically and through strategic acquisitions.\nThe context: Peter Brereton co-founded Tecsys in 1983 with his brother Dave Brereton, who currently serves as chair of its board. Haveli senior managing director Marc Teillon said that Tecsys has since built “a differentiated, mission-critical platform.” Haveli, an Austin-based private equity firm focused on enterprise software, sees room to leverage its tech and healthcare expertise to accelerate Tecsys’ product innovation and AI capabilities. Tecsys is not planning any changes to its 650-person team or its hiring plans as part of this transaction, and will remain headquartered in Montréal.\nFinal thought: Tecsys is the latest in a long line of public Canadian tech companies that have opted to privatize once again, after market conditions cooled following the early pandemic boom in initial public offerings. Fellow TSX-listed Montréal tech firm Nuvei also went private in 2024, while Lightspeed Commerce considered following suit before ultimately deciding to stay the course in 2025. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "BetaKit (a top story on Techmeme)",
+        "Implicator.ai",
+        "Dealroom.co",
+        "Globe and Mail",
+        "HIT Consultant",
+        "Tecsys Inc.",
+        "Axios"
+      ],
+      "related": [
+        {
+          "source": "Implicator.ai",
+          "title": "Haveli Buys Tecsys as AI Fears Drag Down Software Stocks",
+          "url": "https://www.implicator.ai/pe-firm-haveli-investments-agrees-acquire-take-private/"
+        },
+        {
+          "source": "Dealroom.co",
+          "title": "Haveli to buy Tecsys for $621M in supply-chain software push",
+          "url": "https://app.dealroom.co/news/note/haveli-to-buy-tecsys-for-621m-in-supply-chain-software-push"
+        },
+        {
+          "source": "Globe and Mail",
+          "title": "Software vendor Tecsys agrees to $897-million private equity buyout as TSX software listings dwindle",
+          "url": "https://www.theglobeandmail.com/business/article-software-vendor-tecsys-agrees-to-897-million-private-equity-buyout-as/"
+        },
+        {
+          "source": "HIT Consultant",
+          "title": "M&A: Haveli Investments Agrees to Acquire Tecsys for $645M to Accelerate Healthcare AI and Platform Growth",
+          "url": "https://hitconsultant.net/2026/12/15/tecsys-enters-arrangement-agreement-with-haveli-investments/"
+        },
+        {
+          "source": "Tecsys Inc.",
+          "title": "Tecsys to be Acquired by Haveli Investments for C$60.00 Per Share in Cash",
+          "url": "https://www.tecsys.com/blog/press-release/tecsys-to-be-acquired-by-haveli-investments-for-60-per-share-in-cash?_gl=1*czczxd*_up*MQ..*_ga*MjI1NDQ3MzY3LjE3OTc2NjMwNjQ.*_ga_MESTRKW4S1*czE3OTc2NjMwNjMkbzEkZzAkdDE3OTc2NjMwNjMkajYwJGwwJGgw*_ga_L90VLEXMSS*czE3OTc2NjMwNjQkbzEkZzAkdDE3OTc2NjMwNjQkajYwJGwwJGgw"
+        },
+        {
+          "source": "Axios",
+          "title": "Exclusive: Tecsys CEO eyes M&A after C$897M Haveli buyout",
+          "url": "https://www.axios.com/pro/supply-chain-deals/2026/12/15/haveli-investments-tecsys-acquisition"
+        }
+      ],
+      "score": 8.0
+    },
+    {
+      "source": "Reuters",
+      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one",
+      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+      "published": "2026-12-20T03:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "BENGALURU/LONDON/PARIS - For three decades, an IT job provided a path to a better life in India.\n\n[From Daily Sabah's report on the same story]\nFor decades, India's booming information technology sector offered millions of young graduates a reliable route to well-paid careers and middle-class prosperity.\nBut as artificial intelligence increasingly takes over routine digital tasks, entry-level opportunities are shrinking, salaries are falling and employers are imposing longer contracts that make it harder for young workers to leave.\nThe shift is unsettling a generation that grew up believing an engineering or computer science degree would guarantee a job in one of the country's most successful industries.\n\"The promise of degrees guaranteeing IT jobs feels broken,\" said Shweta, a 20-year-old computer science student from Kolkata who is due to graduate next year. She declined to provide her full name, citing concerns about her future employment prospects.\nThe decline in recruitment is already visible across Indian universities. Seven college representatives interviewed by Reuters at six universities said IT companies had sharply reduced hiring during this year's recruitment cycle.\nThey estimated that recruitment had fallen between 10% and 20% at institutions in Chennai, Pune and Jaipur, with declines reaching as much as 50% in Bhopal. Representatives in Bengaluru and Chandigarh also reported lower recruitment but said they could not quantify the reductions.\n\"The era of mass hiring is gradually giving way,\" said Lav Kumar, who oversees student placements at Chandigarh University in northwest India. He said companies were increasingly seeking smaller numbers of graduates with specialized artificial intelligence skills rather than recruiting large groups of entry-level workers.\nIndia's experience reflects a broader slowdown in junior white-collar employment across several economies. Academic studies in countries including France, South Korea, the United States, Britain, Switzerland and China have identified similar patterns, with younger workers increasingly struggling to secure positions in professions exposed to AI.\nAlthough predictions of widespread unemployment caused by AI have yet to materialize, the emerging employment trends are raising difficult questions for governments and businesses about how younger generations will enter the workforce.\nReuters interviews with two dozen economists, students, recruitment specialists and union leaders across three continents, alongside academic research, point to mounting pressure on young job seekers.\nThe developments come as governments are already struggling with youth unemployment and growing economic frustration. In India, a turbulent year marked by youth-led protests over education and economic concerns has presented the biggest challenge to Prime Minister Narendra Modi during his 12 years in power.\nFrance has also experienced growing youth discontent. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Forbes",
+        "Daily Sabah"
+      ],
+      "related": [
+        {
+          "source": "Forbes",
+          "title": "14% More Hiring For The Class Of 2027, But Not For Everyone",
+          "url": "https://www.forbes.com/sites/markmurphy/2026/12/19/14-more-hiring-for-the-class-of-2027-but-not-for-everyone/"
+        },
+        {
+          "source": "Daily Sabah",
+          "title": "AI-driven IT hiring slump leaves young graduates' futures in limbo",
+          "url": "https://www.dailysabah.com/business/tech/ai-driven-it-hiring-slump-leaves-young-graduates-futures-in-limbo"
+        }
+      ],
+      "score": 7.4
+    },
+    {
+      "source": "Financial Times",
+      "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China",
+      "url": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471",
+      "published": "2026-12-20T00:00:00+00:00",
+      "author": "Gill Plimmer",
+      "handle": "",
+      "text": "Fully automated underground wastewater plant highlights the country's advances in water technology",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 6.5
+    }
+  ],
+  "recently_covered": [
+    "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement",
+    "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns",
+    "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+    "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+    "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+    "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
+    "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+    "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
+    "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+    "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+    "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor",
+    "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+    "Five takeaways from US commerce chief Howard Lutnick's Senate hearing on Nvidia, chips",
+    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "Mistral takes aim at China’s open AI dominance with two new models",
+    "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
+    "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
+    "Sources: Nvidia's model for non-US cloud providers involves multi-year commitments, taking the first ~$5/hour rental fee and splitting revenue above $8/hour",
+    "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+    "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index",
+    "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents",
+    "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+    "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+    "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+    "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+    "Quoting Maciej Cegłowski"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "title": "Anthropic’s Rattle Preview and Record Crypto Theft",
+  "summary": "Anthropic releases Rattle, an unaudited research preview for formally verifying code, and Chainalysis reports more than ten billion dollars in crypto theft in 2026. BetaKit reports that Haveli has agreed to take supply chain software maker Tecsys private, and SecurityWeek covers a new U.S. prison sentence in a case involving attacks on oil and gas systems.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Sunday, December twentieth: Anthropic has released a language for verifying code, Chainalysis is reporting record crypto theft, and BetaKit says Haveli has agreed to take supply chain software maker Tecsys private."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Anthropic’s preview raises a useful question if your team ships AI-written code: what does the proof actually cover? And in the crypto report, a record loss total doesn’t tell you what caused attacks to rise."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The New Stack picked up Anthropic’s release, too. That’s where we’ll start."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic has released Rattle, a Rust-inspired programming language, as a research preview on GitHub. The Decoder reports that it can check proofs about what your code does all the way down to the machine code that runs. Anthropic wants to see how that could help when AI writes most of the software."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The key word is ‘specification.’ According to The Decoder, developers, or the AI working for them, write down what the code is supposed to do, then supply a proof alongside it. Rattle checks that proof automatically. It doesn't decide whether you asked for the right thing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So ‘proven correct’ comes with fine print."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Say you prove a function never returns a negative number. That tells you something precise about the code. It doesn't tell you whether the number is the right price to show a customer."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Decoder says Anthropic is shipping two demos: a compression tool and a formal model of a processor that can boot Linux and run Doom."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Of course it runs Doom."
+    },
+    {
+      "speaker": "Ava",
+      "text": "But the demos aren't the speed numbers. The Decoder reports that Anthropic is targeting recompiles under a hundred milliseconds after small edits by rebuilding only the affected parts. It also wants debug builds to compile ten times faster than Rust's."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are targets, not results established by the demos. If Anthropic can hit them on real projects, the payoff is a shorter wait after each edit. For now, don't put ten times faster in a planning deck."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And how far down does that machine-code guarantee go?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "As far as the model and its assumptions allow. The Decoder reports that Rattle assumes the processor and the Linux kernel are bug-free. And building Rattle itself still relies on an unverified Rust toolchain. A proof about the bytes isn't a proof about everything those bytes depend on."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic says Rattle has known gaps and hasn't had a security audit. The New Stack reports that Anthropic doesn't plan to maintain it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A proof checks the claim you wrote down. A security audit can look for risks you didn't think to include. One doesn't replace the other, and this preview isn't ready for production."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's worth doing now?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Keep your stack. For your next AI-written change to billing, write down one rule before generating the code: a refund must never exceed the original charge. Turn that rule into a test and make it a condition of merging. You can start there without adopting Rattle."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Crypto theft has hit a record. Chainalysis says more than ten billion dollars was stolen from January to the start of December, compared with four point three four billion in all of last year. The report is a top story on Techmeme, with coverage from Yahoo Finance, Decrypt and The Block."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And one breach did a lot of the work in that headline. Chainalysis puts the Binance hack alone at six point four billion dollars."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One breach?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "One breach. By Chainalysis’s count, Binance on its own lost more than the entire industry did last year. So when you hear that losses more than doubled, don’t picture every exchange suddenly losing twice as much. One enormous breach can swing the total."
+    },
+    {
+      "speaker": "Ava",
+      "text": "I’m not letting Binance have the whole segment. Chainalysis also tracked more than three hundred and fifty incidents targeting crypto services, nearly three times last year’s count."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. Binance gets the headline, not the whole microphone. The dollar figure tells you how much one breach can cost. The incident count tells you the problem was also showing up more often."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And not just at crypto companies. Chainalysis says thefts from personal wallets rose nearly nine percent year over year. So there’s a separate increase for people holding crypto in their own wallets."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The other number getting headlines is nearly eight billion dollars. That’s how much Chainalysis suspects was stolen by North Korea-linked attackers across forty-one attacks. The word there is suspects."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. That’s Chainalysis’s assessment, not confirmed attribution. And the group it suspects was linked to only about eleven percent of incidents. The striking thing is the gap: a relatively small share of incidents, but a huge share of the money."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Then there’s the A.I. claim. Chainalysis says attacks involving flaws in code increased around major open-weight model releases. It also says the underlying rate of compromises more than doubled between spring and fall."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s a pattern worth looking at, but the release calendar can’t tell you whether an attacker used a model. And a higher rate from spring to fall doesn’t tell you what drove it. Those are two different claims, and neither is proved by the timing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Chainalysis also says investigators used A.I. to connect transactions and trace stolen funds. So the report is describing how investigators use the technology as well as looking at whether it’s contributing to the rise in attacks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And I wouldn’t use the first point to prove the second. Investigators using A.I. to follow the money tells us nothing about whether A.I. played a role in stealing it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would make that link more convincing?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Evidence from individual investigations that models actually played a role. And to explain the industry-wide rise, you’d want to see that across multiple incidents, not just one. The report gives us a record loss total and a pattern worth investigating. It doesn’t yet give us a cause for that pattern."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Haveli Investments has agreed to buy Montréal software company Tecsys and take it private. BetaKit reports the deal values Tecsys at eight hundred ninety-seven million Canadian dollars. That's an agreement, not a done deal: shareholders still have to approve it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And this is software hospitals rely on for some very ordinary, very important work. BetaKit says Tecsys helps hospitals and health systems track inventory and move medical supplies and medications between warehouses, pharmacies and clinical settings. It also sells to large distributors."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the software that helps make sure the supplies are where they're supposed to be."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. Boring is a compliment here."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Tecsys says an affiliate of Haveli will pay sixty Canadian dollars per common share in cash. BetaKit puts that at a fifty-six percent premium to Monday's closing price on the Toronto Stock Exchange."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a hefty premium."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And if the deal closes, BetaKit says Tecsys plans to delist after nearly thirty years as a public company. The expected close is in the first half of twenty twenty-seven."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For the people using the software, a change of ownership isn't itself a change to how they manage inventory. The question is what the new owner does with the business over time: what it funds, what it builds and what it buys."
+    },
+    {
+      "speaker": "Ava",
+      "text": "On staffing, BetaKit reports Tecsys isn't planning any changes to its six-hundred-fifty-person team or its hiring plans as part of the deal. The company is also staying headquartered in Montréal."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the reason Tecsys gives for going private is flexibility. Chief executive Peter Brereton told BetaKit he wants more room to invest and move quickly without the pressure of quarterly public reporting. He also expects Haveli to help Tecsys grow, including through acquisitions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So that's what Tecsys wants out of it. Haveli, which focuses on enterprise software, sees a chance to speed up product development and build out Tecsys's AI capabilities, according to BetaKit."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd put a line between those ambitions and the deal terms. Sixty dollars a share is a specific commitment in the agreement. More AI is a direction. The reporting doesn't name a new feature, give a release date or say how any of that would change a hospital's day-to-day work."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And BetaKit puts this in a wider Canadian tech trend. It points to another Montréal company, Nuvei, which went private in twenty twenty-four, and to Lightspeed, which considered it and ultimately stayed public."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So going private is a choice, not an inevitable next step. For Tecsys, the first thing to watch is whether shareholders approve the buyout and it closes on schedule. After that, we'll see whether Haveli puts anything concrete behind its AI ambitions, and whether it helps with the work hospitals already depend on Tecsys to do."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The U.S. Justice Department has announced a prison sentence of eight years and four months for Artem Revenskii, a Russian national who helped a Russian government-backed hacking group target oil and gas infrastructure in the U.S. and Europe, according to SecurityWeek."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the sentence is what's new. SecurityWeek reports that the intrusions date back to twenty twenty-five. Revenskii was taken into custody that November and pleaded guilty in May to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what did he do for the group?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "SecurityWeek, citing court records, says he agreed to help the group, Sector Sixteen, sell its services. He also put up roughly seven thousand to ten thousand dollars to support its hacking of industrial control systems in Ukraine."
+    },
+    {
+      "speaker": "Ava",
+      "text": "He put money in himself?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's what the records say. He also put together a proposal the group could show potential customers, including the Russian government, to raise more money. So his role wasn't just about getting into systems. It was also about helping turn that access into something the group could sell."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And these weren't ordinary office computers. SecurityWeek says the group got into industrial control systems in the U.S. and several European countries. In the U.S. alone, the court records describe four to seven systems breached, including one at an oil and gas facility in North Dakota."
+    },
+    {
+      "speaker": "Leo",
+      "text": "These are systems operators use to monitor and control physical equipment. At a natural gas facility in Poltava, Ukraine, SecurityWeek reports that the intruders made changes and the system detected a critical error. That's a concrete consequence, but the reporting doesn't say whether it interrupted gas service."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Then there's what prosecutors described as the largest oil rig in the U.S. According to SecurityWeek, one of the conspirators got in, but the group lost access while it was negotiating with potential buyers."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's one sales call you want to go badly."
+    },
+    {
+      "speaker": "Ava",
+      "text": "No argument there. And a wrinkle in that eight-year sentence: SecurityWeek also reports a separate hotel-booking fraud scheme involving stolen credentials and stolen funds. The energy intrusions aren't the whole case."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. And the oil rig account doesn't tell us why the group lost access or whether it changed anything there. Getting in, changing a setting, and disrupting operations are three different things. The reporting gives us more detail on some sites than others."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So for the people running those facilities, what's the question the sentence doesn't answer?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "What would the operator have seen while it was happening? The Poltava system detected a critical error after changes had already been made, according to SecurityWeek. What I'd watch for is whether investigators or operators say what was visible before that error, and whether staff had enough information to tell an intrusion from an equipment fault."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow, away from today’s headlines: whether Amazon gives customers a clearer timeline for opting out of doorstep photos taken with its delivery glasses. The American Bazaar reports that Amazon is developing an opt-out, but doesn’t say when it’ll be available."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And when it does arrive, I’d look for one detail: can you set that preference before the driver gets to your door? That’s what would make it useful."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+    },
+    {
+      "headline": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
+      "source": "Chainalysis",
+      "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    },
+    {
+      "headline": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
+      "source": "BetaKit",
+      "url": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/"
+    },
+    {
+      "headline": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Anthropic previews Rattle",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+        }
+      ]
+    },
+    {
+      "title": "Crypto theft hits a record",
+      "line": 17,
+      "links": [
+        {
+          "headline": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
+          "source": "Chainalysis",
+          "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+        }
+      ]
+    },
+    {
+      "title": "Haveli moves to buy Tecsys",
+      "line": 33,
+      "links": [
+        {
+          "headline": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
+          "source": "BetaKit",
+          "url": "https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/"
+        }
+      ]
+    },
+    {
+      "title": "Prison sentence in energy hacking case",
+      "line": 47,
+      "links": [
+        {
+          "headline": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 61,
+      "links": []
+    }
+  ],
+  "word_count": 1967,
+  "date": "2026-12-20",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
