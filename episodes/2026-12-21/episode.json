@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-21",
+  "version": 1,
+  "title": "Agents Outside the Greenhouse",
+  "summary": "One preprint tests what happens when coding agents leave familiar Linux setups; another uses agents’ mistakes to decide what they should practice next. We also look at what managed agent platforms actually take off your plate, how OpenAI measures human oversight, and how ChatGPT and Datasette are changing what an interface can do. Plus, Anil Dash on why an AI detector’s verdict shouldn’t end the conversation.",
+  "stories": [
+    {
+      "headline": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "headline": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10994"
+    },
+    {
+      "headline": "Patterns for building persistent agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+    },
+    {
+      "headline": "New context engineering challenges in late 2026",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
+    },
+    {
+      "headline": "Why managed agents are the next big thing in agent building",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building"
+    },
+    {
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "headline": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    },
+    {
+      "headline": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+    },
+    {
+      "headline": "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor.",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n55ofnzjss2y"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-21/daily-brief-2026-12-21.mp3",
+  "bytes": 8074598,
+  "duration_s": 1008.0,
+  "published_at": "2026-12-21T06:02:35.148509+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 37.31,
+      "links": []
+    },
+    {
+      "title": "Agents Outside the Greenhouse",
+      "start_s": 37.31,
+      "end_s": 153.33,
+      "links": [
+        {
+          "headline": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28863"
+        }
+      ]
+    },
+    {
+      "title": "Let Mistakes Pick the Homework",
+      "start_s": 153.33,
+      "end_s": 301.63,
+      "links": [
+        {
+          "headline": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10994"
+        }
+      ]
+    },
+    {
+      "title": "What Managed Agents Actually Manage",
+      "start_s": 301.63,
+      "end_s": 440.35,
+      "links": [
+        {
+          "headline": "Patterns for building persistent agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+        },
+        {
+          "headline": "New context engineering challenges in late 2026",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
+        },
+        {
+          "headline": "Why managed agents are the next big thing in agent building",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building"
+        }
+      ]
+    },
+    {
+      "title": "Can Researchers Spot Agent Decisions?",
+      "start_s": 440.35,
+      "end_s": 572.76,
+      "links": [
+        {
+          "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "title": "How ChatGPT Renders an Interface",
+      "start_s": 572.76,
+      "end_s": 726.47,
+      "links": [
+        {
+          "headline": "How we built Intelligent UI in ChatGPT",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Shrinks the Setup",
+      "start_s": 726.47,
+      "end_s": 857.72,
+      "links": [
+        {
+          "headline": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        },
+        {
+          "headline": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+        }
+      ]
+    },
+    {
+      "title": "A Detector Isn’t a Verdict",
+      "start_s": 857.72,
+      "end_s": 976.95,
+      "links": [
+        {
+          "headline": "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor.",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n55ofnzjss2y"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 976.95,
+      "end_s": 1007.99,
+      "links": []
+    }
+  ]
+}

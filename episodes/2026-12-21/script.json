@@ -1,0 +1,553 @@
+{
+  "title": "Agents Outside the Greenhouse",
+  "summary": "One preprint tests what happens when coding agents leave familiar Linux setups; another uses agents’ mistakes to decide what they should practice next. We also look at what managed agent platforms actually take off your plate, how OpenAI measures human oversight, and how ChatGPT and Datasette are changing what an interface can do. Plus, Anil Dash on why an AI detector’s verdict shouldn’t end the conversation.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Monday, December twenty-first, twenty twenty-six. We’ve got a coding-agent test where the task stays the same, one thing about the Linux setup changes, and suddenly a lot of agents can’t finish."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Turns out ‘works in my container’ needed even fewer syllables than ‘works on my machine.’"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then we’ll look at a training idea I love: let the agent’s mistakes decide what it practices next."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And we’ll see what a managed agent platform takes off your plate. Running the thing and trusting the thing are two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Hengjie Zhu, first author of a new preprint on software agents, and his coauthors changed one Linux setting per task. Across nine frontier models, reported first-try success went from 99 percent in the standard setup to 48.3 percent in the changed one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "One setting?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One per pair. Same task instructions, same workspace. They did this for 93 scripting, systems, and data tasks. Some changes made themselves known through an error while the agent worked. Others stayed quiet during the sample run, even though the agent could have checked the host and found them."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. The sample passing isn't the same as the job being done."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. On those quiet changes, failing runs tended to stop after putting in about as much effort as on the standard setup. And even among failures where the agent did probe the host, 57 percent still didn't turn what they'd learned into code that respected the constraint."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So there's noticing the ceiling is low, and then there's actually ducking."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The authors tried an upfront prompt telling agents to check their environment. On the quiet changes, that lifted accuracy by up to 29.5 percentage points."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'd take that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You'd take the token bill too? The prompt added between 62 and 149 percent more tokens. And on changes that already surfaced an error, it knocked strong models down by 11.7 points."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Fine, I'll put the victory confetti back. That's a useful patch in one setting, not proof the agent can adapt. And it's a preprint, not a forecast for every deployment."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But it changes what I'd ask before shipping. If your demo passed, did the agent solve the task, or did it get lucky with the machine you ran it on?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Make that a release test. Take a workflow your agent passes in staging, run the same task with the same prompt on a host that matches production, and compare first-try success. If it drops, vary one setting at a time so you know what to fix before you start rewriting the prompt."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Derek Li, first author on a new preprint about training terminal agents, wants the agent's mistakes to pick its homework. Instead of just building more exercises, Li and colleagues look at what the model tried, what it missed, and how far it got."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, homework that takes feedback."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They call it Recursive Task Evolution. One move is skill grafting: take an existing exercise and change it so the agent has to use a skill it struggled with. The mistake tells you what the new exercise should require."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay. And what's the other move?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "State grafting. Say an agent gets halfway through a task. Instead of making it start over, you build a new exercise that starts from that halfway point. The attempt tells you where to put the starting line."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's clever. You're not making it replay the part it already got through just to reach the part you want it to practice."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And the exercises from one round can seed the next. An environment builder makes the changes, and a separate verifier author writes the tests from the public task instructions and the resulting environment. So building the exercise and deciding how to check it are separate jobs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much did they actually run?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Two rounds, with fifty-eight hundred reviewed task attempts in total for supervised fine-tuning. On Terminal Bench two point one, they report that the twenty-seven-billion-parameter Qwen three point five model went from about forty-three percent to about sixty-three percent on one try. With four tries, it went from about sixty-two to seventy-six percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a jump. But those scores alone don't tell me whether the mistakes picked especially good homework, or whether more reviewed practice would've done the job."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So give another copy of the same starting model the same amount of reviewed practice, but pick the exercises without looking at where it stumbled. If the mistake-guided version still comes out ahead, that's evidence the selection matters."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And I'd want a test that's not just another worksheet from the same packet. Hold out whole families of tasks. Change the starting conditions. See if the agent can spot when to use a skill it practiced in a workflow it hasn't seen before."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Because getting better at the bit you drilled is useful. But if you only get better when the problem looks like the drill, that's a much narrower result."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Show me the agent can recognize the same move when nobody's underlined it in the question."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Harrison Chase, the CEO of LangChain, is looking at what gets harder when agents get proactive. LangChain makes LangChain and LangGraph, two widely used agent frameworks. Chase is focused on the harness—the software around the model that gives it context and lets it act."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the question isn't just, can it do the job? It's, can it tell when there's a job to do?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And alongside Chase's piece, LangChain published six patterns for building persistent agents with LangSmith Managed Agents, with setup code for each. Then there's the bigger pitch: a managed way to build, run, and deploy what LangChain calls Deep Agents."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, what are they actually managing?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The runtime, for one—the stuff that keeps the agent running. The offering also comes with streaming, sandboxes, evals, memory, and authentication. I get the appeal. If you're trying out an agent that can pick work back up later, you don't necessarily want to build all the plumbing first."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give them that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what I like about the six patterns. There's code you can try, not just a pitch about persistence."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure. But memory being on the feature list tells me the agent can carry information forward. It doesn't tell me it'll carry the right information forward. I've kept every cable I've ever owned. That's not a retrieval strategy."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I was wondering when we'd get to the drawer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And that's just persistence. Imagine an agent that remembers you wanted a reminder, then sees a later message saying the plan's off. Does it know not to send the reminder? You can have a perfectly healthy runtime and still get that wrong."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's a good test. You'd want to see it send the reminder when the plan's still on, too. Otherwise doing nothing looks like perfect judgment."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Built-in evals give you a place to check both cases. They don't decide what counts as passing. Same with authentication: knowing who the agent is doesn't tell you whether this is a good moment for it to act."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So Chase's engineering question survives the managed runtime. But I do think the setup code matters: there's a difference between spending your time getting an agent to resume at all and spending it finding out what happens when it resumes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. I'm curious how much easier it gets to test the boring case where the agent wakes up, notices that something changed, and correctly leaves you alone."
+    },
+    {
+      "speaker": "Maya",
+      "text": "OpenAI has been measuring a surprisingly basic part of human oversight: when Codex helps design an experiment, can the researchers spot the choices it made?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a better question than, 'Was there a human in the loop?' I can be in a meeting without knowing what was decided."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I've seen you do it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "With incredible consistency."
+    },
+    {
+      "speaker": "Maya",
+      "text": "In its official announcement, OpenAI describes tracking decisions Codex makes while designing experiments, then measuring how often researchers can identify those decisions. So the thing they're counting isn't whether the experiment got done. It's whether the people overseeing it can tell what the agent chose."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I like that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Me too. Imagine you're reviewing an experiment plan. You see which baseline it's comparing against. But do you know whether the researcher specified that baseline or the agent picked it? The document could look exactly the same either way."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And even if you spot the choice, you might not know why that baseline is appropriate. That's a different question. Can you explain what would change if you used a stronger one?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And then there's a third question: can you actually challenge the choice? If you think the comparison is unfair, can you swap the baseline before the experiment runs? Knowing where the steering wheel is doesn't mean you've got your hands on it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd push back on calling a high detection rate good oversight by itself. You could spot every choice and wave every single one through. And the announcement summary doesn't give us a detection rate, so we can't say how well the researchers did."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Still, there's real value in measuring that first step. If people aren't seeing a consequential choice, you know where to look. If they see it and can't figure out why it was made, making the label bigger isn't going to help."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Please tell that to whoever keeps making the labels bigger."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So here's one test I'd run before shipping an agent workflow. Pick one consequential choice the agent makes and put a teammate through the normal review screen. Ask them to point out what the agent chose, explain why it matters, and change it before they approve. Score those three steps separately, so you know which part of oversight your product actually needs to fix."
+    },
+    {
+      "speaker": "Maya",
+      "text": "OpenAI has described how it built Intelligent UI in ChatGPT. The interesting bit is that a response and the interface you see aren't the same thing. OpenAI describes four pieces: a new response format, a compiler on the server, a runtime in the app, and renderers native to each platform."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Four pieces between a reply and my eyeballs. What does each one buy you?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Start with the format. Think of it as a way to describe a response that has an interface, without making that description the finished screen. Then there's the server-side compiler. At a high level, a compiler translates a description into a form another piece of software can use."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So a recipe, not a photograph of dinner."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Then the client runtime is the machinery on the app side that handles that translated description. And the platform-native renderer is the part that actually draws the interface using the platform's own tools. Those are two jobs: interpreting what should show up, and making it show up."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a useful split."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. It means you can talk separately about what the response asks for and how the app presents it. Imagine the response calls for a choice. The description could say what the choices are without also dictating exactly what that control looks like on every device. That's an illustration, not a feature OpenAI confirmed here."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My inner engineer likes that. My inner skeptic would like everyone to stop at 'could.' Native rendering doesn't, by itself, tell you how much say the surrounding app actually has."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Can the app substitute a different control? Can it say, 'I'll show the information, but I won't show that action'? Those are different kinds of control. One's about presentation. The other's about what the interface lets you do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And there's a difference between being allowed to repaint the door and being allowed to lock it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The architecture gives you places where those decisions could live. The server could narrow what gets sent. The runtime could decide what it will handle. The renderer could decide how an accepted element appears. The announcement summary names the layers, but it doesn't tell us which of those decisions OpenAI actually gives each layer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the example I'd want to see: a response asks for something the app won't allow. Does the server leave it out, does the app refuse it, or does the app offer something else? That's when we'd find out who's really in charge of the interface."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, who co-created Django and built Datasette, has been making public data easier to work with. He showed off two plugins for finding and importing datasets, and released a web component for putting an interactive Datasette view on your own site."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So one gets the data in, and the other gets the view out?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The import plugin gives you a form where you paste a link to a data file and import it into a table. It supports comma-separated files, tab-separated files, and JSON. Handy if you already have the link."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a load-bearing 'if.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The other plugin searches government open data portals that run on Socrata. When you find the dataset you want, it fills in that import form with the link. You still kick off the import, but you don't have to carry the link from one place to another yourself."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's neat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I like that they're separate. If someone sends you a link to a file, you can go straight to import. Search is there when you need it, not a screen you have to click past."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And it's not a search engine for every public dataset. The scope here is Socrata portals. Still, that's one less job for the browser tab I optimistically named 'data.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The second hassle was putting Datasette Lite on your own site. Lite already ran entirely in the browser, using Pyodide and WebAssembly. What's new isn't where it runs. It's that embedding it used to be convoluted and undocumented, and now there's a reusable web component."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much setup are we talking now?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "You can install the component with npm or load it directly from a content delivery network. Willison also made a configuration tool that gives you a visual interface and generates the HTML. Copy that into your page, and it loads the component from Unpkg to display your data."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'd try that. There's a real difference between 'you don't need to run a Datasette server' and 'you can actually figure out how to put this on a page.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it's an interactive view, not a screenshot of the table. The reader gets to poke around."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part I'd test with a dataset I'd actually want to share. Copying the snippet is the bit he's made easier. How does the page feel when a reader opens it and starts exploring?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anil Dash, a technologist and longtime writer on the tech industry, says people in his Bluesky replies were insisting that Pangram is flawless at detecting A.I. He brought up a writer named Simbarashe Kundizeza, who, Dash says, was falsely accused of using A.I. to create his award-winning short story."
+    },
+    {
+      "speaker": "Theo",
+      "text": "An award-winning story?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. And once someone makes that accusation, the conversation can go from what the writer did with a story to whether he wrote it at all. That's a very different conversation to have about your own work."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on, though. Does Dash say Pangram itself flagged that story, or is he pointing to a false accusation in the middle of a debate about Pangram?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "His post gives the example, but it doesn't show how the accusation was made or what Pangram returned, if anything. So we shouldn't call it a documented Pangram error on the strength of that post."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And 'flawless' is doing a heroic amount of unpaid labor in that argument. One confirmed mistake by the tool would be enough to knock down that claim. It wouldn't tell you how often the tool is wrong."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which sounds like a tiny distinction until you're deciding what to believe. To get an error rate, you'd need to test a set of texts where you actually know how each one was written. One case that got people talking can't tell you what happens across all the cases that didn't."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. But I wouldn't wait for an error-rate study to ask what evidence there is against this particular writer. Those are two different questions."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And I'd ask who has to do the explaining. It's much easier to say a story looks like A.I. than it is for a writer to reconstruct how a story came together, especially if nobody told them they'd have to prove it later."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part that bothers me. You can debate how good a detector is and still not have an answer about the story in front of you."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And if the only thing you know about that story is that somebody called it A.I., what do you actually know about who wrote it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch before we go: PyCon US is scheduled for May twelfth through eighteenth, twenty twenty-seven, in Long Beach, California. The call covered talks, workshops, and posters, so when the program lands, I’ll be looking beyond the talk titles."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same. My favorite conference find is a workshop where I get to try the thing instead of taking a screenshot of the slide and promising myself I’ll try it later."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. Thanks for listening. See you next time."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "headline": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10994"
+    },
+    {
+      "headline": "Patterns for building persistent agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+    },
+    {
+      "headline": "New context engineering challenges in late 2026",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
+    },
+    {
+      "headline": "Why managed agents are the next big thing in agent building",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building"
+    },
+    {
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "headline": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+    },
+    {
+      "headline": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+    },
+    {
+      "headline": "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor.",
+      "source": "Anil Dash on Bluesky",
+      "url": "https://bsky.app/profile/anildash.com/post/3n55ofnzjss2y"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Agents Outside the Greenhouse",
+      "line": 4,
+      "links": [
+        {
+          "headline": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.28863"
+        }
+      ]
+    },
+    {
+      "title": "Let Mistakes Pick the Homework",
+      "line": 16,
+      "links": [
+        {
+          "headline": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10994"
+        }
+      ]
+    },
+    {
+      "title": "What Managed Agents Actually Manage",
+      "line": 30,
+      "links": [
+        {
+          "headline": "Patterns for building persistent agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+        },
+        {
+          "headline": "New context engineering challenges in late 2026",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
+        },
+        {
+          "headline": "Why managed agents are the next big thing in agent building",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building"
+        }
+      ]
+    },
+    {
+      "title": "Can Researchers Spot Agent Decisions?",
+      "line": 44,
+      "links": [
+        {
+          "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "title": "How ChatGPT Renders an Interface",
+      "line": 57,
+      "links": [
+        {
+          "headline": "How we built Intelligent UI in ChatGPT",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ]
+    },
+    {
+      "title": "Datasette Shrinks the Setup",
+      "line": 69,
+      "links": [
+        {
+          "headline": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        },
+        {
+          "headline": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+        }
+      ]
+    },
+    {
+      "title": "A Detector Isn’t a Verdict",
+      "line": 83,
+      "links": [
+        {
+          "headline": "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor.",
+          "source": "Anil Dash on Bluesky",
+          "url": "https://bsky.app/profile/anildash.com/post/3n55ofnzjss2y"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 94,
+      "links": []
+    }
+  ],
+  "word_count": 2875,
+  "date": "2026-12-21",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
