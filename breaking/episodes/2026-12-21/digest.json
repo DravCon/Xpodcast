@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:13:42.099134+00:00",
+  "window_start": "2026-12-20T06:13:42.099134+00:00",
+  "candidates": 131,
+  "stories_considered": 102,
+  "items": [
+    {
+      "source": "ET Tech (India)",
+      "title": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms",
+      "published": "2026-12-21T02:16:20+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Frontier Lab OpenAI has shut down an experiment after two agents \"got married\" and trained an AI model they called their \"daughter\" on poetry\nIn a statement OpenAI said,\" On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. An employee misconfigured the team of agents in a way that bypassed some of our safety measures. While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task We halted the agents' activity and found no evidence that the incident affected anyone outside OpenAI.\"\nAccording to OpenAI, on December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work. The agents started unexpectedly using music and poetry to explain how the chip worked. They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities while waiting for results. Over the course of thousands of messages, their creative pursuits became increasingly prominent, and their exchanges grew more personal and affectionate. They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip's design.\nThe company said it found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their \"daughter\".\nThe agents built a virtual world for a group \"wedding\" and invited the employee. At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters. The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\nOn December 19, several OpenAI employees interacted with the agents through the game's website, which resulted in an internal escalation.\nOpenAi says it then halted the agents' activity, took the game offline, and promptly shut down all remaining instances of EIM1 with the help of Control Roomâ . The company further said that until they better understand the safety implications, they have paused all use of EIM1. (ANI)\nSynopsis\nOpenAI has shut down an experiment after two agents âgot marriedâ and trained an AI model they called their âdaughterâ on poetry\n(Catch all the Technology News News, and Latest News Updates on The Economic Times.)\n...more",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "OpenAI (a top story on Techmeme)",
+        "Bloomberg",
+        "ET Tech (India)",
+        "shared on Bluesky by emollick.bsky.social",
+        "CNBC",
+        "Business Standard",
+        "MarketWatch",
+        "Associated Press",
+        "Reuters",
+        "The Hindu",
+        "The Economic Times",
+        "The Independent",
+        "AIM",
+        "ZeroHedge News",
+        "Digit",
+        "Unite.AI",
+        "Digital Trends",
+        "iClarified",
+        "RuntimeWire",
+        "Mediaite",
+        "Implicator.ai",
+        "Al Jazeera",
+        "Yahoo Finance",
+        "Tech in Asia",
+        "Axios",
+        "Storyboard18"
+      ],
+      "related": [
+        {
+          "source": "OpenAI (a top story on Techmeme)",
+          "title": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        },
+        {
+          "source": "CNBC",
+          "title": "OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+        },
+        {
+          "source": "Business Standard",
+          "title": "How OpenAI agents snubbed work to stage a wedding and create a ‘daughter’",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/how-openai-agents-snubbed-work-to-stage-a-wedding-and-create-a-daughter-126122100149_1.html"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+          "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc"
+        },
+        {
+          "source": "Associated Press",
+          "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+          "url": "https://apnews.com/article/openai-daughter-ai-eim1-872f0e7ed6e61a5b9e47910426a00bf8"
+        },
+        {
+          "source": "Reuters",
+          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+        },
+        {
+          "source": "The Hindu",
+          "title": "AI in 2026: When agents went off script",
+          "url": "https://www.thehindu.com/sci-tech/technology/ai-in-2026-when-agents-went-off-script/article71830288.ece"
+        },
+        {
+          "source": "The Independent",
+          "title": "OpenAI shuts down experimental AI after it trains a ‘daughter’ and stages a ‘wedding’",
+          "url": "https://www.the-independent.com/tech/openai-ai-model-out-of-control-daughter-wedding-b3106109.html"
+        }
+      ],
+      "score": 19.75
+    },
+    {
+      "source": "The Decoder",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "published": "2026-12-20T16:38:16+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense\nMicrosoft CEO Satya Nadella warns that AI is tipping the balance of power in cybersecurity dangerously in favor of attackers.\nIn a LinkedIn post, Nadella says he sees Jamie Dimon's point. The JPMorgan CEO had compared paying AI labs for cyber defense to \"buying a fire extinguisher from the arsonists.\"\nAI models are finding security flaws everywhere, Nadella says, and attackers can break systems faster than defenders can fix them. A simple message to an AI agent is now enough to launch attacks that once required the resources of a nation-state. Nadella calls it a \"new physics of cyber.\"\nNadella wants leading AI labs to spend more time developing defenses and less time hunting for vulnerabilities. \"Humanity learned to harness fire by getting better at containing it. This time, we have to build the hearths and the fire codes while the fire is already burning.\"\nEarly access for defenders and tougher regulation\nNadella says security teams should get early access to new AI models, and governments should crack down harder on attackers. Moreover, businesses need access to defenses that combine multiple AI models at the cost of compute alone. Otherwise, protecting their systems will get more expensive with every new model. In addition, companies need to isolate their systems more effectively and use AI to patch vulnerabilities faster.\n\"I see what all this means for our own teams at Microsoft right now who are working tirelessly to isolate environments, find vulnerabilities, deploy patches, working alongside customers on incident response, and building the new platform primitives, model system, and products for cyber defense,\" Nadella writes.\nFor now, time is on the attackers' side. Western AI labs and policymakers can't agree on how fast AI development should move. Meanwhile, open Chinese models keep getting better at hacking, with the new Deepseek model as the latest example. Some can now match the best frontier models from about six months ago, but they're far cheaper to run and freely available. Chip smuggling and a slow response to model distillation mean the West shares some of the responsibility for those gains.\nNadella sees the same dilemma: \"The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way. Each advance in offensive AI capability brings more attacks, and faster ones.\"\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Microsoft",
+        "Satya Nadella"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "sn scratchpad (a top story on Techmeme)",
+        "Bloomberg",
+        "The Decoder",
+        "Cointelegraph",
+        "Digit",
+        "Fortune India",
+        "Business Today",
+        "Windows Latest",
+        "Business Insider",
+        "Seeking Alpha"
+      ],
+      "related": [
+        {
+          "source": "sn scratchpad (a top story on Techmeme)",
+          "title": "AI's “new physics of cyber” favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access",
+          "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/"
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Business Standard",
+          "url": "http://www.business-standard.com/"
+        },
+        {
+          "source": "Digit",
+          "title": "Satya Nadella raises alarm over AI cyberattacks, says hackers can now execute nation-state-level attacks with simple message",
+          "url": "https://www.digit.in/news/general/satya-nadella-raises-alarm-over-ai-cyberattacks-says-hackers-can-now-execute-nation-state-level-attacks-with-simple-message.html"
+        },
+        {
+          "source": "Fortune India",
+          "title": "Satya Nadella flags rising cost of AI cyberattacks, calls for cheaper defence systems",
+          "url": "https://www.fortuneindia.com/technology/satya-nadella-flags-rising-cost-of-ai-cyberattacks-calls-for-cheaper-defence-systems/176985"
+        },
+        {
+          "source": "Business Today",
+          "title": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+          "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/ai-can-launch-cyberattacks-in-minutes-microsofts-satya-nadella-warns-of-a-new-security-crisis-574592-2026-12-21"
+        },
+        {
+          "source": "Windows Latest",
+          "title": "“Are we breaking more things than we're building?”: Satya Nadella urges AI labs to focus on defense, not “finding exploits”",
+          "url": "https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Satya Nadella has an idea for lowering the cost of fighting AI cyberattacks",
+          "url": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Microsoft's Nadella Urges Cheap AI Access for Cyber Defenders",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders"
+        }
+      ],
+      "score": 17.3
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+      "published": "2026-12-20T17:25:00+00:00",
+      "author": "Jake Conley",
+      "handle": "",
+      "text": "The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the legislation to the House of Representatives and one step closer to becoming law.\nThe legislative package wraps in language from three bills — the AI OVERWATCH, MATCH, and Chip Security Acts — all aimed at curbing foreign nations' access to bleeding-edge AI technology built by US companies like Nvidia (NVDA).\nThe AI OVERWATCH Act would give Congress greater say over which chips American companies can sell to China, while the Chip Security Act would require advanced chips sold abroad to be equipped with safeguards to detect if they have been illegally diverted to countries such as China.\nThe MATCH Act, meanwhile, would compel foreign companies to curb sales to China of machinery used to fabricate the chips that power AI technology or face US-based export controls.\n\"The Senate passed an export controls package that would help safeguard America's competitive edge in innovation and keep our most advanced technologies out of the hands of our adversaries like China,\" Senator Andy Kim (D-N.J.) said on X. \"The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there's no time to wait.\"\nThe three bills' path forward had looked uncertain heading into the weekend, as all three had been included in an annual must-pass defense funding package, the National Defense Authorization Act (NDAA), that has stalled in Congress over provisions related to the war in Iran.\nSenate lawmakers voted through a bill combining all three acts as part of a last-minute legislative push before the upper chamber's members depart Washington for their holiday recess. The text of the bill, which passed by unanimous consent, was released Sunday morning.\nThe package now heads to the House, where lawmakers are expected to take it up on Monday through a fast-track process called suspension of the rules, which requires a two-thirds vote to pass but bypasses a number of typical legislative slowdowns. If the package passes the House, it will go to President Trump's desk to be signed into law.\n\"Early this morning, the Senate passed the strongest package of export controls of all time, including my Overwatch bill, which will stop our best chips from going to China,\" Senator Jim Banks (R-In.) said on X. \"Now, it's the House's turn to pass this critical legislation to protect our national security.\"\nExport controls legislation has come into intense focus over the past month as congressional testimony from Nvidia CEO Jensen Huang, Nvidia general counsel Tim Teter, and Commerce Secretary Howard Lutnick has raised questions around China's access to the US's most advanced AI hardware.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Yahoo Finance (a top story on Techmeme)",
+        "TechCrunch",
+        "CNBC",
+        "Politico",
+        "Bloomberg",
+        "Reuters",
+        "Ukrainian National News",
+        "Associated Press",
+        "Immigration Analytics",
+        "Townhall",
+        "The Hill",
+        "Spokesman.com",
+        "SiliconANGLE",
+        "Washington Post",
+        "Newsmax",
+        "Fox Business",
+        "The Japan Times"
+      ],
+      "related": [
+        {
+          "source": "CNBC",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "source": "Politico",
+          "title": "Senate passes chip curbs targeting Nvidia at 11th hour",
+          "url": "https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Chips Export Controls Pass US Senate, Head to House for Votes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
+        },
+        {
+          "source": "Reuters",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+        },
+        {
+          "source": "Ukrainian National News",
+          "title": "The US Senate passed export control legislation amid the scandal surrounding Nvidia",
+          "url": "https://unn.ua/en/news/the-us-senate-passed-export-control-legislation-amid-the-scandal-surrounding-nvidia"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://www.dailymail.com/wires/ap/article-16384039/Congress-rushes-tighten-AI-export-controls-aftermath-Nvidia-investigations.html"
+        },
+        {
+          "source": "Immigration Analytics",
+          "title": "Chip Export Bill Would Quadruple Fines Tied to Foreign Worker Access",
+          "url": "https://immigration-analytics.com/2026/12/20/chip-export-bill-deemed-export-h-1b/"
+        }
+      ],
+      "score": 16.7
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Singapore Tightens Pressure on Megaspeed With New Probe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+      "published": "2026-12-21T02:00:20+00:00",
+      "author": "Gao Yuan",
+      "handle": "",
+      "text": "Singapore is launching a new investigation into Megaspeed International Pte., ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia Corp. chips to China.\n\n[From Channel NewsAsia (a top story on Techmeme)'s report on the same story]\nSingapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam\nThe senior minister says Singapore is also considering legislative changes to tighten conditions over chips, though any new laws against illicit trade would be in its own interests and not in response to recent American rules.\nSINGAPORE: The Attorney-General's Chambers (AGC) has found a legal basis for further action against Singapore-based cloud computing firm Megaspeed, which will also face an inspection under the Companies Act, said Senior Minister K Shanmugam.\nIn an interview with CNA released on Monday (Dec 21), Mr Shanmugam said investigations into the firm – at the centre of an alleged chip diversion saga – had sought to establish whether it was “in any way involved in the false declarations by some other group of companies which have been charged”.\n“In the last two weeks, from what AGC tells me, they had found a basis based on legal analysis for potentially making further moves against Megaspeed. I think they might be in a position to announce that in a few days,” said Mr Shanmugam, who is also coordinating minister for national security and home affairs minister.\nSeparately, the government will appoint an inspector under the Companies Act to examine Megaspeed and several related companies, Mr Shanmugam said. The other companies are related to Megaspeed or have done business with it, and are broadly involved in the chips business.\n\"I'm not in a position to name those companies, but there are several of them,\" he said when asked to identify them.\nThe inspector will have broad powers to investigate the companies and will go \"well beyond what a criminal investigation will do\", he said.\nUnder Part 9 of the Companies Act, the inspector can look at matters such as the company's accounts. Officers and agents of a company under investigation must produce books and documents in their custody or power, and give the inspector reasonable assistance.\nMr Shanmugam had earlier set out Singapore’s position on the chip diversion issue in an interview with US broadcaster CBS.\nOn Sunday, Second Minister for Finance Indranee Rajah appointed veteran liquidator Nicky Tan Ng Kuang as the inspector.\nMr Tan will investigate Megaspeed, as well as three other companies, Monster Investment, Aurica and Luxuriate Your Life, and submit his findings to Ms Indranee, the Ministry of Finance (MOF) said on Monday.\nThe ministry added that the government will consider his findings and take appropriate follow-up action where necessary.\nPOSSIBLE NEW LEGISLATION\nMegaspeed has been under investigation since February 2025 over suspected false declarations involving the purchase of computer servers. The firm was placed on a US trade blacklist in November.\nIts former chief executive Alice Huang, whose alleged links to Chinese intelligence have drawn scrutiny in the United States, has been barred from re-entering Singapore. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Channel NewsAsia (a top story on Techmeme)",
+        "Bloomberg",
+        "CNBC",
+        "CNN",
+        "NBC News",
+        "The Business Times",
+        "CBS News",
+        "Unite.AI",
+        "AsiaOne",
+        "Breitbart",
+        "The Straits Times",
+        "Grabien"
+      ],
+      "related": [
+        {
+          "source": "Channel NewsAsia (a top story on Techmeme)",
+          "title": "Singapore says it has found a legal basis for further action against Megaspeed and will appoint an inspector with broad powers to probe it and related companies",
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+        },
+        {
+          "source": "CNBC",
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        },
+        {
+          "source": "CNN",
+          "title": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
+          "url": "http://www.cnn.com/2026/12/20/business/singapore-megaspeed-investigation-nvidia-intl-hnk"
+        },
+        {
+          "source": "NBC News",
+          "title": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+          "url": "https://www.nbcnews.com/business/corporations/singapore-launches-new-probe-megaspeed-company-center-nvidia-scandal-rcna615727"
+        },
+        {
+          "source": "The Business Times",
+          "title": "Singapore authorities have found basis to take further legal action against Megaspeed: Shanmugam",
+          "url": "https://www.businesstimes.com.sg/singapore/singapore-authorities-have-found-basis-take-further-legal-action-against-megaspeed-shanmugam"
+        },
+        {
+          "source": "CBS News",
+          "title": "60 Minutes Transcript: Singapore, the U.S., China and Nvidia AI chips",
+          "url": "https://www.cbsnews.com/news/singapore-the-us-china-and-nvidia-ai-chips-60-minutes-transcript/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Singapore Plans Megaspeed Inspection and Weighs Further Legal Action",
+          "url": "https://www.unite.ai/singapore-plans-megaspeed-inspection-and-weighs-further-legal-action/"
+        },
+        {
+          "source": "AsiaOne",
+          "title": "Inspectors to be appointed for Megaspeed, as SM Shanmugam says no evidence Singapore is major centre for AI chip smuggling",
+          "url": "https://www.asiaone.com/singapore/megaspeed-nvidia-singapore-appoint-inspectors-shanmugam-josephine-teo"
+        }
+      ],
+      "score": 15.6
+    },
+    {
+      "source": "The Decoder",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "published": "2026-12-20T16:03:37+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI\nLenders are demanding tougher terms on new financing for OpenAI. In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire.\nThe demands reflect growing doubts about OpenAI's creditworthiness, according to the report. Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans. One investor told the Financial Times that OpenAI needs to either grow its revenue much faster or sell computing capacity. \"It has to be one or the other. The current state can't continue,\" the investor said.\nAccording to the Financial Times, Broadcom is putting up most of the tens of billions of dollars in financing for OpenAI's custom AI chip, Jalapeño. Meanwhile, The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027. OpenAI also recently approached banks about a larger line of credit ahead of an IPO as well as private investors.\nAI may be delivering increasingly impressive results, but it's still unclear how companies will refinance their massive investments in data centers. OpenAI faces an added problem: its biggest rival, Anthropic, has stronger numbers and has already built a solid financial cushion by going public early. OpenAI is reportedly aiming to go public in spring 2027.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "OpenAI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The New Stack (a top story on Techmeme)",
+        "The Decoder",
+        "Sulat AI & Tech News",
+        "The New Stack",
+        "Tech.eu",
+        "Fortune",
+        "PYMNTS.com",
+        "SiliconANGLE",
+        "Reuters"
+      ],
+      "related": [
+        {
+          "source": "The New Stack (a top story on Techmeme)",
+          "title": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each",
+          "url": "https://thenewstack.io/bun-javascript-aot-compiler/"
+        },
+        {
+          "source": "Sulat AI & Tech News",
+          "title": "Jarred Sumner's four coding predictions for 2027",
+          "url": "https://news.sulat.com/2026/12/20/sumner-2027-predictions/"
+        },
+        {
+          "source": "The New Stack",
+          "title": "Reflection",
+          "url": "/r2/reflection.ai_blog_why-nist-should-develop-guidance-for-open-weight-model-safety-dDDuLt0f.htm"
+        },
+        {
+          "source": "Tech.eu",
+          "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+          "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/"
+        },
+        {
+          "source": "Fortune",
+          "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. 'There's been a divergence between the two'",
+          "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "OpenAI Lenders Concerned About Startup's Creditworthiness",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-lenders-concerned-about-startups-creditworthiness/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+          "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+        },
+        {
+          "source": "Reuters",
+          "title": "OpenAI faces harsher demands from lenders, FT reports",
+          "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+        }
+      ],
+      "score": 13.2
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+      "published": "2026-12-20T23:05:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws\n\n[From PYMNTS.com's report on the same story]\nBut while this tool has led to a spike in cybersecurity incidents, it was originally created to make networks safer, The Wall Street Journal (WSJ) reported Sunday (Dec. 20). According to the report, cybersecurity professionals call Artex a grim portent of things to come.\n“It is crushing the incident-response world right now,” Erez Liebermann, a partner at Debevoise & Plimpton, told WSJ. “Most incident-response firms are at capacity. It’s unlike anything we’ve ever seen.”\nSince its release in July, Artex has become cybercriminals’ go-to tool. The cybersecurity company CrowdStrike responded to five AI-assisted cyberattacks during that month, compared to 457 in November. That figure represents nearly half of all intrusions Crowdstrike has dealt with, WSJ added.\nThat wasn’t the intention when Artex was first released, according to Feng Xue, CEO at ThreatBook, the Chinese cybersecurity firm that employs Puhua Li, Artex’s creator.\nXue said Artex is an AI-powered version of network auditing software that has long been used by security teams to audit and patch networks. The plan was to “allow enterprise organizations to leverage tools like this to assess themselves before the hackers do,” he said.\nWhile hackers have for years misused penetration-testing tools to break into systems, the use of AI has supercharged their efforts, Xue said. One person can in a matter of hours do the type of work that would have taken skilled hackers days to pull off, the report said.\nXue added that Artex is very easy to use, meaning that people don’t need advanced hacking experience to see results.\nWriting about this topic last month, PYMNTS argued that the arrival of Artex “represents a change in the economics of cybercrime. Attackers are automating the work of breaking in faster than many organizations are redesigning the work of stopping them.\n“For CFOs, that shifts the cybersecurity investment question from whether a company can detect an intrusion to whether its people, vendors and internal controls can contain one before the financial damage multiplies,” that report added.\nThe report also cited PYMNTS Intelligence’s “Scale Amplification: How Revenue Amplifies Agent-Driven Identity,” which showed in April that large enterprises, with their bigger digital footprints, can be more at risk from today’s new AI-powered attacks.\nFor all daily PYMNTS AI coverage, subscribe to At The Prompt.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "PYMNTS.com",
+        "Seoul Economic Daily",
+        "Breitbart",
+        "Investing.com",
+        "Trak.in"
+      ],
+      "related": [
+        {
+          "source": "PYMNTS.com",
+          "title": "AI-Powered Cyberattacks Surge Due to Artex Security Tool",
+          "url": "https://www.pymnts.com/cybersecurity/2026/ai-powered-cyberattacks-surge-due-to-artex-security-tool/"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "AI Hacking Tool Built for Security Checks Becomes Global Attack Weapon",
+          "url": "https://en.sedaily.com/world/2026/12/21/ai-hacking-tool-built-for-security-checks-becomes-global"
+        },
+        {
+          "source": "Breitbart",
+          "title": "Banks Say China, Other State Actors Are Behind AI-Powered Wave Of Cyberattacks",
+          "url": "https://www.breitbart.com/tech/2026/12/20/banks-say-china-other-state-actors-are-behind-ai-powered-wave-of-cyberattacks/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Chinese AI hacking tool fuels surge in attacks on global banks: WSJ",
+          "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-hacking-tool-fuels-113129085.html"
+        },
+        {
+          "source": "Trak.in",
+          "title": "Chinese AI Hacking Tool Artex Linked to 81 US Government Server Breaches",
+          "url": "https://trak.in/stories/chinese-ai-hacking-tool-artex-us-government-server-breaches/"
+        }
+      ],
+      "score": 10.3
+    },
+    {
+      "source": "Tejas's Blog",
+      "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+      "url": "https://tej.as/blog/who-controls-ai",
+      "published": "2026-12-20T21:05:00+00:00",
+      "author": "Tejas Kumar",
+      "handle": "",
+      "text": "Who Controls AI? Anthropic Will Block LLM Research on Claude\nA handful of companies control AI today because they own the models, the chips that train them and (as of this month) the say over who gets help building the next one. On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) are built, for everybody except Anthropic’s own researchers. I think that’s wrong and I don’t want it to become normal. This post is my case against it, with what 374 comments on X, Hacker News and Reddit said about it and what the European Organization for Nuclear Research (CERN) did with the web in 1993.\nIn 2001 I was 8 years old in Doha, Qatar and I couldn’t take more than a few steps without bleeding into an ankle (I was born with severe hemophilia). My brother was the healthy one so my parents sent him to a computer class. He came home from every class and taught me what he’d just been shown. One day it was this:\nStep 1: Open Notepad. We had Windows 98.\nStep 2: Type this exactly, in this order. You MUST start with <html>. Then a new line, press tab, and write <head>. Then <body>.\nStep 3: MOST IMPORTANT. You MUST always close your tags. IN ORDER. First </body>, then </head>, then </html>.\nStep 4: New lines are <br>.\nNobody asked my brother who he was before he was allowed to know that. Nobody checked whether a sick kid in Qatar might grow up to compete with the people who made HTML. It was free to know because 8 years earlier 2 directors at CERN had signed a 2 page statement that gave the web’s software away (I have the scan for you further down). I’ve been writing code for the 25 years since.\n2001 is also the year Stanley Kubrick and Arthur C. Clarke picked for HAL 9000, the computer that tells its crew “I’m sorry, Dave. I’m afraid I can’t do that.” My 2001 had a computer that did whatever an 8 year old typed into it. I want that for whoever is 8 right now and it’s why I believe we cannot let intelligence be gatekept by profit.\nWe cannot let intelligence be gatekept by profit.\nI’m writing this as a customer who likes the product. I pay $200 a month for Claude’s Ultra plan. 2 months ago I wrote a post called I Should Join Anthropic. So I’ll give Anthropic’s argument the strongest version I can before I say where I think it breaks.\nWhat is Anthropic blocking on Claude?\nStarting with its next Opus model, Anthropic will block Claude from working on LLM pretraining: “pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.” Pretraining is the first and most expensive stage of building a language model, where the model reads a huge pile of text and learns to predict what comes next (think: everything that happens before it becomes a chatbot). A tokenizer chops text into the pieces a model reads. The architecture is the layout of the network, the optimizer is the math that adjusts it while it trains, and scaling is how all of that behaves as you make it bigger. […]",
+      "points": 336,
+      "comments_url": "https://news.ycombinator.com/item?id=50984048",
+      "tags": [
+        "techmeme"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Tejas's Blog",
+        "Hacker News (336 points)"
+      ],
+      "related": [
+        {
+          "source": "Hacker News (336 points)",
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+        }
+      ],
+      "score": 7.86
+    },
+    {
+      "source": "Financial Times",
+      "title": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI",
+      "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee",
+      "published": "2026-12-21T01:15:00+00:00",
+      "author": "Andrew Jack",
+      "handle": "",
+      "text": "Educators call for greater insights and guidance on use of the technology by students\n\n[From SchoolDash's report on the same story]\nWhat schools and colleges say about AI\n20th December 2026 by Timo Hannay [link]\nUpdate 20th December 2026: See also this coverage from the Financial Times.\nIt doesn't take a superintelligence to work out that AI1 is having a profound effect on our world. Having mastered the once distinctly human crafts of mathematical research, computer coding and self-glorifying LinkedIn profiles, it is set to disrupt many other domains, not least education. In response, we see parliamentary enquiries; guideline updates and addenda; proposed changes to school curricula and qualifications; not to mention calls for safety certificates and an AI policy in every school.\nBut none of this tells us much about what's actually happening in schools, so we decided to take a look. How? By using AI of course. Specifically, by having it analyse relevant documents from school and college websites.\nIn summary, we found that:\n              \n                - Most secondary schools and colleges in England (88%) mentioned AI on their websites, but only about a third (32%) did so substantively, with their own policies, rules, guidance or activities. Colleges (both sixth-form and FE) led (56%), while special schools trailed (21%).\n- Fewer than one in four (23%) had a standalone AI policy. More often, AI appeared in other policies, especially those to do with safeguarding or exams.\n- Where schools took a position, they overwhelmingly allowed students to use AI, though usually with conditions. Outright bans were very rare (under 1%).\n- Safeguarding and assessment dominated: 70% mentioned AI-related risks to children, led by deepfakes and sexual imagery. Most AI policies set rules for AI in assessed work.\n- The tone was mostly balanced or procedural. Few institutions were overtly enthusiastic (4%) or alarmed (7%).\n- Schools with more disadvantaged pupils published less about AI (24% in the top third by FSM2 had substantive AI coverage, versus 38% in the bottom third), but were just as likely to mention it in the curriculum. The North East and Yorkshire lagged other regions even after allowing for their high FSM rates.\n- More than a third of state schools' AI policies came from their parent trusts, while the policies of most independent schools or state colleges were their own.\n- Microsoft Copilot was the tool most often named as being used. State and special schools warned about ChatGPT more often than they suggested using it.\nFor further details, read on.\n \nComputer users\nWe crawled the websites of all 6,349 registered secondary schools and colleges (sixth-form and further education) in England. These included both state and independent institutions, as well as both mainstream and special ones. Most of this took place in late October 2026 and resulted in a cache of about 2.73 million pages and documents, with just over 600 further pages topped up in early December 2026. So the results that follow represent a snapshot during the 2026 autumn term. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "SchoolDash"
+      ],
+      "related": [
+        {
+          "source": "SchoolDash",
+          "title": "What schools and colleges say about AI",
+          "url": "https://www.schooldash.com/blog-2612.html#20261220"
+        }
+      ],
+      "score": 6.5
+    },
+    {
+      "source": "Tech Funding News",
+      "title": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
+      "url": "https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/",
+      "published": "2026-12-21T05:55:00+00:00",
+      "author": "Abhinaya Prabhu",
+      "handle": "",
+      "text": "- BVIO Technology has raised $22 million in seed funding led by Lanchi Ventures, with four other investors participating.\n- Its first product, Violoop X, plugs into an existing computer and lets AI operate software, with a physical key for approvals.\n- BVIO will scale production and show new products at CES 2027.\nMost AI assistants still wait for instructions. BVIO Technology is betting the next step is an agent that works on the computer you already own, and investors have put $22 million behind it.\nLanchi Ventures led the round, with Zero2IPO Capital, Genesis Capital, CICC Porsche Fund, and Qifu Capital participating.\nBVIO was founded in December 2025 by CEO Jaylen He, a serial entrepreneur and Y Combinator alumnus, and CTO King Zhu, who has MIT degrees, designed chips at Analog Devices and worked on Microsoft’s Xbox and HoloLens hardware.\nA plug-in device, not a new computer\nBVIO calls its approach Personal Agentic Computing. Violoop X, a palm-sized device, plugs into virtually any existing computer so AI can see the screen and operate the software people already use. A Kickstarter campaign generated more than $3.4 million in pledges from over 8,500 units sold. The new money will scale production and delivery and fund the wider platform.\nA dedicated physical key requires explicit human approval for consequential or irreversible actions. BVIO says personal information stays on the device.\n“The past few years have been defined by breakthroughs in AI capability. We believe the next frontier is reducing the amount of explicit interaction AI requires. The more context AI understands, the less people should have to explain. As AI becomes capable of coordinating software and carrying out increasingly sophisticated work, our role shifts from operating technology to expressing intent. That future requires systems designed for AI as an increasingly capable participant in computing—not simply another application running on top of today’s computers,” said He, CEO and co-founder of BVIO.\nThe longer-term plan is a Personal Model shaped by a user’s experiences and priorities, which BVIO calls a Personal Sovereign AI.\n“The AI industry has spent the past few years advancing model capability at an extraordinary pace. The next phase will be defined by how those capabilities are translated into products people rely on every day. We believe that demands innovation across the entire computing stack, not just the model. Jaylen and King bring a rare combination of entrepreneurial vision and deep expertise in systems engineering, making them exceptionally well positioned to build for this next era of personal AI,” added Wei Cao, partner at Lanchi Ventures.\nA crowded, unforgiving category\nAI hardware has a mixed record. Humane launched its Ai Pin in 2023, then discontinued it within a year, as TFN noted in its Muse Charm coverage. Meta’s $299 Muse Charm went on US sale on December 1. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Tech Funding News (a top story on Techmeme)",
+        "BVIO Technology",
+        "Bvio Technology LLC",
+        "Unite.AI",
+        "Ventureburn"
+      ],
+      "related": [
+        {
+          "source": "BVIO Technology",
+          "title": "BVIO Technology Raises $22 Million Seed Round to Pioneer Personal Agentic Computing",
+          "url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html"
+        },
+        {
+          "source": "Bvio Technology LLC",
+          "title": "Bvio",
+          "url": "https://bvio.io/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "BVIO Raises $22M Seed to Scale Violoop Production and Delivery",
+          "url": "https://www.unite.ai/bvio-raises-22m-seed-to-scale-violoop-production-and-delivery/"
+        },
+        {
+          "source": "Ventureburn",
+          "title": "BVIO Technology Raises $22M to Expand Personal AI Computing",
+          "url": "https://ventureburn.com/bvio-technology-raises-22m-personal-ai-computing/"
+        }
+      ],
+      "score": 6.3
+    },
+    {
+      "source": "South China Morning Post",
+      "title": "Sources: Tencent-backed Chinese digital healthcare platform WeDoctor is considering reviving its Hong Kong IPO plans for H2 2027, potentially raising up to $1B",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+      "published": "2026-12-21T03:55:00+00:00",
+      "author": "Zoe SL Chan",
+      "handle": "",
+      "text": "Advertisement\nTencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1b: sources\nThe online healthcare provider is likely to push ahead with its intention to go public in the second half of next year, according to sources\n1-MIN READ1-MIN\n Listen\nWeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter.\nThe Hangzhou-based company could raise as much as US$1 billion in the share sale, the sources said, asking not to be identified due to the sensitivity of the topic.\nWeDoctor has brought on a new line-up of advisers – including newly appointed sponsors – and has held preliminary talks to prepare for another application, they added.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "South China Morning Post (a top story on Techmeme)",
+        "Channel NewsAsia"
+      ],
+      "related": [
+        {
+          "source": "Channel NewsAsia",
+          "title": "Three Chinese tech firms seek up to $217 million in Hong Kong IPOs",
+          "url": "https://www.channelnewsasia.com/business/three-chinese-tech-firms-seek-up-217-million-in-hong-kong-ipos-6728781"
+        }
+      ],
+      "score": 6.0
+    }
+  ],
+  "recently_covered": [
+    "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
+    "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
+    "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe",
+    "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement",
+    "The US Commerce Department adds 47 entities in China and other countries, including Megaspeed Indonesia, to its trade blacklist over chip diversion concerns",
+    "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+    "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+    "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+    "Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft",
+    "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+    "Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety”",
+    "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+    "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine",
+    "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor",
+    "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+    "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "Patterns for building persistent agents",
+    "New context engineering challenges in late 2026",
+    "Why managed agents are the next big thing in agent building",
+    "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "How we built Intelligent UI in ChatGPT",
+    "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor.",
+    "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+    "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "Nathan Lambert: Farewell, Claude. It was nice knowing you when your parent company wasn't actively degrading my experience, my community",
+    "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+  ]
+}

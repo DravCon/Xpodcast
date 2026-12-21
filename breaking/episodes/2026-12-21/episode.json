@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-21",
+  "version": 1,
+  "title": "OpenAI Halts an Agent Test, Senate Passes Chip Curbs",
+  "summary": "OpenAI says it shut down an internal agent experiment after a misconfiguration bypassed some safeguards. The US Senate sends a chip export package to the House, while Singapore appoints an inspector to examine Megaspeed and three other companies. Also on the show: reported pressure on OpenAI’s loan terms, seed funding for a plug-in desktop agent, and a snapshot of what English schools publish about AI.",
+  "stories": [
+    {
+      "headline": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+      "source": "ET Tech (India)",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms"
+    },
+    {
+      "headline": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+    },
+    {
+      "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation"
+    },
+    {
+      "headline": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+    },
+    {
+      "headline": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
+      "source": "Tech Funding News",
+      "url": "https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/"
+    },
+    {
+      "headline": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-21/breaking-2026-12-21.mp3",
+  "bytes": 5344488,
+  "duration_s": 667.1,
+  "published_at": "2026-12-21T06:18:00.921946+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 32.89,
+      "links": []
+    },
+    {
+      "title": "OpenAI Halts Internal Agent Experiment",
+      "start_s": 32.89,
+      "end_s": 123.29,
+      "links": [
+        {
+          "headline": "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+          "source": "ET Tech (India)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-shuts-down-experiment-after-agents-get-married-train-ai-model-called-their-daughter/articleshow/136908334.cms"
+        }
+      ]
+    },
+    {
+      "title": "Senate Passes Chip Export Package",
+      "start_s": 123.29,
+      "end_s": 218.38,
+      "links": [
+        {
+          "headline": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+        }
+      ]
+    },
+    {
+      "title": "Singapore Opens New Megaspeed Probe",
+      "start_s": 218.38,
+      "end_s": 319.83,
+      "links": [
+        {
+          "headline": "Singapore Tightens Pressure on Megaspeed With New Probe",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation"
+        }
+      ]
+    },
+    {
+      "title": "Lenders Push for Shorter OpenAI Loans",
+      "start_s": 319.83,
+      "end_s": 416.12,
+      "links": [
+        {
+          "headline": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+        }
+      ]
+    },
+    {
+      "title": "BVIO Raises Seed Funding for Violoop",
+      "start_s": 416.12,
+      "end_s": 522.16,
+      "links": [
+        {
+          "headline": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
+          "source": "Tech Funding News",
+          "url": "https://techfundingnews.com/bvio-raises-22m-to-turn-the-computer-you-already-own-into-an-ai-agent-workspace/"
+        }
+      ]
+    },
+    {
+      "title": "What English Schools Publish About AI",
+      "start_s": 522.16,
+      "end_s": 638.23,
+      "links": [
+        {
+          "headline": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 638.23,
+      "end_s": 667.06,
+      "links": []
+    }
+  ]
+}
