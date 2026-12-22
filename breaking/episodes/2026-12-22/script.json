@@ -1,0 +1,559 @@
+{
+  "title": "Claude 5.6 and the chip export vote",
+  "summary": "Anthropic launches two Claude models at unchanged token prices, but independent tests show that the gains depend on the task. The House sends a chip export package to President Trump, OpenAI previews a game development model, and Meta lets personal AI agents coordinate with each other. We also cover Google’s mobile coding app, the FTC’s Roblox lawsuit, and the deal to buy OpenHands.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Tuesday, December twenty-second: Anthropic has two new Claude models, the House has passed the chip export package, and OpenAI is showing off an experimental model for building games."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Claude launch is all over the tech press, and the price story’s interesting. The rates haven’t changed, but Artificial Analysis found some tasks got a lot cheaper, even as some knowledge-work scores went backward."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And if you heard yesterday’s Senate update, here’s the next step: CNBC reports the House vote was unanimous. We’ll get to what’s in the package after Claude."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic just launched Claude Opus five point six and Sonnet five point six, and this one's all over the tech press. The Decoder reports that neither model costs more per token, and Sonnet is now the default on Claude's free plan."
+    },
+    {
+      "speaker": "Leo",
+      "text": "No upgrade button required."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic says both are better at coding, analysis, and design. And Artificial Analysis put Opus at the top of its Intelligence Index."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here's the number I'd pay attention to: at extra-high effort, Opus matched Fable five point two at maximum effort on that index, at about a tenth of the benchmark cost per task. Artificial Analysis says the savings came from using fewer tokens, not cheaper tokens."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A tenth? Happy holidays, finance."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Don't send the card yet. In the same testing, both new models trailed their predecessors on the Briefcase knowledge-work evaluation. On a separate knowledge-work test, Opus improved and Sonnet slipped."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's the rollout plan?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Before switching models in production, replay a batch of real tasks on both versions. Compare cost per output that passes your quality checks, not cost per run."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The chip export bill has cleared Congress. CNBC reports the House voted three hundred thirty-one to zero on Monday, after the Senate unanimously approved the package Sunday. It's now on President Trump's desk."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not a single no?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not one. But put the confetti down. It hasn't been signed."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. So what changes if he signs it?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "CNBC reports the AI Overwatch Act would put existing bans on exports of the most powerful AI chips to countries including China into law. Congress could review and block specific export licenses. The bill also aims to speed exports to allies for trusted American companies."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So it's not just a tighter gate. The bill aims to make some shipments faster, too."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And CNBC says the MATCH Act would block sales of chipmaking equipment to companies in adversary countries. The Chip Security Act would require ways to detect when chips are illegally diverted."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Separate from what Jensen Huang told Nvidia staff on Monday?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yes. In the email CNBC obtained, Huang described new board oversight and new compliance, security and intelligence leadership. Those are changes inside Nvidia, not rules for the industry."
+    },
+    {
+      "speaker": "Leo",
+      "text": "First watch for Trump's signature. Then the practical question for suppliers is what qualifies as a system that can actually detect diversion."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI has unveiled GPT Ada, an experimental coding model for building editable three D worlds. The company says it built two games in Unreal Engine in two weeks: Critterz and Bite Size Town."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Two weeks?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's OpenAI's clock. In Critterz, the company says GPT Ada turned film clips and drawings of Skye into a playable character, generating textures and animations, including moves that weren't in the film."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the artists weren't stuck with the first draft. The Decoder reports the team used Codex to build a tool that let them adjust Skye's eyebrows, eyelids, and mouth separately."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Finally, independent eyebrow control."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But that's the useful part: artists can change the performance without starting over."
+    },
+    {
+      "speaker": "Ava",
+      "text": "In Bite Size Town, OpenAI says the model made about six hundred additional breakable objects, each with its own fracture pattern. The company puts the time for one object at four hours, down from several days to a week."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a demo result, not an independent production benchmark."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And access is limited. The Decoder reports GPT Ada is the first model in OpenAI's Voyager program for select companies and research institutions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd watch whether those teams still save time after they've tested, edited, and integrated the assets into their own games."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Meta is introducing Muse Network. The company says you can connect your personal AI agent to someone else’s, once they accept an invite, and let the two handle some of the back-and-forth."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Take school pickup, one of Meta’s examples. The Muses can compare calendars, relay who’s available, and handle reminders and follow-ups. Each person keeps their own agent and preferences."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So fewer ‘Wait, are you picking up?’ texts."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the pitch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And if I want to see what my Muse actually told yours? This is school pickup, not a trust fall."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Meta says the agents talk over an encrypted channel, and you can follow their full conversation in real time on the connection page. You can review what was shared and guide the interaction as it happens."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. But encryption isn’t permission."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. Meta says you choose what your Muse can share, and it decides what’s useful within those limits. A partner might need to know it’s school pickup. A colleague planning a meeting might only need to know you’re busy."
+    },
+    {
+      "speaker": "Ava",
+      "text": "What would you test if you were building that?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Run the same scheduling request through a family connection and a work connection. Check the transcripts: can both agents find a time without the work conversation revealing why you’re unavailable?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google's Antigravity coding app is now on Android and iPhone. The Next Web reports you can start a coding task on a remote agent without opening your laptop."
+    },
+    {
+      "speaker": "Leo",
+      "text": "No laptop at all?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not for remote tasks. Those run in isolated environments managed by Google. The Next Web says you can also link your phone to Antigravity's desktop app or command-line tool on a Mac, Windows, or Linux."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what can you actually do from the phone?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Review code changes, approve terminal commands, and comment on an agent's plan. The app only sends a notification when an agent gets stuck or finishes."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Merciful."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Still not reviewing a giant code change on my phone."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. The useful bit is that if an agent needs your approval, you can make that call without going back to your desk."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Next Web says personal Google accounts work on both platforms. Eligible Workspace accounts work on Android now, with iPhone support coming soon. Gemini Enterprise accounts aren't eligible."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Google says the app isn't available in the European Economic Area, the U.K., or Switzerland."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Next Web reports Google didn't say why. So there's a 'coming soon' for Workspace on iPhone, but no timeline in the report for those markets."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Federal Trade Commission is suing Roblox. Bloomberg reports the agency alleges Roblox violated a children's privacy law and misled parents about how safe the gaming platform was."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What did parents think they were getting?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to Engadget, the FTC says Roblox overstated what its chat filters and parental controls could do. The agency alleges young teens could use voice chat without parental consent, and kids could tell strangers personal information that Roblox could filter out in text, but not in voice."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big difference."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Roblox told Reuters the allegations were false. It said the FTC had certified its children's privacy program, and that Roblox was among the first in the industry to require a real age check before users could chat."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Okay, but 'we were early' and 'it worked as advertised' are two different answers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "You'd make a terrible spokesperson."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd ask for the fine print."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And according to Engadget, the FTC alleges some chat features are still on by default for users as young as nine."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Filing a lawsuit doesn't prove any of that. What I'd watch is what evidence each side brings about what parents were told and what the controls actually did."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI is releasing GPT six point two Cyber to a select group of vetted security teams through Daybreak. The company says the model can patch some software without seeing the original source code."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, no source code?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's what OpenAI says. In its tests, the model patched compiled software directly and sometimes tested fixes on physical devices or in emulators."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's useful if all you've got is the firmware. But I'd put a little asterisk next to the word 'fixed.'"
+    },
+    {
+      "speaker": "Ava",
+      "text": "How little?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fine, regular-sized. Getting a patch to work in a test is one thing. Getting a fix from the maintainer onto devices people actually use is another."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Register reports that one test involved a network security appliance OpenAI didn't name. OpenAI says it notified the vendor privately and is working with maintainers to fix vulnerabilities the model found."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that's a disclosure, not a report of a break-in. The company examples tell us what OpenAI says the model did in testing, not whether anyone used those flaws against customers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would you watch for?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Advisories from the maintainers that say which devices are affected and which updates actually fix them."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Moonshot AI just launched Kimi K three point two Flash, a smaller model designed to be faster and cheaper for everyday work. Moonshot says it can handle a million tokens of context and take images and video as inputs."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here's the surprise: Artificial Analysis gave Flash a forty-three on its intelligence index. That's the same overall score as Kimi K three point one Pro."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So, Pro on a budget?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Nice try. Same score doesn't mean same strengths. Artificial Analysis reports gains in physics and coding, but Moonshot says Pro is still stronger on harder tasks."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Moonshot isn't pitching it as a straight swap. For coding, it suggests letting Pro break down the job while several Flash agents explore the codebase or run tests in parallel."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Split the work."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Moonshot says Flash is rolling out today in Kimi Work, Kimi Code, on the Kimi website, and in the app. It could take up to twelve hours to reach everyone."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The API and open weights aren't part of today's rollout. Moonshot says both are coming in the next few weeks. Once the API lands, I'd watch whether Flash stays cheaper on a whole job once you count any retries."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Micro1 has agreed to buy coding agent startup OpenHands for more than a hundred million dollars, Business Insider reports. The deal is mostly stock, and Micro1 says that stock puts its own valuation at eight billion dollars."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, mostly stock?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And Business Insider says that headline figure includes bonuses and retention packages, not just the purchase price."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what does a training data company want with a coding agent?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Micro1's CEO told Business Insider that developers and businesses could get free or subsidized access if they opt in to letting Micro1 sell data from their coding sessions to model builders."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ah, there's the trade."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenHands cofounder Robert Brennan says those sessions can capture the prompts people give the agent and the tests they run. The idea is to help model builders improve how agents tackle similar tasks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Even my failed tests could finally earn their keep."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Brennan says OpenHands already offers some free tokens. Micro1's backing, he says, means it can fund a lot more."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That could matter to hobbyists and small teams that can't spend like a big company. But the report doesn't spell out what gets filtered before a session is sold. I'd watch whether developers can see exactly what they'd be sharing before they opt in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether Reflection says more about who can get access to its Beam two point oh base model. The company is taking expressions of interest from teams with their own model training staff."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that’s not a download. Reflection says approved teams get licensed access to the weights after safety reviews, once Beam launches early next year. The detail I’d watch for is what teams have to show to qualify."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    },
+    {
+      "headline": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "headline": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html"
+    },
+    {
+      "headline": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+    },
+    {
+      "headline": "Muse Network: Connect Your Muses and Get More Done Together",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+      "headline": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+    },
+    {
+      "headline": "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+    },
+    {
+      "headline": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    },
+    {
+      "headline": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+      "source": "@artificialanlys",
+      "url": "https://x.com/artificialanlys/status/2135204301094150176"
+    },
+    {
+      "headline": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Claude upgrades without a price hike",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+        },
+        {
+          "headline": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "title": "Chip export bill clears Congress",
+      "line": 11,
+      "links": [
+        {
+          "headline": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI previews GPT-Ada for games",
+      "line": 21,
+      "links": [
+        {
+          "headline": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+        }
+      ]
+    },
+    {
+      "title": "Meta lets Muses coordinate",
+      "line": 31,
+      "links": [
+        {
+          "headline": "Muse Network: Connect Your Muses and Get More Done Together",
+          "source": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "title": "Google takes Antigravity mobile",
+      "line": 41,
+      "links": [
+        {
+          "headline": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+        }
+      ]
+    },
+    {
+      "title": "FTC challenges Roblox safety claims",
+      "line": 52,
+      "links": [
+        {
+          "headline": "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI restricts new security model",
+      "line": 62,
+      "links": [
+        {
+          "headline": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+        }
+      ]
+    },
+    {
+      "title": "Kimi launches a smaller Flash model",
+      "line": 72,
+      "links": [
+        {
+          "headline": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+          "source": "@artificialanlys",
+          "url": "https://x.com/artificialanlys/status/2135204301094150176"
+        }
+      ]
+    },
+    {
+      "title": "Micro1 agrees to buy OpenHands",
+      "line": 80,
+      "links": [
+        {
+          "headline": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 90,
+      "links": []
+    }
+  ],
+  "word_count": 1982,
+  "date": "2026-12-22",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

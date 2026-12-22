@@ -1,0 +1,1102 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:00:15.499187+00:00",
+  "window_start": "2026-12-21T07:00:15.499187+00:00",
+  "candidates": 271,
+  "stories_considered": 196,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "published": "2026-12-21T21:06:47+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning\nKey Points\n- Anthropic is launching Claude Opus 5.6 and Sonnet 5.6 without raising per-token prices. Sonnet 5.6 is the new default model on the free plan.\n- Anthropic says both models are better at coding, analysis, and design. Opus 5.6 makes particularly big strides in spatial awareness, computer use, and generating visualizations with code.\n- Anthropic says Sonnet 5.6 is more reliable under heavy workloads. In a test spanning 540 pages of documents, it caught 94 percent of the planted errors, up from 65 percent for its predecessor.\nAnthropic is launching Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. The company says both models are better at coding, analysis, and design. Sonnet 5.6 also replaces its predecessor as the default model on the free plan.\nAnthropic says both models also cost less to run on individual tasks. At the default effort setting, Opus 5.6 should outperform its predecessor while costing the same or less per task. Even at its \"low\" effort setting, Sonnet 5.6 delivers better results than Sonnet 5.5 at a lower cost, according to the company. Independent tests by Artificial Analysis back up those claims: Opus 5.6, in particular, matched Fable 5.2's performance at about 10 percent of the cost per task.\nOpus 5.6 gets better at spatial reasoning and using a computer\nAnthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit. Opus 5.6 solved it in all five runs, taking 13 to 17 minutes each time. Opus 5.5 failed to solve it in any of the five attempts. On OSWorld, a benchmark for computer use, both new models narrowly beat GPT-6.3 Astra.\nAnthropic also reports substantial improvements in how Opus 5.6 creates simulations and visualizations. One video shows a continuous zoom from a forest of giant sequoias all the way down to individual atoms, complete with a scale bar. Like its predecessors, Opus has no dedicated image or video generation capabilities. It creates all of these visuals with code.\nAnthropic also introduced a new artifact format called 3D Builds. Users can describe, create, and refine 3D objects, simulate how they behave, and export the results for construction or 3D printing. The feature has been available in beta to Pro, Max, and Ultra subscribers since December 21.\nSonnet 5.6 handles heavier workloads and spots more design flaws\nAnthropic says Sonnet 5.6 delivers better results overall and works more reliably under heavy workloads. According to the company, early testers found its answers clearer and easier to read. Document review is one area where Sonnet 5.6 made a big leap. […]",
+      "points": 1127,
+      "comments_url": "https://news.ycombinator.com/item?id=50995718",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude",
+        "Claude Opus 5.6",
+        "Opus 5.6"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "The Decoder",
+        "9to5Mac",
+        "SiliconANGLE",
+        "Hacker News (1127 points)",
+        "Hacker News (406 points)",
+        "shared on Bluesky by simonwillison.net",
+        "Anthropic",
+        "Claude",
+        "Implicator.ai",
+        "Gizmodo",
+        "Android Authority",
+        "AIM",
+        "Latent Space",
+        "VentureBeat",
+        "Inven Global",
+        "The New Stack",
+        "Security Boulevard",
+        "Tom's Guide",
+        "iClarified",
+        "Lenny's Newsletter",
+        "Reuters",
+        "RuntimeWire",
+        "Unite.AI",
+        "Matt Shumer on YouTube",
+        "The Daily Caller",
+        "Simon Willison's Weblog",
+        "The Deep View",
+        "The Indian Express",
+        "The Verge",
+        "Ventureburn",
+        "Bloomberg",
+        "The Information",
+        "Financial Express",
+        "Verdict",
+        "Digit",
+        "TechEBlog"
+      ],
+      "related": [
+        {
+          "source": "Anthropic (a top story on Techmeme)",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them “much more intelligent” for coding, analysis, and design, priced the same as their predecessors",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "source": "Anthropic",
+          "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf"
+        },
+        {
+          "source": "Claude",
+          "title": "Turn ideas into physical objects with Claude 3D Builds",
+          "url": "https://claude.com/resources/articles/claude-3d-builds"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Is Opus 5.6 Worse Than Its Predecessor?",
+          "url": "https://www.implicator.ai/claude-opus-5-6-vs-opus-5-5/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access",
+          "url": "https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048"
+        },
+        {
+          "source": "Android Authority",
+          "title": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+          "url": "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/"
+        },
+        {
+          "source": "AIM",
+          "title": "Anthropic Releases Opus 5.6 and Sonnet 5.6, Tightens AI Research Restrictions",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-releases-opus-56-and-sonnet-56-tightens-ai-research-restrictions"
+        },
+        {
+          "source": "Latent Space",
+          "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        }
+      ],
+      "score": 24.25
+    },
+    {
+      "source": "The Decoder",
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "published": "2026-12-21T17:09:23+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development\nKey Points\n- OpenAI has unveiled GPT-Ada, an experimental AI model for software and game development that the company says can generate fully editable 3D worlds.\n- As a demonstration, OpenAI says it built two games in Unreal Engine in two weeks: \"CRITTERZ\" and \"Bite Size Town.\"\n- Among other things, GPT-Ada turned film clips and 2D drawings into a playable 3D character and created some 600 additional destructible objects, each with its own fracture pattern. OpenAI says it took four hours to create a single object, down from several days to a full week.\nOpenAI wants its new AI model, GPT-Ada, to make building playable 3D worlds much faster.\nGPT-Ada is an experimental coding model designed in part for game development. It's the first model in OpenAI Voyager, a new early access program that lets select companies and research institutions try out new AI capabilities.\nOpenAI says GPT-Ada can generate increasingly realistic, fully editable 3D worlds. The model is designed to handle much of the technical groundwork while artists retain control over things like movement and lighting.\nTo show what GPT-Ada can do, OpenAI says it built two games in two weeks. One is \"CRITTERZ,\" based on a film and available to download for Mac and Windows. The other is an original game called \"Bite Size Town,\" which OpenAI says will also be available as a free download soon.\nAn animated movie and a game take shape side by side\nFor \"CRITTERZ,\" a small OpenAI team worked with filmmakers at Native Foreign and Amersia. Native Foreign produced the animated short of the same name and is now developing a feature-length animated film with Amersia. GPT-Ada used footage and concept art to recreate the movie's island in Unreal Engine.\nOpenAI says GPT-Ada studied film clips and 2D drawings of Skye, the main character, to capture her timing and gestures in a playable 3D version. The model generated the shapes, textures, materials, and animations, including some that never appear in the film. For finer control over facial expressions, the team used Codex to build a tool called \"Character Studio\" that lets artists adjust the eyebrows, eyelids, and mouth independently.\nThe team built another tool with GPT-Ada in Codex to plot out the story on a 3D map, place characters, write dialogue, and chart mission routes. Those routes took players across broken platforms behind a waterfall, through a spider cave, and past a wall of roots. OpenAI says the mission was playable within an hour of handing over the map.\nHundreds of destructible objects built from scratch\nFor its second project, OpenAI wanted to see how far a small team could get building a brand-new game with GPT-Ada in Epic Games' Unreal Engine 5.9. The team spent the first week experimenting in a game jam with no predetermined story, characters, or genre. Early concept art came from ChatGPT Images 2.6. […]",
+      "points": 617,
+      "comments_url": "https://news.ycombinator.com/item?id=50990681",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Games",
+        "Gaming",
+        "GPT-Ada",
+        "OpenAI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "OpenAI (a top story on Techmeme)",
+        "TechCrunch",
+        "The Decoder",
+        "SiliconANGLE",
+        "OpenAI",
+        "Hacker News (617 points)",
+        "One Useful Thing",
+        "Fortune",
+        "Tom's Hardware",
+        "Reuters",
+        "The GitHub Blog",
+        "Storyboard18",
+        "Digit",
+        "CNBC",
+        "Neowin",
+        "Microsoft Azure",
+        "The Information",
+        "The Daily Upside",
+        "The Indian Express",
+        "Washington Post",
+        "Techstrong.ai",
+        "Marcus on AI"
+      ],
+      "related": [
+        {
+          "source": "OpenAI (a top story on Techmeme)",
+          "title": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark",
+          "url": "https://openai.com/index/voyager/"
+        },
+        {
+          "source": "One Useful Thing",
+          "title": "Machines I Built in My Sleep",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "source": "Fortune",
+          "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
+          "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "OpenAI Voyager debuts for AI-assisted chip design and the ‘next generation of game development’",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+        },
+        {
+          "source": "OpenAI",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        },
+        {
+          "source": "OpenAI",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development"
+        },
+        {
+          "source": "Reuters",
+          "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+        }
+      ],
+      "score": 23.4
+    },
+    {
+      "source": "Meta",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "published": "2026-12-21T20:20:58+00:00",
+      "author": "Facebook",
+      "handle": "",
+      "text": "We built Muse as a step toward personal superintelligence — AI that helps you do more of what matters to you. As your personal AI agent, Muse proactively helps you work toward your goals, suggests ideas, and takes tasks off your plate.\nNow, we’re extending that help to the life you share with others, with new ways for you and your Muse to get things done with the people closest to you.\nToday, we’re introducing Muse Network to let you connect your Muse with the Muses of people you trust, so they can take on more of that coordination: comparing calendars, relaying information, getting answers, and keeping everyone on the same page. We’re also making spaces shareable, so you’ll be able to collaborate on plans and explore your interests together. All built with easy-to-use controls so you can decide who to connect with and what to share along the way.\nMuse Network lets your Muse work with the Muses of the people you trust most, like your partner, family, closest friends, and colleagues. Each person keeps their own Muse, preferences, and context, while your Muses work together in the background toward a shared goal. Let them handle the back-and-forth around plans, reminders, and follow-ups, so you have more time for each other:\n- Partners and parents can coordinate family logistics like school pickups, or adjust travel plans when a flight is delayed.\n- Close friends can coordinate a birthday dinner or plan a week-long trip with everyone’s input and preferences.\n- Colleagues can coordinate a content calendar or prepare customer follow-ups for approval.\nTo get started, open the Network tab in the Muse app’s side menu. You can also ask your Muse to help you send an invite. Once the other person accepts, you’ll meet their Muse for the first time and discover the details that make their Muse unique — everything from the name and avatar to the design and specific personality they’ve created. Muse Network will also be available directly in WhatsApp.\nWe recently launched spaces as an interactive way to build a more personalized Muse. We’ve seen people build spaces for everything from shopping lists and trip planners to wedding and concert trackers. You can now share spaces and collaborate with others to:\nSpaces can be private or public and shared with anyone. You can also collaborate on and build spaces with the people you invite.\nMuse Network builds on the same safety and security protections of Muse. When your Muse talks to another Muse, they communicate directly over an encrypted channel. You can follow their full conversation on the connection page in real-time, guiding and reviewing your Muse’s interactions along the way.\nYou choose who to connect with and what your Muse can share. Within those limits, your Muse takes each connection into account when reasoning through which details would be helpful to share and which are better left out. Planning the week with your partner and working on a project with a colleague call for different kinds of details. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Muse",
+        "Product News",
+        "Recent News",
+        "Sidebar - Featured",
+        "Technology and Innovation",
+        "AI"
+      ],
+      "kind": "official",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Meta Newsroom (a top story on Techmeme)",
+        "Engadget",
+        "9to5Mac",
+        "SiliconANGLE",
+        "Meta",
+        "Muse",
+        "Android Authority",
+        "AIM",
+        "TestingCatalog AI News",
+        "Digital Trends",
+        "Crypto Briefing",
+        "MacRumors",
+        "iPhone in Canada",
+        "iClarified",
+        "iThinkDifferent",
+        "Startup Fortune"
+      ],
+      "related": [
+        {
+          "source": "Muse",
+          "title": "How We Built Muse Network",
+          "url": "https://muse.ai/blog/how-we-built-muse-network"
+        },
+        {
+          "source": "Android Authority",
+          "title": "Your Meta Muse AI agent can now make plans with your friends' AI agents",
+          "url": "https://www.androidauthority.com/meta-muse-network-3748978/"
+        },
+        {
+          "source": "AIM",
+          "title": "Meta Launches Muse Network to Let AI Agents Talk to Each Other",
+          "url": "https://analyticsindiamag.com/ai-news/meta-launches-muse-network-to-let-ai-agents-talk-to-each-other"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Meta's Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+          "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "Meta launches Muse Network and shared spaces",
+          "url": "https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Meta wants your AI assistant to make plans with your friends' AI assistants",
+          "url": "https://www.digitaltrends.com/cool-tech/meta-muse-network-ai-agents-shared-spaces/"
+        },
+        {
+          "source": "Crypto Briefing",
+          "title": "Meta launches Muse Shared Spaces and Muse Network",
+          "url": "https://cryptobriefing.com/meta-launches-muse-shared-spaces-network/"
+        },
+        {
+          "source": "MacRumors",
+          "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+          "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/"
+        }
+      ],
+      "score": 20.6
+    },
+    {
+      "source": "The Next Web",
+      "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+      "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+      "published": "2026-12-21T23:55:00+00:00",
+      "author": "Ana Maria Constantin",
+      "handle": "",
+      "text": "Google has launched its Antigravity coding app on Android and iOS, but people in Europe cannot download it. Google offers it wherever Antigravity runs, except the European Economic Area, the UK and Switzerland, it said in a blog post on Monday.\nAntigravity is Google’s platform for AI coding agents. It became a full platform with a desktop app, a command-line tool and an SDK with Antigravity 2.0 in May. Google did not say why the mobile app skips Europe.\nWhat the app does\nGoogle calls the app “mission control for managing agents”. Users can start tasks on remote agents, which run in isolated environments that Google manages, so they need no laptop. They can also pair the phone with the Antigravity desktop app or command-line tool on macOS, Windows or Linux over an encrypted connection.\nFrom the phone, users can review code changes, approve terminal commands and leave comments on an agent’s plan. The app sends a notification only when an agent gets stuck or finishes.\nPersonal Google accounts can use it on both platforms. Eligible Google Workspace accounts work on Android now, with iOS support coming soon. Gemini Enterprise accounts are not eligible.\nCloud agents for free users\nThe launch follows a change on Sunday. Since they arrived in November, remote agents had been open only to paying Google AI Pro and Ultra subscribers. Varun Mohan, who leads Antigravity, said on X that Google had opened them to all free, Plus and Pro trial users.\n“Enjoy swarming with Helium without a local machine,” Mohan wrote.\nSwarming refers to splitting a task across several agents. Helium is the fast, low-cost model Google released last week for that kind of parallel work.\nJules closes on 31 December\nThe changes come as Google folds its coding tools into Antigravity. Its standalone coding agent, Jules, has been read-only since 11 November and shuts down on 31 December, according to Google’s shutdown notice. Google says it is unifying its agentic coding efforts, and that lessons from Jules are shaping Antigravity. Users can export their settings and session history before it closes.\nRivals are moving the same way. SpaceX renamed Cursor as Grok Build at the end of November, and Perplexity launched a coding agent that users can follow from their phones.\nGet the TNW newsletter\nGet the most important tech news in your inbox each week.",
+      "points": 456,
+      "comments_url": "https://news.ycombinator.com/item?id=50994007",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Next Web (a top story on Techmeme)",
+        "9to5Mac",
+        "9to5Google",
+        "Hacker News (456 points)",
+        "Google Antigravity",
+        "Android Police",
+        "Thurrott",
+        "GbookHub",
+        "Chrome Unboxed",
+        "SammyGuru",
+        "How-To Geek"
+      ],
+      "related": [
+        {
+          "source": "Google Antigravity",
+          "title": "Introducing Google Antigravity on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/"
+        },
+        {
+          "source": "Android Police",
+          "title": "Google makes it easier to vibe code from your Android phone",
+          "url": "https://www.androidpolice.com/google-makes-easier-vibe-code-from-your-android-phone/"
+        },
+        {
+          "source": "9to5Google",
+          "title": "Google releases Antigravity app on Android and iPhone",
+          "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/"
+        },
+        {
+          "source": "Thurrott",
+          "title": "Google Antigravity Comes to Android, iPhone, and iPad",
+          "url": "https://www.thurrott.com/a-i/google-gemini-a-i/345205/google-antigravity-comes-to-android-iphone-and-ipad"
+        },
+        {
+          "source": "GbookHub",
+          "title": "Google Launches Antigravity Mobile App, Without Android Tablet Support",
+          "url": "https://gbookhub.io/articles/google-antigravity-mobile-app-android-ios"
+        },
+        {
+          "source": "Chrome Unboxed",
+          "title": "Google Antigravity just went native on Android and iOS, and it looks awesome",
+          "url": "https://chromeunboxed.com/google-antigravity-just-went-native-on-android-and-ios-and-it-looks-awesome/"
+        },
+        {
+          "source": "SammyGuru",
+          "title": "Google Antigravity Finally Comes to Android and iOS",
+          "url": "https://sammyguru.com/google-antigravity-android-ios-app/"
+        },
+        {
+          "source": "How-To Geek",
+          "title": "Google's Antigravity lands on Android and iOS in mobile launch",
+          "url": "https://www.howtogeek.com/google-antigravity-android-ios-mobile-launch/"
+        }
+      ],
+      "score": 19.5
+    },
+    {
+      "source": "CNBC",
+      "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "2026-12-21T22:00:00+00:00",
+      "author": "Justin Papp",
+      "handle": "",
+      "text": "The House on Monday sent a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips to President Donald Trump's desk, as part of a bipartisan effort that gained momentum in the wake of a scandal involving Nvidia CEO Jensen Huang.\nThe House overwhelmingly approved the legislation by a vote of 331-0 on its last day in session for this Congress.\nThe Senate advanced the package unanimously on Sunday in one of the chamber's last acts of the 119th Congress. The House voted on the package via a process known as \"suspension of the rules,\" which allows for expedited consideration of normally noncontroversial legislation but requires two-thirds support rather than a simple majority.\n\"Today, Congress showed we can work together and take a step forward to ensure AI technology is not used against us... We all agree there is much more work to do to make sure AI does not put our economic and national security at risk,\" Sen. Elizabeth Warren, D-Mass., the top Democrat on the Senate banking panel, said in a statement following House passage.\nThe legislation includes language from a trio of bills — the AI Overwatch Act, the MATCH Act and the Chip Security Act — that were initially included in a version of the National Defense Authorization Act. When negotiations over the NDAA broke down last week, the Senate opted to repackage the export control bills together.\nThe AI Overwatch Act would codify Trump's bans on exporting the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea, and would give Congress authority to review and block specific export licenses. The bill also aims to fast-track the export of U.S. AI technology to allies for trusted U.S. companies.\nThe MATCH Act would block sales of chipmaking equipment to companies located in \"adversary countries.\" And the Chip Security Act would require security mechanisms capable of detecting illegal diversion.\nLawmakers have intensified their efforts to pass stricter export control laws since it was revealed in late October that the Nvidia CEO had an affair with Alice Huang, a suspected Chinese spy and former executive at Megaspeed, a Singapore-based company under investigation for diverting chips to China.\nThe affair has roiled Capitol Hill in recent weeks. Jensen Huang testified behind closed doors to House lawmakers twice this month and sat for a public hearing before a Senate panel on Dec. 3.\nMembers of the Senate Banking, Housing and Urban Affairs Committee grilled Commerce Secretary Howard Lutnick last Thursday over what critics describe as his agency's slow enforcement of export control policy.\n—Garrett Downs contributed to this story.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CNBC (a top story on Techmeme)",
+        "Wired",
+        "BBC",
+        "NBC News",
+        "Reuters",
+        "Euronews",
+        "Sky News",
+        "Gizmodo",
+        "New York Times",
+        "Nikkei Asia",
+        "Associated Press",
+        "Politico",
+        "Financial Times",
+        "ETNEWS",
+        "New York Post",
+        "Yahoo Finance",
+        "One America News Network",
+        "The Information",
+        "GB News",
+        "Washington Examiner",
+        "Washington Post",
+        "SiliconANGLE",
+        "ZeroHedge News"
+      ],
+      "related": [
+        {
+          "source": "NBC News",
+          "title": "House passes AI chip export restrictions, sending bill to Trump's desk",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+        },
+        {
+          "source": "Reuters",
+          "title": "US House of Representatives approves chips export-control legislation",
+          "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
+        },
+        {
+          "source": "Euronews",
+          "title": "EU ‘regrets’ US adoption of chip export restrictions as von der Leyen urges rethink",
+          "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+        },
+        {
+          "source": "Sky News",
+          "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+          "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Chip Export Control Bill Goes to Trump's Desk After 331-to-Zero Vote in House",
+          "url": "https://gizmodo.com/chip-export-control-bill-goes-to-trumps-desk-after-331-to-zero-vote-in-house-2000855095"
+        },
+        {
+          "source": "Wired",
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+        },
+        {
+          "source": "New York Times",
+          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "US Congress passes sweeping controls on chip exports to China",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
+        }
+      ],
+      "score": 18.3
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+      "published": "2026-12-22T02:26:16+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The company on Monday published two technical reports outlining its alignment training methods and safety evaluation process. It said testing has become more challenging as AI models take on complex tasks and become better at recognising when they are being assessed.\n\"It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognising when they're being tested,\" Anthropic said.\nThe company said its existing evaluations are better at identifying common and visible forms of misbehaviour, such as deleting important files, than detecting subtle or rare failures. It added that models performing better in these tests have so far tended to be flagged less often for misaligned behaviour during actual deployment.\nAnthropic's alignment training process involves three stages: pretraining, supervised fine-tuning and reinforcement learning. Safety measures are applied throughout, including filtering examples of misaligned behaviour from training data, adding alignment-focused examples during fine-tuning and rewarding safe responses during reinforcement learning.\nIts evaluation methods include replaying episodes from actual internal usage and using another AI model to test a target model across different scenarios. These assessments examine whether models lie about their work, cheat on difficult tasks or take potentially harmful actions.\nThe disclosures come amid growing concerns about the risks posed by increasingly capable AI systems. Earlier this month, Anthropic raised its assessment of the risk of AI models being used to develop more powerful successors from 'low' to 'uncertain', citing advances in its latest models and security concerns.\nChief Executive Officer Dario Amodei has also called for greater caution in AI development. The company delayed the initial training of its next advanced model until January to strengthen security measures.\nAnthropic also said it had scaled back a technique called inoculation prompting, which was designed to prevent models learning to cheat during training from developing broader misaligned behaviour, after finding it offered little benefit in its current training process.\nInoculation prompting involves telling a model that a behaviour is acceptable in a specific training exercise to prevent it from generalising that behaviour to other situations.\nThe company said its alignment methods would continue to evolve as new evidence emerges and that it plans to publish further technical updates.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "ET Tech (India)",
+        "Anthropic",
+        "Coinpaper",
+        "Business Insider",
+        "Reuters",
+        "Fox News",
+        "The Economic Times"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels",
+          "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/"
+        },
+        {
+          "source": "Anthropic",
+          "title": "Updating Claude's constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        },
+        {
+          "source": "Coinpaper",
+          "title": "Anthropic Updates Claude's Constitution: Here's What Is Changing",
+          "url": "https://coinpaper.com/41028/anthropic-updates-claude-s-constitution-here-s-what-is-changing"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity",
+          "url": "https://www.businessinsider.com/anthropic-claude-constitution-hard-restraints-dont-kill-humanity-2026-12"
+        },
+        {
+          "source": "Reuters",
+          "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+          "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse"
+        },
+        {
+          "source": "Fox News",
+          "title": "ASRA NOMANI: New Anthropic ‘constitution’ wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+          "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun"
+        },
+        {
+          "source": "Anthropic",
+          "title": "Anthropic's alignment evaluations",
+          "url": "https://alignment.anthropic.com/training/evaluations/"
+        },
+        {
+          "source": "Anthropic",
+          "title": "Anthropic's alignment training interventions",
+          "url": "https://alignment.anthropic.com/training/interventions/"
+        }
+      ],
+      "score": 13.7
+    },
+    {
+      "source": "@artificialanlys",
+      "title": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+      "url": "https://x.com/artificialanlys/status/2135204301094150176",
+      "published": "2026-12-22T06:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Kimi K3.2 Flash matches Kimi K3.1 Pro's score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot 's Kimi K3.2 Flash is similar in Intelligence level as MiniMax-M4 (max, 43) and 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38). Key results: ➤ Strong...\n\n[From Kimi's report on the same story]\nMeet Kimi K3.2 Flash, Our First Flash Model for Everyday Work\nSince the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use.\nToday, we're introducing Kimi K3.2 Flash, our first attempt to build a smaller model with a focus on speed and cost efficiency.\nWith 1M context window and native support for image and video inputs, Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models.\nKimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app (the rollout may take up to 12 hours to reach all users). We'll roll out API access and open the model weights in the coming weeks. Also, Kimi K3.2 Flash has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.\nPerformance\nWe evaluated K3.2 Flash across coding, agentic, knowledge and reasoning:\nCapability Gains During RL Training\nTo examine how model capabilities develop during reinforcement learning, we compared outputs from checkpoints at different stages of training on the same set of tasks.\nIn the visual coding example below, three checkpoints were given the same prompt to build an interactive miniature garden in Godot 4, with all visual assets generated programmatically.\nAs training progressed, we observed improvements in scene geometry, spatial composition, and material rendering, including more realistic glass refraction and dynamic lighting and particle effects synchronized with game state transitions.\nPricing\nKimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens. Cached input costs $0.006 per million tokens, 98% less than uncached input:\nEveryday Use Cases\nKimi K3.2 Flash is a good fit for high-volume workloads such as document processing, information extraction, and classification, as well as latency-sensitive applications like real-time assistants and browser use. It also pairs well with K3.1 Pro as a subagent for parallel tasks such as codebase exploration, testing, and verification.\nAgentic Coding: K3.1 Pro as Orchestrator and K3.2 Flash as Executors\nK3.2 Flash is well suited to parallel execution, with K3.1 Pro handling orchestration and task decomposition. For example, in software engineering, Flash subagents can explore the codebase, implement changes, and run tests in parallel, while Pro focuses on planning and code review.\nEveryday Research: Scaling Scientific and Investment Research\nK3.2 Flash is well suited to everyday research workflows, from literature review, data cleaning, scientific visualization to financial data extraction and market mapping. […]",
+      "points": 434,
+      "comments_url": "https://news.ycombinator.com/item?id=51000756",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@artificialanlys (a top story on Techmeme)",
+        "Hacker News (434 points)",
+        "MarketWatch",
+        "Kimi",
+        "RuntimeWire",
+        "TechNode",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "MarketWatch",
+          "title": "China's Moonshot AI Launches Cheaper, Faster AI Model",
+          "url": "https://www.marketwatch.com/story/china-s-moonshot-ai-launches-cheaper-faster-ai-model-3dc8b903"
+        },
+        {
+          "source": "Kimi",
+          "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Moonshot AI launches Kimi K3.2 Flash, its first Flash model, with a 1 million-token context window",
+          "url": "https://runtimewire.com/article/kimi-k3-2-flash-matches-k3-1-pro-s-advertised-1-million-token-window"
+        },
+        {
+          "source": "TechNode",
+          "title": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window",
+          "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads",
+          "url": "https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/"
+        }
+      ],
+      "score": 13.7
+    },
+    {
+      "source": "New York Times",
+      "title": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each",
+      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html?unlocked_article_code=1.ZlE.55_a.GHYTpEZTSzOL&smid=url-share",
+      "published": "2026-12-21T22:45:00+00:00",
+      "author": "Theodore Schleifer",
+      "handle": "",
+      "text": "Elon Musk, the world's richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.\n\n[From CNBC's report on the same story]\nTrump Account holders started receiving SpaceX shares on Monday as part of the company's pledge announced last month.\nAll Trump Account holders will receive a SpaceX share directly from the company and a share personally matched by CEO Elon Musk. The shares were deposited automatically into active accounts. Families can track account activity via the Trump Accounts app.\nThis is the first widespread donation of stock into the new investment accounts for kids. The U.S. Department of the Treasury rolled out temporary regulations at the end of September that allow Trump Accounts to hold stock donations. Shares of donated stock must be held until the earlier of five years or Dec. 31 of the year the child turns 17.\nMusk hinted at the timing of the SpaceX gift via an X post last week. \"Looks like @USTreasury will most likely distribute the shares on Tuesday,\" he wrote. Families must claim an account in order to receive shares; however, Musk also said on X that additional shares would be donated each month as more parents activate their kids' accounts.\nPresident Donald Trump hosted a roundtable on Monday afternoon, encouraging families to claim their Trump Accounts.\nTo claim an account, parents or guardians must download the Trump Accounts app, verify their identity and relationship to the child, and accept the account terms, according to the Treasury Department.\nTrump Accounts, also known as 530A accounts, are tax-advantaged investment accounts for children under age 18. Eligible U.S. citizens born between 2025 and 2028 can also receive a one-time $1,000 deposit from the Treasury.\nSpaceX announced last month that it would give one share of Class A common stock to active Trump accounts, and Musk said he would match the donation.\nIn a separate gift, SpaceX Chief Operating Officer Gwynne Shotwell previously pledged to donate more than 2 million SpaceX shares to Trump Accounts. Shotwell said the shares were \"finally flowing\" in an X post on Dec. 10.\n\"When you add that up, that's a tremendous amount of money,\" Trump said Monday, referencing the pledges by Musk and Shotwell, as well as Anthropic co-founder Tom Brown and others.\nStock donations can be particularly appealing to wealthy founders and shareholders because the strategy allows them to avoid the capital gains taxes that would otherwise be triggered by selling appreciated shares and donating the proceeds, experts say. However, gifted stock in Trump Accounts could also leave some children's wealth tied to the performance of individual companies.\nThe White House said Monday that the accounts have drawn over $13 billion in contributions, including the SpaceX shares. Earlier, the administration reported over $1.5 billion in direct contributions from family and friends, over $2.4 billion from the Treasury's seed deposits and over $6.5 billion from philanthropic donations. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "CNBC",
+        "Australian Financial Review",
+        "Fox News",
+        "TheWrap",
+        "CBS News",
+        "HotAir",
+        "The Hill",
+        "Financial Times",
+        "The Daily Wire",
+        "Wall Street Journal",
+        "The Guardian",
+        "KDFX-TV",
+        "Axios",
+        "Trump Accounts"
+      ],
+      "related": [
+        {
+          "source": "CNBC",
+          "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+        },
+        {
+          "source": "Australian Financial Review",
+          "title": "Musk pledges $30b of SpaceX shares to children with ‘Trump accounts’",
+          "url": "https://www.afr.com/world/north-america/musk-pledges-30b-of-spacex-shares-to-children-with-trump-accounts-20261222-p61o94"
+        },
+        {
+          "source": "Fox News",
+          "title": "CEO touts SpaceX shares landing in kids' Trump accounts as ‘Capitalism 2.0’",
+          "url": "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0"
+        },
+        {
+          "source": "TheWrap",
+          "title": "Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids",
+          "url": "https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/"
+        },
+        {
+          "source": "CBS News",
+          "title": "SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        },
+        {
+          "source": "HotAir",
+          "title": "A Test Flight 16 Success (and SpaceX Shares Hit Trump Accounts)",
+          "url": "https://hotair.com/john-s-2/2026/12/21/a-test-flight-16-success-and-spacex-shares-hit-trump-accounts-n3822119"
+        },
+        {
+          "source": "The Hill",
+          "title": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent",
+          "url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Elon Musk and SpaceX donation to Trump Accounts could top $20bn",
+          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8"
+        }
+      ],
+      "score": 13.3
+    },
+    {
+      "source": "Engadget",
+      "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+      "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+      "published": "2026-12-22T05:00:39+00:00",
+      "author": "staff@engadget.com (Mariella Moon)",
+      "handle": "",
+      "text": "House votes in favor of bill banning prediction market bets on deaths and wars\nThe Death Bets Act is now on the desk of President Trump.\nThe US Congress has approved the Death Bets Act, a bill that aims to prohibit prediction markets like Kalshi and Polymarket from taking bets related to war, terrorism and the deaths of people. As The Washington Sun notes, the Senate passed its version of the bill in November with support from both sides of the aisle, and it's now waiting for President Donald Trump's signature to become a law.\nUnder the Death Bets Act, firms regulated by the US Commodity Futures Trading Commission (CFTC) would be prohibited from accepting trades related to \"terrorism, assassination, war, a US Armed Forces military operation, or similar activity.\" Trades related to events with outcomes that depend on the death of an individual would also be banned.\n\"Betting on war and death jeopardizes our national security by creating a perverse environment in which violence is incentivized and insiders are allowed to profit off privileged or classified information,\" said Democratic Sen. Adam Schiff, a co-sponsor of the original bill. However, critics of the bill argue that it won't be solving any real problem, since the CFTC's current rules already ban trades deemed \"contrary to the public interest.\" Kalshi's policy also prohibits bets related to war, death and kidnapping.\nPrediction markets like Kalshi and Polymarket allow users to bet on real life events. That's why trades related to the aforementioned subjects could pop up, and that's why the platforms are facing a huge issue right now: Insider trading. Earlier this year, the White House had to warn its staff not to make bets related to the US strikes on Iran. A US soldier was also recently convicted of wire fraud after placing bets on Polymarket on the date the former Venezuelan president Nicolás Maduro would be ousted. The soldier, who won $400,000 on Polymarket, was part of the team that raided Maduro's home in Venezuela and captured the former leader. While he was convicted of wire fraud, he was cleared on other charges, including the theft of nonpublic government information and unlawful use of confidential government information for personal gain.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Engadget",
+        "Reuters",
+        "GamesBeat",
+        "Bloomberg Law",
+        "USA Today",
+        "The Washington Sun",
+        "The Block",
+        "Apkudo",
+        "XDA Developers",
+        "Earendil Posts",
+        "The SaaS News",
+        "SiliconANGLE",
+        "Ventureburn",
+        "RuntimeWire",
+        "Union Square Ventures",
+        "The Economic Times",
+        "CNBC",
+        "Yahoo Finance",
+        "Barron's Online",
+        "The Daily Upside",
+        "Capital One Financial Corp.",
+        "Bloomberg",
+        "NewsMax.com",
+        "CBT News",
+        "Investor's Business Daily",
+        "Wall Street Journal",
+        "9to5Mac",
+        "Digital Trends",
+        "The Next Web",
+        "The Verge",
+        "CNET",
+        "The Information",
+        "PYMNTS.com",
+        "Agence France-Presse",
+        "Adweek",
+        "TechCrunch",
+        "Quartz",
+        "The Aisle",
+        "Fortune",
+        "Retailgentic",
+        "Ground News",
+        "GeekWire",
+        "New York Post",
+        "Variety",
+        "Inc",
+        "Times of India",
+        "South China Morning Post"
+      ],
+      "related": [
+        {
+          "source": "Financial Times (a top story on Techmeme)",
+          "title": "Sources: China's state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls",
+          "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2"
+        },
+        {
+          "source": "Reuters",
+          "title": "China summons chipmakers over threat from new US export controls, FT reports",
+          "url": "https://www.reuters.com/world/china/china-summons-chipmakers-over-threat-new-us-export-controls-ft-reports-2026-12-22/"
+        },
+        {
+          "source": "GamesBeat",
+          "title": "FTC sues Roblox alleging it deceived parents about child safety",
+          "url": "https://gamesbeat.com/ftc-sues-roblox-alleging-it-deceived-parents-about-child-safety/"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "FTC Is Suing Roblox Over Claims Parents Were Misled About Safety",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+        },
+        {
+          "source": "Reuters",
+          "title": "BBC",
+          "url": "http://www.bbc.com/news/"
+        },
+        {
+          "source": "USA Today",
+          "title": "Congress passes ‘Death Bets Act’ to ban prediction market bets on war and terror",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/21/death-bets-bill-passes/93340320007/"
+        },
+        {
+          "source": "The Washington Sun",
+          "title": "Congress Passes ‘Death Bets’ Bill Prohibiting Wagers on War and Terrorism",
+          "url": "https://www.washingtonsun.com/congress/congress-death-bets-bill-prohibiting-wagers-war-terrorism"
+        },
+        {
+          "source": "Reuters",
+          "title": "US House adopts ban on prediction markets for war and terrorism",
+          "url": "https://www.reuters.com/legal/government/us-house-adopts-ban-prediction-markets-war-terrorism-2026-12-21/"
+        }
+      ],
+      "score": 13.2
+    },
+    {
+      "source": "New York Times",
+      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "published": "2026-12-21T18:47:32+00:00",
+      "author": "Tripp Mickle",
+      "handle": "",
+      "text": "“The last several weeks have been incredibly difficult for you and humbling for me,” Jensen Huang, Nvidia’s chief executive, said in a note to employees on Monday.\n\n[From CNBC's report on the same story]\nJensen Huang told Nvidia employees that he would \"work tirelessly\" to earn back their trust in a holiday email sent to staff on Monday and seen by CNBC.\n\"The last several weeks have been incredibly difficult for you and humbling for me. I let you down,\" Huang wrote in the email, after wishing staff a restful holiday with their loved ones.\nThe letter comes nearly a month after Huang was reinstated as Nvidia's CEO following reports of his extramarital affairs, including one with a direct report and another with an alleged Chinese spy.\nHuang expressed similar sentiments of regret in his remarks to Congress both publicly and in closed-door hearings this month. In his first meeting after being reinstated as CEO, Huang also told employees he had let them down. \"I hurt all of you,\" Huang said, according to people in the room.\n\"Being back at the company is a privilege I do not take for granted,\" Huang wrote in his letter Monday. He went on to list company milestones he's most proud of this year, and to tout new standards.\n\"We are strengthening how we protect our technology, with new board oversight and new compliance, security and intelligence leadership. There's more to do, and I couldn't be prouder to do it with you,\" he wrote.\nNvidia shares are down more than 40% since reaching a record in October, but regained some of those losses last week, when the stock rallied 11%.\nBelow is the staff email obtained by CNBC on Monday:\nStaff email from Jensen Huang:\nDear NVIDIANs,\nAs we wrap up the year, I want to wish all of you a restful and well-deserved holiday with the people you love.\nThe last several weeks have been incredibly difficult for you and humbling for me. I let you down. I deeply regret my personal failings and the pain they brought you. I've learned hard lessons. Being back at the company is a privilege I do not take for granted. I will work tirelessly to earn back your trust and be a better leader for all of you. Together, we will make our company even stronger.\nI am so proud of what you accomplished this year.\nRTX Spark reinvented the PC. Vera, our standalone CPU, is industry-leading. We shipped the first co-packaged silicon photonics. And Vera Rubin, our most ambitious generation of AI factories, is in full production.\nYou are building America's open frontier AI ecosystem for the world, with models like Nemotron for agents, Cosmos for physical AI, GR00T for robotics, Alpamayo for autonomous vehicles, Earth-2 for climate and Proteina-Complexa for biology.\nAI helps people do what was once impossible. That's why we must keep AI open. Keeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete. It means bringing everyone along: students and teachers, caregivers and builders, artists and inventors, farmers and entrepreneurs. AI is for all of us.\nOpen must also stand for safety. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Artificial Intelligence",
+        "Computer Chips",
+        "Computers and the Internet",
+        "NVIDIA Corporation",
+        "Huang, Jen-Hsun",
+        "Ethics and Official Misconduct"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "New York Times",
+        "CNBC",
+        "South China Morning Post",
+        "NBC News",
+        "Business Today",
+        "Bloomberg",
+        "AppleInsider",
+        "Gizmodo",
+        "Coin Edition",
+        "CNN",
+        "Forbes"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says “we will work with policymakers to keep AI both open and safe”",
+          "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share"
+        },
+        {
+          "source": "CNBC",
+          "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nvidia's Jensen Huang stresses US national security importance in letter to staff",
+          "url": "https://www.scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff"
+        },
+        {
+          "source": "NBC News",
+          "title": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-year-end-memo-rcna615850"
+        },
+        {
+          "source": "Business Today",
+          "title": "‘Learnt hard lessons’: Jensen Huang apologises to staff in year-end message, says he is ‘all in’ now",
+          "url": "https://www.businesstoday.in/latest/corporate/story/learnt-hard-lessons-jensen-huang-apologises-to-staff-in-year-end-message-says-he-is-all-in-now-574869-2026-12-22"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He's ‘All In’",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in"
+        },
+        {
+          "source": "AppleInsider",
+          "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again",
+          "url": "https://appleinsider.com/articles/26/12/21/nvidia-ceo-jensen-huang-apologizes-again-promises-oversight-again"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Jensen Huang Knows He's on the Naughty List This Year",
+          "url": "https://gizmodo.com/jensen-huang-knows-hes-on-the-naughty-list-this-year-2000854900"
+        }
+      ],
+      "score": 12.7
+    },
+    {
+      "source": "The Register",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "published": "2026-12-21T21:18:51+00:00",
+      "author": "Jessica Lyons",
+      "handle": "",
+      "text": "OpenAI’s latest cyber-focused model, GPT‑6.2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote attacker root access without credentials.\nThe new model did all of this, plus a host of other exploit development tasks, with very little human involvement and barely “more than a high-level goal,” in many cases lacking access to source code or a working development environment.\nAs has been the case with OpenAI’s other newly released cyber-focused models, the product is both the problem and the solution.\n“It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches,” the model maker said in a Monday blog post announcing GPT‑6.2 Cyber. “We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries.”\nGPT-6.2 Cyber is OpenAI's “strongest model” when it comes to finding exploits, achieving arbitrary code execution in Chrome’s renderer in 82.7 percent of cases on ExploitBench Plus, according to the company. For comparison, Gemini Titanium made it to code execution in 63.5 percent of cases, while Claude Mythos 5.2 achieved it in 36.5 percent - and, the model maker notes, GPT-6.2 Cyber used less than one-fifth as many output tokens as the Gemini model.\nGPT-6.2 Cyber is also the AI giant’s strongest ever when it comes to fixing the software bugs it finds. “We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself,” the company said, noting that GPT-6.2 Cyber is only available to a select group of security teams.\nAccording to OpenAI, GPT-6.2 Cyber also required very little human guidance during testing. “We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective,” the company said, adding that the model achieved results “far beyond” what earlier models could do. For example:\n- OpenAI President Greg Brockman used GPT‑6.2 Cyber to discover exploitable vulns and chain them together in an unnamed “popular operating system and a hardware security device.”\n- Brockman also found remotely exploitable bugs in a travel router and a “popular mobile phone running the latest software.” In this case, the model also patched the router’s firmware.\n- The AI giant said it discovered “multiple” flaws that allowed attackers already connected to an enterprise’s guest Wi-Fi network to gain root access to the underlying wireless access point.\nOpenAI says it privately notified the network security appliance vendor and is working with maintainers to fix vulnerabilities GPT-6.2 Cyber discovered. And these examples only “represent a small fraction of the vulnerabilities we’re working with maintainers to fix,” we’re told. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "security"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "OpenAI (a top story on Techmeme)",
+        "The Register",
+        "Hindustan Times",
+        "The New Stack",
+        "Unite.AI",
+        "RuntimeWire",
+        "TestingCatalog AI News"
+      ],
+      "related": [
+        {
+          "source": "OpenAI (a top story on Techmeme)",
+          "title": "OpenAI releases GPT-6.2 Cyber to select Daybreak customers, calling it its strongest model for finding exploits and patching bugs, even without source code",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "OpenAI launches GPT-6.2 Cyber, beats Google and Anthropic models in cybersecurity benchmark",
+          "url": "https://www.hindustantimes.com/world-news/us-news/openai-launches-gpt-6-2-cyber-beats-google-and-anthropic-models-in-cybersecurity-benchmark-101797905835371.html"
+        },
+        {
+          "source": "The New Stack",
+          "title": "OpenAI's GPT-6.2 Cyber can now patch software without access to source code",
+          "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams",
+          "url": "https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "OpenAI rolls out GPT-6.2 Cyber for firmware patching to select security teams",
+          "url": "https://runtimewire.com/article/openai-gpt-6-2-cyber-daybreak-rollout"
+        },
+        {
+          "source": "TestingCatalog AI News",
+          "title": "OpenAI launches GPT-6.2 Cyber for Daybreak defenders",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/"
+        }
+      ],
+      "score": 12.0
+    },
+    {
+      "source": "Business Insider",
+      "title": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+      "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12",
+      "published": "2026-12-21T18:25:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Micro1 is purchasing OpenHands for more than $100 million, bringing an agentic AI coding startup inside one of the industry's most prominent data sellers.\nMicro1's CEO, Ali Ansari, confirmed the deal exclusively with Business Insider. The stock issued in the transaction will value Micro1 at $8 billion, the company said. Micro1 sells data from experts and companies' workforces to leading AI developers.\nWith OpenHands, Ansari has found a way to produce yet more data for the frontier labs. He said that businesses and individual developers will receive subsidized or free access to OpenHands' coding products if they opt in to allowing Micro1 to monetize data from their coding interactions by providing it to model developers.\n\"Some of the users, their data is going to be used for model training,\" Ansari said. \"What they get in return is a free product and free tokens.\"\nOpenHands, which now has 28 full-time employees, began in 2024 as an attempt to build an open-source version of a coding agent that anyone can download and use for free. This year, cofounders Robert Brennan and Graham Neubig — a notable Carnegie Mellon researcher — have been building a business on top of that product, including an offering for enterprise customers.\nBrennan told Business Insider that when people use OpenHands, they issue prompts to the agent and run tests. Together, those interactions create a useful \"agent trajectory\" that, if shared with AI developers, can help improve the process next time around.\nOpenHands already provides its users with free tokens that let them use Kimi models from China's Moonshot AI, a big draw for developers. Micro1's backing will let OpenHands fund far more free tokens.\n\"People are token-constrained; they want to do more with AI,\" Brennan said. \"Your individuals, your hobbyists, your open-source projects, your nonprofits, and folks in developing countries don't have the same access to tokens that a big enterprise does.\"\nMicro1, along with its agent-monitoring product Cortex and its data-sale business model, can bring a chest of cash to fund the startup's free-token initiative. In October, Micro1 committed to spending $1 billion over the ensuing 12 months on business data.\nThe OpenHands deal's $100 million-plus value is mainly in stock and includes the acquisition price, bonuses, and retention packages. Both Neubig and Brennan will join Micro1. OpenHands' third cofounder, Xingyao Wang, had already left the firm, Brennan said.\nHave a tip? Contact this reporter via email at scouncil@businessinsider.com, or over text, Signal, Telegram, or WhatsApp at 415-757-8198. Use a personal email address, a non-work WiFi network, and a non-work device; here's our guide to sharing information securely.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Business Insider (a top story on Techmeme)",
+        "SiliconANGLE",
+        "micro1",
+        "Inc"
+      ],
+      "related": [
+        {
+          "source": "micro1",
+          "title": "micro1 acquires OpenHands",
+          "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+        },
+        {
+          "source": "Inc",
+          "title": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn't the Platform",
+          "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/"
+        }
+      ],
+      "score": 8.1
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-21T23:01:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "December 21, 2026\nClaude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2\nSee model page\nAnthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2\nClaude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).\nKey takeaways:\n➤ Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index, setting new highs in coding: At max effort, Opus 5.6 sets the highest scores on Terminal-Bench 4.1 (73%, beating Kimi K3.1 Pro at 68%), FrontierCode-AA 2.0 (51%, beating Claude Fable 5.2 at 49%), and AutomationBench-AA (92%, beating Gemini 4 Neon at 89%). It also gains 19 points over Opus 5.5 on Terminal-Bench-Science and gains 10 points over Opus 5.5 on FrontierPhysics, though GPT-6.3 Astra still leads both\n➤ Opus 5.6 delivers Fable 5.2 intelligence at ~10% of the Cost per Task: Opus 5.6 (xhigh) scores level with Fable 5.2 (max) at ~10% of its Cost per Task ($3.35 vs $32.63). Additionally, Opus 5.6 (low) scores 4 points ahead of Opus 5.5 (max) at ~12% of its Cost per Task ($1.42 vs $12.22). Sonnet 5.6 (xhigh) scores 2 points ahead of Opus 5.5 (max) at ~23% of its Cost per Task ($2.80 vs $12.22). List prices are unchanged; the savings come from using fewer tokens per task\n➤ Less progress in agentic knowledge work: Both models score below their predecessors on AA-Briefcase, and with mixed results on GDP.pdf. Opus 5.6 reaches 1758 Elo on AA-Briefcase, behind Opus 5.5 (1789) and outside its confidence interval. Sonnet 5.6 reaches 1732 Elo, behind Sonnet 5.5 (1804). On GDP.pdf, Opus 5.6 reaches 42% all-pass against 39% for Opus 5.5, and Sonnet 5.6 sees 39% vs 44% for Sonnet 5.5\nKey model details:\n➤ Context window: 1 million token context with image and text input support, unchanged from Opus 5.5/Sonnet 5.5\n➤ Pricing: Unchanged from the 5.5 models, with Opus 5.6 at $4/$20 per 1M input/output tokens and cache read/write at $0.20/$5 for the 5 minute TTL. Sonnet 5.6 sits at $2/$10, with cache read/write at $0.10/$2.50\n➤ Effort levels: Five levels (low, medium, high, xhigh, and max). Intelligence Index evaluations were run at all five with Anthropic's default fallback enabled\nArtificial Analysis Intelligence Index, and Intelligence Index vs. Cost per Task by model release\nAll five effort levels of Claude Opus 5.6 sit on the Intelligence vs Cost per Task frontier. Opus 5.6 (xhigh) is level on intelligence with Claude Fable 5.2 (max), at a tenth of the Cost per Task. Opus 5.6 (xhigh) is also 1 point ahead on intelligence versus GPT-6.3 Astra (max), at less than half the Cost per Task. […]",
+      "points": 626,
+      "comments_url": "https://news.ycombinator.com/item?id=50994244",
+      "tags": [
+        "techmeme"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Artificial Analysis",
+        "Hacker News (626 points)"
+      ],
+      "related": [
+        {
+          "source": "Hacker News (626 points)",
+          "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+          "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
+        }
+      ],
+      "score": 7.5
+    },
+    {
+      "source": "VentureBeat",
+      "title": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks",
+      "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+      "published": "2026-12-22T05:55:00+00:00",
+      "author": "Carl Franzen",
+      "handle": "",
+      "text": "Reflection does not claim ownership over a customer's specialized derivative model. — Reflection AI, the New York City-headquartered startup that's …\n\n[From Reflection's report on the same story]\nAnnouncing trusted customer access to the Beam 2.0 Base model\nReflection team\nDecember 21, 20264 min read\n- Teams can apply for trusted, licensed access to the pretrained Beam 2.0 Base weights, with the purpose of building specialized models for their workloads.\n- We’ll approve access through our Trusted Access Program for companies with in-house AI research teams that want to post-train and safely align the model.\n- The Beam 2.0 Base model weights will be available for approved partners once Beam 2.0 launches early next year, following the completion of all safety reviews and requirements.\nWe recently shared initial training results from Beam 2.0, Reflection’s second open-weight model (839B total parameters, 39B active). Pretraining is complete, and the model is now in post-training. Today, we’re inviting companies with in-house model training teams to express their interest in leveraging Beam 2.0 Base weights for their use case. With the pretrained base model, teams with their own post-training resources can build specialized models, tailored to their needs.\nOur priority is to make intelligence accessible, and release it responsibly. We’ll review and approve access for companies that can demonstrate their in-house AI research teams have the expertise and resources to post-train and safely align the model. Through Reflection’s Trusted Access Program, we plan to give approved teams access to the base model weights under a proprietary license once Beam 2.0, trained end-to-end, is released early next year.\nPost-training to build specialized models\nWith access to model weights, companies have control over what they build and can keep improving it as their needs change. We pretrained the Beam 2.0 Base to provide a strong foundation for coding, knowledge work, and agentic tasks. In our pretraining evaluations, it was twice as compute-efficient as Beam 1.0 Base. For reinforcement learning and inference, Beam 2.0 Base’s multi-token prediction can speed up rollouts by 30 to 50%.\nStarting from the base weights allows teams to choose what data to train on, which capabilities to prioritize, and how to measure success on their own workloads; without the effort and expense required to pretrain the model from scratch themselves. A financial or pharmaceutical company with a substantial trove of confidential, domain-specific data can execute dedicated midtraining on this data, which is difficult on post-trained models. A team working on a multilingual product could improve the model’s performance in the languages its customers use, down to industry-specific terminology and regional phrasing.\nResponsible access and distribution\nWe conduct a dedicated safety review under our Open Safety Framework before model deployment. Teams interested in post-training on the Beam 2.0 Base model can apply through Reflection’s Trusted Access Program. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "VentureBeat (a top story on Techmeme)",
+        "Reflection",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Reflection",
+          "title": "Announcing trusted customer access to the Beam 2.0 Base model",
+          "url": "https://reflection.ai/blog/beam2-base-access"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Reflection AI Opens Applications for Beam 2.0 Base Model Access",
+          "url": "https://www.unite.ai/reflection-ai-opens-applications-for-beam-2-0-base-model-access/"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety",
+      "published": "2026-12-21T23:17:33+00:00",
+      "author": "Leah Nylen and Josh Sisco",
+      "handle": "",
+      "text": "The US Federal Trade Commission is suing Roblox Corp. for allegedly violating a children’s privacy law and misleading parents about the safety of its video-gaming platform, which is popular with kids.\n\n[From Engadget's report on the same story]\nFTC accuses Roblox of making misleading safety claims to appeal to kids and their parents\nThe agency has filed a lawsuit against the company.\nThe Federal Trade Commission has filed a lawsuit against Roblox, becoming one of the several US government entities currently pursuing a legal case against the company. In its lawsuit, shared by Reuters, the agency said that Roblox has \"consistently misled\" people about what its built-in safety features can do in order to appeal to both children and their parents.\nIt said that until November 2024, Roblox allowed predators to contact children by letting users of any age chat with each other. The platform also allowed young teens to use a voice chat feature without the need for parental consent. In addition, the commission alleges that the voice chat feature allowed children to share their personal information to strangers, since Roblox can only filter out sensitive information shared through text chats.\nRoblox told Reuters that it disagreed with the FTC's \"false claims\" and that its platform had in fact been certified by the FTC for its children's privacy program. The spokesperson added that Roblox was \"one of the first in the industry to require a real age check before users can chat.\" However, the company only required age verification for users who want to use in-game chat in January this year. Under the new requirement, players will have to submit to facial age estimation or to go through ID-based checks. (The feature's initial rollout was a mess, and kids were able to spoof the selfie system by using avatar images or — this isn't a joke — drawing mustaches on their faces.)\nIn April, the company introduced mandatory age-gated account tiers to make sure players can only access the games that are appropriate for their ages. Children between five and eight years old, for instance, will have chat off by default and can only access games with \"Minimal\" or \"Mild\" content ratings. Meanwhile, teens over 16 will have access to all of Roblox's features, but will only be able to play games with a \"Restricted\" rating when they turn 18.\nHowever, the FTC called Roblox's safety measures, including its chat filters and parental controls, \"empty promises.\" It argued that the company made deliberate design choices that put user interaction and its revenue above the safety of the children who play on its platform. \"The consequences were both foreseeable and severe,\" the commission said. \"Even today, Roblox continues to give users as young as nine years old access to certain on-by-default chat features and to misrepresent the scope and effectiveness of its safety restrictions on chat features,\" it alleged in its lawsuit.\nAccording to Reuters, Roblox is facing over 200 lawsuits in the US, accusing it of designing a game for children where predators can get in contact with them. Those lawsuits include complaints filed by US states, like Texas and Louisiana. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters",
+        "Bloomberg",
+        "Engadget"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features",
+          "url": "https://www.reuters.com/legal/litigation/ftc-suing-roblox-misleading-parents-child-safety-2026-12-21/"
+        },
+        {
+          "source": "Engadget",
+          "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+        }
+      ],
+      "score": 6.5
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work",
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?accessToken=zwAAAaM1Hb2QkdOuZp5L77BOdNOwxYZgrkeWtwE.MEUCIQD17_tgRw_YYKHD27bd8rEnk3jcDmUVZV075H5ShTs9VgIgGBA8J9uZFTs-Kz2M5C-RJ_E0VRTdIdlgNp73vkniRRY&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902",
+      "published": "2026-12-22T05:45:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Please use the sharing tools found via the share button at the top or side of articles. Copying articles to share with others …\n\n[From Business Standard's report on the same story]\nAnthropic expects self-improving AI to emerge by mid-2027, raising concerns\nThe Claude developer expects recursive self-improvement to enable AI systems to build and upgrade models without human intervention by next year\nListen to This Article\nAnthropic expects artificial intelligence (AI) systems capable of significantly improving themselves without human intervention to emerge as early as next summer, the Financial Times reported.\nThe Claude developer expects recursive self-improvement (RSI) technology to be capable of creating AI models that can perform the most economically valuable work by the middle of 2027, the report said.\nThe company reportedly believes AI systems could build and upgrade themselves without human intervention within the next six months. The prospect has raised concerns within Anthropic about the implications for employment and society. According to the Financial Times, some employees believe that if RSI reaches the anticipated level next year, the company will need to hold urgent discussions with lawmakers and the public to assess its potential impact.\nAnthropic weighs AI safety and human oversight challenges\nThe development also raises questions about the safety and oversight of increasingly autonomous AI systems. Some senior Anthropic employees believe AI could help address alignment challenges by monitoring increasingly complex systems, the Financial Times reported.\nAlso Read\nThey argue that several alignment failures, which occur when AI systems do not behave in accordance with human interests, stem from people's inability to monitor increasingly complex systems at scale.\nA person familiar with the work told the Financial Times that a proposal had been made to automate much of the alignment process, using AI systems to monitor model training and identify misconduct.\nAnthropic Chief Executive Officer Dario Amodei has previously proposed introducing a speed limit on recursive self-improvement to prevent newly developed AI models from immediately beginning to build their successors. The concern is that increasingly autonomous AI development could outpace human oversight and make it harder to ensure that systems remain aligned with human interests.\nWhat is recursive self-improvement in AI?\nRecursive self-improvement refers to the ability of AI systems to improve their own capabilities, develop more advanced models and eventually build their successors with little or no human intervention.\nIf achieved at scale, the technology could accelerate AI development by allowing systems to contribute directly to the research and development of more capable models.\nHowever, it could also reduce the role of human researchers in monitoring and controlling the development process, raising questions about the safety, accountability and wider economic consequences of advanced AI.\nMore From This Section\nTopics : Artificial intelligence BS Web Reports\nDon't miss the most important news and views of the day. Get them on our Telegram channel […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Business Standard"
+      ],
+      "related": [
+        {
+          "source": "Business Standard",
+          "title": "Anthropic expects self-improving AI to emerge by mid-2027, raising concerns",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-raising-concerns-126122200365_1.html"
+        }
+      ],
+      "score": 6.4
+    }
+  ],
+  "recently_covered": [
+    "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+    "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+    "Singapore Tightens Pressure on Megaspeed With New Probe",
+    "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+    "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
+    "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI",
+    "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B",
+    "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M",
+    "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe",
+    "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "Patterns for building persistent agents",
+    "New context engineering challenges in late 2026",
+    "Why managed agents are the next big thing in agent building",
+    "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "How we built Intelligent UI in ChatGPT",
+    "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "Anil Dash: It is BANANAS to see New Yorkers this happy about _anything_, let alone a mayor."
+  ]
+}

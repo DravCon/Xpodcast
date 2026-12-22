@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-22",
+  "version": 1,
+  "title": "Claude 5.6 and the chip export vote",
+  "summary": "Anthropic launches two Claude models at unchanged token prices, but independent tests show that the gains depend on the task. The House sends a chip export package to President Trump, OpenAI previews a game development model, and Meta lets personal AI agents coordinate with each other. We also cover Google’s mobile coding app, the FTC’s Roblox lawsuit, and the deal to buy OpenHands.",
+  "stories": [
+    {
+      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    },
+    {
+      "headline": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "headline": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html"
+    },
+    {
+      "headline": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+    },
+    {
+      "headline": "Muse Network: Connect Your Muses and Get More Done Together",
+      "source": "Meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+      "headline": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+    },
+    {
+      "headline": "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+    },
+    {
+      "headline": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+    },
+    {
+      "headline": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+      "source": "@artificialanlys",
+      "url": "https://x.com/artificialanlys/status/2135204301094150176"
+    },
+    {
+      "headline": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-22/breaking-2026-12-22.mp3",
+  "bytes": 5619213,
+  "duration_s": 701.3,
+  "published_at": "2026-12-22T07:05:02.768214+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 37.56,
+      "links": []
+    },
+    {
+      "title": "Claude upgrades without a price hike",
+      "start_s": 37.56,
+      "end_s": 102.59,
+      "links": [
+        {
+          "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+        },
+        {
+          "headline": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ]
+    },
+    {
+      "title": "Chip export bill clears Congress",
+      "start_s": 102.59,
+      "end_s": 178.33,
+      "links": [
+        {
+          "headline": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI previews GPT-Ada for games",
+      "start_s": 178.33,
+      "end_s": 253.8,
+      "links": [
+        {
+          "headline": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+        }
+      ]
+    },
+    {
+      "title": "Meta lets Muses coordinate",
+      "start_s": 253.8,
+      "end_s": 325.26,
+      "links": [
+        {
+          "headline": "Muse Network: Connect Your Muses and Get More Done Together",
+          "source": "Meta",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        }
+      ]
+    },
+    {
+      "title": "Google takes Antigravity mobile",
+      "start_s": 325.26,
+      "end_s": 392.09,
+      "links": [
+        {
+          "headline": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+        }
+      ]
+    },
+    {
+      "title": "FTC challenges Roblox safety claims",
+      "start_s": 392.09,
+      "end_s": 459.38,
+      "links": [
+        {
+          "headline": "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI restricts new security model",
+      "start_s": 459.38,
+      "end_s": 531.1,
+      "links": [
+        {
+          "headline": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+        }
+      ]
+    },
+    {
+      "title": "Kimi launches a smaller Flash model",
+      "start_s": 531.1,
+      "end_s": 598.8,
+      "links": [
+        {
+          "headline": "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+          "source": "@artificialanlys",
+          "url": "https://x.com/artificialanlys/status/2135204301094150176"
+        }
+      ]
+    },
+    {
+      "title": "Micro1 agrees to buy OpenHands",
+      "start_s": 598.8,
+      "end_s": 673.39,
+      "links": [
+        {
+          "headline": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 673.39,
+      "end_s": 701.34,
+      "links": []
+    }
+  ]
+}
