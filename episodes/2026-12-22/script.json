@@ -1,0 +1,595 @@
+{
+  "title": "Cheaper Claude, Costlier Judgment",
+  "summary": "Claude Opus 5.6 changes the benchmark math on cost per task, but Simon Willison asks what that’s worth if the model won’t take your job. We dig into LangChain’s claims about grading long agent runs, what Y Combinator measures after the code ships, and why a model that can build an elaborate demo can still misjudge its reader.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast. It’s Tuesday, December twenty-second, twenty twenty-six."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Claude’s new Opus can do better on a benchmark at a lower effort setting than its predecessor did flat out. Same token prices, very different bill. And Simon Willison has a pointed question about which jobs it’ll agree to do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Then, who grades an agent run that’s millions of tokens long? LangChain wants you to hire a cheaper grader. I want to see where it loses marks."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Y Combinator’s codebase got huge. The interesting part is what they’re counting besides lines."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anthropic just released Claude Opus and Sonnet five point six. The price per token hasn't changed, but here's the interesting bit: you might spend a lot less getting a job done."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same meter, shorter ride?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what Shawn Wang, the AI engineer who co-hosts Latent Space, noticed in the Artificial Analysis results. The new Opus on low effort scored fifty-nine and cost a dollar forty-two per benchmark task. The old Opus on max scored fifty-five and cost twelve dollars twenty-two."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, low beat max?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across that index, yeah. And Wang spotted another wrinkle: Sonnet five point six at extra-high effort scored fifty-seven at two dollars eighty per task. So the cheaper model per token wasn't the cheaper option in that comparison."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll retire my pricing spreadsheet when it learns to do the work. But a benchmark average won't tell you whether low effort misses the one requirement your customer actually cares about."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Simon Willison, who co-created Django and tests models hands-on, gave Opus a very Simon assignment: turn San Francisco's airport terminals into a giant walking robot. At medium effort it built a web animation and added a mode showing the center of mass."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, an airport that can walk to you. Fun example of it taking the physics brief seriously. Not proof the physics held up."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But there's also work Anthropic won't let the public model do. Co-founder Sam McCandlish says they're blocking pretraining research because models are getting better at finding ways to train more powerful models with the same compute. His argument is that making those advances easy to find could spread dangerous capabilities faster."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And Anthropic's own research models don't have that restriction."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. McCandlish says Anthropic faces the same risks but can guard what it discovers, test what it builds, and slow down. Willison looks at that same asymmetry and sees Anthropic potentially pulling up the ladder on outside researchers."
+    },
+    {
+      "speaker": "Theo",
+      "text": "For your product, replay a batch of real tasks on low-effort Opus against your current setup. Use the same acceptance criteria and count retries in the cost. Compare dollars per answer you'd actually ship, not dollars per token."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain, the company behind two widely used agent frameworks, LangChain and LangGraph, built a model called Raven One to grade agent runs. Not just the answer at the end, but the trail of steps that got it there."
+    },
+    {
+      "speaker": "Theo",
+      "text": "How much trail are we talking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Up to five million tokens, LangChain says. The point is that an answer can look fine while the run tells a different story. Imagine an agent says it checked whether an order shipped. You want to know if it actually checked, not whether it sounds like someone who would."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A surprisingly employable skill."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They split the judging into two jobs. A projection model with seventy million parameters turns the long input into a representation the decision model can work with. That second model is a trimmed-down mixture of experts: different parts of the model can handle different inputs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain reports about one four-hundred-and-fiftieth of the cost of using Opus five point five as the judge, with ninety percent of its accuracy."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That's ninety percent of what Opus scored, not ninety percent correct. And the headline number doesn't tell me where Raven gets it wrong."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. If it misses a few messy but harmless detours, I might still want it screening a lot of runs. If it waves through agents that claim they checked something they didn't, I don't want that judge deciding whether we ship."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is why I'm more interested in the evidence pointers. LangChain says Raven points to what backs up each judgment. Can I follow the pointer and see why the verdict is wrong?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Say it points to a tool response that says the order was packed. That's useful if you can spot that packed doesn't mean shipped. But if the relevant update came later and the pointer never takes you there, now you're reading a very convincing excerpt."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A bookmark, not an alibi."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Does it save the reviewer time, or just make the first thing they read sound definitive?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Before you put Raven in a release gate, pull real runs where the final answer looked good but something went wrong along the way. Have a teammate label them from the full trace, then see which failures Raven passes and whether a second reviewer can catch those misses from its pointers."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Jared Friedman, a Y Combinator partner and co-founder of Scribd, says YC went from under a million lines of code at the end of twenty twenty-five to more than four million in nine months."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Four million lines. My first instinct is to ask how many they'd pay to delete."
+    },
+    {
+      "speaker": "Maya",
+      "text": "People did mock the chart as AI-generated slop. Friedman told Latent Space that the roughly dozen-person software team spent Christmas break building with Claude Code. When they came back in January, the same team could build a lot more."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, but a line count can't tell you whether they built anything founders wanted."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right, and YC has a much more interesting number. For each tool it builds, it tracks what percentage of companies in the latest batch rely on that tool to get the job done."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a better question."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Take Bookface. It started as a private social network for YC founders. Now YC wants it to be where they go to run their companies. There's a sales CRM, an automated legal and finance back office, and an AI version of office hours built with tools from five YC companies."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And why build a CRM when you've funded companies that compete with Salesforce?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Friedman's answer is that very early startups make lousy customers for software vendors, so they aren't well served. YC can build for those founders without needing to sell them subscriptions. Its investments pay for the rest, as he puts it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. Free is one thing. Actually running your sales out of it is another."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's the batch revenue claim. Friedman says companies now routinely go from zero to two million dollars in annual recurring revenue during the three-month batch. He doesn't think a single YC company did that before AI."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That's his account of what he's seeing, not a comparison that isolates coding agents. Building faster might help, but the revenue figure doesn't tell us how much it helped, or what else changed."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the excerpt doesn't give us the reliance percentages either. We know what YC is measuring, not which tools founders would actually miss."
+    },
+    {
+      "speaker": "Theo",
+      "text": "YC plans to build public versions over the next year. That's the test I'm curious about. When founders who don't already spend their day in Bookface get a choice, which of those tools do they come back to?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ethan Mollick, the Wharton professor who studies how AI changes work and education, asked Claude Opus five point six to build an absurdly complicated machine that actually worked and did something minor. Then he went to bed."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A very generous deadline."
+    },
+    {
+      "speaker": "Maya",
+      "text": "He woke up to a working language model made of virtual brass gears, pulleys, and string. Claude trained the little model, made the parts in three D, and encoded what it learned in things like pulley positions and cuts on tablets. The mechanism works out the answer one word at a time."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And what wisdom does the brass oracle dispense?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Whether your tea is hot. It knows twenty-four words. I love that he didn't ask for a language model or specify how to build one. Those were Claude's choices."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's delightful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And then on Bluesky, Mollick said AI writing is still weak in a way he hasn't seen improve much over the year. The models don't reliably understand what their readers already know. He says the labs keep saying it's solvable."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The gear demo doesn't settle that either way. He gave Claude room to choose what to build. Good writing asks it to make a different kind of choice: what can I leave unsaid because this person already gets it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "So let's use the machine as the test. Give it two readers. One understands how language models work but can't see how a pulley could represent something the model learned. The other can follow a mechanical diagram but doesn't know why the machine needs to pick words one at a time."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sure, but don't hand it those descriptions. That's a test of following a brief. Let each reader ask a couple of questions first, then have them both ask, 'How does it work?' See if the model picks up on the different gaps."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And don't just ask which explanation sounds better. Ask each reader to explain back the bit they were stuck on. Did the answer actually get them there?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd also throw in somebody whose questions don't give much away. If the model can't tell what they know, does it ask one useful follow-up, or just deliver a lecture and hope for the best?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what would change my mind: not a more impressive explanation of the machine, but two noticeably different explanations that help two different people understand it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Bingyang Wang, the lead author of a new preprint on how AI models look at images, asked a satisfyingly blunt question: if a model zooms in before answering, did it actually need to see what was in the crop?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Is it reading the fine print, or just doing a little detective cosplay?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "The routine is called Thinking With Images. The model picks a region, gets a cropped view, and can refer back to that view as it works out the answer. Wang and colleagues pulled those steps apart across three training frameworks and thirteen benchmarks. They also tested images at controlled resolutions."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And they didn't just take away the crop after training. They also changed what the model got to see while it was learning, which turns out to matter."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. On the general benchmarks, trained models were at least as accurate on average without the routine at test time. And on high resolution images, just picking the region kept most of the gain even without the contents of the crop."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, just pointing?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "In those tests, mostly, yeah. But the crop helped more as the gap widened between the detail in the model's initial view and the detail it could get from the crop. The catch is that the first view still had to be clear enough for the model to find the right spot."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Like reading a street sign. If you can see where it is but can't make out the letters, zoom in. If you can't even find the sign, congratulations on your close-up of a shrub."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And here's the twist. Even though the model often didn't need the crop when answering, getting a proper crop back during training mattered. It helped the model learn to pick regions and preserve the routine's edge on high resolution benchmarks."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. Useful in practice, optional on game day."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Often optional. Most of the region-picking happened on questions the models could already answer correctly. When the researchers adjusted training to encourage it only when detail was missing, the models picked regions less often with little or no loss in accuracy."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the preprint makes a better case for a magnifying glass than for a new way to reason. What would change my mind is a test where the model can already see all the details it needs, and going through that zoom routine still reliably gets it to a better answer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yang Liu and colleagues have a new preprint called Delta Three R. It rebuilds a three-dimensional scene as video comes in, estimating where the camera was and what was around it, without needing a bigger and bigger memory for the frames it’s already seen."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is easy if you don’t mind forgetting where the hallway is."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. You need the last few views to match up details, but an older view might help keep the reconstruction from drifting. Their approach keeps a running summary with a fixed amount of space and updates it one whole frame at a time."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Why a whole frame?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "So the pieces of the current image can inform one another before they update the memory. Think of taking notes after you’ve looked at the whole photo, rather than writing them as you scan it left to right. And the model can vary how strongly it writes based on what’s in the frame."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah, and it still doesn’t get to peek at the next frame."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. They also give it a sliding window to match details across nearby views. So the running summary isn’t doing all the work, and there’s a separate refinement step to improve the estimate of how the camera moved between views."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Now, the tempting number is forty percent less peak memory. That’s roughly what they report for their implementation of the memory-update module compared with a token-by-token alternative. It’s not forty percent off the bill for running the whole model. I know. I wanted the coupon too."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The full system has a different set of results. On their extended SpatialBench Dense benchmark, with a hundred and nineteen scenes from sixteen datasets, the authors report that Direct Mode beats the strongest competing result on each of three measures."
+    },
+    {
+      "speaker": "Theo",
+      "text": "By how much?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Two point six percentage points on their camera pose metric, nine point seven on depth accuracy, and four point six on the point-cloud F-score, which measures how well the reconstructed points match the reference. The comparison includes streaming methods and optimization-based ones."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, those are gains for the whole recipe. They don’t tell us how much credit goes to the new memory versus the local matching or the camera refinement."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The test I’d like to see is a really long loop. Leave that hallway, go through a bunch of other rooms, then come back. Does it still put the hallway where it belongs?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Fixed-size tells you the notebook won’t get thicker. It doesn’t tell you which notes will still be legible when you need them."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sebastian Raschka, the machine learning researcher who wrote Build a Large Language Model From Scratch, got a question at a book club: Is it still worth learning to code? His answer was yes. And one of his reasons had nothing to do with typing code yourself."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, good. I was worried this was going to be about character building."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It's about reading. Raschka uses coding agents himself, including to update his website. But when he's trying to understand how a model works, he says a few lines implementing something like an attention sink can tell him more than a whole page of explanation and a diagram."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is funny coming from a guy who likes drawing those diagrams."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. He's not saying throw out the diagram. It's that a diagram can show you where a piece fits without showing exactly what it does. Sometimes the shortest route to that answer is the code."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And sometimes the shortest route is finding out your guess was wrong. What happened when he loaded Qwen Four?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "He'd already run Qwen Three Point Six on his D G X Spark. Both models have the same suffix in their names, thirty-five B, A three B. So he thought he had a pretty good idea how much memory the new one would need."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Seems reasonable."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Just loading Qwen Four took about twelve gigabytes more. He hadn't even entered a prompt."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, just loading it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep. And that observation tells us his estimate was off on that machine. It doesn't tell us which part of the setup accounts for the difference."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's where I'd separate the two stories a little. Reading the implementation might answer exactly what the diagram leaves out. But you can read a loader and still not know what memory number you'll actually see when you run it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Sure. And the number alone won't explain itself. That's what I like about putting these together. The model name was enough to make a guess. Running it was enough to rule that guess out."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And now there's a much better question to bring to the code: what's already in memory before you've asked the model a single thing?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: which of Anthropic’s AI-generated biology hypotheses outside labs actually choose to test. MIT Technology Review reports that researchers can apply for grants and design their own experiments. I want to see which questions make the jump from a plausible idea to something a lab wants to spend time on."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And a grant tells you someone thought the question was worth asking. It doesn’t tell you the answer. That’s the part I’ll be watching for."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Thanks for listening. See you next time."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Quoting Artificial Analysis",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+      "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+    },
+    {
+      "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+    },
+    {
+      "headline": "raven-1: a model for evaluating agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+      "headline": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    },
+    {
+      "headline": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/yc-ai/"
+    },
+    {
+      "headline": "Ethan Mollick: Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind pr",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227"
+    },
+    {
+      "headline": "Machines I Built in My Sleep",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+    },
+    {
+      "headline": "Demystifying Thinking With Images",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12272"
+    },
+    {
+      "headline": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31363"
+    },
+    {
+      "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+    },
+    {
+      "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Claude Gets Cheaper per Task",
+      "line": 4,
+      "links": [
+        {
+          "headline": "Quoting Artificial Analysis",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+        },
+        {
+          "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        }
+      ]
+    },
+    {
+      "title": "Who Grades the Agent?",
+      "line": 16,
+      "links": [
+        {
+          "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+        },
+        {
+          "headline": "raven-1: a model for evaluating agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+        }
+      ]
+    },
+    {
+      "title": "YC Measures More Than Code",
+      "line": 30,
+      "links": [
+        {
+          "headline": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+        },
+        {
+          "headline": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/yc-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Great Demos, Weak Audience Sense",
+      "line": 44,
+      "links": [
+        {
+          "headline": "Ethan Mollick: Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind pr",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227"
+        },
+        {
+          "headline": "Machines I Built in My Sleep",
+          "source": "One Useful Thing (Ethan Mollick)",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        }
+      ]
+    },
+    {
+      "title": "When Zooming In Actually Helps",
+      "line": 57,
+      "links": [
+        {
+          "headline": "Demystifying Thinking With Images",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12272"
+        }
+      ]
+    },
+    {
+      "title": "Rebuilding Space Without Keeping Everything",
+      "line": 69,
+      "links": [
+        {
+          "headline": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31363"
+        }
+      ]
+    },
+    {
+      "title": "Why Reading Code Still Matters",
+      "line": 83,
+      "links": [
+        {
+          "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+        },
+        {
+          "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 97,
+      "links": []
+    }
+  ],
+  "word_count": 2884,
+  "date": "2026-12-22",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

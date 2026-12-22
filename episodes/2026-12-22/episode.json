@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-22",
+  "version": 1,
+  "title": "Cheaper Claude, Costlier Judgment",
+  "summary": "Claude Opus 5.6 changes the benchmark math on cost per task, but Simon Willison asks what that’s worth if the model won’t take your job. We dig into LangChain’s claims about grading long agent runs, what Y Combinator measures after the code ships, and why a model that can build an elaborate demo can still misjudge its reader.",
+  "stories": [
+    {
+      "headline": "Quoting Artificial Analysis",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+      "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+    },
+    {
+      "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+    },
+    {
+      "headline": "raven-1: a model for evaluating agent trajectories",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+      "headline": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+    },
+    {
+      "headline": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/yc-ai/"
+    },
+    {
+      "headline": "Ethan Mollick: Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind pr",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227"
+    },
+    {
+      "headline": "Machines I Built in My Sleep",
+      "source": "One Useful Thing (Ethan Mollick)",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+    },
+    {
+      "headline": "Demystifying Thinking With Images",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12272"
+    },
+    {
+      "headline": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31363"
+    },
+    {
+      "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+    },
+    {
+      "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source": "Ahead of AI (Sebastian Raschka)",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-22/daily-brief-2026-12-22.mp3",
+  "bytes": 8258137,
+  "duration_s": 1030.9,
+  "published_at": "2026-12-22T06:59:20.162867+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 39.84,
+      "links": []
+    },
+    {
+      "title": "Claude Gets Cheaper per Task",
+      "start_s": 39.84,
+      "end_s": 185.86,
+      "links": [
+        {
+          "headline": "Quoting Artificial Analysis",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+        },
+        {
+          "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "headline": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        }
+      ]
+    },
+    {
+      "title": "Who Grades the Agent?",
+      "start_s": 185.86,
+      "end_s": 321.37,
+      "links": [
+        {
+          "headline": "How we built raven-1 to evaluate million-token agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+        },
+        {
+          "headline": "raven-1: a model for evaluating agent trajectories",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+        }
+      ]
+    },
+    {
+      "title": "YC Measures More Than Code",
+      "start_s": 321.37,
+      "end_s": 450.0,
+      "links": [
+        {
+          "headline": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/"
+        },
+        {
+          "headline": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/yc-ai/"
+        }
+      ]
+    },
+    {
+      "title": "Great Demos, Weak Audience Sense",
+      "start_s": 450.0,
+      "end_s": 594.66,
+      "links": [
+        {
+          "headline": "Ethan Mollick: Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind pr",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227"
+        },
+        {
+          "headline": "Machines I Built in My Sleep",
+          "source": "One Useful Thing (Ethan Mollick)",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        }
+      ]
+    },
+    {
+      "title": "When Zooming In Actually Helps",
+      "start_s": 594.66,
+      "end_s": 730.33,
+      "links": [
+        {
+          "headline": "Demystifying Thinking With Images",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.12272"
+        }
+      ]
+    },
+    {
+      "title": "Rebuilding Space Without Keeping Everything",
+      "start_s": 730.33,
+      "end_s": 882.31,
+      "links": [
+        {
+          "headline": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.31363"
+        }
+      ]
+    },
+    {
+      "title": "Why Reading Code Still Matters",
+      "start_s": 882.31,
+      "end_s": 1000.51,
+      "links": [
+        {
+          "headline": "Is It Still Worth Learning to Code in the Age of AI?",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+        },
+        {
+          "headline": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "source": "Ahead of AI (Sebastian Raschka)",
+          "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 1000.51,
+      "end_s": 1030.92,
+      "links": []
+    }
+  ]
+}
