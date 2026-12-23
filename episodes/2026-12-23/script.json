@@ -1,0 +1,587 @@
+{
+  "title": "Who Organizes the AI Agents?",
+  "summary": "Xinglang Zhang and his coauthors report that agents can outperform fixed teams when they’re allowed to reorganize themselves. Simon Willison and Ethan Mollick offer different reasons not to judge Claude 5.6 by its flashiest demos, and two stories from MIT Technology Review ask what happens when AI produces more leads than people can explain or test. On the practical side, LangChain puts a token number on tool design, and Alex Garcia tracks a slow dashboard down to one SQL query.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Wednesday, December twenty-third, twenty twenty-six."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Today, what happens when you let a team of AI agents rewrite its own org chart? One preprint says that can make the team better and cheaper."
+    },
+    {
+      "speaker": "Theo",
+      "text": "On a benchmark. I’d hold off on giving the org chart its own budget."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. We’ll also get into what the Claude demos show and what they don’t, and why some biologists are less worried about whether AI can come up with ideas than about who gets paid to test them."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Xinglang Zhang, the first author of a new preprint on self-managing agent teams, wants AI agents to rewrite their own org chart. Most teams either get their roles and head count set in advance or have one agent calling the shots. Zhang and his colleagues think both approaches can get in the way on long jobs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Because the org chart was drawn before anyone knew what the job was?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Pretty much. And even a boss who can redraw it has to keep up with what everyone’s finding. In their setup, every agent has equal authority to bring someone in, pause them, bring them back, or let them go."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Finally, a meeting where anyone can fire the meeting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And anyone can edit the team’s shared notes. That matters because a decision about who should work on something is only as good as the team’s picture of what’s already done. If the notes are stale, the extra help might just redo somebody else’s work."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across three benchmarks, the authors report better results overall than independent runs, teams with one coordinator, and decentralized teams with a fixed head count, at no greater cost. On Program Bench, they report beating thirty-two-agent teams by eight point nine points while spending forty-three percent less."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That’s the comparison I care about. More agents doing better wouldn’t tell me much. Doing better without a bigger bill makes the way they’re organized worth looking at."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The flashier result: they had the team build a solver for logical constraints from scratch. They say it outscored all five track winners from a solver competition after three hours, with up to a hundred and forty-seven agents active."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That’s a competition score, not proof they compressed years of engineering into an afternoon."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And even the cost comparisons tell us how the whole setup did, not which change did the work."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d keep the shared notes editable but lock the roster, then try it the other way around at the same budget. Does the edge come from changing who’s on the team, changing what they know, or needing both?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, the co-creator of Django and creator of Datasette, tried Claude Opus and Sonnet five point six. His read from hands-on testing: Opus seems to have caught up with GPT six point three Astra at making video. He liked the pelicans."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The pelicans have a very good publicist."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They do! But notice the 'seems.' That's Willison's read on video, not a verdict on which model is better overall. And the thing that overshadowed both models for him wasn't another model. It was Anthropic's new usage policies."
+    },
+    {
+      "speaker": "Theo",
+      "text": "What about the policies?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "His short post doesn't spell out which provisions bothered him. But he's drawing a distinction between what the model can do in a test and what Anthropic will let it do for you."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Those are two different questions, and a pelican only answers one."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's Ethan Mollick, the Wharton professor who studies how AI changes work and education. He tried Opus before release and came away saying the jump in ability was obvious. He describes making novel games and a movie, but also making a language model out of brass and gears and tackling academic research."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. Brass and gears?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's how he describes it. And he noticed something funny about the reaction: people complain that AI demos are all games and three-D models. Then he writes about using AI for academic research and replacing enterprise software, and it's the games and three-D models people react to."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'm not sure that's hypocrisy. I can look at a game and see it run. When somebody says 'thirty years of human research done in a prompt,' I want to know what the model actually reproduced before I know how impressed to be."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. And Mollick isn't saying everything got better. He thinks AI writing is still weak at figuring out what the reader already knows. The labs say that's solvable, but in his experience it hasn't improved much in a year."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's when you get a beautifully written paragraph that defines the word you use every day and breezes past the one thing you came to learn."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So here's what I'd want to see: give Opus the same subject twice, once for a newcomer and once for someone who works on it. Does it just swap in harder words, or does it actually change what it thinks needs explaining?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nikolay Kukushkin, who studies cell memory at New York University, had a wonderfully uneasy reaction to the more than two hundred fifty scientific conjectures Anthropic released. He told MIT Technology Review it felt like someone walking around his house, pointing out things he hadn't noticed. He was impressed, but he also wondered whether it was still his house."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd have questions for that houseguest."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And some scientists weren't impressed at all. A Johns Hopkins professor called the conjectures trivialities. But Michael Eisen, a genetics professor at U C Berkeley, thought Claude was turning out something more like excellent graduate thesis proposals. That's praise for the questions, not a claim that Claude answered them."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the stack we saw was heavily curated. Claude generated two point three million leads. Sixty thousand went to human scientists, and those scientists showed only six hundred ninety to a team of experts. I wouldn't confuse the highlight reel with the batting average."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And even the best one is still waiting for an experiment."
+    },
+    {
+      "speaker": "Theo",
+      "text": "There's a second distinction here, too. A result can check out without telling you why it works."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what Krenn ran into. He built an algorithm called Urania and used it to search for new designs for LIGO, the gravitational-wave detector. The calculations suggested some designs could let LIGO observe fifty times as much of the universe by volume. But the team spent six months trying to explain why they worked, and submitted the paper without an explanation in physical terms."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, six months just on the why?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. Krenn said they'd found weird designs before, but usually they could pull out a broader principle after a few days or weeks. This time they had blueprints, not that principle. And those blueprints weren't the same thing as an upgrade demonstrated on the detector."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So who's paying to take Claude's ideas past the blueprint stage?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anthropic is offering outside labs grants of up to a hundred twenty thousand dollars to test the conjectures. Labs can design their own experiments, and Anthropic says it won't dictate what they publish."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which matters. But you don't have to dictate the paper to influence what gets studied. You can do that just by picking which questions come with a check."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And some of those questions might genuinely deserve a check. What I want to know is whether the grants let scientists pursue good ideas that would've gone untested, or whether scientists set aside their own good ideas because Claude's are the ones with funding."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain says its rebuilt LangSmith command-line tool used thirty to seventy-eight percent fewer tokens than its raw API on debugging tasks. That's from the company behind LangChain and LangGraph, two widely used frameworks for building AI agents."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a heck of a range."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It is. And the reason they rebuilt it is interesting: coding agents now account for most of that tool's traffic. So instead of treating agents as just another kind of user, LangChain redesigned the tool around what those agents need."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd want to know whether the agent found the right bug just as often. Fewer tokens is great, but the cheapest debugger is one that says, 'Looks fine to me,' and goes home."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But I like the shift in where you look for an improvement. Before you swap in a different model, see if you can make the tool it calls less work to use."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'll give them that."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Two of their other guides get at a different design choice: what can the agent do without you? In their company coding agent guide, it writes code in a sandbox and opens a pull request for a human to approve. It can do the work without getting to make the final call."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. You don't need to approve every keystroke. You do want to see what it's proposing to change."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And in their knowledge factory, agents flag gaps in what they know about the company, and a curator agent fixes those gaps in the background."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. I'd happily let that run in the background if it's filling in a missing link to an existing policy. If it's deciding what the policy means, I want a human in the loop. Especially if other agents are going to read its answer as company policy."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's the distinction. A missing answer isn't necessarily permission to write one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So if you're building this, put one rule into your first knowledge-curation workflow: let the agent add a missing reference when it can point to an approved document. If the fix would change what the guidance actually says, have it draft the edit, show the source, and wait for the document owner to approve it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison was integrating his Datasette database export plugin into another project when Claude Opus five point six spotted a bug. Exporting a database with a malicious filename could trigger code execution. Willison fixed it in the plugin's latest release."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a good catch."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it came up while he was integrating the thing. That's the kind of AI review story I like. There was a specific bug, and now there's a fix."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yep. I'd give Claude credit for the catch. I would not give the plugin a little certificate that says 'Claude looked at it.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which brings us to a preprint from first author Yiyang Chen and colleagues. They wanted to measure how well agents audit whole repositories. And they didn't want to rely on publicly known bugs, because it's hard to tell whether a model is finding something or remembering it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So they made new flaws for the benchmark, using ninety real open-source projects. Some flaws were local. Others took connecting clues across the codebase. That's a different job from noticing something wrong right where you're already looking."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They tested nine frontier models. The strongest got sixty-one point seven percent verified recall."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Meaning it found a little under two-thirds of the bugs it was supposed to find in that benchmark."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. That's not an estimate for every codebase, or even for Willison's plugin. What's interesting is that the authors report gaps in both recognizing flaws and searching thoroughly. A model can be good at spotting a problem once it sees it and still not look in enough places."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Willison's other write-up makes that distinction concrete. He had Codex with GPT six point three Astra evaluate Safe H T T P X, a Python library for fetching links users supply. And he's not asking one question there. Can the server be made to reach somewhere it shouldn't? What if the response is huge, or arrives painfully slowly?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Or what if the address changes between checking it and connecting? Those are different defensive checks. A useful answer on one doesn't tell you what happened on the others."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's what I want to know when an agent says it reviewed something. Did it actually check all those behaviors, or did it just have something smart to say about one of them?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. A confirmed bug tells you the reviewer saw something real. The harder question is what its silence tells you about the rest."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Alex Garcia added OpenTelemetry support to Datasette earlier this year. In a demo Simon Willison highlighted, Garcia puts it to work on a dashboard built over seven million flights. He traces the slowdown to a SQL query, then fixes it with indexes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Seven million flights sounds like an excellent excuse to blame the data."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And 'the dashboard is slow' is a perfectly good bug report. It tells you what the user feels. It just doesn't tell you what to change."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the distinction. A stopwatch tells you how long you waited. A trace lets you look inside that wait and see which parts of the work took time."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So instead of starting with 'How do we make a dashboard over seven million flights faster?' Garcia can start with 'What is this one query asking the database to do?'"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Much better question."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's where the indexes come in. Think of an index at the back of a book. If you know what topic you're looking for, you can go straight to the relevant pages instead of leafing through the whole thing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But the index isn't the clever part. Finding the query first is. Otherwise you're adding indexes to tables because they look big and hoping one helps. That's gardening, not debugging."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I was going to say guesswork, but you've clearly got feelings about mulch."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Strong ones."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Garcia built the plugins in the demo, too. There's a viewer for inspecting traces locally, an exporter for sending them to an OpenTelemetry endpoint, and a file exporter that writes traces as JSON or Parquet, either locally or in S3."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the local viewer is the bit I'd start with. If your question is 'Where did the time go on this load?' you don't have to make choosing a destination for your traces the first order of business."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Willison's write-up doesn't give before-and-after timings. So the useful bit here isn't a speedup to put on a slide. It's seeing how Garcia went from a vague complaint to a change he could test."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Here's what I'd put in the next slow-dashboard ticket: capture a trace of one slow load before changing anything. If one query stands out, tune that query, then trace the same load again. Check that both the query and the dashboard got faster. The user's waiting for the dashboard, not the query."
+    },
+    {
+      "speaker": "Maya",
+      "text": "At Woolworths in Australia, staff have been working with clipboards, pens, and spreadsheets after a cyberattack. Azeem Azhar, the technology analyst who founded Exponential View, says dairy and fresh produce have run short, with Queensland hit hardest."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Clipboards and spreadsheets. So not everything went offline. Some of the work just had to move out of the systems built to handle it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And this isn't a corner shop improvising for an afternoon. Azhar puts Woolworths at about thirty-eight percent of Australia's supermarket grocery sales. That's a lot of groceries to keep moving while people are figuring out what they can still do by hand."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And there's a difference between writing down what's missing and getting it onto the shelf. A clipboard is great at one of those things. I have yet to see one deliver a cabbage."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Harsh on clipboards."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Big Clipboard can write me a letter."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But that's the distinction I keep coming back to. You can imagine someone in a store counting what's left and making a perfectly accurate list. That doesn't tell them whether more stock is available somewhere else, or when it'll show up."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. And Azhar doesn't tell us where that chain broke down. We don't know whether the shortages came from trouble seeing what was needed, trouble getting it there, or something else. Queensland being worse is a clue that the disruption wasn't felt evenly, not an explanation for why."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What surprised Azhar was how his family reacted. He'd gone to Australia for Christmas, and he found them more resigned than scared. He says nobody had told them how to prepare. One of his suggestions was to keep a week's worth of food, water, and cash."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which buys you time at home. It doesn't get milk back into the supermarket."
+    },
+    {
+      "speaker": "Maya",
+      "text": "No, but look at it from the other side. Those shortages don't mean the clipboards failed. We don't know how much worse things would've been if staff hadn't found a way to keep working."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah, and I wouldn't call the fallback a success just because people stayed busy, either. I'd want to know which jobs they could actually finish that way."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the part I'd love to hear from the staff. What could you still get all the way done with a pen and a spreadsheet, and what could you only write down and wait for?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: the next time OpenAI has to decide whether to start or pause a training run. Its update says those decisions draw on safety cases that assess alignment, containment, and monitoring."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d watch for what they say about a specific decision, if they share one. What evidence would make them pause, and what would they need to see before starting again? That’ll tell us more than the checklist."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. Thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+      "headline": "Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long ",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t"
+    },
+    {
+      "headline": "Simon Willison: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelican",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m"
+    },
+    {
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "headline": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    },
+    {
+      "headline": "Building a CLI for coding agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    },
+    {
+      "headline": "How to Build a Company Coding Agent with LangSmith",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+    },
+    {
+      "headline": "How to build a knowledge factory for AI agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/knowledge-factory"
+    },
+    {
+      "headline": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18102"
+    },
+    {
+      "headline": "datasette-export-database 0.3a3",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
+    {
+      "headline": "Fetching and streaming user-provided URLs with safehttpx",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+    },
+    {
+      "headline": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    },
+    {
+      "headline": "🔮🔒 Six things to do before the next cyberattack",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Agent Teams Rewrite the Org Chart",
+      "line": 4,
+      "links": [
+        {
+          "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34628"
+        }
+      ]
+    },
+    {
+      "title": "Claude Beyond the Pelican Demo",
+      "line": 16,
+      "links": [
+        {
+          "headline": "Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long ",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t"
+        },
+        {
+          "headline": "Simon Willison: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelican",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m"
+        }
+      ]
+    },
+    {
+      "title": "Good Leads Aren’t Discoveries",
+      "line": 29,
+      "links": [
+        {
+          "headline": "Why biologists sense an AI reckoning ahead",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+        },
+        {
+          "headline": "AI in science: 5 existential questions, answered",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+        }
+      ]
+    },
+    {
+      "title": "Build Tools for the Agent",
+      "line": 42,
+      "links": [
+        {
+          "headline": "Building a CLI for coding agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+        },
+        {
+          "headline": "How to Build a Company Coding Agent with LangSmith",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+        },
+        {
+          "headline": "How to build a knowledge factory for AI agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/knowledge-factory"
+        }
+      ]
+    },
+    {
+      "title": "One Good Catch Isn’t Coverage",
+      "line": 54,
+      "links": [
+        {
+          "headline": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18102"
+        },
+        {
+          "headline": "datasette-export-database 0.3a3",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+        },
+        {
+          "headline": "Fetching and streaming user-provided URLs with safehttpx",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+        }
+      ]
+    },
+    {
+      "title": "The Trace Finds the Query",
+      "line": 68,
+      "links": [
+        {
+          "headline": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+        }
+      ]
+    },
+    {
+      "title": "When the Supermarket Goes Manual",
+      "line": 82,
+      "links": [
+        {
+          "headline": "🔮🔒 Six things to do before the next cyberattack",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 95,
+      "links": []
+    }
+  ],
+  "word_count": 2881,
+  "date": "2026-12-23",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

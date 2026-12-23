@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-23",
+  "version": 1,
+  "title": "Who Organizes the AI Agents?",
+  "summary": "Xinglang Zhang and his coauthors report that agents can outperform fixed teams when they’re allowed to reorganize themselves. Simon Willison and Ethan Mollick offer different reasons not to judge Claude 5.6 by its flashiest demos, and two stories from MIT Technology Review ask what happens when AI produces more leads than people can explain or test. On the practical side, LangChain puts a token number on tool design, and Alex Garcia tracks a slow dashboard down to one SQL query.",
+  "stories": [
+    {
+      "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+      "headline": "Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long ",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t"
+    },
+    {
+      "headline": "Simon Willison: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelican",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m"
+    },
+    {
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "headline": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    },
+    {
+      "headline": "Building a CLI for coding agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+    },
+    {
+      "headline": "How to Build a Company Coding Agent with LangSmith",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+    },
+    {
+      "headline": "How to build a knowledge factory for AI agents",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/knowledge-factory"
+    },
+    {
+      "headline": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18102"
+    },
+    {
+      "headline": "datasette-export-database 0.3a3",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
+    {
+      "headline": "Fetching and streaming user-provided URLs with safehttpx",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+    },
+    {
+      "headline": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    },
+    {
+      "headline": "🔮🔒 Six things to do before the next cyberattack",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-23/daily-brief-2026-12-23.mp3",
+  "bytes": 8070918,
+  "duration_s": 1007.5,
+  "published_at": "2026-12-23T06:24:31.342148+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.1,
+      "links": []
+    },
+    {
+      "title": "Agent Teams Rewrite the Org Chart",
+      "start_s": 34.1,
+      "end_s": 160.15,
+      "links": [
+        {
+          "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34628"
+        }
+      ]
+    },
+    {
+      "title": "Claude Beyond the Pelican Demo",
+      "start_s": 160.15,
+      "end_s": 288.76,
+      "links": [
+        {
+          "headline": "Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long ",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t"
+        },
+        {
+          "headline": "Simon Willison: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelican",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m"
+        }
+      ]
+    },
+    {
+      "title": "Good Leads Aren’t Discoveries",
+      "start_s": 288.76,
+      "end_s": 436.08,
+      "links": [
+        {
+          "headline": "Why biologists sense an AI reckoning ahead",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+        },
+        {
+          "headline": "AI in science: 5 existential questions, answered",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+        }
+      ]
+    },
+    {
+      "title": "Build Tools for the Agent",
+      "start_s": 436.08,
+      "end_s": 559.01,
+      "links": [
+        {
+          "headline": "Building a CLI for coding agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+        },
+        {
+          "headline": "How to Build a Company Coding Agent with LangSmith",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
+        },
+        {
+          "headline": "How to build a knowledge factory for AI agents",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/knowledge-factory"
+        }
+      ]
+    },
+    {
+      "title": "One Good Catch Isn’t Coverage",
+      "start_s": 559.01,
+      "end_s": 706.01,
+      "links": [
+        {
+          "headline": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18102"
+        },
+        {
+          "headline": "datasette-export-database 0.3a3",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+        },
+        {
+          "headline": "Fetching and streaming user-provided URLs with safehttpx",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
+        }
+      ]
+    },
+    {
+      "title": "The Trace Finds the Query",
+      "start_s": 706.01,
+      "end_s": 839.44,
+      "links": [
+        {
+          "headline": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+        }
+      ]
+    },
+    {
+      "title": "When the Supermarket Goes Manual",
+      "start_s": 839.44,
+      "end_s": 974.06,
+      "links": [
+        {
+          "headline": "🔮🔒 Six things to do before the next cyberattack",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 974.06,
+      "end_s": 1007.53,
+      "links": []
+    }
+  ]
+}
