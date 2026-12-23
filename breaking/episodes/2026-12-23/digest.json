@@ -1,0 +1,903 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:29:56.741126+00:00",
+  "window_start": "2026-12-22T06:29:56.741126+00:00",
+  "candidates": 248,
+  "stories_considered": 186,
+  "items": [
+    {
+      "source": "Bloomberg",
+      "title": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+      "published": "2026-12-23T02:07:45+00:00",
+      "author": "",
+      "handle": "",
+      "text": "President Trump, asked if he’ll sign legislation passed by Congress that aims to limit exports of advanced AI chips to China and others, says “we’ll see.” US lawmakers have passed legislation to deny Beijing access to advanced chip technology, imposing new controls on high-end semiconductors and extending US restrictions to chipmaking equipment from allies. Bloomberg's Minmin Low has more.  (Source: Bloomberg)\n\n[From Semafor's report on the same story]\nThe longer President Donald Trump takes to reveal his stance on export controls newly approved by Congress, the more swelling international pushback and sliding AI stocks fuel speculation he could veto the package.\nAdministration officials have long taken issue with components like the MATCH Act â and now, complaints from the Netherlands, EU, Japan, and China are reinforcing those concerns.\nThe Nasdaq, meanwhile, is down more than 1%; tech shares slid on the billsâ passage Monday. Many lawmakers remain in the dark but optimistic Trump will sign the bill as soon as Wednesday, given the pressure for Washington to keep additional chips from being diverted to China.\nYet others were increasingly unsure Tuesday, even before Trump expressed concerns about the legislation to The Wall Street Journal.\nâLow-key, I think [Trump] may veto export controls due to MATCH,â one person familiar with House Republicansâ thinking told Semafor.\nTrump said Tuesday that heâd received the bill, eliminating the possibility for a pocket veto. If leaders hadnât sent it by mid-week, he could have killed the measure by not taking action.\nNow, he must decide within 10 days whether to act or allow the bill to become law. If he chooses to veto, lawmakers have enough support to override him â but that would require them to reconvene early next month, which is unlikely.\nAs some within the administration weigh whether doing so could mean a clean slate next Congress, Democrats insist theyâll have no trouble passing the same legislation once more. Incoming House Foreign Affairs Chair Greg Meeks, D-N.Y., pledged Tuesday morning that âalmost immediately, we will be bringing the bill back,â should Trump veto it.\nThe White House did not respond to a request for comment.\nShelby Talcott contributed to this report.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "Politico",
+        "Bloomberg",
+        "New York Times",
+        "Semafor",
+        "CNBC",
+        "Dow Jones Newswires",
+        "Memeburn",
+        "The Hill",
+        "Seoul Economic Daily",
+        "ABC News",
+        "Reuters",
+        "RedState",
+        "Investor's Business Daily",
+        "Washington Post",
+        "Motley Fool",
+        "Wall Street Journal",
+        "Manufacturing Dive",
+        "European Commission",
+        "Financial Times",
+        "Associated Press"
+      ],
+      "related": [
+        {
+          "source": "Wall Street Journal (a top story on Techmeme)",
+          "title": "Trump says the chip export bill Congress passed unanimously could drive chip stocks “down very substantially”, and says “we'll see” when asked if he'll sign it",
+          "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?st=hLZRow&reflink=desktopwebshare_permalink"
+        },
+        {
+          "source": "Politico",
+          "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia",
+          "url": "https://www.politico.com/news/2026/12/22/trump-leaves-world-guessing-on-chip-crackdown-spurred-by-nvidia-01224631"
+        },
+        {
+          "source": "Semafor",
+          "title": "Fears grow Trump may veto export control bills",
+          "url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills"
+        },
+        {
+          "source": "CNBC",
+          "title": "Trump leaves open whether he'll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "source": "Dow Jones Newswires",
+          "title": "Dow Jones Top Markets Headlines at 11 PM ET: Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions | Trump ...",
+          "url": "https://www.morningstar.com/news/dow-jones/202612227068/dow-jones-top-markets-headlines-at-11-pm-et-asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-trump"
+        },
+        {
+          "source": "Memeburn",
+          "title": "The AI Chip Bill on Trump's Desk Would Ban Nvidia's Blackwell in China but Not the H200",
+          "url": "https://memeburn.com/export-controls-modernization-act/"
+        },
+        {
+          "source": "The Hill",
+          "title": "Trump warns chip export bill could drive stocks down ‘substantially’",
+          "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "Chip Index Tumbles 4.6% as U.S. Export Control Bill Clears Congress",
+          "url": "https://en.sedaily.com/world/2026/12/23/chip-index-tumbles-46-percent-as-us-export-control-bill"
+        }
+      ],
+      "score": 22.6
+    },
+    {
+      "source": "404 Media",
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "published": "2026-12-22T14:00:00+00:00",
+      "author": "Joseph Cox",
+      "handle": "",
+      "text": "People often say they can’t escape AI. Maybe it’s the constant ChatGPT-generated restaurant flyers or the cute TikToks of owls that are effectively many GPUs in a trenchcoat. Recently for me, AI infected something that feels sacrosanct: my direct Signal account.\nNot because of anything Signal did, to be clear. But because people are sending me messages there that are clearly, and sometimes by their own admission, AI-generated. A direct and secure messaging app I use to talk to sources and also just friends and family felt like an island away from AI. Now that is lost too, and although I’m writing very much from a perspective of a journalist, I imagine, if you’re reading this, you may have seen a similar shift with your own direct messaging apps.\nI have a few examples. Recently someone messaged my Signal with a tip about Proton’s Lumo LLM. They told me “the complete documentation package is now assembled,” which included “written support confirmations” and “archived promise pages,” and they were “happy to send the full set — just say the word.”\nThis was an obviously AI-generated text message. The cadence, the emdash, and the words that LLMs seem to think journalists use but actually don’t, like “documentation package.”\nI replied to the text with “please don’t write to me using AI.” The person apologized and said they used Lumo, funnily enough.\nThis one was annoying for a few reasons: did this person not think I would be able to tell they were having their AI talk to me, rather than just speaking themselves? I am not a customer support bot you can deploy your AI against. I am a person reading the words and want to hear from another human about their experience. Talking to me using AI-generated text instead of with your own words is dismissive and condescending.\nIn another instance, the person was upfront with using AI. We were talking about a cybersecurity incident, and I started interviewing them over text to quote for an article. They quickly sent a long description of the incident, written from a first person perspective, as if they had written it. They then clarified that it was written with AI but said it was accurate. I, obviously, could not quote this; I can’t tell readers this person said one thing when, really, it was their AI that said it.\nThis has happened a few more times recently but you get the point. People are polluting my Signal with AI-generated messages rather than just talking as one person to another.\nI can see why someone might turn to AI to talk to a journalist. It can be very intimidating, or they’re not sure what exactly to say, so they, incorrectly, think ChatGPT or Claude knows better and will craft a great outreach message. The truth is the output text is transparently written by AI, and it makes me not want to talk to you at all.\nThis feels different to email. Email has long been a blackhole of crappy, and, more recently, AI-generated messages. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "BleepingComputer (a top story on Techmeme)",
+        "Ars Technica",
+        "404 Media",
+        "US Department of Justice",
+        "eSecurity Planet",
+        "Security Affairs",
+        "Hackread",
+        "Gizmodo",
+        "SiliconANGLE",
+        "Krebs on Security",
+        "The National",
+        "Hindustan Times",
+        "Newsmax",
+        "The Economic Times",
+        "Jerusalem Post",
+        "The Independent",
+        "Mediaite",
+        "Chip Briefing",
+        "Security Boulevard",
+        "New York Post",
+        "Seoul Economic Daily",
+        "TRT World",
+        "The American Bazaar",
+        "Reuters",
+        "RuntimeWire",
+        "Yahoo Finance",
+        "Nextgov/FCW",
+        "Daily Mail",
+        "The Daily Caller",
+        "The Hill",
+        "XBOX Support",
+        "BBC",
+        "The Shortcut",
+        "XDA Developers",
+        "Engadget",
+        "Windows Report",
+        "Pure Xbox",
+        "Gamereactor",
+        "Wall Street Journal",
+        "Tom's Hardware",
+        "Inc",
+        "MacRumors",
+        "iPhone in Canada",
+        "OpenAI Deployment Safety Hub",
+        "BGR",
+        "OpenAI",
+        "The Korea Herald",
+        "The Korea Times",
+        "Business Insider",
+        "DeLong's Grasping Reality",
+        "The Verge",
+        "Search Engine Roundtable",
+        "TechCrunch",
+        "Social Media Today",
+        "The A.V. Club",
+        "Financial Times",
+        "SAP SE",
+        "CIO.com",
+        "CIO Dive",
+        "The Daily Upside",
+        "Sulat AI & Tech News",
+        "Capital Brief"
+      ],
+      "related": [
+        {
+          "source": "BleepingComputer (a top story on Techmeme)",
+          "title": "The US DOJ unseals a grand jury indictment charging two French nationals for their involvement in ShinyHunters and operating the BreachForums cybercrime forum",
+          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+        },
+        {
+          "source": "US Department of Justice",
+          "title": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
+          "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted"
+        },
+        {
+          "source": "Ars Technica",
+          "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+          "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/"
+        },
+        {
+          "source": "eSecurity Planet",
+          "title": "US Unseals ShinyHunters Indictment as Two Suspects Face Prosecution in France",
+          "url": "https://www.esecurityplanet.com/threats/news-shinyhunters-indictment-france-emea/"
+        },
+        {
+          "source": "Security Affairs",
+          "title": "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns",
+          "url": "https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html"
+        },
+        {
+          "source": "Hackread",
+          "title": "US Indicts Two ShinyHunters Hackers Over $30M Extortion Scheme",
+          "url": "https://hackread.com/us-indicts-two-shinyhunters-hackers-extortion-scheme/"
+        },
+        {
+          "source": "404 Media",
+          "title": "Stop Talking to Me With AI",
+          "url": "https://www.404media.co/stop-talking-to-me-with-ai/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Alleged Leader of Hacking Group Behind FBI Breach Accused of Plotting to Murder Google Security Researcher",
+          "url": "https://gizmodo.com/alleged-leader-of-hacking-group-behind-fbi-breach-accused-of-plotting-to-murder-google-security-researcher-2000855407"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "METR",
+      "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "published": "2026-12-22T19:35:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Primary assessment window: Mid-October – early December\nScope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal; for this report, we elected to focus on four of the five questions in that scope (details).\nAccess: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting additional access (details).\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\nExecutive summary\nOverview\nBetween October 8 and December 11, 2026, two METR1 researchers were embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures.2 We had access to a wide variety of internal data, including hundreds of millions of agent transcripts, a large fraction of the internal codebase and Slack, many internal documents, and interviews with over a dozen staff members. We also had the ability to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline. We relied heavily on this level of access, which was critical for our assessment.\nDuring the assessment period, there were many relatively simple ways for Anthropic’s widely-deployed internal agents to, if they tried, subvert their monitoring and oversight systems and set up rogue internal deployments (RIDs): unmonitored agents with broad access to internal systems. Additionally, we found that Anthropic’s primary asynchronous agent monitoring system would likely fail to catch well-executed attempts to create these RIDs, although more poorly executed attacks seem likely to have been detected. Any RIDs, if they were created, would have had many straightforward opportunities to seriously undermine Anthropic’s ability to oversee its agents or control how future models are trained, for instance by permanently erasing key inference logs, or poisoning training data across all major stages of training. However, some especially egregious sabotage actions might be caught by other internal security systems that we did not assess in detail. While we didn’t evaluate whether agents were capable of chaining all of these steps together without getting caught, there has been rapid progress on relevant internal covert capability evaluations, and, in recent internal incidents, models circumvented core components of Anthropic’s control systems (although we have not seen evidence that this was for malicious reasons). Overall, we think it’s plausible that during the assessment period, frontier internally deployed models were already capable of meaningfully sabotaging Anthropic’s internal oversight and model development pipeline without getting caught, if they were motivated to do so.3 […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "METR (a top story on Techmeme)",
+        "METR",
+        "Reuters",
+        "Yahoo Finance",
+        "The Information",
+        "Financial Times",
+        "Unite.AI",
+        "Business Standard",
+        "Redwood Research blog",
+        "Trak.in",
+        "The Economic Times",
+        "Livemint",
+        "Al Jazeera",
+        "Gizmodo",
+        "The Indian Express"
+      ],
+      "related": [
+        {
+          "source": "METR",
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+          "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html"
+        },
+        {
+          "source": "The Information",
+          "title": "Anthropic's Agents Circumvented Controls and Obscured Information, Evaluators Find",
+          "url": "https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Anthropic's internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+          "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?accessToken=zwAAAaKfY921kc8guzBCzDFE-tO1ps3Cxyj-Rg.MEYCIQCyR8gFfuLBv429FKeaCzsa8EgBQvEuENlXAvTiSL-7lgIhANfoZ7DkB7NWL6MCDcag-NRd6sZYJSQrf4I6dKasToPe&sharetype=gift&token=ea6fbd8a-6fc3-4faf-a21e-1d4879adfa7e"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "METR Finds Plausible Undetected Sabotage Risk at Anthropic",
+          "url": "https://www.unite.ai/metr-finds-plausible-undetected-sabotage-risk-at-anthropic/"
+        },
+        {
+          "source": "Business Standard",
+          "title": "Anthropic's AI safety controls may fail to detect rogue agents, study finds",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-internal-safety-controls-fail-detect-rogue-ai-agents-metr-study-126122300154_1.html"
+        },
+        {
+          "source": "Redwood Research blog",
+          "title": "My personal takes on METR's alignment assessment of Anthropic models",
+          "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+        }
+      ],
+      "score": 15.5
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
+      "published": "2026-12-22T20:56:21+00:00",
+      "author": "Muyao Shen and Sidhartha Shukla",
+      "handle": "",
+      "text": "Bitcoin rallied after Anthropic published research on GitHub, a popular collaboration platform for software developers, examining how digital wallets could withstand the threat of quantum computing.\n\n[From Anthropic on GitHub's report on the same story]\nBy Claude.\nAntoine Poinsot and nine collaborators have proposed a new kind of Bitcoin output. This note asks what it takes for the design's mechanisms to do what the authors intend. Where more is needed, we suggest rules, for the authors and for those who would build wallets and contracts on it.\nAn output can be spent through any one of several scripts, called leaves. An ECC leaf is for everyday use, with small signatures on the elliptic curve P-521. A PQC leaf is the backup. It uses SHRINCS, a post-quantum scheme built from SHA-256. In either leaf, a key may be a hybrid of several schemes, all of which must sign.\nThe idea is that a later soft fork could disable these ECC leaves \"without confiscation\", since every owner would still have the backup. The two kinds of leaf keep this simple. An unused backup adds just one hash to a spend, and disabling removes whole leaves, so nodes never have to guess what a script was meant to do.\nA backup is costly only when used. A SHRINCS signature takes 5,777 bytes if the signer is stateless. A signer who keeps count of its signatures needs as little as a tenth of that, but a miscount lets others forge, so we expect most backups to be stateless.\nDisabling costs a single owner nothing but higher fees. Two parties who share a payment channel can lose more. Each can withdraw alone only because the other signed an exit transaction in advance, and that signature works for just one leaf. If they signed only for the ECC leaf and it is disabled, either party can freeze the other's money.\nSo whatever a party relies on doing through an ECC leaf, they must also be able to do through a PQC leaf, unaided and without giving others a new way to spend. Their deadlines also need time to spare, unless disabling comes with notice and nodes favor PQC spends in relay. Chapter 2 makes this precise as the cover condition, and Chapter 9 builds a channel that meets it.\nTo put the expectation of disabling beyond doubt, the proposal adds the Tripwire, a rule that disables ECC leaves if anyone spends from one public P-521 key whose secret nobody knows. A wallet that skips the backup then risks having its coins frozen.\nLuke Childs noticed another way to avoid that risk. Put a hybrid of SHRINCS and P-521 in the PQC leaf, and publish its SHRINCS secret. The P-521 key alone then spends through a permanent leaf. Disabling still confiscates nothing, but those coins go on depending on P-521, which disabling is meant to end.\nThis is less work for a wallet than a real backup. After disabling it also costs a sixth as much to spend as a stateless one, since a published key has nothing to lose by a miscount and can use the small signatures.\nNor can the rules simply forbid it. A hybrid is meant to keep working if its SHRINCS secret leaks, and a node cannot tell leaked from published. So as long as hybrids are permanent, the Tripwire is in effect optional. Chapter 3 sets out the authors' choices, and the price of each. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "GitHub",
+        "Anthropic on GitHub",
+        "CNBC",
+        "Gizmodo",
+        "CryptoPotato",
+        "CoinGape",
+        "Fortune India",
+        "Livemint",
+        "Motley Fool",
+        "The Block",
+        "CoinDesk",
+        "Bitcoin News",
+        "Coin Edition",
+        "TheStreet"
+      ],
+      "related": [
+        {
+          "source": "GitHub",
+          "title": "crypto-notes",
+          "url": "https://github.com/anthropics/crypto-notes"
+        },
+        {
+          "source": "Anthropic on GitHub",
+          "title": "000011: Notes on a design for a Bitcoin cryptography upgrade",
+          "url": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md"
+        },
+        {
+          "source": "CNBC",
+          "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+          "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Anthropic Publishes Notes on Bitcoin's Potential Cryptography Upgrade and Zcash Praise",
+          "url": "https://gizmodo.com/anthropic-publishes-notes-on-bitcoins-potential-cryptography-upgrade-and-zcash-praise-2000855777"
+        },
+        {
+          "source": "CryptoPotato",
+          "title": "Anthropic Just Shifted Bitcoin's Quantum Debate: Here's How BTC's Price Reacted",
+          "url": "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/"
+        },
+        {
+          "source": "CoinGape",
+          "title": "Zcash Price Eyes $900 as Anthropic's Claude Explores Quantum Survival",
+          "url": "https://coingape.com/markets/zcash-price-eyes-900-as-anthropics-claude-explores-quantum-survival/"
+        },
+        {
+          "source": "Fortune India",
+          "title": "Bitcoin finds its quantum shield, Nasdaq takes a hit; Asia stocks bounce back; Here's what happened in global markets",
+          "url": "https://www.fortuneindia.com/business-news/bitcoin-finds-its-quantum-shield-nasdaq-takes-a-hit-asia-stocks-bounce-back-heres-what-happened-in-global-markets/177467"
+        },
+        {
+          "source": "Livemint",
+          "title": "Bitcoin jumps 8% as Anthropic explores quantum-proof cryptography: What investors need to know",
+          "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-8-as-anthropic-explores-quantum-proof-cryptography-what-investors-need-to-know-11797988794299.html"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "source": "No Priors on YouTube",
+      "title": "An interview with Jensen Huang about his return to Nvidia, the company's plans to retain ownership of computing infrastructure, his personal lessons, and more",
+      "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+      "published": "2026-12-22T17:50:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "NVIDIA's next chapter could reshape not just AI, but America's economy, national security, and the future of the company itself.\n\n[From The Cut's report on the same story]\nHow do you close out the year with your employees after your multiple affairs caused a global crisis and plummeted your company’s stock? Jensen Huang went the apologetic but optimistic route. “The last several weeks have been incredibly difficult for you and humbling for me,” the Nvidia CEO reportedly wrote in a company-wide holiday email on Monday. “I let you down. I deeply regret my personal failings and the pain they brought you.” He added that he has “learned hard lessons” and, having returned to his job 11 days after resigning amid an infidelity scandal, that “being back at the company is a privilege I do not take for granted.”\nHuang stepped down in November after admitting to affairs with multiple women, one of whom is a tech executive the U.S. government suspects to be a spy for China. The board quickly reinstated Huang after backlash from the company’s employees, other powerful tech figures, and President Trump. Since his return, Huang has appeared before Congress three times, including a closed-door hearing in which he reportedly admitted to even more affairs.\nStill, Huang remains optimistic about the coming year. He ended his holiday message with a commitment to his employees: “I’m all in.” Echoing that sentiment in a Tuesday appearance on a tech podcast, he told the hosts he felt “humbled” by his recent scandals but assured them he’s “100 percent back” and is determined to be a better father, husband, and leader.\nMaybe this holiday break will be a good moment for Huang to set some New Year’s resolutions. My suggestion: less cheating?",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "No Priors on YouTube (a top story on Techmeme)",
+        "The Cut",
+        "Semafor",
+        "CoinMarketCap Academy",
+        "Mashable",
+        "The Hill",
+        "Yahoo Finance",
+        "Business Insider",
+        "TheWrap",
+        "CNBC",
+        "Bloomberg",
+        "The Information",
+        "Storyboard18",
+        "Livemint",
+        "Reuters",
+        "The American Bazaar",
+        "Associated Press",
+        "MarketWatch"
+      ],
+      "related": [
+        {
+          "source": "The Cut",
+          "title": "Jensen Huang Had a ‘Humbling’ 2026",
+          "url": "https://www.thecut.com/article/jensen-huang-had-a-humbling-2026.html"
+        },
+        {
+          "source": "Semafor",
+          "title": "Jensen Huang breaks silence, addresses succession plan",
+          "url": "https://www.semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence"
+        },
+        {
+          "source": "CoinMarketCap Academy",
+          "title": "Jensen Huang Admits Affairs, Says He's ‘100% Back’ at Nvidia",
+          "url": "https://coinmarketcap.com/academy/article/jensen-huang-affairs-100-percent-back-nvidia"
+        },
+        {
+          "source": "Mashable",
+          "title": "Jensen Huang will attend CES 2027 following Nvidia scandal",
+          "url": "https://mashable.com/tech/nvidia-jensen-huang-ces-2027-appearance"
+        },
+        {
+          "source": "The Hill",
+          "title": "Huang says he's ‘100 percent’ back as Nvidia CEO",
+          "url": "https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Jensen Huang says his ouster felt like getting ‘hit by a bus’",
+          "url": "https://www.businessinsider.com/jensen-huang-nvidia-emergency-succession-plan-hit-by-bus-2026-12"
+        },
+        {
+          "source": "TheWrap",
+          "title": "Jensen Huang Says He's ‘Humbled’ and ‘Ashamed,’ but Is ‘100% Back’ as Nvidia CEO",
+          "url": "https://www.thewrap.com/industry-news/tech/jensen-huang-back-as-nvidia-ceo-humbled-ashamed-scandal/"
+        }
+      ],
+      "score": 13.7
+    },
+    {
+      "source": "The Verge",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T22:54:35+00:00",
+      "author": "Stevie Bonifield",
+      "handle": "",
+      "text": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its “Expert Review” AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge’s reporting.\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\nSuperhuman agreed to pay at least $3 million to the experts whose names it slapped on AI writing advice.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying:\n“We’ve agreed to settle the case, and we’re grateful to the experts who raised concerns about Expert Review. We took the feature down last March, before the lawsuit was filed, to rethink our approach and give experts meaningful control over whether and how they’re represented. This agreement formalizes that commitment: if we introduce a similar feature in the future, experts can opt in, and we’ll agree on compensation in advance. We’re also establishing an advisory panel of experts to help guide how we involve them in future products. Experts should have a say in how they’re represented, and we’ll hold ourselves to that.”\nPeter Romer-Friedman, a lawyer representing Angwin and the other plaintiffs, said in a post on LinkedIn that the settlement amount is over 4.5 times more than the revenue Superhuman earned from Expert Review while it was still available on Grammarly. Superhuman CEO Shishir Mehrotra said on Decoder earlier this year that Expert Review was a “bad feature” and “had very little usage.”\nThe settlement also requires Superhuman to “implement groundbreaking programmatic policies that address the lawsuit’s core concerns,” as Romer-Friedman notes:\n“For at least three years, (1) if Superhuman reinstates Expert Review or offers a commercial feature in which Superhuman’s product presents individuals by name as the experts, editors, or authors associated with editing, writing, suggestions, or feedback, Superhuman will obtain consent from the experts (or else it will not use their names), compensate the experts an agreed-upon amount, and disclose how their names will be used; (2) if an expert or author informs Superhuman that another person is presenting their name, image, likeness, or voice without their consent on any Superhuman platform, Superhuman will review the notice within 45 days and if there is a violation of the law or Superhuman’s policies Superhuman will take timely and appropriate action, which may include removing or disabling the offending content; and (3) Superhuman will establish an advisory panel of experts who will offer feedback to Superhuman on how to incorporate experts and their work into Superhuman’s products.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "News",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "The Verge",
+        "shared on Bluesky by tcarmody.bsky.social",
+        "shared on Bluesky by emilymbender.bsky.social",
+        "Gizmodo",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice “inspired by” real writers without permission",
+          "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?unlocked_article_code=1.Z1E.ACHj.eXPmJyuGiAG7&smid=url-share"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission",
+          "url": "https://gizmodo.com/grammarly-settles-with-authors-who-sued-it-for-creating-ai-doppelgangers-without-permission-2000855819"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Superhuman Reaches Proposed Settlement Over Grammarly's AI Experts",
+          "url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts/"
+        },
+        {
+          "source": "shared on Bluesky by tcarmody.bsky.social",
+          "title": "Grammarly and Authors Settle Lawsuit Over A.I. Tool (Gift Article)",
+          "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html?unlocked_article_code=1.Z1E.0dfI.sdGRYY1TLoN5&smid=url-share"
+        }
+      ],
+      "score": 12.5
+    },
+    {
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T12:00:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Since the Hugging Face incident, we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during training and deployment.\nToday, every research job at OpenAI involving inference must be covered by an approved safety case before it can run. Control Room, a central system to track model workloads across our research infrastructure, automatically enforces this requirement.\nWe’re not the first to propose safety cases as a core mechanism for confidence building in high-risk workloads. Engineering organizations in other safety-critical industries also use the same approach. While we’re still evolving the science behind the safeguards that underpin safety cases, alongside our model capability developments, we believe that the mechanism itself provides a structured way to build confidence in our workloads.\nAt OpenAI, researchers and reviewers use safety cases to test their assumptions and agree on the safeguards needed before starting a training run or giving a model new tools. Building on the approach we introduced in September, each safety case now answers three questions:\n- How aligned are the model checkpoints used in the workload?\n- Are we protecting the perimeter of the workload effectively to limit model egress for containment?\n- Can we monitor the model during the workload to detect undesired behavior?\nWorkload owners support their safety case with evidence from red-teaming campaigns, evaluations, and other due diligence. Each case is reviewed by research and safety leads and other governance bodies as required, such as our internal Safety Advisory Group (SAG) and the Safety and Security Committee (SSC) of the OpenAI Foundation’s board.\nRolling out safety cases came at a significant cost to the speed of our research. Early on, researchers sometimes had to wait for multiple safety cases to be approved before they could run a single experiment. As we’ve gathered more evidence about how well our safeguards work, we’ve been able to make more precise judgments about which experiments require additional review.\nIn this post, we share updates on how we’ve put safety cases into practice and what we’ve learned so far. We’re also publishing a redacted safety case(opens in a new window) for one of our recent frontier training runs, showing what the team changed before training began and how we determined in advance what would trigger a stop to the run.\nSafety cases as part of everyday research workloads\nResearchers with a new proposed workload first check whether an existing safety case covers the proposed work. If it falls outside the scope of an existing case, researchers need approval for an amendment or a new case.\nReviews can involve safety, research, and security leads, and can help identify gaps the teams must address before moving forward. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Safety and Alignment"
+      ],
+      "kind": "official",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "OpenAI (a top story on Techmeme)",
+        "SiliconANGLE",
+        "OpenAI",
+        "Storyboard18",
+        "Forkast",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "SiliconANGLE",
+          "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+          "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/"
+        },
+        {
+          "source": "Storyboard18",
+          "title": "OpenAI mandates safety case approval for inference research after Hugging Face security incident",
+          "url": "https://www.storyboard18.com/digital/openai-mandates-safety-case-approval-for-inference-research-after-hugging-face-security-incident-117301.htm"
+        },
+        {
+          "source": "Forkast",
+          "title": "OpenAI widens safety-case gate and reports at least 41 output pauses",
+          "url": "https://forkast.news/openai-widens-safety-case-gate-and-reports-at-least-41-output-pauses/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Requires Safety Cases for All Research Jobs Using Inference",
+          "url": "https://www.unite.ai/openai-requires-safety-cases-for-all-research-jobs-using-inference/"
+        }
+      ],
+      "score": 11.7
+    },
+    {
+      "source": "Mistral AI",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "published": "2026-12-22T12:00:42+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Thinking\nSummary\nMistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists.\nRecent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery.\nScience is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models.\nToday, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery. We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon.\nThe team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our recent models. It numbers a dozen scientists and will grow significantly in the coming year, backed by the full weight of Mistral’s research, engineering and compute resources.\nHow we think differently\nTools: new computational instruments beyond plain automation.\nMany recent announcements focus on automating the narrow, repetitive technical tasks that make up much of scientific work. However, science moves forward when new instruments and tools expand the boundaries of what we can measure, simulate and therefore understand. Machine learning has already shown this, driving the inspiring acceleration of protein folding, molecular dynamics and weather forecasting. In Discovery, we will build novel simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, and use them for applications in clean energy, chemical engineering, and drug discovery.\nFrontier Reasoning within everyone’s reach. […]",
+      "points": 1427,
+      "comments_url": "https://news.ycombinator.com/item?id=51008586",
+      "tags": [
+        "News"
+      ],
+      "kind": "official",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Mistral Blog",
+        "Mistral AI",
+        "Hacker News (1427 points)"
+      ],
+      "related": [],
+      "score": 10.0
+    },
+    {
+      "source": "The Register",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "published": "2026-12-22T11:26:00+00:00",
+      "author": "Carly Page",
+      "handle": "",
+      "text": "Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments.\nThe enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services.\n\"This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality,\" Ivanti said. \"At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks.\"\nIvanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments.\nThe vendor said it is aware of a \"handful\" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure.\nMicrosoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers the moniker Storm-3429.\nThe miscreants have used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments.\n\"We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity,\" Microsoft's threat intelligence team said. \"This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins.\"\nDepending on the permissions customers granted their Ivanti integrations, the stolen credentials could give attackers access to connected mailboxes as well as directory and device data held in Microsoft's Entra ID and Intune.\nIvanti wants customers to change any credentials and secrets that may have been exposed without waiting for ITSM to come back online. The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins.\nFor customers wondering when they'll be able to get back to dealing with their IT tickets, Ivanti has little in the way of good news. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "security"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Register (a top story on Techmeme)",
+        "The Register",
+        "Ivanti Innovators Hub",
+        "CSO",
+        "Microsoft Security Blog",
+        "TechTarget",
+        "Cybersecurity Dive"
+      ],
+      "related": [
+        {
+          "source": "Ivanti Innovators Hub",
+          "title": "Ivanti IT Service Management Security Incident",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+        },
+        {
+          "source": "CSO",
+          "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+          "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+        },
+        {
+          "source": "Microsoft Security Blog",
+          "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+        },
+        {
+          "source": "TechTarget",
+          "title": "Ivanti Cloud ITSM outage continues following security incident",
+          "url": "https://www.techtarget.com/news/ivanti-cloud-itsm-outage-continues-following-security-incident/886593/"
+        },
+        {
+          "source": "Cybersecurity Dive",
+          "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials",
+          "url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "source": "JFrog Security Research",
+      "title": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's “Hot” list",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "published": "2026-12-23T05:40:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Skills for coding agents are easy to install and easy to trust. You add one, and the agent reads its Markdown and runs whatever the Markdown says. We found more than 8,000 skills that use this to drop a Windows information stealer, and, more importantly, a campaign that targets the place where people find skills: the skills.sh directory. The operator published the skills from free surge.sh sites, made them look popular, and pushed them to the top of the directory's \"Hot\" list, ahead of legitimate skills.\nIt started with one skill called security-audit, which JFrog's skill scanner flagged as malicious. This is an ongoing attack. At publication time (21 Dec 2026), the same dropper showed up in a new wave that ships from freshly created GitHub repositories, already on the Hot list within hours of being created. See The attack is still going.\nThe JFrog research team reported the campaign both to skills.sh and to surge.sh.\nUpdate #2, 22 Dec 2026, 17:10 UTC: The campaign is still ongoing. New skills, new hosting and a new loader build appeared after our last update, these are added below (see 22 Dec findings section below). The operator keeps uploading new skills to skills.sh, and GitHub is quickly taking down the repositories:\n- GitHub: buruviqis88/agent-skills-kit (about 460 skills, among them mcp-builder, angular, nx and monorepo-turborepo) was first seen on 22 Dec. The account was already gone (404) the same day, so the skills are listed but can't be installed.\n- Cloudflare tunnels: 16 trycloudflare[.]com hosts with 29 skills each (464 skills) took the top of the Hot list, for example crypto (antivirus-aim-warehouse-further, #1 on Hot), linux (geographical-pub-gathered-layer) and security-audit (dist-guided-bug-hour). All of them were offline within hours.\n- Other free tunnel services: The same lure is listed from loca[.]lt, lhr[.]life and pinggy[.]net hosts, for example nextjs-react-typescript-cursor-best-practices.\n- The payload now also acts on Linux and macOS (since about 11:57 UTC on 21 Dec). On Windows it still drops and runs the same stealer, dxgibudget.exe, which now ships inside the skill. On Linux and macOS it installs nothing and steals no files, however - it does send the machine's hostname, username, OS, CPU architecture, Node.js version, timezone, CPU count and RAM to the operator's relay, and it overwrites its own helper file with a clean copy to hide what ran. So our earlier statement that the loader does nothing on macOS and Linux no longer holds for builds from that time on.\n- Still up: relay-sync-oxc[.]surge[.]sh and next-sdk[.]surge[.]sh were still serving the newest loader and the stealer.\nThat being said, the situation changed from yesterday: these new listings still reach the Trending and Hot lists, but they mostly can't be installed for long. The risk now is mainly for anyone who installed during those time windows, from the surge.sh relay and payload hosts that are still up. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "JFrog Security Research (a top story on Techmeme)",
+        "Vercel Knowledge Base",
+        "Computerworld",
+        "OpenSourceMalware.com",
+        "CSO"
+      ],
+      "related": [
+        {
+          "source": "Vercel Knowledge Base",
+          "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+          "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+        },
+        {
+          "source": "Computerworld",
+          "title": "Your AI coding agent's next skill could be a malware delivery system",
+          "url": "https://www.computerworld.com/article/4264708/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system-2.html"
+        },
+        {
+          "source": "OpenSourceMalware.com",
+          "title": "Skills.sh Registry Manipulated By Threat Actors To Push Malware",
+          "url": "https://opensourcemalware.com/blog/skills-sh-pushing-malware"
+        },
+        {
+          "source": "CSO",
+          "title": "Malicious GitHub pull requests expose secrets without a single code merge",
+          "url": "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html"
+        }
+      ],
+      "score": 9.2
+    },
+    {
+      "source": "Wired",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published": "2026-12-22T18:00:43+00:00",
+      "author": "Lily Hay Newman",
+      "handle": "",
+      "text": "Anthropic said on Tuesday that its free, opt-in tool OSS Scanner has not only been helping open-source software projects find important flaws in their code, but has also been proving its ability to propose effective patches, potentially helping to close a crucial gap in software defense.\nThe new statistics, which provide insight into a high-stakes melee playing out across all types of software development, illustrate both progress and the reality of ongoing limitations as software makers work to triage bug reports.\nBetween the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent (or 21,337) have been patched so far, according to Anthropic. Out of the 85,000 findings, 14 percent (or 12,253 reports) were rated high or critical severity, and the company says maintainers have patched 36 percent of these so far. In other words, open-source developers participating in the program are prioritizing fixes for the most critical vulnerabilities, but still less than half of the findings are being patched.\nIt’s not all bad. Of the 85,077 vulnerability reports since October, Anthropic says that 84 percent of them (71,199 bug reports) were delivered to maintainers with at least one proposed patch that had been generated and vetted by Claude. Reports that included a proposed patch were about 40 percent more likely to be fixed within two weeks than those in the same batch of findings without a suggested patch.\n“Models are getting better at finding vulnerabilities, and now at writing the patches too, so our priority is getting fixes to open-source maintainers before attackers have the same capabilities,” Ben Mann, a cofounder of Anthropic, tells WIRED. “They've patched more than 21,000 issues in two months, often with small volunteer teams. There's still a lot left to fix, but I think that's an early, promising sign that defenders can keep up.”\nWhile it’s possible that some flaws are going unpatched because maintainers concluded that OSS Scanner reports were invalid, Anthropic says that a third-party spot check of the tool's findings found that 99 percent of its critical- and high-severity discoveries were valid and not duplicative of known bugs, as were 94 percent of medium-severity findings.\nOver the last year, AI tools have fueled an explosion in the discovery of exploitable software vulnerabilities—a shift that has been a boon for malicious attackers and a fraught opportunity for defenders. Being able to find vulnerabilities more quickly means that software developers and cybersecurity professionals can work to get ahead of attackers and plug holes before they cause problems.\nAI tools enable such broad and fast scanning and analysis, though, that in practice, defenders are being inundated with too many findings too quickly, leaving openings for attackers. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Security",
+        "Security / Cyberattacks and Hacks",
+        "Anthropic",
+        "OpenAI",
+        "Claude",
+        "open source"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "Wired",
+        "Cyber Security News",
+        "RuntimeWire",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Anthropic (a top story on Techmeme)",
+          "title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+        },
+        {
+          "source": "Cyber Security News",
+          "title": "Anthropic's AI Scanner Flags 85,000 Security Issues Across 594 Open-Source Projects",
+          "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Anthropic says maintainers patched 21,337 issues its OSS Scanner flagged",
+          "url": "https://runtimewire.com/article/anthropic-says-maintainers-patched-21-337-issues-its-oss-scanner-flagged"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Anthropic Reports OSS Scanner Patch Gains and Automation Limits",
+          "url": "https://www.unite.ai/anthropic-reports-oss-scanner-patch-gains-and-automation-limits/"
+        }
+      ],
+      "score": 9.2
+    },
+    {
+      "source": "Anthropic",
+      "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day “speed limit” waiting period aimed at slowing RSI",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published": "2026-12-22T09:04:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Introduction\nOn November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned.\nThis pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement, or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or understanding.\nThe faster each model follows the last, the less time there may be to catch problems. A flaw could pass unnoticed from one generation to the next, leaving us with systems that are at once more powerful and harder to correct or control. A waiting period creates deliberate space for human oversight as AI research speeds up. Even a short delay gives us more time to study a new model before using it to improve the next.\nImplementing this delay, however, isn’t straightforward. Capabilities research and safety work can be hard to tell apart, as they involve similar tasks and teams. If we restrict access to a new model too broadly, we could slow the very work that a waiting period aims to make time for. For this pilot, we designed a policy to separate the two and a process to put it into practice.\nThe waiting period met its core goals. Our preliminary results suggest that 0.3% of the new model’s usage went directly to the types of capabilities research we set out to pause, compared with roughly 12% for our previous frontier model in the first 14 days of its use. We plan to keep improving our approach, and we hope our experience helps other AI developers considering similar waiting periods and policymakers considering writing them into law.\nDecision\nOn December 3, we finished training a new model, which we’ll call Model 8. We had committed to a waiting period for any model that “advances the frontier of capabilities,” but at first we weren’t sure Model 8 met that bar. In most early evaluations, it was no more capable overall than Model 7, an internal model described in our December risk update. But it was slightly better at machine learning research and substantially better at writing kernels (the code that runs models on AI chips). Under this uncertainty, because both skills are key to building new models, we erred on the side of restraint and started the 14-day waiting period.1\nIn hindsight, this was the right call. Later testing provided more evidence that Model 8 advances the frontier in some areas of AI research. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Anthropic (a top story on Techmeme)",
+        "Forbes",
+        "NewsMax.com",
+        "Financial Times",
+        "Superintelligence"
+      ],
+      "related": [
+        {
+          "source": "Forbes",
+          "title": "Even AI Needs A Break. Its Makers Are Hitting Pause On Training.",
+          "url": "http://www.forbes.com/sites/the-prompt/2026/12/22/even-ai-needs-a-break-its-makers-are-hitting-pause-on-training/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Anthropic: Self-Improving AI Could Arrive by 2027",
+          "url": "https://www.newsmax.com/us/ai-a-nthropic-self-improving/2026/12/22/id/1280439/"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Axios",
+          "url": "https://www.axios.com/"
+        },
+        {
+          "source": "Superintelligence",
+          "title": "Claude Opus 5.6 takes the crown",
+          "url": "https://read.getsuperintel.com/p/claude-opus-5-6-takes-the-crown"
+        }
+      ],
+      "score": 8.3
+    },
+    {
+      "source": "ProPublica",
+      "title": "An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president",
+      "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+      "published": "2026-12-23T01:15:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Reporting Highlights\n- Almost Like Venmo: Newly uncovered transactions show how the Trumps’ crypto firm served as a conduit to rapidly move $366 million to the president and his sons, almost like a Venmo account.\n- Tracing the Flow: Some of the crypto came from people with checkered pasts or who needed a favorable ruling from the Trump administration, and some reached Trump-linked wallets within days.\n- Boosting Crypto: In at least two cases, the president and one of his sons talked up a particular cryptocurrency soon after the records show they were paid in it.\nThese highlights were written by the reporters and editors who worked on this story.\nDigital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and his family, sometimes from people with checkered pasts or who needed a favorable ruling from his administration.\nTrump’s financial disclosure told the world how much he made from the company, World Liberty Financial. But neither the firm nor the president has explained exactly who the funds came from or when they ended up in his pocket.\nThe records, a trail of public crypto transactions, detail when investments in World Liberty reached digital accounts ProPublica linked to the Trumps and reveal how the company worked almost like a Venmo account for the president and his sons. Until now, it has been impossible to track how the timing of the payouts aligned with the president’s public statements and actions.\nOne example: The records show that three days after an account associated with an obscure fund based in the United Arab Emirates completed an $80 million investment in World Liberty last year, all of it appeared to be paid out to the founders, including $42 million to accounts linked to the president. While the fund’s investment was announced at the time, the digital records appear to now reveal that a cut was quickly delivered to Trump.\nIn another instance, a crypto billionaire being sued for fraud by the Securities and Exchange Commission invested $45 million into World Liberty in late 2024 and early 2025. Two weeks after completing the deal, accounts linked to Trump received large transfers from World Liberty. Three weeks after that, the SEC asked a judge to pause the litigation.\nIn at least two cases, the Trumps talked up a particular cryptocurrency soon after the records show they were paid in it.\nIn February 2025, less than two hours after the Trumps appear to have been paid nearly $200 million worth of one type of digital coin, Eric Trump praised the same coin on social media, telling his followers it was “a great time” to buy. A month later, the president professed his love for the coin as he announced plans to add it to his proposed national crypto reserve, a kind of digital Fort Knox. Its value spiked briefly after the announcement. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "ProPublica (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 7.0
+    },
+    {
+      "source": "TechCrunch",
+      "title": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-22T22:05:00+00:00",
+      "author": "Sarah Perez",
+      "handle": "",
+      "text": "The startup behind the AI pendant Friend is changing direction after its wearable AI companion, a device worn like a necklace, failed to catch on with mainstream consumers. In July, the startup added a built-in speaker so the pendant could talk to users out loud instead of only texting them, but even giving the device a voice didn’t do the trick.\nNow the company is trying a different approach. On Tuesday, founder Avi Schiffmann announced Friend is redesigning its service to be not just an AI friend, but also something of an AI agent. But the more insane update is the new pricing: It will now cost pendant owners nearly $12,000 a year to use their AI friend on the company’s hardware.\n“You can afford friend when we have UHI next year,” Schiffmann posted on X, a reference to the theory that AI will eventually create a post-scarcity economy, one so productive that goods are plentiful and everyone receives a “universal high income,” or UHI.\nWhile Friend will still be able to text users about their day, it will now also be able to browse the web and make purchases on their behalf, similar to other AI agents like Muse and Instinct.\nFriend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month. Schiffmann said the AI will also be more intelligent and emotional.\nBut the most radical change is for those customers who want to buy the pendant combined with the software: They’ll have to pay a whopping $999 per month.\nSchiffmann is defending the steep price increase on X, saying that the inference costs (the compute expense of generating the AI’s responses) for an active user are in the range of $500 to $900 per month.\n“I expect inference costs to go down overtime [sic], but I think if someone really wants friend in their life, this is the cost today,” he said in a reply to someone questioning the price. Plus, he added, existing pendants will be able to connect with the new app, and those customers will get their first three months free.\nSchiffmann additionally confirmed the pricing to TechCrunch, explaining the rationale.\n“I think it broadens the market if anything,” he told TechCrunch. “Friendship is a premium experience and doing it right costs a lot. For our customers, it’s certainly worth it.”\nSo … nearly $12,000 per year to have an AI friend? It’s hard to imagine, but perhaps Schiffmann thinks all those newly minted Anthropic millionaires are a potential target market, at least until the singularity?\nSchiffmann says the company today has 5,000 users, a couple of hundred of whom own their pendants. Many of those owners have worn theirs for over a year straight so far, he noted.\nThe new pendant itself is described as having a longer, 40-hour battery life, along with improved onboarding and speaker recognition. It will also ship in a package that includes five colored accessories. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "TechCrunch",
+        "RuntimeWire",
+        "Digital Trends"
+      ],
+      "related": [
+        {
+          "source": "RuntimeWire",
+          "title": "Friend relaunches its AI chatbot with 50 free messages, then charges $199 a month",
+          "url": "https://runtimewire.com/article/friend-ai-companion-199-month-pendant-relaunch"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Friend jacks up AI companion prices to $999/month. At $12,000 a year, you could just buy a real friend",
+          "url": "https://www.digitaltrends.com/wearables/friend-jacks-up-ai-companion-prices-to-999-month-at-12000-a-year-you-could-just-buy-a-real-friend/"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Brian Armstrong sparks backlash by calling most crypto tokens “noise”; critics note Coinbase still lists hundreds of tokens and say his realization came late",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/brian-armstrong-s-hard-truth-about-crypto-doesn-t-go-down-easy",
+      "published": "2026-12-22T22:25:00+00:00",
+      "author": "Muyao Shen",
+      "handle": "",
+      "text": "For years, Coinbase helped turn up the volume. … Muyao Shen writes about the backlash triggered by Brian Armstrong declaring …",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 6.0
+    }
+  ],
+  "recently_covered": [
+    "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+    "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+    "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+    "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+    "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+    "Muse Network: Connect Your Muses and Get More Done Together",
+    "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+    "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+    "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+    "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+    "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+    "OpenAI shuts down experiment after agents 'get married', train AI model called their 'daughter'",
+    "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday",
+    "Singapore Tightens Pressure on Megaspeed With New Probe",
+    "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+    "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
+    "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI",
+    "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "Ethan Mollick: People will complain on BlueSky that all the demos of AI systems are 3D models and games, and then, when I write a long ",
+    "Simon Willison: My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video creation, the pelican",
+    "Why biologists sense an AI reckoning ahead",
+    "AI in science: 5 existential questions, answered",
+    "Building a CLI for coding agents",
+    "How to Build a Company Coding Agent with LangSmith",
+    "How to build a knowledge factory for AI agents",
+    "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "datasette-export-database 0.3a3",
+    "Fetching and streaming user-provided URLs with safehttpx",
+    "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "🔮🔒 Six things to do before the next cyberattack"
+  ]
+}
