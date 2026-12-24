@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-24",
+  "version": 1,
+  "title": "When Coding Agents Work Overnight",
+  "summary": "Latent Space digs into what OpenAI’s persistent mode can do on a long refactor and what developers still have to verify. We also look at why micro1 bought OpenHands, how code search benchmarks can mark good answers wrong, and what two preprints say about agents you can interrupt and assistants that split work between your device and the cloud.",
+  "stories": [
+    {
+      "headline": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/openai-agentic-modes/"
+    },
+    {
+      "headline": "[AINews] The $100M market for your company's data",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-openhands-micro1/"
+    },
+    {
+      "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.33656"
+    },
+    {
+      "headline": "What classic machine learning finds in your eval scores",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/machine-learning-eval-scores"
+    },
+    {
+      "headline": "Quoting Boris Cherny",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
+    {
+      "headline": "How current models misbehave",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+    },
+    {
+      "headline": "Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35593"
+    },
+    {
+      "headline": "Datasette Edit (Datasette Advent Day 23)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    },
+    {
+      "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+      "headline": "Ethan Mollick: There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show h",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ct2pafqs2x"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-24/daily-brief-2026-12-24.mp3",
+  "bytes": 7958389,
+  "duration_s": 993.5,
+  "published_at": "2026-12-24T06:33:47.429928+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 36.74,
+      "links": []
+    },
+    {
+      "title": "The agent that keeps going",
+      "start_s": 36.74,
+      "end_s": 154.19,
+      "links": [
+        {
+          "headline": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/openai-agentic-modes/"
+        }
+      ]
+    },
+    {
+      "title": "Who pays for agent traces?",
+      "start_s": 154.19,
+      "end_s": 271.62,
+      "links": [
+        {
+          "headline": "[AINews] The $100M market for your company's data",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-openhands-micro1/"
+        }
+      ]
+    },
+    {
+      "title": "When good code scores badly",
+      "start_s": 271.62,
+      "end_s": 389.27,
+      "links": [
+        {
+          "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.33656"
+        },
+        {
+          "headline": "What classic machine learning finds in your eval scores",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/machine-learning-eval-scores"
+        }
+      ]
+    },
+    {
+      "title": "The roadmap that kept shrinking",
+      "start_s": 389.27,
+      "end_s": 498.24,
+      "links": [
+        {
+          "headline": "Quoting Boris Cherny",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+        }
+      ]
+    },
+    {
+      "title": "Who checks the agent’s story?",
+      "start_s": 498.24,
+      "end_s": 610.67,
+      "links": [
+        {
+          "headline": "How current models misbehave",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+        },
+        {
+          "headline": "Bringing real-time security oversight to AI agents",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ]
+    },
+    {
+      "title": "An agent you can interrupt",
+      "start_s": 610.67,
+      "end_s": 719.96,
+      "links": [
+        {
+          "headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.35593"
+        }
+      ]
+    },
+    {
+      "title": "What stays on your device?",
+      "start_s": 719.96,
+      "end_s": 841.4,
+      "links": [
+        {
+          "headline": "Datasette Edit (Datasette Advent Day 23)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+        },
+        {
+          "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36899"
+        }
+      ]
+    },
+    {
+      "title": "Better demos, same blind spot",
+      "start_s": 841.4,
+      "end_s": 964.04,
+      "links": [
+        {
+          "headline": "Ethan Mollick: There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show h",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5ct2pafqs2x"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 964.04,
+      "end_s": 993.47,
+      "links": []
+    }
+  ]
+}
