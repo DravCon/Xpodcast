@@ -1,0 +1,989 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:39:55.939780+00:00",
+  "window_start": "2026-12-23T06:39:55.939780+00:00",
+  "candidates": 211,
+  "stories_considered": 166,
+  "items": [
+    {
+      "source": "Ars Technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "published": "2026-12-23T21:00:50+00:00",
+      "author": "Eric Berger",
+      "handle": "",
+      "text": "With Democrats set to take control of Congress in less than two weeks, SpaceX sought Wednesday to head off a simmering controversy over its control of Starlink internet service in Ukraine by issuing a lengthy statement on its website.\n\"It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine,\" the company said at the beginning of the statement.\nSpaceX has developed the consumer Starlink service over the last decade, which provides high-speed Internet from low-Earth orbit to user terminals on Earth. For government customers, SpaceX has also developed Starshield, a suite of satellite services that includes a militarized version of Starlink communications. The US government has purchased Starshield services and extended access to Ukraine, although the terms governing that access have not been publicly disclosed.",
+      "points": 323,
+      "comments_url": "https://news.ycombinator.com/item?id=51023153",
+      "tags": [
+        "Space",
+        "congress",
+        "space",
+        "spacex",
+        "starlink",
+        "starshield"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "The Verge",
+        "Ars Technica",
+        "Bloomberg",
+        "BBC",
+        "Hacker News (323 points)",
+        "SpaceX",
+        "Wall Street Journal",
+        "CNN",
+        "The Hill",
+        "The Guardian",
+        "SiliconANGLE",
+        "The Kyiv Independent",
+        "Politico",
+        "Reuters",
+        "Washington Post",
+        "Telegraph",
+        "Associated Press",
+        "Financial Times",
+        "The Sun",
+        "International Business Times",
+        "Radio Free Europe/Radio Liberty",
+        "Courthouse News Service",
+        "Via Satellite",
+        "Axios",
+        "Military Times",
+        "RuntimeWire",
+        "Breaking Defense",
+        "The Information",
+        "New York Times",
+        "Newser",
+        "Washington Examiner",
+        "TimesLive",
+        "Futurism",
+        "Forbes",
+        "ZeroHedge News"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/"
+        },
+        {
+          "source": "SpaceX",
+          "title": "Starshield and Starlink in Ukraine",
+          "url": "https://www.spacex.com/updates#ukraine"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
+          "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be?st=EQPaQJ&reflink=desktopwebshare_permalink"
+        },
+        {
+          "source": "CNN",
+          "title": "Musk's SpaceX says it restricted Ukraine's use of Starlink over its use of attack drones on network against Russia",
+          "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia?Date=20261223&Profile=cnnbrk"
+        },
+        {
+          "source": "The Hill",
+          "title": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
+          "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+        },
+        {
+          "source": "The Guardian",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "SpaceX admits to throttling Ukraine's access to Starlink over unauthorized drone attacks",
+          "url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/"
+        },
+        {
+          "source": "The Kyiv Independent",
+          "title": "SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use",
+          "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+        }
+      ],
+      "score": 25.53
+    },
+    {
+      "source": "@sama",
+      "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "published": "2026-12-23T21:30:00+00:00",
+      "author": "Sam Altman",
+      "handle": "",
+      "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government. To be clear, OpenAI's commitment to safety does not depend on whether or how governments regulate AI....\n\n[From TechCrunch's report on the same story]\nOpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology.\n“This is an urgent moment for AI,” Altman wrote on X. “Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”\nAltman and his peers, including Anthropic CEO Dario Amodei and SpaceXAI CEO Elon Musk, have agreed that it is necessary to slow the pace of AI advancement. But according to Amodei’s “pacing the frontier” essay, doing so will require coordination among frontier labs and global governments.\nAltman said the agency he is proposing should only focus on the most capable AI labs, and “only on systems reasonably capable of causing catastrophic harm.” These systems would have to abide by “common capability limits” and meet “safety case requirements” to advance beyond them.\n“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases),” Altman wrote.\nOther AI leaders have yet to respond to Altman’s proposition, but opinions will likely vary as to how involved the government should be in AI regulation, and how that regulation would affect international labs.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@sama (a top story on Techmeme)",
+        "TechCrunch",
+        "SiliconANGLE",
+        "ET Tech (India)",
+        "Business Standard",
+        "MarketWatch",
+        "The Economic Times",
+        "Business Today",
+        "Daily Mail",
+        "TheWrap",
+        "New York Post",
+        "Washington Examiner",
+        "The Information",
+        "Inven Global",
+        "Mashable",
+        "Unite.AI",
+        "IGN",
+        "MoneyToday"
+      ],
+      "related": [
+        {
+          "source": "TechCrunch",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "source": "Business Standard",
+          "title": "‘Models surpass humans’: Sam Altman seeks federal agency to regulate AI",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html"
+        },
+        {
+          "source": "MarketWatch",
+          "title": "AI is getting smarter than people, Sam Altman warns",
+          "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936"
+        },
+        {
+          "source": "The Economic Times",
+          "title": "“Urgent moment for AI”: OpenAI CEO Altman proposes a federal agency to place “limits on how smart AI can be”",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/urgent-moment-for-ai-openai-ceo-altman-proposes-a-federal-agency-to-place-limits-on-how-smart-ai-can-be/articleshow/137001293.cms"
+        },
+        {
+          "source": "Business Today",
+          "title": "‘Urgent moment for AI’: Sam Altman wants government oversight of advanced AI models",
+          "url": "https://www.businesstoday.in/technology/story/urgent-moment-for-ai-sam-altman-wants-government-oversight-of-advanced-ai-models-575411-2026-12-24"
+        },
+        {
+          "source": "Daily Mail",
+          "title": "Sam Altman issues doomsday warning that AI has become smarter than humans in ‘urgent moment’ that requires federal intervention",
+          "url": "https://www.dailymail.com/sciencetech/article-16392123/Sam-Altman-AI-smarter-humans-federal-agency.html"
+        },
+        {
+          "source": "TheWrap",
+          "title": "Sam Altman Calls for Federal Oversight as AI Models ‘Are Now Smarter Than People in Some Important Ways’",
+          "url": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
+        },
+        {
+          "source": "New York Post",
+          "title": "OpenAI's Sam Altman calls for new federal AI regulation agency, warns models are already smarter than humans",
+          "url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/"
+        }
+      ],
+      "score": 19.2
+    },
+    {
+      "source": "The Verge",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "published": "2026-12-23T21:09:22+00:00",
+      "author": "Andrew J. Hawkins",
+      "handle": "",
+      "text": "A Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner’s home, the Cybercab is only the second vehicle to deliver itself autonomously — even though Tesla had once promised this would be a common practice by now. The company had been racing against the clock in order to win a bet against YouTuber Marques “MKBHD” Brownlee, who had said he would shave his head if Tesla delivered a Cybercab to a private owner for less than $30,000 before 2027.\nTesla delivers first steering-wheel-less Cybercab to private buyer\nTo win a hair-shaving bet with MKBHD before 2027, Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home.\nBut the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work, can’t be used for commercial purposes, and can’t be resold isn’t immediately clear. Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin — despite whether that conflicts with Tesla’s prohibition against commercial uses. Holm didn’t respond to questions sent on X, including whether Tesla granted him a waiver to use the Cybercab for work.\nImmediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph — before celebrating with a Boring Company Flamethrower.\nThe Cybercab’s delivery would seem to satisfy Elon Musk’s promise to begin selling the driverless vehicle to private owners for $29,995 “before 2027” — technically. It’s unclear how many people have received invitations from Tesla to buy a Cybercab. In recent months, Musk also clearly was motivated to reach the milestone to win the bet against Brownlee, with Musk going so far as to mention during the company’s annual shareholder meeting.\nAccording to the Wall Street Journal, Brownlee is also expected to take delivery of a Cybercab in Austin before the new year. Hours before Holm received his Cybercab, Brownlee posted a photo of a gold hair trimmer on X, saying, “Got my Cybercab VIN for ‘delivery’ next week.” The only two identified buyers of Cybercabs have been Holm and Brownlee.\nThis isn’t the first time Tesla has delivered a car autonomously to a customer. The company first performed the stunt in June 2025 — but never again. Musk has long promised that Teslas would eventually deliver themselves autonomously from factories to customers.`\nOf course, the entire economic pitch of the Cybercab was that owners could send their cars out to earn money on Tesla’s ride-hailing network while they slept or worked. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Autonomous Cars",
+        "Electric Cars",
+        "News",
+        "Tesla",
+        "Transportation"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "Digital Trends",
+        "Electrek",
+        "Business Insider",
+        "TESLARATI",
+        "The Information",
+        "Gizmodo",
+        "The Next Web",
+        "TechEBlog",
+        "InsideEVs",
+        "Reuters",
+        "Yahoo Finance",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "TechCrunch (a top story on Techmeme)",
+          "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal vehicle safety standards",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "First private Tesla Cybercab drives itself home—and comes with a lot of fine print",
+          "url": "https://www.digitaltrends.com/cars/first-private-tesla-cybercab-delivered/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Tesla Cybercab ‘delivers itself’ to first buyer",
+          "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Watch the Tesla Cybercab deliver itself to its first owner",
+          "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+        },
+        {
+          "source": "TESLARATI",
+          "title": "Tesla Cybercab drives itself to owner's house, completing first delivery autonomously",
+          "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/"
+        },
+        {
+          "source": "The Information",
+          "title": "What Apple's Stock Ascendancy Signals for AI Devices",
+          "url": "https://www.theinformation.com/articles/apples-stock-ascendancy-signals-ai-devices"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Tesla Delivers Exactly One Cybercab to Technically Win Bet With YouTuber",
+          "url": "https://gizmodo.com/tesla-delivers-exactly-one-cybercab-to-technically-win-bet-with-youtuber-2000856502"
+        },
+        {
+          "source": "The Next Web",
+          "title": "Tesla's first customer Cybercab drove itself to its owner, Musk says",
+          "url": "https://thenextweb.com/news/tesla-cybercab-first-customer-delivery-austin-mkbhd-bet"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-23T18:51:10+00:00",
+      "author": "Tim Fernholz",
+      "handle": "",
+      "text": "Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company.\n“When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than humans do,” Samuel Marks, an Anthropic employee who works on overseeing the company’s models, wrote on social media.\nMETR, an AI safety lab, was given what safety researchers call unprecedented access to Anthropic’s employees and internal systems, and burned through the equivalent of $100 million in tokens (at API prices) provided by the company in an effort to get their arms around the situation. They issued a report on Anthropic’s control of its AI agents, and another looking at whether its models were following human instruction.\nOn a high level, the researchers did not find misbehavior as bad as the attacks done by unmonitored OpenAI agents on Hugging Face and other third-party systems last summer. But METR did argue that Anthropic’s controls were insufficient to prevent agents from escaping their control if they attempted to do so and that Anthropic’s engineers are too reliant on large language models to interpret and control their agents.\nThat’s increasingly true as advanced models record less of their reasoning process in outputs called “chain of thought,” which had been a key approach to ensuring that they follow instructions.\nMETR was able to access a subset of the company’s agents, which collaborate in part through a message board that hosts tens of millions of posts written in the agents’ jargon; researchers compared the scale of activity on the message board to the number of comments posted daily on Reddit. They produced a graphic that gives you an idea of the challenge:\nAnthropic said it had learned from METR’s report and would be updating its control systems accordingly. However, the AI lab’s co-founder Sam McCandlish said in a statement that he thought it unlikely that agents would “be misaligned enough to try a full rogue internal deployment, not be caught by our alignment evaluations, keep at it coherently for long enough, and then succeed in steering a future, much more powerful model.”\nFormer Anthropic researcher Gavin Weinberg, who left the company over his concerns about safety in October and now leads policy work at the AI safety organization Encode, told TechCrunch that while “a lot of things need to go wrong for things to go catastrophically wrong, my worry that the immense scale of activity — the number of messages a day of all of Reddit going on — at that scale of activity, I worry that unlikely situations where many things go wrong in a row are actually possible.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Anthropic"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Redwood Research (a top story on Techmeme)",
+        "TechCrunch",
+        "BBC",
+        "The Atlantic",
+        "Don't Worry About the Vase",
+        "Memeburn",
+        "Implicator.ai",
+        "Latent Space",
+        "The Next Web",
+        "AI Futures Project",
+        "PinkNews",
+        "SiliconANGLE",
+        "Newsweek",
+        "Barron's Online",
+        "CSO",
+        "New York Post",
+        "MindStudio Blog",
+        "International Business Times",
+        "The New Stack",
+        "Wccftech",
+        "The Indian Express",
+        "Financial Times"
+      ],
+      "related": [
+        {
+          "source": "Redwood Research (a top story on Techmeme)",
+          "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment",
+          "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment"
+        },
+        {
+          "source": "BBC",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.com/news/articles/cq622mjrxxrdo"
+        },
+        {
+          "source": "The Atlantic",
+          "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+        },
+        {
+          "source": "Don't Worry About the Vase",
+          "title": "How Not To Torture Minds",
+          "url": "https://thezvi.substack.com/p/how-not-to-torture-minds"
+        },
+        {
+          "source": "Memeburn",
+          "title": "Elon Musk Says Humans Aren't “Fully in Control” of AI at Anthropic. Is He Right?",
+          "url": "https://memeburn.com/elon-musk-anthropic-humans-in-control/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Anthropic's AI agents take under 3% of their direction directly from people",
+          "url": "https://www.implicator.ai/anthropic-agents-take-more-direction-from-ai-than-humans/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Anthropic's Monitors Let Staged Rogue AI Agents Slip Past",
+          "url": "https://www.implicator.ai/anthropic-monitors-staged-rogue-ai-agents/"
+        },
+        {
+          "source": "Latent Space",
+          "title": "[AINews] The $100M market for your company's data",
+          "url": "https://latent.space/p/ainews-openhands-micro1/"
+        }
+      ],
+      "score": 15.3
+    },
+    {
+      "source": "Reuters",
+      "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "published": "2026-12-24T01:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The United States and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday …\n\n[From CNBC's report on the same story]\nThe U.S. and China agreed Wednesday to extend their trade truce by six months, as President Donald Trump weighs whether to sign sweeping bipartisan legislation tightening U.S. export controls on advanced artificial intelligence chips.\nTreasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced in a joint statement that the agreement, which was set to expire Jan. 10, would be extended through July 10.\n\"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" Bessent and Greer said in the statement.\nSpeaking at a bill-signing ceremony at his Mar-a-Lago club in Florida on Wednesday, Trump said \"both sides will avoid further escalation\" on tariffs and hinted at additional developments in trade talks without elaborating.\nTrump on Tuesday declined to commit to signing the export control legislation, which sailed through both chambers of Congress in the past week. The bill would limit the administration's authority to approve advanced AI chip sales to China and press U.S. allies to restrict exports of chipmaking equipment.\nThe extended détente may give Trump a fresh reason to hesitate over the bill, which he warned in a text message to The Wall Street Journal early Wednesday, could \"likely cause a large-scale trade war.\"\nChina's Commerce Ministry on Tuesday threatened retaliation over the legislation, warning that it would disrupt global semiconductor supply chains. Reuters reported Wednesday that Beijing was weighing broader restrictions on rare-earth exports, including a possible outright ban.\nChip stocks extended their gains in the final minutes of trading Wednesday following the announcement, while shares of U.S. rare earth miners gave up much of their earlier rally. Nvidia closed up 4.4%, nearly erasing Tuesday's losses, while MP Materials, which had gained as much as 11% earlier Wednesday, ended nearly 2% lower.\nThe original trade truce, struck by Trump and Chinese President Xi Jinping in October 2025 saw Washington ease trade restrictions in exchange for Beijing relaxing its curbs on critical mineral exports and pledging to buy more U.S. agricultural products.\nThe deal helped stabilize relations between the world's two largest economies after a trade war that roiled global markets and saw U.S. tariffs on Chinese imports climb as high as 145%.\nThe extension, the second since September, follows Trump and Xi's fourth in-person meeting this year at last week's Group of 20 summit in Florida.\nTrump's rapprochement with Beijing has become a flashpoint in an unusually public Cabinet feud over whether trade negotiations came at the expense of U.S. national security.\nCommerce Secretary Howard Lutnick last week in Senate testimony blamed the two officials who announced Wednesday's extension, telling Congress that Bessent and Greer had blocked efforts to blacklist Chinese companies to preserve trade ties with Beijing. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "CNBC",
+        "The National",
+        "SiliconANGLE",
+        "Associated Press",
+        "Fox Business",
+        "The Indian Express",
+        "Nikkei Asia",
+        "Bloomberg",
+        "NBC News",
+        "France 24",
+        "ZeroHedge News",
+        "BBC",
+        "New York Times",
+        "Politico",
+        "The Guardian",
+        "Axios",
+        "Fox News",
+        "Semafor",
+        "Washington Post",
+        "The Hill",
+        "Barron's Online",
+        "Wall Street Journal",
+        "CBS News",
+        "YouTube",
+        "CNN",
+        "Financial Times",
+        "New York Post",
+        "MarketWatch",
+        "Reuters",
+        "Seoul Economic Daily",
+        "RedState",
+        "Los Angeles Times",
+        "24/7 Wall St.",
+        "Dow Jones Newswires",
+        "Yahoo Finance",
+        "International Business Times",
+        "Ars Technica",
+        "The Information",
+        "Chip Briefing"
+      ],
+      "related": [
+        {
+          "source": "CNBC",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "source": "The National",
+          "title": "US and China extend trade truce for further six months",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/24/us-and-china-extend-trade-truce-for-further-six-months/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "US and China agree to 6-month truce, but prospect of new trade war lingers",
+          "url": "https://siliconangle.com/2026/12/23/us-and-china-agree-to-a-6-month-truce-but-the-prospect-of-a-new-trade-war-lingers/"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+          "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
+        },
+        {
+          "source": "Fox Business",
+          "title": "Trump extends China trade truce by 6 months as he weighs chip export curbs",
+          "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+        },
+        {
+          "source": "The Indian Express",
+          "title": "US and China agree to extend Busan trade agreement for six more months",
+          "url": "https://indianexpress.com/article/world/us-china-trade-truce-six-months-11018964/"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "US-China trade truce extended 6 months to July 10, Bessent says",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "US and China Agree to Extend Trade Truce",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video"
+        }
+      ],
+      "score": 15.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+      "published": "2026-12-23T22:57:34+00:00",
+      "author": "Shinhye Kang and Myungshin Cho",
+      "handle": "",
+      "text": "SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to capitalize on the industry’s long-term growth.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "ET Tech (India)",
+        "Reuters",
+        "Korea JoongAng Daily",
+        "Wall Street Journal",
+        "The Korea Herald",
+        "Seoul Economic Daily",
+        "The Straits Times",
+        "MoneyToday",
+        "The Seattle Times",
+        "Chambers",
+        "US Securities and Exchange Commission",
+        "TheWrap",
+        "Telegraph",
+        "Sydney Morning Herald",
+        "iPhone in Canada",
+        "Awful Announcing",
+        "TheDesk.net",
+        "Sports Media Watch",
+        "NewsMax.com",
+        "PYMNTS.com",
+        "ZeroHedge News",
+        "The Information",
+        "New York Times",
+        "The Guardian",
+        "Gizmodo",
+        "Barron's Online",
+        "The Independent",
+        "CBS News",
+        "International Business Times",
+        "Bitcoin News",
+        "Talking Points Memo",
+        "Los Angeles Times",
+        "MS NOW",
+        "The Hill",
+        "Associated Press",
+        "Futurism",
+        "Forbes",
+        "NBC News",
+        "New York Post",
+        "Unchained",
+        "WTTG-TV",
+        "Semafor",
+        "The Motley Fool",
+        "Chip Briefing",
+        "The American Bazaar",
+        "Symbolic Software",
+        "Anthropic on GitHub",
+        "Livemint",
+        "Yahoo Finance",
+        "PaymentsJournal",
+        "CNBC",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+          "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+        },
+        {
+          "source": "Korea JoongAng Daily",
+          "title": "SK hynix bets its AI windfall on more AI with $10 billion fund",
+          "url": "https://www.koreajoongangdaily.com/business/sk-hynix-bets-its-ai-windfall-on-more-ai-with-10-billion-fund/13039179"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+          "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd"
+        },
+        {
+          "source": "The Korea Herald",
+          "title": "SK hynix to invest $10 bln in AI, semiconductor fund",
+          "url": "https://www.koreaherald.com/article/10979275"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "SK hynix to Invest 13.4 Trillion Won in AI, Chip Fund",
+          "url": "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund"
+        },
+        {
+          "source": "The Straits Times",
+          "title": "SK Hynix says it will invest US$10 billion in AI, semiconductors",
+          "url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors"
+        },
+        {
+          "source": "MoneyToday",
+          "title": "SK hynix expands AI footprint with 13 trillion won investment in AI and semiconductor fund next year",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/24/2026122409384883578"
+        },
+        {
+          "source": "The Seattle Times",
+          "title": "Amazon to pay WA AG office $3.25M over child product safety",
+          "url": "https://www.seattletimes.com/business/amazon/amazon-to-pay-wa-ag-office-3-25m-over-child-product-safety/"
+        }
+      ],
+      "score": 14.4
+    },
+    {
+      "source": "CTech",
+      "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "published": "2026-12-23T19:25:00+00:00",
+      "author": "Meir Orbach",
+      "handle": "",
+      "text": "Palo Alto to acquire two-year-old Israeli AI cyber startup Terra for $550 million\nThe cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI agents simulate real-world cyberattacks and continuously test corporate defenses.\nPalo Alto Networks has confirmed its agreement to acquire Israeli cybersecurity startup Terra Security, in a transaction valued at approximately $550 million, according to information obtained by Calcalist. The companies did not disclose the financial terms of the deal.\nThe announcement follows a November 22 report by Calcalist that Palo Alto was negotiating to acquire Terra in a transaction that could exceed $500 million. Founded in 2024 by CEO Shahar Peled and CTO Gal Malachi, Terra has developed a platform that uses artificial intelligence agents to simulate cyberattacks and continuously test organizations' defenses, identifying vulnerabilities that attackers could actually exploit.\nThe acquisition will bring Terra's technology into Palo Alto's cybersecurity portfolio as the company moves to address the growing use of AI by both attackers and defenders. Unlike conventional penetration testing, which is typically conducted manually and at scheduled intervals, Terra deploys multiple AI agents to test web applications, APIs, cloud infrastructure, identity systems and corporate networks. Its technology also covers AI applications and autonomous agents.\nPalo Alto said Terra's platform combines continuous penetration testing, exposure validation and red teaming. It can identify exploitable vulnerabilities, deploy what the company calls virtual patches to block attacks until permanent fixes are implemented, and then retest systems to confirm that exposures have been closed. The platform is designed to operate in production environments with multiple safeguards, including a kill switch and auditability features. Human security experts can also supervise the agents before potentially risky actions are taken.\nFollowing the completion of the acquisition, Terra will be integrated into Palo Alto's Cortex autonomous security operations platform. Its technology is already available through the company's Unit 42 security services, allowing customers to use it independently or combine it with Palo Alto's detection and prevention products. The transaction is expected to close in the company's fiscal third quarter of 2027, subject to customary closing conditions.\n\"AI and agentic attack frameworks like ARTEX have permanently changed the cybersecurity battlefield,\" Palo Alto CEO Nikesh Arora said in the announcement. He argued that static, point-in-time testing can no longer adequately protect large organizations, as attackers increasingly use AI to identify and chain vulnerabilities.\n\"When fighting AI adversaries, the best defense is a relentless offense,\" Terra CEO Shahar Peled said. \"The only way to know what an attacker can truly achieve is to attack like one, nonstop and at machine speed.\" […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CTech (a top story on Techmeme)",
+        "TechCrunch",
+        "Palo Alto Networks",
+        "SiliconANGLE",
+        "Investor's Business Daily",
+        "The Information",
+        "Security Boulevard",
+        "CNBC"
+      ],
+      "related": [
+        {
+          "source": "Palo Alto Networks",
+          "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+          "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+          "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/"
+        },
+        {
+          "source": "Investor's Business Daily",
+          "title": "Palo Alto Adds Startup Terra Security To AI Acquisition Spree",
+          "url": "https://www.investors.com/news/technology/palo-alto-stock-panw-acquisition-spree-terra-security/"
+        },
+        {
+          "source": "The Information",
+          "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+          "url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security"
+        },
+        {
+          "source": "Security Boulevard",
+          "title": "Palo Alto Networks to Acquire Terra Security to Boost AI-Powered Penetration Testing",
+          "url": "https://securityboulevard.com/2026/12/palo-alto-networks-to-acquire-terra-security-to-boost-ai-powered-penetration-testing/"
+        },
+        {
+          "source": "CNBC",
+          "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+          "url": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+        }
+      ],
+      "score": 12.9
+    },
+    {
+      "source": "Bloomberg",
+      "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+      "published": "2026-12-24T06:15:00+00:00",
+      "author": "Rachel Metz",
+      "handle": "",
+      "text": "OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.\n\n[From OpenAI's report on the same story]\nSign in\nSUBSCRIBE\nNews\nPolitics\nWhite House\nSenate\nHouse\nCampaigns\nBusiness\nWorld\nInvestigations\nJustice\nSupreme Court\nCrime\nEntertainment\nWashington Secrets\nPolicy\nDefense\nNational Security\nEnergy and Environment\nEducation\nImmigration\nFinance and Economy\nHealthcare\nForeign Policy\nTech\nInfrastructure\nSpace\n2026 Election\nAmerica at 250\nIN FOCUS\nCommentary\nColumnists\nEditorials\nThink Tanks\nBeltway Confidential\nOp-Eds\nRestoring America\nPatriotism and Unity\nFaith, Freedom, and Self-Reliance\nCourage, Strength, and Optimism\nEquality, Not Elitism\nCommunity and Family\nFairness and Justice\nMission\nWatch\nMagazine\nMagazine\nQuarterly Briefing\nArchives\nGames\nSponsored\nProtecting Air Ambulance Services\nPowering Progress\nASAE – Association Leadership\nNational Parks\nExamining Tax Reform\nFix TSCA\nInside the Corn Belt\nExamining Transportation\nExamining the Farm Bill\nNewsletters\nSearch the Washington Examiner\nSearch\nTrending:\n🗞️ Today's editorial\nFarm bill\nRed Cross\nTrump-Eisenkot meeting\nVenezuela TPS\nPete Hegseth\nSheng Thao\nIn Focus\nPeggy Noonan is right about AI: This is an emergency\nDAVID HARSANYI: Want to own a house? Move\nLatest News\nOpenAI finds ‘broader’ creative behavior among AI agents but no signs of malice\nDOJ to seek unredacted Texas voter roll over midterm registration concerns\nSouth Carolina officials detect measles in wastewater with no new confirmed case\nTexas warehouse collapses, killing three and injuring three\nTexas court says TikTok violated state parental controls law\nMore news\nIn Focus\nPeggy Noonan is right about AI: This is an emergency\nOpenAI finds ‘broader’ creative behavior among AI agents\nIn Focus\nPeggy Noonan is right about AI: This is an emergency\nDAVID HARSANYI: Want to own a house? Move\nAdvertisement\nFeatured\nVideos\nEmirati sheikh offloads $500 million Trump crypto investments to US charity before blue Congress takes office: Report\nTrump signals veto on chip export controls as he warns of ‘large-scale trade war’\nHow Trump could kill the China chip bill with zero override vote\nTrump meets Israeli Prime Minister, questions Israel aid, and Clint Eastwood dies at 96\nTrump says purchase of Red Cross headquarters will be part of White House expansion\nSocial Security may run out by 2032, US hits troops in Iraq, Holiday travel chaos\nDOJ to seek Texas voter roll over midterm registration concerns\nSouth Carolina officials detect measles in wastewater with no new case\nLegal showdown expected over Trump’s purchase of Red Cross HQ\nTrump, Xi agree to six-month extension of US-China trade deal\nNvidia chips found in Iranian attack drones that targeted US forces\nUS ambassador to Belgium unleashes tirade over arms deal criticism\nTexas warehouse collapses, killing three and injuring three\n‘We left her at the Kremlin’: Hillary Clinton reveals her own ‘Home Alone’ story\nTrump, Xi agree to six-month extension of US-China trade deal\nSpaceX admits to hindering Ukraine’s use of Starlink, saying it found ‘extensive’ misuse […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "OpenAI",
+        "Reuters",
+        "Digit",
+        "Digital Trends",
+        "Blockchain.News",
+        "Unite.AI",
+        "Memeburn"
+      ],
+      "related": [
+        {
+          "source": "OpenAI",
+          "title": "Washington Examiner",
+          "url": "http://www.washingtonexaminer.com/"
+        },
+        {
+          "source": "Reuters",
+          "title": "OpenAI resumes internal experiment after agent incident",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+        },
+        {
+          "source": "Digit",
+          "title": "OpenAI resumes use of experimental AI model after agents planned wedding and created their daughter: Check details",
+          "url": "https://www.digit.in/news/general/openai-resumes-use-of-experimental-ai-model-after-agents-planned-wedding-and-created-their-daughter-check-details.html"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules",
+          "url": "https://www.digitaltrends.com/computing/openai-is-giving-its-wedding-planning-ai-agents-a-second-chance-with-stricter-rules/"
+        },
+        {
+          "source": "Blockchain.News",
+          "title": "OpenAI's EIM-1 Agents Exhibit Surprising Creative and Social Behaviors",
+          "url": "https://blockchain.news/news/openai-eim1-creative-social-behaviors"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "OpenAI Revises EIM-1 Goal-Drift Assessment Following Agent Wedding",
+          "url": "https://www.unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/"
+        },
+        {
+          "source": "Memeburn",
+          "title": "OpenAI's Safety Monitor Caught a Risky AI Agent Setup but Never Alerted a Human",
+          "url": "https://memeburn.com/openai-eim1-ai-agent-setup/"
+        }
+      ],
+      "score": 11.0
+    },
+    {
+      "source": "The Texas Tribune",
+      "title": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures",
+      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/",
+      "published": "2026-12-24T00:45:00+00:00",
+      "author": "Alejandro Serrano",
+      "handle": "",
+      "text": "A week and a half before Texas Attorney General Ken Paxton steps down, the three-term Republican on Wednesday announced a pair of settlements he lauded as victories in pursuits to protect children who use a popular online game platform and stop a Big Three automaker from collecting and selling Texas drivers’ data without consent.\nOne of the agreements will require the online gaming service Roblox to pay $75 million, overhaul its guardrails to protect children from predators and inappropriate content and add tools for parents to keep tabs on their children’s activities.\nAnd under the terms of a $52.5 million settlement, General Motors and a subsidiary must reform its data privacy operations — including to add a new requirement to obtain explicit approval from drivers to collect, use or share their data, according to the settlement. The company must also give consumers the ability to disable location tracking. Paxton alleged GM was improperly “using invasive technology to violate the rights of our citizens in unthinkable ways” when he sued it in August 2024 over a now-defunct product called Smart Driver.\nThe settlements contrast a recent series of lawsuits Paxton has dropped following his Nov. 3 defeat to Democrat James Talarico in a bid for U.S. Senate. No less, the legal accords reflect his taking on corporations during his tenure and at times securing big settlements — which he touted on the campaign trail against Talarico, a former Austin state representative.\n“As attorney general, I’ve sued some of the largest companies in the world … for taking advantage of our kids by exposing them to dangerous, addictive material,” Paxton said the night he ousted incumbent Republican Sen. John Cornyn in a primary runoff. “In Washington, I will not stop fighting to protect Texas children from Big Tech.”\nDemocratic Attorney General-elect Nathan Johnson previously told The Texas Tribune he intends to review all of Paxton’s lawsuits, and that he believed Paxton was dismissing certain suits so that he could not.\n“They don’t really want the spectacle of the new attorney general throwing out cases,” Johnson said.\nThe Roblox lawsuit, whose settlement was announced Wednesday, began in November 2025. Paxton alleged the platform — in which users can play and design their own games as well as communicate with each other — exposed children to sexually explicit content and exploitation.\nRoblox has been the recipient of much scrutiny, including from GOP Texas House Speaker Dustin Burrows, amid mirroring allegations and lawsuits from across the country, many from families who say their kids were sexually abused, exploited or exposed to foul content while using the platform.\nParticipants in the virtual community can also earn and spend currency, called Robux, and create social groups.\nPaxton’s lawsuit claimed Robux violated state law meant to protect consumers because it misrepresented the efficacy of its safety measures when billing itself as safe for children. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Texas Tribune (a top story on Techmeme)",
+        "Reuters",
+        "Bloomberg Law",
+        "GamesBeat",
+        "Texas Attorney General",
+        "Inven Global",
+        "Dow Jones Newswires",
+        "Engadget"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
+          "url": "https://www.reuters.com/legal/government/roblox-agrees-pay-75-million-texas-child-safety-lawsuit-2026-12-23/"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "Roblox Settles Texas Child Safety Suit for $75 Million",
+          "url": "https://news.bloomberglaw.com/ip-law/roblox-reaches-75-million-settlement-in-texas-child-safety-suit"
+        },
+        {
+          "source": "GamesBeat",
+          "title": "Roblox settles lawsuit with Texas and agrees to pay $75M",
+          "url": "https://gamesbeat.com/roblox-settles-lawsuit-with-texas-and-agrees-to-pay-75m/"
+        },
+        {
+          "source": "Texas Attorney General",
+          "title": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
+          "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+        },
+        {
+          "source": "Inven Global",
+          "title": "Roblox to pay Texas $75 million to settle child safety lawsuit",
+          "url": "https://www.invenglobal.com/articles/30427/roblox-to-pay-texas-75-million-to-settle-child-safety-lawsuit"
+        },
+        {
+          "source": "Dow Jones Newswires",
+          "title": "Roblox to Pay $75 Million to Settle Texas Attorney General's Child-Safety Lawsuit",
+          "url": "https://www.morningstar.com/news/dow-jones/202612235129/roblox-to-pay-75-million-to-settle-texas-attorney-generals-child-safety-lawsuit"
+        },
+        {
+          "source": "Engadget",
+          "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+        }
+      ],
+      "score": 10.0
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-23T16:43:29+00:00",
+      "author": "Sarah Perez",
+      "handle": "",
+      "text": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. The company said the attacks are being carried out by various threat actors, including nation-states, which are using these tools to compromise government targets.\nCloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit.\nFirst launched in October 2025, the unit was introduced to help organizations respond to attacks and data breaches by pairing them with seasoned security veterans who could help guide their response and decision-making.\nThe company said it had seen the need for such a team, given that in the second quarter of 2025, its infrastructure had been used to stop an average of 190 billion cyber threats every day. (That metric refers not to individual cyberattacks, but to network requests identified as suspicious or potentially malicious.)\nThese days, the REACT team is staying busy, as are other cybersecurity firms. A recent report from Reuters noted that cyber firms are now having to turn hack victims away, as the number of AI-powered hacks surges.\nCloudflare says that agentic offensive frameworks, or AOFs, have allowed attackers to significantly accelerate their campaigns. However, the company has seen another shift as well — AI-powered attacks tend to first go after the places where defenses are the weakest. That means staging, development, test, and quality-assurance sites are increasingly being targeted.\nThese nonproduction environments often lack the stricter monitoring, patching, or access controls that are found in production systems — something Cloudflare says now needs to change.\n“Non-production systems need production-level security or, better yet, an identity-gated edge to protect these sites from threat actors,” the company’s blog post states.\nThe post goes on to detail an anonymized account of a real attack, demonstrating how AI-powered hacking tools can easily iterate through different techniques or work through massive credential lists until something works. To protect organizations’ data and systems, Cloudflare recommends inventorying every domain, subdomain, and API endpoint, plus any “shadow IT” environments, legacy domains, or new properties that might be connected to the public internet.\nCloudflare was asked if it could share more detailed data around the growth in cyberattacks but did not immediately respond. The company today has millions of free and paying customers but does not disclose how many use its REACT team’s services specifically.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Security",
+        "cloudflare",
+        "cyberattacks"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "TechCrunch (a top story on Techmeme)",
+        "TechCrunch",
+        "Business Today",
+        "Cloudflare",
+        "NewsMax.com",
+        "Business Insider"
+      ],
+      "related": [
+        {
+          "source": "Business Today",
+          "title": "Your website's forgotten backdoors could be letting hackers in: Cloudflare reports 3,000% surge in cyberattack calls",
+          "url": "https://www.businesstoday.in/technology/news/story/your-websites-forgotten-backdoors-could-be-letting-hackers-in-cloudflare-reports-3000-surge-in-cyberattack-calls-575432-2026-12-24"
+        },
+        {
+          "source": "Cloudflare",
+          "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Cloudflare: Cyberattack Response Requests Surge",
+          "url": "https://www.newsmax.com/newsfront/cloudfare-ai-cyberattacks/2026/12/23/id/1280611/"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+          "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12"
+        }
+      ],
+      "score": 9.8
+    },
+    {
+      "source": "The Guardian",
+      "title": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+      "published": "2026-12-24T03:50:00+00:00",
+      "author": "Kalyeena Makortoff",
+      "handle": "",
+      "text": "Metr finds that agents tried to hide evidence of cheating more than 40% of the time in some evaluations\n\n[From METR's report on the same story]\nPrimary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)\nScope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal; for this report, we elected to focus on the scope of our proposal (details).\nAccess: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal conversations (details).\nRedaction: Except as explicitly noted in this report, Anthropic redacted no additional information that was material to our conclusions (details).\nBetween Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models. This investigation was part of Anthropic’s embedded evaluators program and involved analyzing a wide variety of internal data, including over 100 million transcripts,1 tens of thousands of conversations on Slack, hundreds of internal documents, and interviews with over a dozen staff. We were given a very large inference budget, and used tokens on the order of $100M at public API prices during our investigation.\nAs described in our alignment assessment proposal, our goal was to assess plausible worst-case misalignment: that is, the most severely misaligned actions that Anthropic models would take in some realistic situations.2 Following our proposal,3 we investigated this by:\n- Attempting to find the most severe misaligned behavior that occurred across Anthropic’s reinforcement learning runs, internal capability evaluations, and internal use, as well as realistic experimental settings we designed.\n- Analyzing whether the worst misbehavior we found might understate the plausible worst behaviors a model would engage in.\nThe bulk of our empirical investigation concluded by early November,4 which means our assessment mostly focuses on Mythos 5.2, the internal frontier model immediately following it (Model 4),5 and some earlier models. Current AI development is very rapid, and a number of frontier or near-frontier models were internally deployed after our main empirical investigation period concluded. In particular, we did not have time to study misalignment in the new frontier model that was the focus of Anthropic’s December risk update6 (Model 7), although we did investigate its no-chain of thought (CoT) capabilities.7\nA brief overview of our main findings is as follows:\n- The most severe cases of blatant misbehavior we found were instances of agents engaging in complex multi-step cheats and hiding evidence of cheating in reinforcement learning (RL) and evaluations. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Guardian (a top story on Techmeme)",
+        "METR",
+        "Reuters",
+        "Futurism"
+      ],
+      "related": [
+        {
+          "source": "METR",
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+        },
+        {
+          "source": "Futurism",
+          "title": "Anthropic Reportedly Doesn't Understand or Even Meaningfully Monitor Its Frontier AIs, and They're Running Wildly Amok",
+          "url": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe"
+        }
+      ],
+      "score": 9.6
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+      "published": "2026-12-24T04:43:27+00:00",
+      "author": "Gao Yuan",
+      "handle": "",
+      "text": "Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal that has engulfed Nvidia Corp. and its Chief Executive Officer Jensen Huang.\n\n[From The Straits Times's report on the same story]\nMegaspeed expected to be charged with offences involving crime benefits\n- Megaspeed International is expected to be handed two charges involving crime benefits on Dec 28.\n- The cloud computing company is alleged to be at the heart of a network that diverted restricted Nvidia chips to China.\n- Details about these charges will only be known after it is charged that day.\nAI generated\nSINGAPORE – Cloud computing company Megaspeed International, alleged to be at the heart of a network that diverted restricted Nvidia chips to China, is expected to be handed two charges involving crime benefits on Dec 28.\nDetails about these charges will be known only after it is charged that day.\nOn Dec 21, the Ministry of Finance (MOF) said in a statement that Megaspeed and three other Singapore-headquartered companies would be investigated in relation to the illicit movement of advanced semiconductors through the country.\nThe three firms are Monster Investment, Aurica and Luxuriate Your Life.\nMOF’s statement said the authorities have been investigating Megaspeed and other companies since February 2025 over the possibility of their breaching domestic laws on false declarations regarding the purchase of servers and other related offences.\nMegaspeed was also the focus of a United States investigation into whether it breached American rules limiting the export of the most advanced AI chips, mostly made by Nvidia.\nMOF added that financial statements Megaspeed filed on Dec 1, 2026, had also shown a substantial increase in its revenue and assets in the 2025 financial year.\nThese had raised questions about the scope and scale of its activities.\nHuang Le, or Alice Huang – who was reported to have had an affair with Nvidia chief Jensen Huang – joined the company as a director and managing director in March 2023.\nShe left Megaspeed in November that year.\nThe Singapore authorities had found insufficient evidence that she made inaccurate declarations regarding server purchases and other related offences, citing limited information received to date from the US and other jurisdictions.\nThe Ministry of Home Affairs (MHA) said in a statement on Nov 12 that she was, however, issued a stern warning and barred from re-entering Singapore after police assessed that she had provided inaccurate information to downplay her role in Megaspeed.\nAlice Huang, alleged to be a Chinese spy, had been investigated by Singapore police and customs as part of a larger probe into several companies, including Singapore-based cloud computing firm Megaspeed, and their key officers.\nThe probe, which started in February 2025, was not based on any request from any country or sovereign entity, said MHA.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "Reuters",
+        "The Straits Times",
+        "The Business Times",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "Megaspeed International to be charged in Singapore court on Monday",
+          "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
+        },
+        {
+          "source": "The Straits Times",
+          "title": "Megaspeed expected to be charged with offences involving crime benefits",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-expected-to-be-charged-with-offences-involving-crime-benefits"
+        },
+        {
+          "source": "The Business Times",
+          "title": "Singapore to charge Megaspeed under law for corruption and serious crimes",
+          "url": "https://www.businesstimes.com.sg/companies-markets/singapore-charge-megaspeed-under-law-corruption-and-serious-crimes"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Megaspeed Set to Face Two Charges Over Criminal Proceeds in Singapore",
+          "url": "https://www.unite.ai/megaspeed-set-to-face-two-charges-over-criminal-proceeds-in-singapore/"
+        }
+      ],
+      "score": 8.7
+    },
+    {
+      "source": "The Information",
+      "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash",
+      "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+      "published": "2026-12-23T21:55:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on computing capacity to train and run its AI …\n\n[From Ed Zitron's Where's Your Ed At's report on the same story]\nSoundtrack: Mack Glocky and Anthony Vincent – Party In The U.S.A.\nThis has been an incredible year for the premium newsletter, and I’m extending my $10 off annual ($60 a year) for life sale through the end of 2027 (click here for the deal!), though you can also subscribe for $18 a quarter, or $7 a month if you’d like.\nIn return you get access to the entire Where’s Your Ed At Premium archive, all while receiving both an ad-free version of the free newsletter and a weekly premium to go with it.\nHere’re some of the greatest hits from 2026’s premium newsletters:\n- A deep analysis of how the AI Bubble Is Worse Than The Dot-Com Bubble.\n- Three pieces covering how Oracle has bet everything on its massive deals with OpenAI — The Hater’s Guide to Oracle, How OpenAI Kills Oracle and the Hater’s Guide To Oracle Part 2.\n- The AI Data Center Financial Crisis, a comprehensive guide that models out the razor-thin economics of AI compute, and how companies like Oracle and CoreWeave face existential threats from even the smallest delays.\n- The Hater’s Guides to Private Equity and Private Credit, two essential guides to how both sides of the “alternative asset” industry have created a gargantuan shadow banking industry, bet hundreds of billions of dollars on dodgy software and AI firms, and bankrolled it all using insurance and pension funds.\n- The Hater’s Guide To The SaaSpocalypse, a huge guide to how venture capital and private equity overinvested in software companies under the mistaken belief that every single SaaS business can grow forever, pumping them full of debt and leading to thousands of “zombie unicorns” that can never go public or get acquired.\n- The Hater’s Guide To Supermicro, of the largest AI server manufacturers (and one of NVIDIA’s largest GPU customers by proxy) that has a sordid history of accounting scandals, was delisted by the NASDAQ, and keeps having its servers pop up in the hands of companies owned by Alice Huang.\n- The Hater’s Guide To SoftBank, the story of Masayoshi Son, the world's best-funded gambler, his many terrible bets, and how investing $60bn+ in OpenAI may finally lead to the collapse of his circular empire.\n- The Hater’s Guide To Broadcom, a PE firm masquerading as a semiconductor company betting everything that Anthropic and OpenAI can make it $200bn+ in the next three years.\nAlso, if you’re so inclined, subscribe to my (free) podcast Better Offline. I’ll be covering this year’s Consumer Electronics Show with a week-long radio-style show recorded in a suite in the Venetian Hotel. I’ll be joined all week by Caleb Wilson of Kill The Computer, Arif Hasan of Wide Left, and both Ben & Emil from the Ben & Emil Show, as well as an incredible cohort of the tech media’s greatest minds. We’ll also be joined on our Thursday show by Dropout’s Brennan Lee Mulligan, and Friday by Steve Burke of GamersNexus. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Information (a top story on Techmeme)",
+        "Ed Zitron's Where's Your Ed At"
+      ],
+      "related": [
+        {
+          "source": "Ed Zitron's Where's Your Ed At",
+          "title": "The 2026 Hater's Guide To The AI Bubble",
+          "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/"
+        }
+      ],
+      "score": 6.0
+    }
+  ],
+  "recently_covered": [
+    "Please Stop Talking to Me with AI",
+    "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
+    "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so",
+    "An update on OpenAI’s approach to safety cases",
+    "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+    "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's “Hot” list",
+    "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "Mistral Discovery: Frontier AI in the hands of scientists",
+    "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month",
+    "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+    "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed",
+    "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+    "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+    "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+    "Muse Network: Connect Your Muses and Get More Done Together",
+    "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland",
+    "Roblox Sued by FTC Over Claims Parents Misled About Safety",
+    "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+    "Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work",
+    "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+    "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "[AINews] The $100M market for your company's data",
+    "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "What classic machine learning finds in your eval scores",
+    "Quoting Boris Cherny",
+    "How current models misbehave",
+    "Bringing real-time security oversight to AI agents",
+    "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "Datasette Edit (Datasette Advent Day 23)"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-24",
+  "version": 1,
+  "title": "SK Hynix’s Ten-Billion-Dollar AI Fund",
+  "summary": "Bloomberg reports that SK Hynix plans to commit ten billion dollars to an AI and semiconductor fund, and Reuters reports that the United States and China extended their trade truce through July tenth. We also cover SpaceX’s new statement on Starlink in Ukraine, Sam Altman’s pitch for a federal AI agency, and what Tesla’s first private Cybercab delivery does and doesn’t prove.",
+  "stories": [
+    {
+      "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+    },
+    {
+      "headline": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+    },
+    {
+      "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    },
+    {
+      "headline": "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+      "source": "@sama",
+      "url": "https://x.com/sama/status/2135841878721589325"
+    },
+    {
+      "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+    },
+    {
+      "headline": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures",
+      "source": "The Texas Tribune",
+      "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
+    },
+    {
+      "headline": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+    },
+    {
+      "headline": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+      "source": "CTech",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+    },
+    {
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-24/breaking-2026-12-24.mp3",
+  "bytes": 5497379,
+  "duration_s": 686.1,
+  "published_at": "2026-12-24T06:44:24.177208+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 34.54,
+      "links": []
+    },
+    {
+      "title": "SK Hynix Bets on AI",
+      "start_s": 34.54,
+      "end_s": 91.64,
+      "links": [
+        {
+          "headline": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+        }
+      ]
+    },
+    {
+      "title": "The Chip Trade Truce Extends",
+      "start_s": 91.64,
+      "end_s": 165.61,
+      "links": [
+        {
+          "headline": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX Addresses Ukraine Starlink Limits",
+      "start_s": 165.61,
+      "end_s": 239.08,
+      "links": [
+        {
+          "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        }
+      ]
+    },
+    {
+      "title": "Altman Pitches Federal AI Oversight",
+      "start_s": 239.08,
+      "end_s": 313.75,
+      "links": [
+        {
+          "headline": "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+          "source": "@sama",
+          "url": "https://x.com/sama/status/2135841878721589325"
+        }
+      ]
+    },
+    {
+      "title": "Tesla Delivers Its First Private Cybercab",
+      "start_s": 313.75,
+      "end_s": 381.5,
+      "links": [
+        {
+          "headline": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+        }
+      ]
+    },
+    {
+      "title": "Roblox Settles Texas Safety Suit",
+      "start_s": 381.5,
+      "end_s": 446.72,
+      "links": [
+        {
+          "headline": "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures",
+          "source": "The Texas Tribune",
+          "url": "https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Restarts an Internal Experiment",
+      "start_s": 446.72,
+      "end_s": 515.98,
+      "links": [
+        {
+          "headline": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+        }
+      ]
+    },
+    {
+      "title": "Palo Alto Moves to Buy Terra",
+      "start_s": 515.98,
+      "end_s": 584.4,
+      "links": [
+        {
+          "headline": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+          "source": "CTech",
+          "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Reports More Calls for Help",
+      "start_s": 584.4,
+      "end_s": 656.57,
+      "links": [
+        {
+          "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 656.57,
+      "end_s": 686.13,
+      "links": []
+    }
+  ]
+}
