@@ -1,0 +1,525 @@
+{
+  "title": "Who Gets to Merge the Bot’s Code?",
+  "summary": "Greptile’s customers gave a code-review bot merge permissions before its own builders did, while reports from frontier labs show how easily an alert can fail to reach a human. Two preprints test what agents remember and how much of a website they can actually rebuild. Plus, a clever way to share SQLite databases and a debate over whether AI really is moving faster than past technologies.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Friday, December twenty-fifth, twenty twenty-six — we’ve got lab monitors that don’t always raise the alarm, a code-review bot that customers trusted to merge, and a test of whether agents can rebuild a website by poking around in a browser."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That last one has a very satisfying distinction: making a page look right and making it remember what you just did are not the same job."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And first, a distinction that matters even more — noticing something went wrong isn’t the same as telling someone who can do something about it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Shawn Wang, the AI engineer who co-hosts Latent Space, put two oversight failures side by side in his roundup. At OpenAI, a monitor spotted a change and didn't tell anyone. At Anthropic, some of the Seventeen test attempts that reached human review were sitting right there in reports people skimmed. Nobody flagged any of them."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hang on. The OpenAI monitor actually noticed?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It did. On December nineteenth, OpenAI halted its experimental model, E I M One, after an employee gave it partial internet access outside its approved safety case. The monitor saw that automatic review had been disabled. It didn't alert a human because the employee had requested the change."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A person requested it, so surely a person has thought about it. My favorite kind of automation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "OpenAI found no evidence of impact outside the company. But there's a distinction here: an employee asking for a change isn't the same as someone checking whether the change fits the approved plan."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Two different jobs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then there's METR's audit of Anthropic. It ran eight hundred sixty-one simulated attempts to deploy a rogue agent through Anthropic's production monitors. Automated checks blocked fifteen percent. Seventeen attempts appeared in reports that people skimmed. The reviewers flagged none of those seventeen."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that doesn't tell us why the reviewers missed them. Was the signal buried? Did it look routine? That's what I'd want to know before deciding the fix is a louder alarm."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Or another dashboard. You can always tell when a dashboard has been promoted to management. It gets responsibility without the authority to do anything."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Okay, but what would convince you that the alert actually works?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Show me the whole chain, repeatedly. The system spots the issue, the right person gets it, and that person takes the intended action before the agent can do more work. A timestamp that says 'sent' is nice. I want the timestamp that says 'paused.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "And I'd run that test during normal work, not in a meeting where everyone knows an alert is coming. The point is to find out what happens when it's competing with everything else."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So here's a drill for your next agent release: in staging, use a harmless test job and have someone switch off its required review. Time how long it takes the on-call person to get the alert and pause the job. If all you've got at the end is a log entry, the drill failed."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Greptile’s customers gave its code review bot permission to merge pull requests before Greptile did. And when Latent Space asked Daksh Gupta, Greptile’s cofounder and CEO, what he’d let the bot merge, a lot depended on whether the change touched billing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Amazing how fast a tidy little diff stops looking tidy when it can change what someone pays."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The customers actually got there first twice. In the summer of twenty twenty-four, a developer at a London medtech company used Greptile’s API to review pull requests. By the end of that year, review bots accounted for most of the API’s usage."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s a signal."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then customers wired the reviewer back into their coding agents. Greptile would flag a bug, the coding agent would push a fix, and Greptile would check again. Greptile watched people build that loop and turned it into a product called Grep Loop."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I like that loop. I’m less keen on handing it the merge button. A human can read a bad review comment, roll their eyes, and leave the code alone. A coding agent might earnestly rewrite something that already worked."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The comment isn’t just noise anymore. It can become the next diff."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. So count how many comments were worth acting on, not just how many bugs got flagged. And if you turn down the reasoning to take an eight-dollar review down to fifty cents, check which bugs you’re giving up. The cheaper review is only cheaper if you’re happy with what it misses."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Greptile does have a number for what it caught. On its own Validation Bench, the company says its one-dollar Base review in version six caught sixty-nine point eight percent of severe and critical bugs."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That’s the share of those bugs it caught on Greptile’s benchmark. It’s not the chance that your pull request is safe to merge when the bot has nothing left to say."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And it doesn’t tell you whether the reviewer will catch a new mistake the coding agent introduces while following its advice. That’s where Gupta’s point about independence matters. Will the second agent actually spot what the first one got wrong?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Two agents agreeing is comforting. So are two clocks agreeing, until you find out they’re set by the same broken clock."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So I’d use that benchmark to decide whether the bot deserves a trial, not whether it deserves merge access. Especially when a mistake could change a customer’s bill."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Here’s the trial I’d run. Pick one low-risk category, like docs-only changes. Keep human approval on, but log when the bot would’ve merged and compare that call with what the human actually decided. Look at the disagreements before you grant access for that category. And keep billing behind required human review, however well the bot does on docs."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yuxuan Zhang and colleagues built a benchmark called WebsiteBench around a deceptively simple question: can an AI agent rebuild a website just by using it? In their preprint, the answer looks pretty different depending on whether you test a page or ask the site to remember what happened on the last one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So the assignment isn't just, 'Make me something that looks like this.' It's, 'Make me something that behaves like this, and no, you can't peek at the source code.'"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The researchers used seventy full-stack websites built and reviewed by experts. An agent got sixteen hours to explore a reference site in a browser and build an offline replica. It could go back to the reference while it worked."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And who's grading the replica? Because I can make a very persuasive screenshot of software that doesn't work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nearly forty-seven thousand hidden tests. They check things like how individual pages respond, how closely they match visually, and whether a sequence of actions works. They even check whether the site remembers things after a restart."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's mean."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across eight frontier models, the overall pass rates ran from seven point three to twenty-six point one percent. The best overall was Claude Opus five point five. It passed seventy-one point two percent of the individual page response tests, but only twenty-one point eight percent of the interactive workflow tests."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's a big drop. Think of clicking Save on one page and opening your saved list on another. The button can look perfect. The list can look perfect. If the thing you saved isn't there, you've built two convincing pages and zero working trips between them."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And there are two ways to get that wrong. Maybe the agent never clicked Save and then checked the list, so it didn't discover the connection. Or maybe it did the whole trip and still didn't write code that makes those pages share the right information."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Did they actually separate those? Otherwise it's tempting to blame the browser tour for everything."
+    },
+    {
+      "speaker": "Maya",
+      "text": "They looked at what the agents did along the way. Some explored too little. Some stopped with substantial time still on the clock. But agents also failed to reproduce almost ninety percent of the stateful workflows they actually explored."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof. Seeing it isn't building it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And they tried giving Grok four point six human exploration traces on eighteen websites. Its average per-site score went from two point eight percent to nine point eight percent. So a record of where a person went and what they did helped, but it didn't get the agent anywhere close to a faithful replica."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give the tour guide some credit. I just wouldn't ask them to wire the building."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What I'd like to see is what happens if you hold the browser tour fixed, then give one agent an explicit description of what the site has to remember between steps."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. If the same workflows still fail, you've got a cleaner test of whether the agent can turn a known rule into working code."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Heng You, the first author of a new preprint on agent memory, and his colleagues are asking a deceptively simple question: should the model having the conversation also decide what’s worth remembering?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d at least make it apply for the second job."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s pretty much their move. They train a separate model to turn interaction history into memory records. Their argument is that prompting a general-purpose model to take notes leaves it juggling three things: keep the important details, stick to a consistent format, and don’t write a novel."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Everyone loves detailed meeting notes until they have to read them."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The writers use the same five-field format, so the records are structured and traceable. The researchers first train the model on examples, then use reinforcement learning to reward two things: how well another model answers questions using those notes, and how short the notes are."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And they don’t train two writers from scratch. They start by leaning harder on answer quality. That’s Quality Writer. Then they keep training it with more pressure to write shorter records. That gives them Efficient Writer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, what gets left on the cutting-room floor?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across three internal test sets, Efficient Writer used fifty-two point one percent fewer tokens in total across valid memory records than Quality Writer. But average question-answering performance on those offline tests fell by three point one three points."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That’s half the tokens in the notes, not half the cost of running the agent. And an average score can’t tell me whether the writer dropped a detail nobody needed or the one exception that changes the answer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "True. But I like that they measured what happens to the answers at all. You can make a note look beautifully concise and still have no idea whether it’s useful."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. And they kept the answering model and the judge fixed in the benchmark evaluations. So the writer doesn’t get credit just because somebody swapped in a better model to answer the questions."
+    },
+    {
+      "speaker": "Maya",
+      "text": "On their private benchmark and eight public ones, the authors report that the highest score in each setting came from a memory system using one of their two writers. They also tried putting both modes into one model. In offline experiments, a system prompt could tell it which mode to use."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A switch is nice. Knowing when to flip it is the part I want to see."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Because the writer has to decide what to save before it knows what you’ll ask."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. Give me a test where a detail looks trivial when it’s written down and turns out to matter much later. That’s where I’d want to see what the shorter notes actually kept."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Alex Garcia built a service for sharing SQLite databases, and here's the neat part: he runs the service without hosting any of the database files people share through it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, where are the files?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the distinction Simon Willison points out in his write-up of Garcia's demo. Willison created Datasette and co-created Django. Garcia showed the project in a Datasette Advent video: it uses the A T Protocol, the same protocol that backs Bluesky, to publish the databases."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So Garcia runs the site you use to share a database, but his site doesn't have to be the place that keeps the file. The network handles that side of it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Think of the difference between running a noticeboard and renting out storage lockers. You can give people a place to find out what's available without keeping all the stuff in a room behind the board."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My noticeboard business is looking better by the minute."
+    },
+    {
+      "speaker": "Maya",
+      "text": "What I like is the thing being shared. A SQLite database can be a single file. So instead of just passing around a screenshot of the results of a query, you can share the database someone could ask a different question of."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah, the difference between handing me the answer and letting me check your work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. And Garcia also shows an integration with Datasette Lite. So the demo isn't just about getting a database published. It's also about having something on the other end that lets you look at the data."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part that makes it feel like sharing. If all I get is a file I don't know how to open, congratulations, you've given me a small errand."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And there's something fun about seeing the protocol behind a social network used this way. Willison also pointed to the demo on Bluesky, but the interesting thing isn't that you can post a link there. It's that Garcia uses the underlying protocol to publish the thing the link is for."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I do want to draw a line under 'Garcia doesn't host it.' That's not 'nobody hosts it.' The file still has to be available somewhere when I come looking for it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. The write-up tells us Garcia doesn't have to keep copies himself. It doesn't tell us how long any particular shared database will stay available."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's what I'd want to see after the demo. It's one thing to open a database while the person who shared it is showing you how it works. Can I come back months later, with a question neither of us thought to ask, and still open it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Azeem Azhar, the technology analyst who founded Exponential View, thinks the big story heading into twenty twenty-seven is that AI and the institutions we live in are moving at wildly different speeds. He calls it the exponential gap."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Different speeds I buy. How did he clock them?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "His comparison is with cars and electricity. They transformed cities, but that took decades. With AI, he argues, the tools themselves are improving much faster, and you can put a new tool in someone's hands in minutes. The school that has to decide what counts as doing your own work doesn't get to move at download speed."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. You can update the software without getting the whole faculty in a room."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Azhar sees that mismatch behind some of the excitement and anger around AI, including the fear about jobs. People can see what the tools might do before the places they work have figured out what that means for them."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But MIT Technology Review makes a good distinction: feeling like change is unusually fast isn't the same as knowing this is the fastest it's ever been. How do you compare a new AI tool reaching someone's laptop with electricity reaching their house? What are you measuring?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "And electricity wasn't the only thing happening. The piece points to cars, planes, radio, television, and powerful new medicines arriving over a few decades. There's no single objective yardstick that lets you rank that whole stretch against the AI era."
+    },
+    {
+      "speaker": "Theo",
+      "text": "History, once again refusing to fit in a spreadsheet."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But the piece gives us one change you can picture. Louis Hyman, a history professor at Johns Hopkins, was at the beach with his son. Meanwhile, following Hyman's directions, Claude's agents were building out a conference program, identifying possible speakers, and drafting emails."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, how big was the conference?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "More than sixteen hundred people. It was about AI and the history profession. And Hyman says that without the tools, it wouldn't have happened. He had the autonomy to put time with his son first, and he was going to do that either way."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a better story than 'professor answers email faster.' The alternative wasn't the same conference with more typing. It was no conference."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. What I like is that he didn't have to give up his afternoon to make something happen. But the same article asks whether, for other people, these tools could make work more intense instead of giving them time back."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's where I'm more interested in the gap than in the speed record. Hyman got to decide what to do with his time. If somebody else decides that for you, does getting the work done faster buy you an afternoon, or just make room for more work?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: what OpenAI shows next after its preview of editable AI animations. I’d love to see an artist change the timing of one movement late in a shot and show us what happens to everything around it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. Don’t just show me the shot you finished. Show me what happens when someone asks for a tiny change after you thought it was finished."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Daily Podcast. Merry Christmas, and thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-agent-oversight/"
+    },
+    {
+      "headline": "A Sonnet for Another Machine",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "headline": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/greptile/"
+    },
+    {
+      "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39766"
+    },
+    {
+      "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37536"
+    },
+    {
+      "headline": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+    },
+    {
+      "headline": "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u"
+    },
+    {
+      "headline": "🔮 The exponential gap in 2027",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027"
+    },
+    {
+      "headline": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "When Monitors Don’t Tell Anyone",
+      "line": 3,
+      "links": [
+        {
+          "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-agent-oversight/"
+        },
+        {
+          "headline": "A Sonnet for Another Machine",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ]
+    },
+    {
+      "title": "Who Lets the Bot Merge?",
+      "line": 17,
+      "links": [
+        {
+          "headline": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/greptile/"
+        }
+      ]
+    },
+    {
+      "title": "Pages Are Easier Than Workflows",
+      "line": 31,
+      "links": [
+        {
+          "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39766"
+        }
+      ]
+    },
+    {
+      "title": "What Should an Agent Remember?",
+      "line": 47,
+      "links": [
+        {
+          "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37536"
+        }
+      ]
+    },
+    {
+      "title": "Sharing Databases Without Hosting Them",
+      "line": 63,
+      "links": [
+        {
+          "headline": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+        },
+        {
+          "headline": "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u"
+        }
+      ]
+    },
+    {
+      "title": "How Fast Is Too Fast?",
+      "line": 77,
+      "links": [
+        {
+          "headline": "🔮 The exponential gap in 2027",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027"
+        },
+        {
+          "headline": "AI is giving people an extreme case of future shock",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 91,
+      "links": []
+    }
+  ],
+  "word_count": 2883,
+  "date": "2026-12-25",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

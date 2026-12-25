@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-25",
+  "version": 1,
+  "title": "Who Gets to Merge the Bot’s Code?",
+  "summary": "Greptile’s customers gave a code-review bot merge permissions before its own builders did, while reports from frontier labs show how easily an alert can fail to reach a human. Two preprints test what agents remember and how much of a website they can actually rebuild. Plus, a clever way to share SQLite databases and a debate over whether AI really is moving faster than past technologies.",
+  "stories": [
+    {
+      "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-agent-oversight/"
+    },
+    {
+      "headline": "A Sonnet for Another Machine",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "headline": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/greptile/"
+    },
+    {
+      "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39766"
+    },
+    {
+      "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37536"
+    },
+    {
+      "headline": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+    },
+    {
+      "headline": "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u"
+    },
+    {
+      "headline": "🔮 The exponential gap in 2027",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027"
+    },
+    {
+      "headline": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-25/daily-brief-2026-12-25.mp3",
+  "bytes": 8068513,
+  "duration_s": 1007.2,
+  "published_at": "2026-12-25T06:38:48.293759+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 39.46,
+      "links": []
+    },
+    {
+      "title": "When Monitors Don’t Tell Anyone",
+      "start_s": 39.46,
+      "end_s": 189.76,
+      "links": [
+        {
+          "headline": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-agent-oversight/"
+        },
+        {
+          "headline": "A Sonnet for Another Machine",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ]
+    },
+    {
+      "title": "Who Lets the Bot Merge?",
+      "start_s": 189.76,
+      "end_s": 351.58,
+      "links": [
+        {
+          "headline": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/greptile/"
+        }
+      ]
+    },
+    {
+      "title": "Pages Are Easier Than Workflows",
+      "start_s": 351.58,
+      "end_s": 530.47,
+      "links": [
+        {
+          "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39766"
+        }
+      ]
+    },
+    {
+      "title": "What Should an Agent Remember?",
+      "start_s": 530.47,
+      "end_s": 683.41,
+      "links": [
+        {
+          "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37536"
+        }
+      ]
+    },
+    {
+      "title": "Sharing Databases Without Hosting Them",
+      "start_s": 683.41,
+      "end_s": 820.15,
+      "links": [
+        {
+          "headline": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+        },
+        {
+          "headline": "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5h7c2kvxk2u"
+        }
+      ]
+    },
+    {
+      "title": "How Fast Is Too Fast?",
+      "start_s": 820.15,
+      "end_s": 979.57,
+      "links": [
+        {
+          "headline": "🔮 The exponential gap in 2027",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/the-exponential-gap-in-2027"
+        },
+        {
+          "headline": "AI is giving people an extreme case of future shock",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 979.57,
+      "end_s": 1007.24,
+      "links": []
+    }
+  ]
+}
