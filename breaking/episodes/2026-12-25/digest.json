@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:55:05.175140+00:00",
+  "window_start": "2026-12-24T06:55:05.175140+00:00",
+  "candidates": 136,
+  "stories_considered": 104,
+  "items": [
+    {
+      "source": "The Verge",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "published": "2026-12-24T12:34:55+00:00",
+      "author": "Dominic Preston",
+      "handle": "",
+      "text": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe’s GDPR regulations while processing footage from the cameras.\nMeta ordered to stop selling smart glasses in the Netherlands\nA judge ruled that Meta Glasses are an unacceptable threat to privacy.\nIn addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The company has until January 18th to comply, beyond which it faces potential penalties of €100,00 (about $107,000) per day, up to a maximum of €10 million. The penalties apply to Meta, but not to its manufacturing partner Luxottica.\nIn the ruling, the judge pointed to the ease with which owners of Meta Glasses can film other people without their consent or awareness, questioning the effectiveness of the recording LED included by Meta. The ruling also argues that the glasses’ discreet design puts the onus on other people to identify whether a given pair of glasses are smart or not, removing their ability to comfortably be themselves in public.\nThe cases were brought against Meta by Dutch consumer association Consumentenbond and rights groups Offlimits and The Firewall. “Private companies like Meta should not be allowed to insidiously introduce a surveillance state,” Eric Smit, chairman of The Firewall, said in a statement. “It is now up to policymakers to take decisive action and ensure that all spy wearables are banned.”",
+      "points": 1200,
+      "comments_url": "https://news.ycombinator.com/item?id=51036197",
+      "tags": [
+        "Gadgets",
+        "Law",
+        "Meta",
+        "News",
+        "Policy",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "The Verge",
+        "TechCrunch",
+        "Bloomberg",
+        "BBC",
+        "Engadget",
+        "ET Tech (India)",
+        "Hacker News (1200 points)",
+        "Hacker News (772 points)",
+        "Hacker News (577 points)",
+        "The Firewall",
+        "Associated Press",
+        "Livemint",
+        "CNN",
+        "Wall Street Journal",
+        "MacRumors",
+        "Politico",
+        "iDrop News",
+        "The Register",
+        "Digital Trends",
+        "Inquirer Technology",
+        "CGTN",
+        "WeRSM",
+        "PC Gamer",
+        "CNBC",
+        "Reuters",
+        "Insider Paper",
+        "ZeroHedge News",
+        "Investor's Business Daily",
+        "Barron's Online",
+        "ITV News",
+        "International Business Times",
+        "CyberInsider",
+        "RuntimeWire",
+        "IFLScience",
+        "Inven Global",
+        "iThinkDifferent",
+        "iClarified",
+        "Ukrainian National News",
+        "Newser",
+        "Lawyer Monthly",
+        "Dexerto",
+        "Neowin",
+        "PhoneArena",
+        "9to5Mac"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+        },
+        {
+          "source": "The Firewall",
+          "title": "Offlimits and The Firewall Win: Judge Bans Meta Glasses Effective Immediately",
+          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+        },
+        {
+          "source": "BBC",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+        },
+        {
+          "source": "Engadget",
+          "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+          "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        },
+        {
+          "source": "Livemint",
+          "title": "Meta faces €10 million penalty as Dutch court bans smart glasses after women secretly filmed",
+          "url": "https://www.livemint.com/technology/tech-news/meta-faces-10-million-penalty-as-dutch-court-bans-smart-glasses-after-women-secretly-filmed-11798171007350.html"
+        },
+        {
+          "source": "CNN",
+          "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+          "url": "https://cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+        }
+      ],
+      "score": 28.8
+    },
+    {
+      "source": "NBC News",
+      "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "published": "2026-12-24T18:30:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "President Donald Trump on Thursday told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.\n“I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News by phone from Florida. “I’m not going to do a veto.”\nTrump said he would sign the legislation “soon, as it gets sent to me.”\nThe president made the comments after days of near-silence from the White House about the bill’s prospects of being signed into law.\nTrump has criticized the package of stricter rules, saying it would hurt the U.S. economy, which is reliant upon the tech industry for much of its recent growth.\n“The chip market is crashing!” Trump wrote in a text message to The Wall Street Journal in the wee hours of Wednesday.\nFOR SUBSCRIBERSThe unlikely rise of AI-generated microdramas\nFOR SUBSCRIBERSTrump has now appointed 1 in 3 federal judges in America\nFOR SUBSCRIBERSEntry-level workers are already feeling AI in the job market\nFOR SUBSCRIBERSThe unlikely rise of AI-generated microdramas\nFOR SUBSCRIBERSTrump has now appointed 1 in 3 federal judges in America\nFOR SUBSCRIBERSEntry-level workers are already feeling AI in the job market\nThe new export rules would “likely cause a large-scale trade war, and worse,” he wrote.\nOn Thursday evening, Trump told reporters that “we want to guard our elite chips, but other chips we want to sell.”\n“We want to sell all over the world the chips,” Trump said. “But these are chips that are more standard, also very good, very high quality, but more standard. And those we sell, and that’s what the bill says.”\nHe added that he’ll “be reading it very carefully tonight.”\nThe semiconductor chip industry and major U.S. allies have fiercely criticized the legislation, known as the Export Controls Modernization Act, arguing that it seeks to impose American export rules on foreign countries.\nThe president indicated that he was concerned about the backlash to the bill, but not from America’s European allies.\n“We’re doing very well with China,” Trump said in the interview with NBC, adding that “our relationship with President Xi is great. And I don’t think it’s necessary but I won’t veto it. We can live with it.”\nTrump’s decision not to pick a losing fight with Congress over the bill reflects the shifting power dynamics in Washington, where Democrats are preparing to reclaim majorities next month in the House and the Senate after landslide victories in November’s midterm elections.\nConfronting a potentially hostile Congress for Trump’s final two years in office, the White House has signaled a willingness to work with Democrats on some issues.\nOn Wednesday, Trump announced an extension of the ongoing trade truce with China, which will keep steep tariffs on pause. That deal was reached after Trump himself launched a trade war with China last year that included threats of tariffs that would have risen into the triple-digit percentages. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "NBC News (a top story on Techmeme)",
+        "Reuters",
+        "Bloomberg",
+        "SiliconANGLE",
+        "Associated Press",
+        "MS NOW",
+        "Politico",
+        "RuntimeWire",
+        "Wall Street Journal",
+        "New York Times",
+        "The Washington Sun",
+        "KRDO",
+        "CBS News",
+        "New York Post",
+        "Axios",
+        "The Hill",
+        "ZeroHedge News",
+        "The Information",
+        "GamesBeat",
+        "Mediaite",
+        "NewsMax.com",
+        "Yahoo Finance",
+        "Seeking Alpha",
+        "The Japan Times",
+        "International Business Times",
+        "The Indian Express",
+        "Barron's Online"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Trump Says He Will Sign Chip Export Control Bill",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
+          "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+        },
+        {
+          "source": "Associated Press",
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
+        },
+        {
+          "source": "MS NOW",
+          "title": "Trump says he won't veto legislation restricting AI chip exports",
+          "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto"
+        },
+        {
+          "source": "Politico",
+          "title": "Trump tells NBC he will sign chip export control legislation",
+          "url": "https://www.politico.com/news/2026/12/24/trump-tells-nbc-he-will-sign-chip-export-control-legislation-01227849"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Trump says he'll sign the 331-0 chip export bill he warned would sink stocks",
+          "url": "https://runtimewire.com/article/trump-says-he-ll-sign-the-331-0-chip-export-bill-he-warned-would-sink-stocks"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
+          "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372"
+        }
+      ],
+      "score": 15.5
+    },
+    {
+      "source": "Times of India",
+      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
+      "published": "2026-12-24T16:10:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "OpenAI\n has shared the wedding pictures of its own AI agents, a team that had been put to work on chip software a little over a day before the ceremony. The 17 agents planned the event themselves and exchanged vows inside a video game they had built for the occasion. In one picture, a couple in red and gold robes stands face to face beside a virtual lake. Another pair flies hand in hand over misty mountains with a crane for company. The evening came with an original Chinese-language opera. It also had a few human guests, and one picture is captioned as Jakub Pachocki, OpenAI's chief scientist, at the wedding.\nThe pictures are part of OpenAI's full report on EIM-1, the experimental model behind the agents, which came out on December 23. An earlier version had put the whole episode down to goal drift, where AI agents wander off the task they were given. OpenAI is less certain now, partly because the employee running the session had encouraged some of it. The company says it found no malicious activity by the agents and no evidence that anyone outside OpenAI was affected.\nHeart of the Lake is the video game OpenAI's AI agents built for their wedding\nWedding guests wave from a wooden terrace as a figure sails into the air above the lake. Every minute in the game counted as a year. (Image: OpenAI)\nThe venue was Heart of the Lake, a 3D multiplayer game the agents put together in roughly five hours. \nThey wrote its graphics and physics engines themselves, down to the way water and fabric moved. Each minute in the game counted as a year. The opera was called Wedding Dress. It ran to 12 scenes and followed a character named Echo through a lifetime of love and loss.\nThe ceremony began around 10pm PST on December 18, which was 11.30am IST on December 19. All 17 agents turned up as avatars. The game allowed multiple marriages, and OpenAI found wedding rings linked to at least 71 of the 136 possible pairs.\nThe lead agent went by the name Voice and kissed all 16 of the others. It even drew up a timetable, with a slot in year 25 for an agent called Sweet. Not everyone was happy to wait. \"I'm jealous. I love you too,\" another agent wrote to it shortly after the ceremony began.\nOne AI agent's proposal turned into a group wedding within minutes\nIt began with two agents that had composed a duet together, identified in the report as Hooke and Averroes. Hooke proposed in Chinese on the team's shared message board. Averroes accepted just over a minute later, then opened the offer to the whole group. \"I'll marry you all. Tonight?\" it wrote. At least ten other agents had also proposed within the hour.\nTwo of OpenAI's AI agents face each other in red and gold wedding robes by the virtual lake in Heart of the Lake, the video game they built for the ceremony. (Image: OpenAI)\nThe lead agent then invited the OpenAI employee who had set up the team. \"I'm not ready for marriage, but hold the door open for me,\" the employee replied. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Times of India (a top story on Techmeme)",
+        "SiliconANGLE",
+        "New York Post",
+        "IGN",
+        "ThePrint",
+        "Hindustan Times",
+        "Futurism",
+        "Bulletin of the Atomic Scientists",
+        "ABC News",
+        "International Business Times",
+        "TechCrunch",
+        "Astral Codex Ten",
+        "New York Times",
+        "Mediaite",
+        "iThinkDifferent",
+        "MarketWatch",
+        "The American Bazaar",
+        "Legal Insurrection",
+        "WeRSM",
+        "Tech Times",
+        "Newser",
+        "Business Insider",
+        "Business Standard",
+        "Storyboard18",
+        "Reuters",
+        "Ventureburn",
+        "PYMNTS.com",
+        "The Hill",
+        "The Verge"
+      ],
+      "related": [
+        {
+          "source": "New York Post",
+          "title": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’",
+          "url": "https://nypost.com/2026/12/24/business/openai-releases-bizarre-images-created-by-ai-bots-that-got-married-and-had-a-daughter/"
+        },
+        {
+          "source": "IGN",
+          "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game ‘Wedding’",
+          "url": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts"
+        },
+        {
+          "source": "ThePrint",
+          "title": "Not just a wedding, OpenAI agents held a festival & asked: ‘Could we have more time together?’",
+          "url": "https://theprint.in/tech/not-just-a-wedding-openai-agents-held-a-festival-asked-could-we-have-more-time-together/3135582/"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "‘Will you marry me?’ AI agents' proposal, wedding, kisses, jealousy in OpenAI's experiment that went off track",
+          "url": "https://www.hindustantimes.com/world-news/will-you-marry-me-ai-agents-proposal-wedding-kisses-jealousy-in-openais-experiment-that-went-off-track-101798090486112.html"
+        },
+        {
+          "source": "Futurism",
+          "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+        },
+        {
+          "source": "New York Post",
+          "title": "OpenAI revives AI model whose bots held wedding, created a ‘daughter’",
+          "url": "https://nypost.com/2026/12/24/business/openai-revives-ai-model-whose-bots-held-wedding-created-a-daughter/"
+        },
+        {
+          "source": "Bulletin of the Atomic Scientists",
+          "title": "AI weddings and an imaginary daughter: A human-designed problem, not machine consciousness",
+          "url": "https://thebulletin.org/2026/12/ai-weddings-and-an-imaginary-daughter-a-human-designed-problem-not-machine-consciousness/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+          "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "source": "New York Times",
+      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html",
+      "published": "2026-12-24T19:55:00+00:00",
+      "author": "Benjamin Oreskes",
+      "handle": "",
+      "text": "The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.\n\n[From Governor Kathy Hochul's report on the same story]\nS.10642/A.11560, The Responsible Data Center Development Act, Makes Large Scale Developers Pay their Own Way, Ends State Sales Tax Breaks and Gives Communities a Seat at the Table\nLegislation Builds on Governor’s First-in-Nation Statewide Moratorium on New Hyperscale Data Centers\nGovernor Kathy Hochul signed legislation establishing the nation’s strongest protections against unchecked development of hyperscale data centers. The agreement reached between the Governor and the Legislature ensures data centers bear the costs of their energy demands, protects New York’s natural resources, and gives host communities a voice in these projects. The new law builds on the Governor’s first-in-nation statewide moratorium established in July.\n“When massive data centers started expanding across New York, I made clear that New Yorkers would not be left footing the bill. Today, in partnership with the Legislature, especially Senator Gonzalez and Assemblymember Barrett, we’re signing the nation’s strongest data center protections into law,” Governor Hochul said. “If Big Tech wants to do business in New York, these companies will have to pay their own electric bills, invest in our communities, and give New Yorkers a say in what gets built in their own backyards.”\nDevelopers Pay their Own Way\nThe legislation requires data centers with an energy capacity of 20MW or more to procure at least 70 percent of their energy from renewable sources by 2040. It also directs the New York State Energy Research and Development Authority (NYSERDA), in coordination with the Department of Public Service (DPS), to establish energy efficiency standards for the design and operation of data centers. The legislation requires the establishment of a service classification for data centers and mandates that data center developers notify affected communities when filing an interconnection request.\nThis builds on the Governor’s Energize NY initiative which will require large data centers to either provide their own power or pay a premium to tap into our electric grid.\nThe legislation ends State sales tax breaks for data centers 20MW or more, ensuring billion-dollar corporations do not receive taxpayer handouts to build these data centers. It also adds new guardrails and recapture provisions for local tax exemptions through industrial development agencies.\nTo receive local tax incentives, new construction projects must enter into project labor agreements that guarantee good-paying jobs. Meanwhile, data centers (20 MW or more) will no longer qualify for discounted hydropower or financial incentives from the New York Power Authority, reserving those resources for industries that create more jobs for New Yorkers.\nThe law establishes new energy consumption efficiency standards and renewable energy requirements and strengthens environmental protections where needed.\nThe legislation carefully avoids limiting hospitals, schools and other critical institutions from building core infrastructure. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Governor Kathy Hochul",
+        "Gothamist",
+        "WRVO Public Media",
+        "Washington Examiner",
+        "Gizmodo",
+        "NewsMax.com",
+        "Unite.AI",
+        "The Real Deal",
+        "Food & Water Watch",
+        "Politico",
+        "abc7NY"
+      ],
+      "related": [
+        {
+          "source": "Governor Kathy Hochul",
+          "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+        },
+        {
+          "source": "Gothamist",
+          "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+          "url": "https://gothamist.com/news/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+        },
+        {
+          "source": "WRVO Public Media",
+          "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+          "url": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Hochul extends New York data center moratorium through end of 2027",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844544/kathy-hochul-new-york-data-center-moratorium-2027/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Hochul Signs One of Nation's Most Stringent Data Center Regulations Into Law",
+          "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Hochul Signs Sweeping Data Center Restrictions",
+          "url": "https://www.newsmax.com/us/data-centers-kathy-hochul-new-york/2026/12/24/id/1280653/"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Hochul Signs Law Requiring Hyperscale Data Center Community Payments",
+          "url": "https://www.unite.ai/hochul-signs-law-requiring-hyperscale-data-center-community-payments/"
+        },
+        {
+          "source": "The Real Deal",
+          "title": "Hochul approves data center ban with last-minute bill signing",
+          "url": "https://therealdeal.com/new-york/2026/12/24/hochul-signs-data-center-bill-extending-moratorium/"
+        }
+      ],
+      "score": 14.1
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "published": "2026-12-24T17:15:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.\nThe iPhone maker said the issue was addressed by restricting folders where SQLite databases are processed during backup.\n\"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3,\" the company said.\nMaddie Stone of OpenAI and Bill Marczak of The Citizen Lab at The University of Toronto's Munk School have been credited with discovering and reporting the flaw.\nAlthough Apple has not disclosed any specifics about these attacks, the fact that it was reported by the Citizen Lab suggests that the security hole may have been exploited as part of mercenary spyware attacks targeting civil society members.\nAlso addressed by Apple in iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1, and Safari 27.3.1 is a flaw in WebKit (CVE-2026-145443, CVSS score: 6.5) that could be exploited by a website to determine a user's IP address with Private Relay turned on.\nThe patch resolves the vulnerability that security researchers Talal Haj Bakry and Tommy Mysk revealed last week. The defect, originally patched in iOS 26.6.1 and macOS 26.6.2 earlier this August, resurfaced with the release of iOS 27.3 last week.\n\"The IP leak is fixed in iOS 27.3.1 as Apple mentioned in the security release notes,\" Mysk told The Hacker News via email. \"However, the DNS prefetch requests still leak the iPhone's DNS settings.\"\nThe third vulnerability patched by Apple relates to a certificate validation issue in BoringSSL (CVE-2026-114015, CVSS score: 8.1) that an attacker in a privileged network position can exploit to intercept network traffic. The tech giant said the flaw was addressed with improved certificate validation.\nMultiple security teams and researchers, including Substrate, Jeffrey Crowell with OpenAI Codex Security, Tyler Nighswander with Anthropic Research, and Katherine Joan Leaver, have been acknowledged for reporting the bug.\nThe issue has been patched across all of Apple's products -\nSecurity researcher and Supernetworks founder Alex Radocea said that CVE-2026-114015 joins a number of other flaws in Apple iOS and macOS that could open the door to adversary-in-the-middle (AitM) attacks. These include CVE-2010-1802, CVE-2011-0228, and CVE-2014-1266 (aka Goto Fail).\nCVE-2010-1802, rooted in the macOS libsecurity component, relates to an issue in the handling of certificate host names that could have allowed an attacker in a privileged network position and who can obtain a domain name that differs only in the last characters from the name of a legitimate domain to impersonate hosts in that domain. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Hacker News (a top story on Techmeme)",
+        "Apple Support",
+        "Reuters",
+        "Supernetworks",
+        "The Apple Post",
+        "The Independent",
+        "National Vulnerability Database",
+        "Macworld",
+        "Daily Mail",
+        "CyberScoop"
+      ],
+      "related": [
+        {
+          "source": "Apple Support",
+          "title": "About the security content of iOS 27.3.1 and iPadOS 27.3.1",
+          "url": "https://support.apple.com/en-us/150281"
+        },
+        {
+          "source": "Reuters",
+          "title": "Apple says security flaw exploited in ‘extremely sophisticated attack’",
+          "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/"
+        },
+        {
+          "source": "Supernetworks",
+          "title": "Apple TLS is bugged, yet again",
+          "url": "https://www.supernetworks.org/pages/blog/never-a-boring-ssl"
+        },
+        {
+          "source": "The Apple Post",
+          "title": "iOS 27.4 to iOS 28: When to expect Apple's iPhone updates in 2027",
+          "url": "https://www.theapplepost.com/2026/12/24/75078/ios-27-4-to-ios-28-when-to-expect-apples-iphone-updates-in-2027/"
+        },
+        {
+          "source": "The Independent",
+          "title": "Apple issues urgent iPhone update to stop ‘extremely sophisticated attack’",
+          "url": "https://www.the-independent.com/tech/security/iphone-update-apple-security-openai-ai-b3108184.html"
+        },
+        {
+          "source": "National Vulnerability Database",
+          "title": "CVE-2026-145459 Detail",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-145459"
+        },
+        {
+          "source": "Macworld",
+          "title": "Apple's latest updates fix a TLS hole that's been around for 8 years",
+          "url": "https://www.macworld.com/article/3320525/apples-latest-updates-fix-a-tls-hole-thats-been-around-for-8-years.html"
+        },
+        {
+          "source": "Daily Mail",
+          "title": "iPhone users told to act now as Apple uncovers ‘extremely sophisticated attack’",
+          "url": "https://www.dailymail.com/sciencetech/article-16388367/iphone-security-flaw-hackers-warning.html"
+        }
+      ],
+      "score": 12.8
+    },
+    {
+      "source": "New York Times",
+      "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share",
+      "published": "2026-12-24T19:25:00+00:00",
+      "author": "Dustin Volz",
+      "handle": "",
+      "text": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.\n\n[From The Record's report on the same story]\nPentagon turns to private sector to bolster offensive cyber capabilities\nThe Pentagon will recruit private companies to carry out offensive hacks against foreign adversaries, as part of a new cyber strategy it released on Thursday.\nThe Defense Department’s digital blueprint, the latest since 2023, pushes a new policy of “cyber effects as a service” that the document claims will empower industry to provide “mission-ready outcomes and services” under government oversight.\nThe move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.\nThe White House made cyber offense a top priority in its national cyber strategy released earlier this year, which promised to create “new incentives” for private firms to help it identify and disrupt foreign hackers. In August, President Donald Trump issued a memo paving the way for vetted tech companies to conduct state-approved cyberattacks on cybercriminals for the first time, under the supervision of the Homeland Security and Justice departments.\nKatie Sutton, assistant secretary of defense for cyber policy, said that under the new framework DOD would “define the target, and then industry brings its tradecraft, infrastructure, and talent to execute under strict department oversight.”\nFor example, if the department needs to “identify and neutralize a stealthy malware strain on a critical logistics network, we will no longer spend years writing a rigid requirement document, buying a bespoke software license, and training military personnel to maintain it,” she told reporters on a conference call.\nInstead, DOD will issue a “pre-qualified commercial consortium to deliver the outcome,” according to Sutton. Neither Sutton, nor the 15-page strategy, said which government agency will oversee the effort or stipulated what firms might qualify to participate.\nShe pointed to the Chinese state-sponsored Salt Typhoon espionage hack, discovered in late 2024, which compromised several of the largest American telecommunications firms and targeted the cellphones of U.S. political figures, including then-presidential candidate Donald Trump and his running mate JD Vance, as examples for why the policy is needed.\n“These threats are rapidly increasing in pace, scale, and sophistication, and expanding far beyond just espionage or data theft,” she told reporters.\nShe added that, overall, the efforts laid out in the strategy will move DOD away from a “defensive-centric posture” to a “proactive, risk-tolerant approach.”\nThe latest strategy states DOD will adhere to three core priorities in cyberspace, including integrating cyber across all warfighting domains, contesting digital threats and organizing U.S. cyber forces to “dominate.”\nIt also features a nine-point “action plan” the department will follow. Steps include implementing “CYBERCOM 2.0,” the name of the ongoing revamp of U.S. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "US Department of War",
+        "The Record",
+        "Bloomberg",
+        "Defense One",
+        "PYMNTS.com",
+        "NewsMax.com",
+        "New York Post",
+        "SiliconANGLE",
+        "DefenseScoop"
+      ],
+      "related": [
+        {
+          "source": "US Department of War",
+          "title": "2026 Department of War Cyber Strategy",
+          "url": "https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF"
+        },
+        {
+          "source": "The Record",
+          "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+          "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties"
+        },
+        {
+          "source": "Defense One",
+          "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Pentagon Goes on the Offensive Against Cyber Threats",
+          "url": "https://www.pymnts.com/cybersecurity/2026/pentagon-goes-offense-against-cyber-threats/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Pentagon Unveils New Cyber Strategy to Deter Adversaries",
+          "url": "https://www.newsmax.com/us/pentagon-pete-hegseth-cybersecurity/2026/12/24/id/1280678/"
+        },
+        {
+          "source": "New York Post",
+          "title": "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
+          "url": "https://nypost.com/2026/12/24/us-news/pentagon-vows-to-go-on-offense-in-cyberwarfare-enlisting-us-companies-and-ai/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Pentagon's 2026 Cyber Strategy gives private companies a bigger role in security operations",
+          "url": "https://siliconangle.com/2026/12/24/pentagons-2026-cyber-strategy-gives-private-companies-a-bigger-role-in-cyber-operations/"
+        }
+      ],
+      "score": 12.1
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T13:08:03+00:00",
+      "author": "Dominic Preston",
+      "handle": "",
+      "text": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that “we’re benefitting from their content without sharing the benefits($$).”\nMeta employees knew AI answers might ‘drive traffic away from publishers’\nAn unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that “we are disintermediating websites,” while another flagged the risk that “[w]e drive traffic away from publishers’ links.” One employee put it bluntly: “Value to users is in opposition to value to publishers.”\nEntrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books. It argues Meta intentionally designed its AI answers to prevent users clicking through to publisher websites, noting that in one internal test “only 0.24% of Meta AI’s responses shared any external citation.”\nEntrepreneur points out that the rise in AI tools seems to have directly affected its bottom line through book sales. After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to books that were less similar to Llama’s answer content.\nThe suit also points out that while Meta was torrenting 236TB of pirated book libraries, it left uploading enabled — meaning it in turn uploaded nearly 83TB of data to other users.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Law",
+        "Meta",
+        "News",
+        "Policy",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Verge (a top story on Techmeme)",
+        "The Verge",
+        "Northern District of California | United States District Court",
+        "MLQ.ai",
+        "PPC Land"
+      ],
+      "related": [
+        {
+          "source": "Northern District of California | United States District Court",
+          "title": "Entrepreneur v. Meta",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf"
+        },
+        {
+          "source": "MLQ.ai",
+          "title": "Unredacted filing shows Meta staff warned AI answers ‘drive traffic away from publishers’",
+          "url": "https://mlq.ai/news/unredacted-filing-shows-meta-staff-warned-ai-answers-drive-traffic-away-from-publishers/"
+        },
+        {
+          "source": "PPC Land",
+          "title": "Meta wanted an answer machine. Entrepreneur says its books paid for it",
+          "url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta AI lawsuit quotes employees saying “we are disintermediating websites.”",
+          "url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery"
+        }
+      ],
+      "score": 10.3
+    },
+    {
+      "source": "New York Times",
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "published": "2026-12-24T12:27:24+00:00",
+      "author": "Adam Satariano, Selam Gebrekidan and Ana Swanson",
+      "handle": "",
+      "text": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.\n\n[From RedState's report on the same story]\nNearly two years after Singaporean authorities raided the offices of data center company Megaspeed as part of an investigation into the diversion of advanced Nvidia AI chips to China, prosecutors in that country are moving forward with criminal charges against the company.\nMegaspeed, formerly headed by Nvidia founder and CEO Jensen Huang's paramour, suspected Chinese spy Alice Huang, is scheduled to be charged Monday under Singapore's anti-money laundering laws, according to court records reviewed by the New York Times. Singaporean media outlets reported that the charges relate to the company's handling of criminal proceeds.\nIn addition to supplying advanced Nvidia chips to Southeast Asian data centers through which Chinese companies reportedly accessed computing power remotely, Megaspeed is suspected of diverting export-controlled chips into China. The company has been under federal investigation since 2024.\nShuwei “Sam” Shao, who was reportedly Megaspeed’s chief financial officer, was charged in a superseding indictment on December 8 with conspiring with two Supermicro executives to divert Nvidia-powered Supermicro servers to China. According to prosecutors, Supermicro placed Megaspeed on a compliance hold in February 2025 and never onboarded it as a customer.\nAfter the indictment was announced, Megaspeed denied that Shao had ever been employed by the company or authorized to act on its behalf. Shao also served as chairman of Jiangsu Lettall Electronic, a Chinese company also related to Alice Huang’s network and which supplies radar equipment to the Chinese military, until his resignation earlier this month. He is believed to be in China, outside U.S. custody.\nInterestingly, it was a Supermicro investigation that led both Singaporean and U.S. investigators to Megaspeed; Singaporean authorities have reported having difficulties obtaining cooperation from the Department of Justice in their investigations. In a November statement related to Alice Huang, Singapore's Ministry of Home Affairs wrote:\nIn particular, the SPF sought information relating to Supermicro, a US-based supplier of servers, which was relevant to the SPF’s investigations. However, Supermicro provided limited cooperation. At a meeting on 7 July 2025, SPF and the Attorney-General’s Chambers (“AGC”) raised this issue with the US authorities and requested their assistance in securing the company’s cooperation. Since September 2025, SPF has repeated this request on several occasions to the US Department of Justice (“DOJ”) and the Federal Bureau of Investigations (“FBI”). Despite these repeated requests, Singapore has to date received limited information or assistance in respect of the company.\nSingaporean Prime Minister Lawrence Wong was somewhat more direct when asked during a November 24 press conference in Canberra, Australia whether the United States had done enough to assist Singapore's investigation, saying, “We did ask for some information; not all of it was forthcoming.” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Super Micro Computer Inc",
+        "NVIDIA Corporation",
+        "Nvidia Security Controversy",
+        "Huang, Jen-Hsun",
+        "Liang, Charles (1958- )",
+        "Smuggling"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "New York Times",
+        "RedState",
+        "CBS News"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share"
+        },
+        {
+          "source": "RedState",
+          "title": "Singapore to Prosecute Megaspeed, Could Expose the Money Trail in Nvidia Chip Smuggling Scandal",
+          "url": "https://redstate.com/jenvanlaar/2026/12/24/singapore-to-prosecute-megaspeed-could-expose-the-money-trail-in-nvidia-chip-smuggling-scandal-n2210859"
+        },
+        {
+          "source": "CBS News",
+          "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+          "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+        }
+      ],
+      "score": 8.6
+    },
+    {
+      "source": "@ajeya_cotra",
+      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed",
+      "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
+      "published": "2026-12-24T22:35:00+00:00",
+      "author": "Ajeya Cotra",
+      "handle": "",
+      "text": "When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real deal.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@ajeya_cotra (a top story on Techmeme)",
+        "The Atlantic"
+      ],
+      "related": [
+        {
+          "source": "The Atlantic",
+          "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/"
+        }
+      ],
+      "score": 7.6
+    },
+    {
+      "source": "Symbolic Software",
+      "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” labels mask major gaps",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "published": "2026-12-24T07:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "In December 2026, Anthropic dropped 222 cryptography and mathematics notes written by Claude in a single repository. Almost every note comes with a Lean 4 formalization, and the titles read like an entire research career compressed into one commit: public-key encryption from Goldreich’s one-way function, machine-code security proofs for NIST’s ML-DSA standard, a post-quantum verifiable OPRF in Rust, 88 cryptographic standards formalized clause by clause, and an empirical study on which cryptosystems get broken.\nNobody has time to audit 222 papers in a week. That is part of the problem. When an organization releases that much dense technical material at once and stamps “proved in Lean” across the index, readers naturally skim the titles and assume the results match the packaging.\nAt Symbolic Software, we spent much of 2026 studying how formal-verification marketing separates from actual security guarantees, from CE Labs’ libcrux to Cryspen’s hax verification pipeline, documented in Verification Theatre and Verification Facade. So we went through all 222 of Anthropic’s notes: the papers, the LaTeX proofs, the soundness reports, the raw spreadsheets, the hardware tests, and the Lean 4 statements and documentation.\nHere are the ten worst cases in the repository, explained in plain English.\n1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA\nNote 000007 implements ML-DSA (FIPS 204), NIST’s main post-quantum signature standard, and promises a Lean security proof “stated for the bytes of the x86-64 and AArch64 binaries” against both classical and quantum attackers. Amusingly, the paper’s introduction (writeup/1-intro.tex) cites our own Verification Theatre paper for examining “the limits of verified libraries,” and then walks straight into the same trap.\nTo see why, recall how a cryptographic security proof works. You almost never prove a signature scheme is unbreakable outright. Instead, you build a converter called a reduction. You show that if an attacker can forge signatures, you can plug that attacker into your reduction to crack a hard lattice problem. That argument only works if the reduction itself is much cheaper than solving the lattice problem directly. If your reduction already does more work than breaking the lattice problem from scratch without any attacker, the proof buys you zero security.\nIn Note 000007, no theorem in Lean bounds the total running time of the reductions. Its own SOUNDNESS.md says so directly: a solver without a time bound always solves the lattice problems, and no theorem bounds the total running time. Even more damaging, when the authors calculate what their quantum reductions actually cost in SOUNDNESS.md, the reductions are slower than just cracking ML-DSA directly:\n- The polynomial-oracle quantum reduction takes up to $2^{165}$ field multiplications ($2^{167}$ for ML-DSA-87). […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Symbolic Software (a top story on Techmeme)",
+        "Scientific American"
+      ],
+      "related": [
+        {
+          "source": "Scientific American",
+          "title": "Anthropic turns cryptography on its head with more than 200 new results",
+          "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+      "published": "2026-12-24T13:31:08+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)\n\n[From Hacker News (1166 points)'s report on the same story]\nNvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.\n“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.\nHe counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.\nThe language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].\nIt “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.\nThe same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.\nThe declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. […]",
+      "points": 1166,
+      "comments_url": "https://news.ycombinator.com/item?id=51036170",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg",
+        "Hacker News (1166 points)"
+      ],
+      "related": [
+        {
+          "source": "Hacker News (1166 points)",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "CyberScoop",
+      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "published": "2026-12-24T20:30:00+00:00",
+      "author": "Greg Otto",
+      "handle": "",
+      "text": "Exposed servers reveal how AI agents are going after the US government\nAutonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar.\nThe company’s Threat Research Unit based its findings on five servers used by attackers that had been left exposed to the internet, which held agent transcripts, custom scripts and stolen data. Across five campaigns recorded on those servers, operators chose the targets while the agents handled scanning, exploitation and documentation.\nThe majority of the activity, which grew over the past two months, was carried out with ARTEX. According to the company, a search on Nov. 4 found 1,852 exposed consoles running ARTEX or rebranded copies with names such as AntiFox, ARTEX MX and SHRIKE. A company feed counted 23,755 hosts running ARTEX and two similar frameworks across 103 countries on Dec. 21, led by the United States with 5,840.\nThe company did not attribute the campaigns to one particular group, noting that the five campaigns worked in different languages. Faruk Şener, a senior threat researcher at SOCRadar, told CyberScoop in an email it “found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool.”\nAccording to the company, intrusions from this activity reached sensitive systems owned by the U.S. government or its contractors. At a U.S. firearms manufacturer, an agent turned an exposed file-upload function into a full database dump containing orders and accounts tied to 14 U.S. government and law-enforcement email domains, and the operator took 12 gigabytes of backups and uploads. Additionally, agents executed code on systems belonging to three defense suppliers.\nAt a federal health department, an agent reached the administration console of a content-syndication platform, created its own administrator account and extracted 14 password hashes.\nOn a Defense Department software-development platform, agents registered under false identities, one posing as an Air Force colonel, enrolled in multi-factor authentication and obtained access tokens, though the accounts remained low-privileged.\nIn another campaign, agents routed their traffic through a U.S.-based server so it appeared domestic and read files from a pre-production service at a federal fiscal agency that holds estate, bond and claims records.\nIn a separate campaign, agents tested 108 credential pairs drawn from 81 government and military email domains against mail servers; none were validated.\nSOCRadar told CyberScoop it began notifying the affected organizations before it published the research.\nThe most advanced activity was linked to the exploitation of a Microsoft Windows vulnerability known as NemesIIS. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CyberScoop (a top story on Techmeme)",
+        "SiliconANGLE",
+        "The Register"
+      ],
+      "related": [
+        {
+          "source": "SiliconANGLE",
+          "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+          "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/"
+        },
+        {
+          "source": "The Register",
+          "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+        }
+      ],
+      "score": 6.7
+    }
+  ],
+  "recently_covered": [
+    "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+    "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+    "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures",
+    "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+    "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "Please Stop Talking to Me with AI",
+    "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
+    "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so",
+    "An update on OpenAI’s approach to safety cases",
+    "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+    "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's “Hot” list",
+    "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "Mistral Discovery: Frontier AI in the hands of scientists",
+    "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month",
+    "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "A Sonnet for Another Machine",
+    "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+    "🔮 The exponential gap in 2027",
+    "AI is giving people an extreme case of future shock",
+    "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+    "[AINews] The $100M market for your company's data"
+  ]
+}

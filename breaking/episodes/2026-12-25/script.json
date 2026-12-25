@@ -1,0 +1,367 @@
+{
+  "title": "Meta Glasses Halted, Chip Bill Heads for Signature",
+  "summary": "The Verge reports that a Dutch court ordered Meta to halt smart-glasses sales in the Netherlands, and President Trump tells NBC News he’ll sign the chip export controls bill despite his reservations. We also look at New York’s new data center law, the Pentagon’s push to give contractors a bigger role in cyber operations, and what an unredacted filing reveals about Meta’s internal debate over AI answers and publisher traffic.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Friday, December twenty-fifth, and The Verge reports that a Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands. This one’s all over the tech press today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the ruling isn’t just about the people buying the glasses. It’s about the people who might be filmed without knowing it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "President Trump also tells NBC News he’ll sign the chip export bill despite his reservations. And in New York, Governor Kathy Hochul has signed new rules for large data centers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands, effective immediately. This one's all over the tech press today, from Reuters to the BBC. The Verge reports that the judge found Meta hadn't done enough to protect the privacy of people around the wearer."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Even with the recording light?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's exactly what the judge questioned. According to The Verge, the court pointed to how easy it is to film someone without their knowledge or consent. The glasses look discreet enough that people are left to figure out whether they're even looking at a pair with a camera."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. A light can be on without being noticed. And even if I see it, I still have to know what it means. I'm not in the habit of reading the manual for somebody else's face."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fair. And The Verge reports that the court found Meta was violating Europe's data protection rules in how it processed footage from the glasses. The order goes beyond what Meta can sell."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what's the deadline?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Two different clocks. The sales halt is immediate. The Verge says Meta has until January eighteenth to comply with the order to stop processing recordings of Dutch residents or using those recordings to train AI models."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's the distinction to watch. Stopping new sales doesn't tell you what's happening to footage that's already been captured. January eighteenth is the date to watch for what Meta does about those recordings."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Reuters puts the potential fine at a hundred thousand euros a day. The Verge reports that the penalties are capped at ten million euros and apply to Meta, not its manufacturing partner Luxottica."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you're building a wearable camera, test the recording cue with people who haven't been briefed. Have them interact with the wearer in ordinary lighting, then ask whether they knew when recording started. Make that a release test. Checking that the light turns on only tells you the light works."
+    },
+    {
+      "speaker": "Ava",
+      "text": "President Trump says he’ll sign the chip export bill Congress passed unanimously this week. He told NBC News on Thursday, “I think it’s a bill that can cause lots of problems but I’m going to sign it.”"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not exactly a ringing endorsement."
+    },
+    {
+      "speaker": "Ava",
+      "text": "No, but after what NBC describes as days of near-silence from the White House, it’s a clear answer on the veto question. Trump told NBC he’d sign it “soon, as it gets sent to me.” That’s a commitment, not confirmation that he’s signed it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Two different headlines."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And this one is all over the tech press today. Bloomberg has the pledge to sign, and the Associated Press describes the bill as curbing China’s access to advanced U.S. computing chips. It’s called the Export Controls Modernization Act."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So why are chipmakers and U.S. allies pushing back? NBC reports that the industry and major allies argue the bill seeks to impose American export rules on foreign countries. In their view, this isn’t just about what American companies can ship. It’s about whose rules govern sales abroad."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Trump’s own objections have been pretty blunt. NBC reports that he warned in a text to The Wall Street Journal that the rules would likely cause a large-scale trade war. Then on Thursday, he told reporters he wants to protect what he calls “elite chips” and keep selling more standard ones worldwide."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that’s Trump’s description of the distinction. It doesn’t tell us where the line falls for any particular chip, and his trade-war warning is a prediction, not something that’s happened because of this bill."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The timing stands out, too. NBC reports that Trump announced an extension of the trade truce with China on Wednesday, keeping steep tariffs on pause. A day later, he’s telling NBC he won’t veto tighter chip export controls."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are two different levers. The tariff pause doesn’t answer the objection from chipmakers and allies about how far U.S. export rules should reach."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Trump also told reporters he’d be reading the bill “very carefully tonight.”"
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the first thing to watch isn’t a shift in chip shipments. It’s whether the bill gets to his desk and he puts his name on it. NBC has the promise. We’re still waiting on the signature."
+    },
+    {
+      "speaker": "Ava",
+      "text": "New York Governor Kathy Hochul has signed a law tightening the rules for large data centers. The New York Times calls it one of the strictest in the country, and Hochul’s office says it builds on the statewide moratorium on new hyperscale data centers that began in July."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the number to listen for is twenty megawatts."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s energy capacity, according to the governor’s office. At twenty megawatts or more, a data center loses eligibility for state sales tax breaks. It also no longer qualifies for discounted hydropower or financial incentives from the New York Power Authority."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So much for the coupons."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The state coupons. Hochul’s office says local tax incentives aren’t gone. They come with new safeguards, including provisions to claw them back, and new construction projects need a project labor agreement to qualify."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair correction."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Then there’s a separate power requirement. Hochul’s office says data centers at or above that same twenty-megawatt threshold have to get at least seventy percent of their energy from renewable sources by twenty forty."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That date is for the renewable power target. It’s not a deadline for the tax breaks, and seventy percent isn’t an efficiency score. Buying cleaner power and using less energy are two different things."
+    },
+    {
+      "speaker": "Ava",
+      "text": "On efficiency, the governor’s office says the law directs the state’s energy research authority to work with the Department of Public Service on standards for how data centers are designed and operated."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the law tells us who writes the standards. The announcement doesn’t tell us what a developer will actually have to change in a building or how it runs."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And for people who live near a proposed site, Hochul’s office says developers must notify affected communities when they file a request to connect to the grid."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That gives residents a concrete point to start asking questions about a project’s power needs. But notice isn’t a veto. The governor calls it a seat at the table. The announcement doesn’t say the community gets the final call."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what are you watching from here?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "The efficiency standards. We know where the tax cutoff is and when the renewable target comes due. What we don’t know yet is what the state will ask developers to change about the facilities themselves."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Pentagon released a new cyber strategy Thursday that would give private contractors a bigger role in military cyber operations. The New York Times reports that the strategy calls for more aggressive use of digital weapons in war. The Record says the Pentagon plans to recruit companies to carry out offensive hacks against foreign adversaries."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not just sell the software?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. The Pentagon calls it “cyber effects as a service.” Katie Sutton, the department’s assistant secretary for cyber policy, told reporters the department would define the target. The companies would bring their own expertise, infrastructure, and people to carry out the work under what she called strict department oversight."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s a lot of weight for the words “as a service.”"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Sutton gave a defensive example: finding and neutralizing malware on a critical logistics network. The Record says she contrasted that with spending years writing requirements, buying a custom software license, and training military personnel to maintain it. Under the new approach, a prequalified group of companies would be asked to deliver the result."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But that example only tells you so much. Clearing malware off a logistics network is one thing. Having a company carry out an offensive operation against a foreign adversary is another. In that second case, who signs off on the work matters at least as much as who does it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And The Record says neither Sutton nor the strategy identified which government agency would oversee the effort. They didn’t spell out which firms would qualify, either."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, not even who qualifies?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not in the strategy, according to The Record. The outlet puts this in the context of the White House’s national cyber strategy earlier this year, which called for new incentives for private firms to help identify and disrupt foreign hackers. Sutton described the Pentagon’s shift as moving toward a more proactive, risk-tolerant approach."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the direction is clear. But “strict oversight” is a promise, not an explanation of how it’ll work. What I’d watch for first is who gets to qualify, and who in government has the authority to say no once a company is picked."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Meta employees discussed whether AI answers could pull readers away from publishers. That's according to The Verge, which reports that an unredacted filing in Entrepreneur magazine's copyright suit against Meta quotes staff talking about exactly that trade-off."
+    },
+    {
+      "speaker": "Leo",
+      "text": "How directly?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "One employee is quoted saying, “We are disintermediating websites.” Another put it more plainly: “We drive traffic away from publishers’ links.” And a third said, “Value to users is in opposition to value to publishers.”"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those remarks show staff were discussing the risk. They don't tell us how many visits publishers actually lost, or prove Entrepreneur's allegation that Meta designed its answers to keep people from clicking through."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Entrepreneur also alleges Meta used seven hundred fifteen thousand pages from its websites to train Llama Four, along with material from its books. And the filing cites an internal test in which just zero point two four percent of Meta AI responses included an external citation."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's not a click rate."
+    },
+    {
+      "speaker": "Ava",
+      "text": "No. And Entrepreneur points to book sales, too. It says that after Llama Three came out, sales of books that more closely matched its answers dropped sixty percent relative to books that were less similar."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a comparison Entrepreneur is making, not proof the model caused the drop. I'd watch for evidence that connects an answer someone actually saw to a visit or a purchase they otherwise would've made."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if my AI answer has a little sources button, I don't get to call it a publisher partnership?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "You get to call it a button. But seriously, I'd track whether the answer showed a source, whether anyone clicked it, and whether they reached the publisher. Those are three different numbers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And even if people click, how do you know the answer helped? Maybe more of them would've gone to the source without it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. And split out quick factual questions from things like how-to queries. An average can hide the difference between an answer that ends the search and one that gets people curious enough to read more."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's the test you'd actually ship?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "For a small, randomly chosen group, show source links without the AI summary. Show everyone else in the test the summary with those same links. Compare publisher visits per hundred eligible queries, not clicks per citation. That way, an answer that earns a few clicks doesn't get credit if it sends fewer readers overall."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to keep an eye on over the weekend: the case against data center company Megaspeed in Singapore. RedState, citing court records reviewed by The New York Times, reports that the company is due to face charges on Monday under Singapore’s anti-money-laundering laws."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What I’ll watch for is what prosecutors actually allege when the charges are brought. There’s a wider chip diversion investigation, but that’s not the same thing as what’s put before the court on Monday."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. Thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+      "headline": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+      "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html"
+    },
+    {
+      "headline": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share"
+    },
+    {
+      "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Dutch Court Halts Meta Glasses Sales",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        }
+      ]
+    },
+    {
+      "title": "Trump Says He’ll Sign Chip Bill",
+      "line": 13,
+      "links": [
+        {
+          "headline": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        }
+      ]
+    },
+    {
+      "title": "New York Tightens Data Center Rules",
+      "line": 25,
+      "links": [
+        {
+          "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon Expands Contractors’ Cyber Role",
+      "line": 39,
+      "links": [
+        {
+          "headline": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share"
+        }
+      ]
+    },
+    {
+      "title": "Meta Filing Exposes Publisher Traffic Debate",
+      "line": 49,
+      "links": [
+        {
+          "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 63,
+      "links": []
+    }
+  ],
+  "word_count": 1995,
+  "date": "2026-12-25",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

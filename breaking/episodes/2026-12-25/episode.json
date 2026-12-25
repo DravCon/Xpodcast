@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-25",
+  "version": 1,
+  "title": "Meta Glasses Halted, Chip Bill Heads for Signature",
+  "summary": "The Verge reports that a Dutch court ordered Meta to halt smart-glasses sales in the Netherlands, and President Trump tells NBC News he’ll sign the chip export controls bill despite his reservations. We also look at New York’s new data center law, the Pentagon’s push to give contractors a bigger role in cyber operations, and what an unredacted filing reveals about Meta’s internal debate over AI answers and publisher traffic.",
+  "stories": [
+    {
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+    },
+    {
+      "headline": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+      "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html"
+    },
+    {
+      "headline": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share"
+    },
+    {
+      "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-25/breaking-2026-12-25.mp3",
+  "bytes": 5303051,
+  "duration_s": 661.9,
+  "published_at": "2026-12-25T06:58:57.171920+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 31.54,
+      "links": []
+    },
+    {
+      "title": "Dutch Court Halts Meta Glasses Sales",
+      "start_s": 31.54,
+      "end_s": 133.81,
+      "links": [
+        {
+          "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+        }
+      ]
+    },
+    {
+      "title": "Trump Says He’ll Sign Chip Bill",
+      "start_s": 133.81,
+      "end_s": 251.26,
+      "links": [
+        {
+          "headline": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        }
+      ]
+    },
+    {
+      "title": "New York Tightens Data Center Rules",
+      "start_s": 251.26,
+      "end_s": 375.3,
+      "links": [
+        {
+          "headline": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/nyregion/hochul-data-center-deal.html"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon Expands Contractors’ Cyber Role",
+      "start_s": 375.3,
+      "end_s": 492.68,
+      "links": [
+        {
+          "headline": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html?unlocked_article_code=1.aVE.C0TQ.L2pnHJdWFfT2&smid=url-share"
+        }
+      ]
+    },
+    {
+      "title": "Meta Filing Exposes Publisher Traffic Debate",
+      "start_s": 492.68,
+      "end_s": 631.5,
+      "links": [
+        {
+          "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 631.5,
+      "end_s": 661.9,
+      "links": []
+    }
+  ]
+}
