@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:34:52.141497+00:00",
+  "window_start": "2026-12-25T06:34:52.141497+00:00",
+  "candidates": 85,
+  "stories_considered": 68,
+  "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "published": "2026-12-25T14:35:00+00:00",
+      "author": "Helen Partz",
+      "handle": "",
+      "text": "Coinbase confirms exploit on Christmas, says user funds safe\nCoinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.\n- Coinbase confirmed attackers exploited a deposit processing bug to steal corporate funds, but said customer assets and exchange operations were unaffected.\n- Coinbase Support said the exchange detected and fixed the vulnerability.\n- Analyst MLM flagged about $80 million in withdrawals, but Coinbase did not confirm whether they were linked to the exploit or disclose its loss.\nAI-generated, editor-reviewed\nCoinbase confirmed on Christmas Day that attackers exploited a deposit processing bug to steal corporate funds, but said the incident did not affect customer assets or the exchange’s operations.\nThe US-based crypto exchange lost what it described as a “small amount” of corporate cash and has since fixed the vulnerability, Coinbase Support said in an X post on Friday.\nCoinbase chief information security officer Jeff Lunglhofer said the exchange detected the bug on Friday morning.\n“There was no access to Coinbase systems or accounts,” Coinbase said, adding that it was pursuing the individuals responsible and working to recover the funds.\nCoinbase’s statement followed a report by blockchain analyst MLM, who flagged about $80 million in withdrawals from the exchange over several hours, mostly in the US dollar-pegged stablecoin USDC, with the remainder in Coinbase Wrapped BTC (cbBTC).\nIn response to Cointelegraph’s request for comment, Coinbase referred to its public statements but did not disclose how much it lost or confirm whether the reported $80 million in withdrawals were linked to the exploit.\nMLM said the entity behind the withdrawals subsequently exchanged the assets for about 38,000 Ether (ETH), worth $61 million, and 18.7 million Dai (DAI), another dollar-pegged stablecoin.\nRelated: 6 of the biggest crypto security questions this year",
+      "points": 286,
+      "comments_url": "https://news.ycombinator.com/item?id=51049880",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Cointelegraph (a top story on Techmeme)",
+        "Hacker News (286 points)",
+        "crypto.news",
+        "CoinDesk",
+        "Bitcoin News",
+        "TheStreet",
+        "Security Affairs",
+        "The Information",
+        "ZeroHedge News",
+        "The Coin Republic",
+        "RuntimeWire",
+        "The Crypto Basic",
+        "CoinGape",
+        "CryptoPotato",
+        "The Hacker News"
+      ],
+      "related": [
+        {
+          "source": "crypto.news",
+          "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
+          "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "source": "Bitcoin News",
+          "title": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
+          "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
+        },
+        {
+          "source": "TheStreet",
+          "title": "Coinbase confirms exploit",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-confirms-exploit-173839114.html"
+        },
+        {
+          "source": "Security Affairs",
+          "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+          "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+        },
+        {
+          "source": "The Information",
+          "title": "Coinbase Confirms Hack of Corporate Funds",
+          "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "The Grinch Stole Crypto: Coinbase Admits Christmas Heist After $86 Million Moves Into 40 Wallets",
+          "url": "https://www.zerohedge.com/crypto/small-amount-coinbase-admits-christmas-heist-after-86-million-moves-40-wallets"
+        },
+        {
+          "source": "The Coin Republic",
+          "title": "Coinbase News: Coinbase Confirms Platform Bug Behind Corporate Cash Theft",
+          "url": "https://www.thecoinrepublic.com/2026/12/25/coinbase-news-coinbase-confirms-platform-bug-behind-corporate-cash-theft/"
+        }
+      ],
+      "score": 17.36
+    },
+    {
+      "source": "Reuters",
+      "title": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "published": "2026-12-25T14:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access …\n\n[From Gizmodo's report on the same story]\nThere had been some question as to whether President Trump would sign the Export Controls Modernization Act after it was passed unanimously by the House, but Trump made it clear on Thursday that he planned to. âIâll be reading it tonight. Iâll be reading it shortly before Christmas, and you know, Iâll sign it,â he said.\nTrump also told NBC that the bill, which seeks to strip AI chip exports, access, and manufacturing capacity from China and several other countries, âcan cause lots of problems.â He added, âour relationship with President Xi is great. And I donât think itâs necessary but I wonât veto it.â\nWell that great relationship may be getting a little less great because China is strongly suggesting that retaliation is coming. âChina will resolutely take countermeasures and firmly safeguard its national sovereignty, security and development interests,” Chinaâs Ministry of Commerce said in response to the billâs likely passage into law.\nThe bill clobbers Chinaâs access to AI compute, assaulting it on all fronts. As international law scholar Thomas H. Lee explained in a blog post, the bill:\n- holds back the most powerful chips\n- places new conditions and limitations on non-banned chip shipments to China and Macau\n- makes cloud access rules broader, restricting more access to advanced chips via overseas data centers\n- increases penalties for violators\n- pressures other countries, notably the Netherlands, home of ASML, to crack down on exports too\nThat last partâwhich ASML is not happy aboutâcovers not just super-advanced EUV machines, but also less advanced DUV machines, which can make advanced chips via a more arduous process than EUV machines. Buzz about Chinaâs DUV capabilities this fall made it sound like the Chinese chip industry was hitting its stride in this area, but a SemiAnalysis report earlier this week claimed Chinaâs leading manufacturer of DUV machines is reportedly struggling to generate the number it planned for the year, and is seven shy of its goal of 12.\nThat report says the U.S. Congress is âsleepwalking into warâ and that, âChina can do a lot to inflict a lot of pain on the US and grind the AI buildouts as well as normal everyday supply chains to a halt.â\nIt’s important to note that the U.S. and China also announced an extension of their trade truce on Thursday. That agreement is supposed to cap tariffs and ensure the continued flow of rare earths to the U.S.\nIf the new U.S. bill is implemented, Chinaâs Ministry of Commerce said, according to AFP, âthe US legislation will inevitably cause major upheaval and chaos in global production and supply chains, for which the United States should bear full responsibility.”\nAFP also quotesÂ Guo Jiakun, a spokesman for Chinaâs Foreign Ministry, as saying this law “severely undermines bilateral relations.â",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "Gizmodo",
+        "Axios",
+        "The Indian Express",
+        "Telegraph",
+        "Eurasia Review",
+        "Investing.com",
+        "Legal Insurrection",
+        "The Independent",
+        "Washington Examiner",
+        "Tom's Hardware",
+        "Fox Business",
+        "Tech in Asia",
+        "Reuters",
+        "Bloomberg",
+        "The Hill",
+        "MS NOW",
+        "Raw Story",
+        "Foreign Policy"
+      ],
+      "related": [
+        {
+          "source": "Gizmodo",
+          "title": "Trump Says He'll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+          "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708"
+        },
+        {
+          "source": "Axios",
+          "title": "China warns of “chaos” if Trump signs chip exports bill",
+          "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+        },
+        {
+          "source": "The Indian Express",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of retaliation",
+          "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/"
+        },
+        {
+          "source": "Telegraph",
+          "title": "China warns US chip law will cause ‘global economic chaos’",
+          "url": "https://www.telegraph.co.uk/us/politics/2026/12/25/china-warns-us-chip-law-will-cause-global-economic-chaos/"
+        },
+        {
+          "source": "Eurasia Review",
+          "title": "America Is Misreading The AI Race With China - OpEd",
+          "url": "https://www.eurasiareview.com/26122026-america-is-misreading-the-ai-race-with-china-oped/"
+        },
+        {
+          "source": "Investing.com",
+          "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+          "url": "https://finance.yahoo.com/markets/currencies/articles/chinese-yuan-weakens-u-chip-083709479.html"
+        },
+        {
+          "source": "Legal Insurrection",
+          "title": "China Threatens ‘Resolute Countermeasures’ Over U.S. AI Chip Export Restrictions",
+          "url": "https://legalinsurrection.com/2026/12/china-threatens-resolute-countermeasures-over-u-s-ai-chip-export-restrictions/"
+        },
+        {
+          "source": "The Independent",
+          "title": "China threatens ‘resolute countermeasures’ and ‘chaos’ if Trump signs sweeping new US AI chip bill",
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/china-trump-nvidia-ai-chip-b3108403.html"
+        }
+      ],
+      "score": 14.5
+    },
+    {
+      "source": "New York Times",
+      "title": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share",
+      "published": "2026-12-25T09:55:00+00:00",
+      "author": "Zeyi Yang",
+      "handle": "",
+      "text": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test …\n\n[From Gizmodo's report on the same story]\nThe year 1968 has long been a year of firsts in U.S. history. It was the year of the Apollo 8 missionâthe first crewed spaceflight to circumnavigate the Moonâand the year humans first saw the far side of our own satellite.\nFifty-eight years later, it looks like 1968 may add yet another first to its roster: the first public photo of a nuclear bomb test taken from space.\nEarlier this week, Anthropic researcher Nitarshan Rajkumar announced that he had used Opus 5.6, the companyâs latest AI model, to locate what appears to be a photo of a nuclear bomb test from space thatâs apparently gone unnoticed for nearly six decades. The photo is believed to correspond to Chinaâs nuclear test on Dec. 27, 1968, in which the country detonated a three-megaton hydrogen bomb in Lop Nur in Western China.\nAs noted by The New York Times, Chinaâs nuclear test wasnât a secret. The paper itself covered the test on the front page of its Dec. 28, 1968 edition. It just looks like no one ever noticed (or publicly stated) that Apollo 8 might have captured the exact moment of the test from space.\nâThree days after Earthrise, Apollo 8 likely photographed a Chinese thermonuclear weapons test. This may be the only public photo of a nuclear fireball from space,â Rajkumar said in a post on X. âIt went publicly unnoticed for 58 years, but Opus 5.6 could find it when asked for space photos of nuclear tests.â\n Three days after Earthrise, Apollo 8 likely photographed a Chinese thermonuclear weapons test. This may be the only public photo of a nuclear fireball from space. It went publicly unnoticed for 58 years, but Opus 5.6 could find it when asked for space photos of nuclear tests. pic.twitter.com/Fj1umFWrjb\n— Nitarshan (@nitarshan) December 22, 2026\nIf confirmed, the photo would be the first, and perhaps only, image of a nuclear bomb test from space, the Times reported.\nThe Chinese nuclear test in the Apollo 8 images\nRajkumar included the three Apollo 8 images analyzed by Opus in his post, which purportedly show the detonation of the bomb in quick succession. The first photo shows a bright light, the second shows a fading light, and the third shows nothing at all.\nAs this is the internet, I wanted to confirm whether Rajkumarâs AI-aided discovery could in fact be real. Rajkumar made this easy by including the names of the public images Opus studied: NASA JSC AS08-16-2650, 2651, and 2652, which I found on NASAâs website after a quick search.\nI didnât see the bright light or fading light located by Opus at first, and youâll see why below. These are not your standard hyper-optimized Instagram images where everything is readily visible. These images are big: 4400 x 4600 pixels, to be exact.\nSo, I did what anyone would do: I zoomed in like a mad woman. I focused on image 2650, which is the one Opus found the bright light in. During my search, I tried to keep in mind that Rajkumar had adjusted the color and contrast on the images, which he disclosed in his post. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Gizmodo",
+        "GB News",
+        "Dealroom.co",
+        "WOWTALE",
+        "AI Funding Tracker",
+        "Silicon Valley Investclub",
+        "The Korea Times",
+        "Reuters",
+        "Digital Trends",
+        "Digit",
+        "Livemint",
+        "The Korea Daily",
+        "The Korea Herald",
+        "The Chosun Daily",
+        "Seoul Economic Daily",
+        "Associated Press",
+        "Mashable",
+        "The Guardian",
+        "Business Insider",
+        "Implicator.ai",
+        "Washington Examiner",
+        "Mediaite",
+        "KDFX-TV",
+        "New Republic",
+        "News Talk 105.9 WMAL-FM",
+        "Euronews",
+        "CBS News",
+        "RTÉ",
+        "NewsNation",
+        "New York Times",
+        "The Hill",
+        "Catholic World Report",
+        "Fox News",
+        "24/7 Wall St.",
+        "RedState",
+        "MLQ.ai",
+        "PPC Land",
+        "The Verge",
+        "The Register",
+        "SiliconANGLE",
+        "Governor Kathy Hochul",
+        "WRVO Public Media",
+        "Politico",
+        "Gothamist",
+        "Unite.AI",
+        "NewsMax.com",
+        "The Real Deal",
+        "Food & Water Watch",
+        "abc7NY",
+        "US Department of War",
+        "Tech Times",
+        "The Defense Post",
+        "The Record",
+        "Bloomberg",
+        "Defense One",
+        "New York Post",
+        "DefenseScoop",
+        "The Washington Sun"
+      ],
+      "related": [
+        {
+          "source": "Gizmodo",
+          "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+          "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729"
+        },
+        {
+          "source": "GB News",
+          "title": "Nuclear explosion seen from space as astronauts capture terrifying weapons test",
+          "url": "https://www.gbnews.com/science/nuclear-explosion-space-astronauts-capture-weapons-test"
+        },
+        {
+          "source": "Dealroom.co",
+          "title": "Plaud raises $73M series A to scale its AI note-taking hardware",
+          "url": "https://app.dealroom.co/news/note/plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware"
+        },
+        {
+          "source": "WOWTALE",
+          "title": "AI Recorder Maker Plaud Raises $73M in Series A Funding",
+          "url": "https://en.wowtale.net/2026/12/25/236669/"
+        },
+        {
+          "source": "AI Funding Tracker",
+          "title": "Plaud Funding: $73M Series A at a Valuation Above $1B for AI Note-Taking Devices",
+          "url": "https://aifundingtracker.com/plaud-funding/"
+        },
+        {
+          "source": "Silicon Valley Investclub",
+          "title": "Plaud Raises $73 Million at a $1 Billion Valuation",
+          "url": "https://siliconvalleyinvestclub.com/2026/12/23/plaud-raises-73-million-at-a-1-billion-valuation/"
+        },
+        {
+          "source": "The Korea Times",
+          "title": "Data of 860,000 people may have been exposed in AI-assisted hack of Korea customs declaration site",
+          "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site"
+        },
+        {
+          "source": "Reuters",
+          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+        }
+      ],
+      "score": 13.1
+    },
+    {
+      "source": "@wufang40615703",
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns",
+      "url": "https://x.com/wufang40615703/status/2136311263143874671",
+      "published": "2026-12-25T22:40:00+00:00",
+      "author": "Fang Wu",
+      "handle": "",
+      "text": "A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...\n\n[From Simon Willison's Weblog's report on the same story]\n26th December 2026\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n— Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"\nRecent articles\n- Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you - 21st December 2026\n- GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026\n- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026\n- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@wufang40615703 (a top story on Techmeme)",
+        "Simon Willison's Weblog",
+        "ZeroHedge News",
+        "Wccftech"
+      ],
+      "related": [
+        {
+          "source": "Simon Willison's Weblog",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "“Completely Unacceptable”: Stanford Researcher Says Claude Quietly Stripped His Team's Protein Data",
+          "url": "https://www.zerohedge.com/ai/completely-unacceptable-stanford-researcher-says-claude-quietly-stripped-his-teams-protein-data"
+        },
+        {
+          "source": "Wccftech",
+          "title": "Anthropic's Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
+          "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/"
+        }
+      ],
+      "score": 10.9
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "published": "2026-12-25T19:10:00+00:00",
+      "author": "Lawrence Abrams",
+      "handle": "",
+      "text": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.\nThe backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released before the introduction of the backdoor and is unaffected.\nThe backdoored Anacron package also shipped with Ubuntu 26.10, a stable release of the Linux distribution, and Kali Linux, with the latter importing the patched Anacron package from Debian on December 25.\nAnacron is a Linux utility that runs scheduled tasks on systems that are not always powered on, allowing missed tasks to run when a computer is turned on again.\nIn a report published to the OpenWall mailing list on Thursday, Google Security researcher Charlie Schaezlein revealed that the backdoor was discovered during an audit of Debian packages.\nThe malicious code was introduced by a person named \"Henri P\" through a commit that claimed to fix a bug report submitted by the same person.\n\"Adds option to generate hash of job scripts for anacron to check before running jobs. Updates logging options for more helpful error messages and easier debugging,\" reads the commit description.\nAccording to Debian's package changelog, the code changes were added in Anacron version 2.3-46 on December 18, 2025.\nWhile the commit added support for verifying the integrity of Anacron files using cryptographic hashes, it also hid a backdoor in the new code.\nAccording to Schaezlein, the backdoor was concealed across different parts of Anacron's source code, including functions used to parse configuration files, verify file hashes, execute scheduled jobs, and send email notifications.\nThe researcher says the backdoor checks for a 4KB file in the Linux /tmp directory with a specific filename in the format /tmp/anacron-XXXXXXX, with XXXXXXX generated from the system time.\nIf the file is found, the backdoor retrieves a Base64-encoded string concealed within an error message in Anacron's source code and decodes it to determine the payload's SHA256 hash.\nThe Base64-encoded string contains the following SHA256 hash of the expected malicious payload, followed by the path \"/usr/sbin/anacron\":\nd7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d\nThe backdoor then calculates the file's SHA256 hash and compares it to the hash extracted from the error message.\nIf the hashes match, the malicious code uses Anacron's email notification feature to execute the file's contents as a command with root privileges.\nAs the /tmp directory is usually accessible to unprivileged users and processes, threat actors who have already gained low-level access to a Linux system could potentially use the backdoor to gain root privileges. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "BleepingComputer (a top story on Techmeme)",
+        "Matthew Garrett's Blog",
+        "Linuxiac",
+        "The Hacker News",
+        "Cyber Security News",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Matthew Garrett's Blog",
+          "title": "Anacron was backdoored, what now",
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+        },
+        {
+          "source": "Linuxiac",
+          "title": "Year-Old Backdoor Discovered in Anacron Packages Shipped by Debian, Ubuntu",
+          "url": "https://linuxiac.com/year-old-backdoor-discovered-in-anacron-packages-shipped-by-debian-ubuntu/"
+        },
+        {
+          "source": "The Hacker News",
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+        },
+        {
+          "source": "Cyber Security News",
+          "title": "Google Uncovers Year-Old Backdoor in Debian's Anacron That Executes Hidden Payloads as Root",
+          "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Ubuntu 26.10 ships Anacron backdoor fix",
+          "url": "https://runtimewire.com/article/debian-ships-anacron-backdoor-fix-for-sid"
+        }
+      ],
+      "score": 10.5
+    },
+    {
+      "source": "The Cut",
+      "title": "Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates",
+      "url": "https://www.thecut.com/article/confessions-broke-influencer-class.html",
+      "published": "2026-12-26T01:15:00+00:00",
+      "author": "Angelina Chapin",
+      "handle": "",
+      "text": "Not so long ago, anyone with an iPhone and a personality could rack up a decent social-media following and start making money. During the pandemic, TikTok was just starting to explode as people stuck at home spent hours watching strangers do the “Savage” dance challenge, lip-sync to Billie Eilish, and fill in their brows. Influencer royalty like Charli D’Amelio and Addison Rae were born, alongside creators whose contouring and unboxing videos became so popular that they could ditch their nine-to-fives. Since then, the gig has become a lot less lucrative. “Anyone who was doing great two years ago is probably struggling,” says Nicole Jones, a talent manager at the influencer marketing agency NeoReach. “I get panicked calls and messages every day from my clients.”\nBeauty and lifestyle influencers have always created the illusion that life is an endless series of skin-care hauls and vacations to tropical locales. But unless you’re at the very top, the disconnect between reality and Reels has never been more stark. Only 10 percent of full-time influencers make more than $100,000 a year; most of them make less than $44,000. In 2026, there’s a good chance that the same creator doing caviar bumps at a sponsored event is worried about making rent.\nOver the past few years, the market has become oversaturated, and algorithms have started prioritizing engagement over follower count. A mid-tier influencer can no longer count on ads going viral just because they’ve built a large audience. Brands have taken note. While their overall budgets for influencer marketing has gone up, the way they’re spending that money is changing: More of it is going toward paying Meta and TikTok to boost creator ads rather than to the creators themselves, and most deals now go to big-name celebrity creators who have cultural cachet; microinfluencers who have clout in a specific niche; or UGC creators, regular people who make low-budget ads that brands post directly to their own platforms. That means the biggest bucket of content creators, who have between 100,000 and 500,000 followers, are taking deals for half their regular rate or getting passed over entirely.\n“In the past, I would have never allowed a client to make content in exchange for free gifts,” Jones says. “But now they’re like, ‘I need new sheets for my house. I need a new jacket. My kid needs a crib.’” On an episode of Khloé Kardashian’s reality show The Girls, her friend Khadijah Haqq McCray, a content creator with more than 2 million followers, said she recently considered an offer from K-Y Jelly. Jools LeBron, of “very demure” fame, caught flak earlier this year for launching a GoFundMe to cover $45,000 of dental work. Here, five influencers talk about what it’s like to move back into their parents’ houses, return the clothes they wear to events, and take secret part-time jobs to keep up the glamorous mirage their followers have come to expect.\nNia, a lifestyle influencer who’s two months behind on rent […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Cut (a top story on Techmeme)",
+        "The Boston Globe",
+        "KDFX-TV",
+        "New York Post"
+      ],
+      "related": [
+        {
+          "source": "The Boston Globe",
+          "title": "Colleges believe in content creation degree programs. Does anyone else?",
+          "url": "https://www.bostonglobe.com/2026/12/25/business/college-content-creation/"
+        },
+        {
+          "source": "KDFX-TV",
+          "title": "Have influencers finally lost their influence?",
+          "url": "https://kesq.com/entertainment/cnn-style/2026/12/22/have-influencers-finally-lost-their-influence/"
+        },
+        {
+          "source": "New York Post",
+          "title": "Hot and homeless: The ugly truth behind influencers' picture-perfect lives",
+          "url": "https://nypost.com/2026/12/23/lifestyle/influencer-became-homeless-due-to-the-uncertainty-of-the-job/"
+        }
+      ],
+      "score": 8.1
+    },
+    {
+      "source": "Digital Trends",
+      "title": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon",
+      "url": "https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/",
+      "published": "2026-12-25T07:15:00+00:00",
+      "author": "Dwayne Cubbins",
+      "handle": "",
+      "text": "You no longer have to pay X to publish a blog-length post on it. All users can now write Articles, not just premium subscribers, according to X’s Mridul Singhai. There’s also a redesigned Article reader and editor built into the iPhone app, with Android getting it “shortly.”\nAll users (not just premium) can now publish articles on @X, and thanks to @dinkin_flickaa, we also have a redesigned, fully native article viewer & editor live on iOS. Android will launch shortly. pic.twitter.com/A2Q7NK84xQ\nUntil now, long posts were a paid perk. Articles launched in March 2024 for people on the pricey Premium+ plan, and the cheaper Premium tier only got them this January. X also capped free accounts at 50 posts and 200 replies a day in May, so it’s a little funny that the same people are now welcome to write essays.\nI came here for the short stuff\nI rarely read articles on X, because the whole point of Twitter was short texts. They were easy to read, and then you moved on to the next one.\nRecommended Videos\nTwitter itself fretted about losing that in 2017, when it doubled its 140-character limit and promised to keep “the speed and brevity that makes Twitter, Twitter.” The company even admitted it had worried about timelines filling up with 280-character tweets. That fear looks adorable next to a full article.\nUnsplash\nLonger posts could mean bigger payouts\nX gave people a reason to pad things out in January, when it said it “may weight formats like Articles⁶ more heavily than short-form content” for creator payouts. That was under its old revenue-sharing program, but the replacement that arrived in September still accepts Articles as original content.\nFree accounts can’t cash in right away, to be fair. X’s current payout rules ask for a paid subscription, at least 500 verified followers, and 500,000 views in the main feed from verified users over 90 days. Copied and automated posts don’t count either. Still, I can see people using free Articles to build up those numbers, then subscribing once they’re close.\nX spent part of this year chasing accounts that farmed stolen clips for money, reportedly cutting some payouts by as much as 90 percent, so it knows what people will do for a check. I hope it watches X Articles just as closely. If my feed turns into article spam from accounts gaming the payout system, I’ll just be scrolling past longer posts.\nOver half of young Americans want nothing to do with AI-generated content, says report\nThe human element in creative work still matters quite a bit to consumers.\nArtificial intelligence is no doubt one of the greatest and most pivotal technological achievements of our time, and we've already seen some of the immense benefits it has to offer, be it in the field of medicine, scientific research, education, or even in making a lot of our day-to-day work easier. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Digital Trends (a top story on Techmeme)",
+        "Engadget",
+        "WeRSM"
+      ],
+      "related": [
+        {
+          "source": "WeRSM",
+          "title": "X Opens Articles Publishing to Free Users",
+          "url": "https://wersm.com/x-articles-publishing-free-users/"
+        },
+        {
+          "source": "Engadget",
+          "title": "X's free users can now post long-form articles",
+          "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/"
+        }
+      ],
+      "score": 7.1
+    },
+    {
+      "source": "Financial Times",
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
+      "published": "2026-12-25T15:35:00+00:00",
+      "author": "Rafe Rosner-Uddin",
+      "handle": "",
+      "text": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI\n\n[From Digital Trends's report on the same story]\nAmazon spent much of this year keeping third-party AI shopping assistants away from its store. The reason isn’t particularly difficult to guess. If an AI agent finds a product, compares the options and buys it without sending you through Amazon’s website, you might never get to the sponsored listings the company shoves down your throat. Now, Amazon is making a calculated exception. It has partnered with AI startup Instinct and is reportedly discussing similar arrangements with Meta and OpenAI. But don’t mistake this for Amazon handing over the keys to its store.\nAmazon will let AI recommend products, not buy them\nInstinct is the first third-party AI assistant to get access to Amazon’s shopping ecosystem through a formal partnership. US users can ask the assistant for product recommendations and receive suggestions from Amazon’s catalogue directly in chat. Instead of independently scraping or browsing Amazon’s website, Instinct connects to Alexa for Shopping through Amazon’s Shopping Model Context Protocol (MCP).\nBut the more interesting development is who’s reportedly waiting in line. According to the latest report, Amazon has also been discussing potential partnerships with Meta and OpenAI. That could bring Amazon’s product catalogue into conversations with some of the biggest AI assistants around.\nThese partnerships don’t hand AI agents control of the entire shopping journey. Instinct can recommend products, but shoppers are redirected to Amazon’s website or app to check product details and complete their purchases. The company is opening its doors to AI discovery while keeping the actual transaction under its control.\nAmazon has a $68.6 billion advertising business to protect\nYou might be wondering: if Amazon has already allowed AI to be involved in the shopping experience to this extent, why won’t it allow full control? At the end, the product is going to be bought from Amazon itself, after all. Well, the simple reason is ad revenue.\nAmazon generated $68.6 billion in advertising revenue in 2025, making it one of the biggest businesses the company has every reason to defend. AI shopping agents threaten that model by potentially sending customers directly to products, bypassing the sponsored listings and search results that brands pay to appear in.\nThe company has hardly been welcoming to rivals until now. It blocked Meta’s Muse in September and sued Perplexity over its Comet browser, which allowed users to shop on Amazon through an AI agent. Its discussions with Meta and OpenAI are still progressing slowly, with data sharing, commissions, and control among the sticking points.\nAmazon says it wants outside agents to operate transparently and is seeking a fair fee for access to its product data. Amazon hasn’t really welcomed AI agents into its store. It’s built a carefully controlled entrance that lets them bring shoppers in, while keeping the ads, checkout and customer relationship firmly on its own turf.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Digital Trends"
+      ],
+      "related": [
+        {
+          "source": "Digital Trends",
+          "title": "You can ask an outside AI bot to shop on Amazon now, but it still can't hit “buy”",
+          "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
+        }
+      ],
+      "score": 6.6
+    },
+    {
+      "source": "Bloomberg",
+      "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "published": "2026-12-26T03:58:43+00:00",
+      "author": "Bloomberg News",
+      "handle": "",
+      "text": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg"
+      ],
+      "related": [],
+      "score": 6.3
+    },
+    {
+      "source": "The Information",
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work",
+      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+      "published": "2026-12-25T13:05:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards …",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Information (a top story on Techmeme)"
+      ],
+      "related": [],
+      "score": 6.2
+    }
+  ],
+  "recently_covered": [
+    "Meta ordered to stop selling smart glasses in the Netherlands",
+    "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+    "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+    "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+    "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+    "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”",
+    "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG's November 2025 lawsuit alleging it misrepresented its safety measures",
+    "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+    "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M",
+    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+    "See the data behind our investigation of deaths at the border",
+    "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+    "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod",
+    "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "A Sonnet for Another Machine",
+    "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+    "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "Simon Willison: Alex Garcia @alexgarcia.xyz introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) networ",
+    "🔮 The exponential gap in 2027",
+    "AI is giving people an extreme case of future shock"
+  ]
+}

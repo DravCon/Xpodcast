@@ -1,0 +1,391 @@
+{
+  "title": "China Warns on Chips; Coinbase Confirms Theft",
+  "summary": "Reuters reports that Beijing is warning of countermeasures over the U.S. chip bill, while Coinbase tells Cointelegraph that corporate funds were stolen but customer assets were unaffected. We also cover BleepingComputer’s report on the Anacron backdoor, the Financial Times’ reporting on Amazon’s AI shopping talks, and Bloomberg’s report on China’s plans for AI data rules.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Saturday, December twenty-sixth, twenty twenty-six. Reuters has our lead: Beijing is warning of countermeasures over the U.S. chip bill. The bill is back across the tech press today, but China’s warning is what’s new."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Coinbase confirms that corporate money was stolen. Cointelegraph reports the company hasn’t said how much, or tied the theft to the roughly eighty million dollars in withdrawals making headlines."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Plus, BleepingComputer reports that Google found a backdoor in a Linux scheduling tool. Which release you run makes a difference."
+    },
+    {
+      "speaker": "Ava",
+      "text": "China’s commerce ministry is warning of “resolute countermeasures” if President Trump signs the chip export bill. Reuters has the warning, and it’s all over the tech press today. Gizmodo reports that Beijing says it will defend its security and development interests."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Did Beijing say what it would actually do?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not in the warning Gizmodo quotes. The ministry also says the bill would cause chaos in global supply chains, according to AFP, as cited by Gizmodo. That’s Beijing’s prediction, not evidence that anything’s been disrupted."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Big warning. No specifics."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So let’s get specific about the bill. Gizmodo, citing international law scholar Thomas Lee, says it would hold back the most powerful chips and add conditions on shipments of chips that aren’t banned to China and Macau. But it doesn’t stop at shipments."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. You don’t have to buy a chip to use it. You can rent computing power from a data center overseas. In Lee’s read of the bill, as reported by Gizmodo, broader cloud rules would restrict more of that access to advanced chips."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So no box at customs, and you can still run into an export rule."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. The cloud is great at making you forget there’s hardware somewhere. Congress, apparently, has not forgotten."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Gizmodo also reports that the United States and China announced an extension of their trade truce on Thursday, meant to cap tariffs and keep rare earths flowing to the United States."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s worth keeping separate. The truce extension doesn’t tell us what Beijing will do about this bill. And the ministry’s warning doesn’t tell us whether any response would hit cloud services, chip suppliers, or something else entirely."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Reuters reports that Trump says he’ll sign. A pledge isn’t a signature, though. What are you watching for first?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "The signature. Then I want to see which customers and services the broader cloud rules actually cover, and whether Beijing names a concrete measure. Right now, the warning is clear. What it means for someone renting compute overseas isn’t."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Coinbase says attackers stole some of its own money on Christmas Day. Cointelegraph reports that the exchange confirmed a bug in the way it processed deposits, but Coinbase says customer assets and exchange operations weren't affected."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's the first distinction: money belonging to Coinbase, not money belonging to people who use it. And Coinbase says the attackers didn't get access to its systems or to customer accounts."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Coinbase's security chief says the exchange detected the bug Friday morning. Coinbase Support says it's been fixed and describes the loss as a 'small amount' of corporate cash."
+    },
+    {
+      "speaker": "Leo",
+      "text": "How small?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "No dollar figure. When Cointelegraph asked, Coinbase pointed back to its public statements. It didn't disclose the loss, and it didn't confirm that roughly eighty million dollars in withdrawals flagged by a blockchain analyst were connected to the theft."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Those are two different numbers. Well, one number and one adjective. 'Small' is doing a lot of work there."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The analyst goes by M L M and flagged withdrawals over several hours, mostly in the dollar-pegged stablecoin U S D C, with the rest in Coinbase Wrapped Bitcoin. That's what the analyst reported seeing, not what Coinbase says it lost."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that's an important difference. Even if the withdrawal total is accurate, it doesn't tell us which transactions, if any, were tied to the bug. We don't have that link from Coinbase."
+    },
+    {
+      "speaker": "Ava",
+      "text": "This one's all over the crypto press. Cointelegraph's report is a top story on Techmeme, and some outlets are putting figures north of eighty million dollars right in their headlines."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Big headline."
+    },
+    {
+      "speaker": "Ava",
+      "text": "But not a confirmed loss figure. For customers, the immediate point is what Coinbase is saying about their balances and whether they can use the exchange: it says neither was affected."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For Coinbase, fixing the bug and getting the money back are two separate things. The company says it's pursuing the people responsible and working to recover the funds. It hasn't said how much it's trying to recover."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would settle it?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "A dollar figure from Coinbase would tell us what it says it lost. To know whether that eighty million belongs in the same headline, we'd need evidence tying specific withdrawals to the theft."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google security researchers found a backdoor in Anacron, the Linux utility that catches up on scheduled jobs. BleepingComputer reports it had been in Debian's package code for about a year and shipped in a stable Ubuntu release."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, stable Ubuntu?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Ubuntu twenty-six ten, yes. But Debian thirteen, the current stable Debian release, is unaffected. BleepingComputer says it ships an older Anacron package from before the backdoor was introduced. On the Debian side, the affected packages went out through unstable, testing, and experimental."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So 'we only run stable' isn't the comforting sentence I wanted it to be. Stable Ubuntu and stable Debian shipped different versions of the same utility."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And BleepingComputer reports Kali Linux got the affected package too. Kali imported Debian's patched package on December twenty-fifth, and RuntimeWire reports Ubuntu twenty-six ten has shipped a fix."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Shipped isn't installed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "How much access does someone need to use this?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "BleepingComputer describes it as a way for someone who already has limited access to a machine to become root. That's full administrative control. It isn't, on its own, a way to break into a machine remotely, and the report doesn't tell us whether anyone used it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google researcher Charlie Schaezlein says it turned up during an audit of Debian packages. According to BleepingComputer, the code arrived in a change presented as a bug fix that also added an integrity check for scheduled scripts."
+    },
+    {
+      "speaker": "Leo",
+      "text": "An integrity check. Not the feature name you'd pick to raise eyebrows."
+    },
+    {
+      "speaker": "Ava",
+      "text": "BleepingComputer puts the affected Debian package range at two point three dash forty-six through two point three dash fifty-three. Stable Debian thirteen ships two point three dash forty-three. So the numbers to look at are the package builds, not just that shared two point three."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And for a product team, I'd look beyond the machines people log into every day. Think about the Linux build runners and the base images you reuse. Checking a patched host doesn't tell you what's still baked into an image."
+    },
+    {
+      "speaker": "Ava",
+      "text": "What would you check first?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Start with the Linux base image your team ships most often. Check the installed Anacron package version against that distribution's security advisory. If the advisory lists your build as affected, rebuild the image with the fixed package before your next release."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Amazon is letting an outside AI assistant recommend products from its store. Digital Trends reports that shoppers in the U.S. can ask Instinct for suggestions and get picks from Amazon’s catalogue right in the chat."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Can it hit buy?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nope. Digital Trends says shoppers still have to open Amazon’s app or website to check the details and make the purchase."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So it’s a personal shopper who walks you to the register and clocks out."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Pretty much. Digital Trends calls Instinct Amazon’s first formal partnership with an outside shopping assistant. It connects to Alexa for Shopping through Amazon’s shopping interface instead of browsing Amazon’s site on its own."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the useful distinction. Amazon is letting another product help shoppers decide what to look at. It isn’t letting that product place the order. You can open one part of the experience without opening the whole thing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Now, the bigger names: the Financial Times reports that Amazon is also in talks with Meta and OpenAI. But those are talks. The live integration Digital Trends describes is with Instinct."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Big difference."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the Financial Times reports that Amazon executives are wary of sharing data with Meta and of Meta potentially charging commissions. Digital Trends says Amazon wants outside agents to operate transparently and is seeking a fair fee for access to product data."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are two different questions: what does the assistant get to see, and who pays whom? A recommendation in a chat window doesn’t tell you how either one gets settled."
+    },
+    {
+      "speaker": "Ava",
+      "text": "There’s an ad business in the mix, too. Digital Trends puts Amazon’s twenty twenty-five ad revenue at sixty-eight point six billion dollars and points out that agents could send shoppers straight to products, past sponsored search results."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Keeping checkout doesn’t mean you’ve kept every chance to show an ad. If either set of talks turns into a deal, I’d watch where shoppers land when they leave the chat, and whether the assistant still stops at a recommendation."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would you ship first?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Pilot a recommendation integration that returns product cards with links to your own product pages, but can’t create orders. Then measure how many people who click through actually buy before you even consider giving the partner checkout access."
+    },
+    {
+      "speaker": "Ava",
+      "text": "China plans to speed up the introduction of rules on data use in artificial intelligence. That's according to Bloomberg, citing a Saturday report from China's state broadcaster, China Central Television. The aim is to support the use of legally obtained data for both training and inference."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Both is the key word there. Training is how you build or update a model. Inference is when you run it to get a result. So the plan, as reported, isn't just about the data that goes into making a model. It also covers data used when the model is doing its job."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the other key phrase is 'legally obtained.' The way Bloomberg reports it, the starting point is data that's already been acquired lawfully."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Starting point, not finish line."
+    },
+    {
+      "speaker": "Ava",
+      "text": "What's the difference?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "How you got the data is one question. What you're allowed to do with it is another. We don't know from Bloomberg's report what requirements, if any, would apply once a team wants to use that data to train a model or run one."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So 'speed up' is the news, but it doesn't tell us how soon anybody will see the rules."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. I'd save the stopwatch. The report gives us the direction of travel, not a date. And it doesn't say the rules are already in place."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fine, stopwatch back in the drawer. But why does it matter for teams that already know where their data came from?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Because the rules could answer a question that knowing the source alone doesn't: can you use that data for the job you have in mind? Say a team has lawfully obtained a set of documents. Using them to train a model and giving them to a model to answer a question are different uses."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Bloomberg's account doesn't tell us whether those two uses would have the same requirements."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's what I'd look for when there's text to read. Does it spell out what counts as lawful acquisition? Does it ask teams to show how they got the data? And once they've cleared that bar, are the rules the same for training and for inference? The announcement is about getting to the rules faster. Those are the answers that would tell us what actually changes."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch tomorrow: whether X’s redesigned article reader and editor land on Android. Digital Trends reports that both are already live on the iPhone, and X says Android is coming shortly, without giving a date."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And those are two separate changes. Digital Trends says free accounts can already publish articles. The thing to look for now is whether Android gets the same built-in editing experience as the iPhone."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. Thanks for listening. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+      "headline": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "headline": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "headline": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"
+    },
+    {
+      "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Beijing warns over chip controls",
+      "line": 3,
+      "links": [
+        {
+          "headline": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase confirms corporate funds stolen",
+      "line": 15,
+      "links": [
+        {
+          "headline": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+        }
+      ]
+    },
+    {
+      "title": "Google finds an Anacron backdoor",
+      "line": 29,
+      "links": [
+        {
+          "headline": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon lets an AI recommend",
+      "line": 43,
+      "links": [
+        {
+          "headline": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"
+        }
+      ]
+    },
+    {
+      "title": "China fast-tracks AI data rules",
+      "line": 57,
+      "links": [
+        {
+          "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 69,
+      "links": []
+    }
+  ],
+  "word_count": 1987,
+  "date": "2026-12-26",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}

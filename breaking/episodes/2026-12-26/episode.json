@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-26",
+  "version": 1,
+  "title": "China Warns on Chips; Coinbase Confirms Theft",
+  "summary": "Reuters reports that Beijing is warning of countermeasures over the U.S. chip bill, while Coinbase tells Cointelegraph that corporate funds were stolen but customer assets were unaffected. We also cover BleepingComputer’s report on the Anacron backdoor, the Financial Times’ reporting on Amazon’s AI shopping talks, and Bloomberg’s report on China’s plans for AI data rules.",
+  "stories": [
+    {
+      "headline": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+    },
+    {
+      "headline": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "headline": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "headline": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"
+    },
+    {
+      "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-26/breaking-2026-12-26.mp3",
+  "bytes": 5430032,
+  "duration_s": 677.8,
+  "published_at": "2026-12-26T06:38:57.751985+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 36.06,
+      "links": []
+    },
+    {
+      "title": "Beijing warns over chip controls",
+      "start_s": 36.06,
+      "end_s": 156.52,
+      "links": [
+        {
+          "headline": "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase confirms corporate funds stolen",
+      "start_s": 156.52,
+      "end_s": 277.79,
+      "links": [
+        {
+          "headline": "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+          "source": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+        }
+      ]
+    },
+    {
+      "title": "Google finds an Anacron backdoor",
+      "start_s": 277.79,
+      "end_s": 409.82,
+      "links": [
+        {
+          "headline": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon lets an AI recommend",
+      "start_s": 409.82,
+      "end_s": 537.3,
+      "links": [
+        {
+          "headline": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367"
+        }
+      ]
+    },
+    {
+      "title": "China fast-tracks AI data rules",
+      "start_s": 537.3,
+      "end_s": 650.39,
+      "links": [
+        {
+          "headline": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 650.39,
+      "end_s": 677.77,
+      "links": []
+    }
+  ]
+}
