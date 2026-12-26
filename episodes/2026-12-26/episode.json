@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-26",
+  "version": 1,
+  "title": "The Agent Passed the Wrong Test",
+  "summary": "A game-building benchmark asks whether coding agents remember the requirements that still count, while Ethan Mollick’s Steam experiment shows what a single memorable demo can and can’t tell us. We also look at a gap in border death investigations, Simon Willison’s plugin release process, Emily Bender’s warning about AI detection, and why Nathan Lambert is glad a poorly received model’s weights are out.",
+  "stories": [
+    {
+      "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "headline": "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+    },
+    {
+      "headline": "See the data behind our investigation of deaths at the border",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+    },
+    {
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+    },
+    {
+      "headline": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "headline": "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+      "source": "Emily M. Bender on Bluesky",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5fd5rjfi22z"
+    },
+    {
+      "headline": "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-26/daily-brief-2026-12-26.mp3",
+  "bytes": 7844745,
+  "duration_s": 979.3,
+  "published_at": "2026-12-26T06:24:12.241340+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 39.42,
+      "links": []
+    },
+    {
+      "title": "The Agent Passed the Wrong Test",
+      "start_s": 39.42,
+      "end_s": 194.12,
+      "links": [
+        {
+          "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41291"
+        }
+      ]
+    },
+    {
+      "title": "An Agent Picks Up Steam",
+      "start_s": 194.12,
+      "end_s": 349.71,
+      "links": [
+        {
+          "headline": "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+        }
+      ]
+    },
+    {
+      "title": "What the Cameras Didn’t Answer",
+      "start_s": 349.71,
+      "end_s": 506.7,
+      "links": [
+        {
+          "headline": "See the data behind our investigation of deaths at the border",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+        },
+        {
+          "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+        }
+      ]
+    },
+    {
+      "title": "A Small Plugin Ships",
+      "start_s": 506.7,
+      "end_s": 649.54,
+      "links": [
+        {
+          "headline": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Accuse Whom?",
+      "start_s": 649.54,
+      "end_s": 797.72,
+      "links": [
+        {
+          "headline": "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+          "source": "Emily M. Bender on Bluesky",
+          "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5fd5rjfi22z"
+        }
+      ]
+    },
+    {
+      "title": "A Dud Worth Studying",
+      "start_s": 797.72,
+      "end_s": 951.38,
+      "links": [
+        {
+          "headline": "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 951.38,
+      "end_s": 979.32,
+      "links": []
+    }
+  ]
+}

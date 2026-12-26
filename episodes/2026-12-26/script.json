@@ -1,0 +1,489 @@
+{
+  "title": "The Agent Passed the Wrong Test",
+  "summary": "A game-building benchmark asks whether coding agents remember the requirements that still count, while Ethan Mollick’s Steam experiment shows what a single memorable demo can and can’t tell us. We also look at a gap in border death investigations, Simon Willison’s plugin release process, Emily Bender’s warning about AI detection, and why Nathan Lambert is glad a poorly received model’s weights are out.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Daily Podcast for Saturday, December twenty-sixth, twenty twenty-six—today, a coding agent passes the latest test but breaks an old requirement, and another picks a Steam game and plays it against a real person."
+    },
+    {
+      "speaker": "Theo",
+      "text": "It lost, which is fine. I’m more interested in what it did before it lost. And one match isn’t a reliability test."
+    },
+    {
+      "speaker": "Maya",
+      "text": "We’ll also look at a much more serious gap: a border death investigation where a federal camera had a clear view of the site, but that didn’t translate into a review of footage."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yuanhang Xiao and his coauthors built a benchmark for coding agents that make browser-based 3D games. And in their preprint, the two leading agent configurations switched places when the researchers asked one extra question: does the stuff we still want from earlier requests actually work?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. The game passed the test. The test didn't pass the game."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The researchers followed sixty-five games through five hundred twenty-nine user requests. And they didn't just rerun every test they'd ever written. For each saved build, they used the conversation so far to decide which behaviors to test and what the right result should be."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Say I ask for a double jump, then ask for a pause menu. If the menu works but the double jump breaks, that's a regression. If I specifically ask you to remove the double jump, a test demanding it is now the thing that's broken."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Same failed assertion, completely different verdict."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So how often did the latest request give them a false sense of victory?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "They checked fifteen hundred twenty-five builds with both earlier and final-turn tests. Fifty-three passed every final-turn test. Of those, twenty-five failed at least one earlier test."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Almost half of the apparent clean passes. Not half of all builds. That's a denominator I'd like to keep attached."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's why the ranking flip matters. Across twenty-five configurations, scoring the latest ask alone gave you a different winner than also checking what should've kept working. It doesn't tell you why either agent missed something, but it does tell you what the first score wasn't measuring."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, but are these agents just bad at carrying changes forward?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Not across the board. In a separate check of nineteen rule changes, seventy-two out of seventy-six runs met the new rule when it took effect. All seventy-two still met it at every later check through delivery."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. So keeping a new rule and preserving everything else are different skills."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And replaying a test on saved builds can tell you when it first starts failing. That's more useful than pointing at the final build and saying, well, somewhere in there we lost the jump."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My takeaway: start with one agent-built feature. On each change request, mark the existing acceptance checks as keep, revise, or retire. Before you ship, run the new check alongside the ones you kept or revised. That way, the agent can't quietly delete a feature, and your test suite can't quietly veto a product decision."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Ethan Mollick, the Wharton professor who studies how AI changes work and education, showed OpenAI’s SkyDive his Steam library and asked it to pick a game. It chose an arena auto battler with a low user count, played against a live opponent, and, according to Mollick, narrowly lost while narrating its strategy."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait, it picked the game and played it?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. The assignment wasn’t ‘play this game.’ It was ‘pick a game.’ The part that caught my ear is how far it got from that open-ended request. By the end, Mollick wasn’t just looking at a recommendation. He was watching a match and hearing the agent talk through its choices."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that’s fun. And ‘narrowly lost’ is a refreshingly specific brag. Usually by the time a demo gets to me, the loss has been promoted to a strategic learning event."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Mollick described the strategy as quite reasonable. He also said every part of that would have been impossible months ago. That’s a big claim, but I get why the combination made an impression. Picking something, actually playing it, and talking you through it feel different together than any one of them does on its own."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. But a game with few users isn’t necessarily a game the model knows nothing about. And a close loss doesn’t tell us how strong the opponent was, or whether SkyDive would look just as competent in a rematch. The post gives us one outcome, not a win rate."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I’m actually more curious about the narration than the score. When someone tells you what they’re trying to do while they play, you get something you can check against what happens on screen."
+    },
+    {
+      "speaker": "Theo",
+      "text": "If they tell you in time."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. ‘Here’s what I’m trying to do’ before a move is more revealing than a good story about the move afterward. Mollick’s short post doesn’t give us that level of detail. He found the commentary reasonable. That’s worth hearing, but it’s not the same as checking whether the stated plan matched the play."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’d start with rematches in the same game. Does it finish consistently? Does the score still look close against different opponents? And when an opponent does something that spoils the plan it just described, does it change what it does, or just change the commentary?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Then I’d switch games. Let it pick for some runs, like Mollick did, and give it the game in others. Otherwise you’re testing how well it plays and what it chooses to play at the same time, and it’s hard to tell which one explains the result."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And to test the ‘impossible months ago’ part, you’d need an older system facing the same task. The match is still interesting without that comparison. The question I’d most like a second match to answer is whether the narration can tell us what SkyDive’s about to do before we get to see it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Armando Ramírez learned how his son died in a phone call from the San Diego County Medical Examiner’s Office. An investigator walked him through the autopsy. His son, Edson, had crossed the U.S.–Mexico border on foot in September twenty twenty-two. Border Patrol agents found his body on the U.S. side. The cause of death was hyperthermia."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And that was where the investigation ended."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Armando told reporters, ‘I trusted them with my eyes closed.’ He says local authorities never mentioned the federal surveillance camera on a hilltop less than a mile away. It had a direct line of sight to the spot where his son died."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Wait—line of sight, not a recording."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. MIT Technology Review and Times of San Diego spent a year investigating border surveillance and deaths along the border. One question they could answer was where the towers might have been able to see. A different question was what local investigators actually looked at."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So how’d they check the first one?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "They started with tower records from the Electronic Frontier Foundation and checked satellite images to see when towers went up, moved, or came down. Then they compared that with records of where people’s remains were found, looking at distance and whether the terrain would have blocked the view."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I’m going to be a nuisance about the word ‘coverage.’ On a map it sounds like somebody saw something. Here it can mean there wasn’t a hill in the way."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Be a nuisance. That distinction matters here. For the second question, the reporters talked to local agencies and looked at autopsy reports. In Southern California, police agencies said they routinely review other surveillance video in death investigations. But in more than a hundred autopsy reports for migrants who died near a tower camera, not one showed a review of tower footage."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Not one?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Not in those reports. And nine Texas sheriff’s offices couldn’t point to a single death investigation in which they’d asked Border Patrol for footage, even though hundreds of deaths occurred near cameras in the counties they cover."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That doesn’t tell us what was on any of those cameras. One might not have been working, or might not have been monitoring that spot. And even if there was a recording, local investigators might not have known about it or been able to get it."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But if there was video, it could help identify someone whose body was never claimed, or show whether a crime occurred. For Armando, it might have told him something the autopsy couldn’t: what happened in the hours before his son died."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And we still don’t know whether there was anything to see. The question this reporting leaves is how often anyone even tried to find out."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, who created Datasette and co-created Django, posted a video showing how he builds and releases a Datasette plugin. The one he makes is called Datasette Sparklines. It turns a JSON array of numbers into a tiny chart right there on the page."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's handy."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah! If you're scanning a bunch of rows, it’s the difference between reading a list of numbers and seeing the shape at a glance. And he didn't stop at showing it on his machine. The plugin is on Pie P I, and you can try it in Datasette Lite."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, so what did it take to get from 'look, a little chart' to something other people could actually use?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "His process uses the Datasette plugin Cookiecutter template, GitHub Actions, and, in his words, 'a little bit of help from Claude Code.' I like that the template gets top billing. It gives him a starting point for a plugin that doesn't have to be reinvented just because this one draws charts."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A cookie cutter getting top billing in a tech demo. Finally, some recognition for kitchen infrastructure."
+    },
+    {
+      "speaker": "Maya",
+      "text": "You joke, but that's a useful distinction. The chart is the part that's specific to this plugin. How you start a plugin and how you get a release out are things you'll need to do again. The template handles the starting point, and GitHub Actions is part of the release process."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And I'd resist turning that list of tools into 'Claude shipped a plugin.' Willison describes it as help. The write-up doesn't say which bits Claude handled or how much time it saved."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Which is fine! It's a demo of a workflow, not a stopwatch experiment. What we can point to is a finished plugin that people can try. That's more interesting to me than a demo that ends as soon as the code looks convincing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Same. Though one shipped plugin doesn't tell you whether it's worth building your own template from scratch. If you're only doing something once, congratulations, you might have just given yourself a second project."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But if you're building a product with extensions, think about what happens when someone has an idea this small. They know exactly what they want to add. Do they also have to figure out how a plugin is laid out and how to publish one before anyone else can try it?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the bit I'd test. For your next small extension, have someone who hasn't shipped one before start from your template and take it all the way to a release. The first place they have to stop and ask the maintainer what to do is the next thing to fix."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Emily M. Bender has a warning about the debate over Pangram, an AI detector: what if the people trying to protect an institution end up turning on each other?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "And she's not saying she ran the detector and found it doesn't work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. Bender's a computational linguist at the University of Washington and a co-author of the stochastic parrots paper. On Bluesky, she pointed to Sonja Drimmer's essay, The Politics of AI Detection Software, and drew a sharp contrast: people can work together to preserve their institutions of knowledge, or they can pick up what she calls 'the handy weapon' and point it at each other."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Handy is doing a lot of work there."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. Imagine two people in the same department who both care about whether work is honestly represented. One brings a detector result to a conversation about something the other wrote. What was a shared concern a minute ago is now one person asking the other to defend their own words."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the person with the result gets to ask the first question. The other person has to figure out what would count as a convincing answer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the part I keep coming back to. In that hypothetical, nobody has to get formally punished for the relationship to change. You just have to wonder whether the next draft you share is going to start another conversation about whether you wrote it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oof."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But you'd still want some way to raise a genuine concern, wouldn't you?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Absolutely. I wouldn't want solidarity to mean nobody gets to ask an awkward question. I already ask enough of those to be a threat to office morale."
+    },
+    {
+      "speaker": "Maya",
+      "text": "We appreciate your service."
+    },
+    {
+      "speaker": "Theo",
+      "text": "But there's a difference between asking, 'Can you walk me through how you put this together?' and starting with, 'A detector says you didn't write this.' In the first conversation, I'm asking how you worked. In the second, I'm asking you to clear your name."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And Bender's post doesn't tell us how often either conversation happens. It doesn't give us Pangram's error rate or show what happens when an institution uses it. It's a short post endorsing an essay and picking out a risk she thinks matters."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is worth separating from the accuracy question. Even if you showed me a detector was more accurate than I'd expected, I'd still want to know what people feel entitled to do with the result."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I'd want to hear from the person on the receiving end. Did they know what they were being accused of? Could they explain their process? And could the person who brought the result be persuaded they'd read it wrong?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the test I'd keep staring at. Not just who gets to make the accusation, but what it takes for them to take it back."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Nathan Lambert is happy the weights for G L M five point four are out, even though he says the model was “sort of seen as a dud.” Lambert studies open models and what happens after their initial training, and he writes Interconnects. The thing he's excited about here is having another looped model to study."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is a very different endorsement from, “You should use this model.”"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And even “dud” needs an asterisk. He's describing how the model was received. He doesn't give a benchmark or say what disappointed people. It's a short post celebrating the release, not a review."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I would like an asterisk embroidered on every use of the word “dud.”"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That sounds like a very small pillow. So, what do we mean by looped? Broadly, it's the idea of sending an intermediate result back through part of the model instead of going through that part just once. Think of going over the same paragraph again, with whatever you picked up the first time."
+    },
+    {
+      "speaker": "Theo",
+      "text": "As someone who frequently rereads a paragraph and learns nothing, I feel qualified to point out that a second pass isn't automatically an improvement."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. And Lambert's post doesn't tell us what the passes in this model actually do. The reason to welcome the weights is that researchers can work with the model itself, rather than just look at the answers it gives them and guess what's going on inside."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's interesting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Say you can see what changes between passes. Does a later pass move the model toward a better answer? Does it mostly preserve what was already there? Or does it take something that was fine and make it worse? Those are questions you can ask even if you'd never pick this model to do your work."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And if you just compare it with some other model and it loses, you haven't shown that looping was the problem. They could differ in a bunch of ways. Even if it wins, same objection."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So what would you want to see?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd start by asking whether the extra passes help this model on the same tasks. But if the claim is that looping is a better way to spend computing power, you'd have to compare it with another way of spending about as much. Those aren't the same test."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Oh, that's a good distinction."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And the weights are a starting point for those tests. They aren't the test results, and they don't tell you why the model ended up with that reputation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's why I like Lambert's reaction. A disappointing model might still do something interesting on the way to a disappointing answer. And if you've only ever studied loops in models that impressed you, here's another example to check your assumptions against."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The question I want answered is pretty simple: when it goes around again, what gets better, what gets worse, and what just takes longer?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: the next release we see from OpenAI on sound generation. The newsletter headline flags the topic, but it doesn’t give us a release date or tell us what we’ll be able to try."
+    },
+    {
+      "speaker": "Theo",
+      "text": "When there’s something to listen to, I’d want to hear what happens when you ask for one small change. Can you change the room without changing the voice? That’s more interesting to me than a gorgeous clip somebody picked."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Saturday. Thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "headline": "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+    },
+    {
+      "headline": "See the data behind our investigation of deaths at the border",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+    },
+    {
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "source": "MIT Technology Review: AI",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+    },
+    {
+      "headline": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
+    {
+      "headline": "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+      "source": "Emily M. Bender on Bluesky",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5fd5rjfi22z"
+    },
+    {
+      "headline": "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod",
+      "source": "Nathan Lambert on Bluesky",
+      "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "The Agent Passed the Wrong Test",
+      "line": 3,
+      "links": [
+        {
+          "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41291"
+        }
+      ]
+    },
+    {
+      "title": "An Agent Picks Up Steam",
+      "line": 17,
+      "links": [
+        {
+          "headline": "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x"
+        }
+      ]
+    },
+    {
+      "title": "What the Cameras Didn’t Answer",
+      "line": 29,
+      "links": [
+        {
+          "headline": "See the data behind our investigation of deaths at the border",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+        },
+        {
+          "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "source": "MIT Technology Review: AI",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+        }
+      ]
+    },
+    {
+      "title": "A Small Plugin Ships",
+      "line": 43,
+      "links": [
+        {
+          "headline": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        }
+      ]
+    },
+    {
+      "title": "Who Gets to Accuse Whom?",
+      "line": 55,
+      "links": [
+        {
+          "headline": "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+          "source": "Emily M. Bender on Bluesky",
+          "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5fd5rjfi22z"
+        }
+      ]
+    },
+    {
+      "title": "A Dud Worth Studying",
+      "line": 71,
+      "links": [
+        {
+          "headline": "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod",
+          "source": "Nathan Lambert on Bluesky",
+          "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n5dq4tsfrc2b"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 87,
+      "links": []
+    }
+  ],
+  "word_count": 2911,
+  "date": "2026-12-26",
+  "writer": "openrouter:openai/gpt-6.2-sol"
+}
