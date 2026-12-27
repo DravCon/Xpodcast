@@ -85,14 +85,15 @@ def test_same_topic():
 
 # ---------------------------------------------------------------- fact-check step
 
-def test_fact_check_is_off_by_default_and_never_breaks_an_episode(cfg, monkeypatch):
+def test_fact_check_can_be_off_and_never_breaks_an_episode(cfg, monkeypatch):
     def boom(*a, **k):
         raise RuntimeError("no credit")
     monkeypatch.setattr(editor, "write_with_openrouter", boom)
     script = _script()
     digest = {"items": [Item("S", "t", "https://s/0", "", text="x").to_dict()]}
     before = copy.deepcopy(script)
-    assert not cfg["editor"]["enabled"] and editor.fact_check(cfg, digest, script) == before
+    cfg["editor"]["enabled"] = False
+    assert editor.fact_check(cfg, digest, script) == before
     cfg["editor"]["enabled"] = True
     assert editor.fact_check(cfg, digest, script) == before
 
@@ -125,7 +126,7 @@ def test_guard_allows_editorial_changes_only(cfg):
     new["episode"]["max_per_source"] = 2
     assert guard.config_problems("config.yaml", cfg, new) == []
     new["writer"]["openrouter_model"] = "pricey"
-    new["editor"]["enabled"] = True
+    new["editor"]["enabled"] = not cfg["editor"]["enabled"]
     new["episode"]["max_minutes"] = 40
     assert len(guard.config_problems("config.yaml", cfg, new)) == 3
     old = "Hi {host_a}, keep it short. " * 5

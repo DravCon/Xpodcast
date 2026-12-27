@@ -75,8 +75,8 @@ writer:
 
 editor:
   # Fact-check: an AI editor reads the script against its sources before it's recorded and corrects wrong lines.
-  # One extra paid OpenRouter call per episode, so it's off until you turn it on.
-  enabled: false
+  # One extra paid OpenRouter call per episode (Avinash turned it on, 27 Dec 2026). Set to false to stop paying for it.
+  enabled: true
   engine: "openrouter"
   model: "openai/gpt-6.1-sol"
 

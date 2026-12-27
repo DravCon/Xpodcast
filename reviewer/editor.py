@@ -1,7 +1,7 @@
 """Optional fact-check step: an AI editor reads the script against its sources BEFORE it is recorded.
 
-It scores each story and replaces lines that say something the sources don't. Off by default because it makes one
-extra paid call per episode; turn it on with `editor.enabled: true` in the show's config. If it fails for any
+It scores each story and replaces lines that say something the sources don't. It makes one extra paid
+call per episode; `editor.enabled` in the show's config turns it on or off. If it fails for any
 reason, the episode goes ahead with the script as written.
 """
 
