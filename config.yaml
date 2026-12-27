@@ -20,11 +20,15 @@ episode:
   lookback_hours: 72        # blogs and newsletters post weekly, so look back 3 days (covered stories are skipped)
   max_items: 20             # max stories handed to the script writer
   max_per_source: 3         # no single blog/newsletter takes more than 3 of those
-  max_chars_per_item: 3500  # article text kept per story
+  max_chars_per_item: 5000  # article text kept per story
+  min_chars_per_item: 400   # a story with less text than this (after reading the article) is left out; Bluesky posts are exempt
+  words_per_source_char: 0.25  # a story gets at most 120 words + this x its source text, so thin stories stay short
   skip_days_seen: 4         # don't re-cover a story discussed in the last N episodes
+  topic_memory_days: 6      # show the writer the topics of the last N episodes, so it doesn't repeat a subject
 
 # Titles to always skip (regex, case-insensitive): company newsletters and promo roundups.
-exclude_titles: ['\bnewsletter\b', '\bwebinar\b', '\bwe.re hiring\b']
+# The last one skips small package releases such as "datasette-sparklines 0.1".
+exclude_titles: ['\bnewsletter\b', '\bwebinar\b', '\bwe.re hiring\b', '^(?-i:[a-z][a-z0-9_.-]*) v?\d+(\.\d+)+\w*$']
 
 # Topics the writer should prioritise when choosing what to cover.
 interests:
@@ -59,6 +63,13 @@ writer:
   anthropic_model: "claude-opus-5-5"
   openrouter_model: "openai/gpt-6.2-sol"   # won the 2026-12-13 bake-off: sharpest writing, ~$0.12/episode
   openrouter_fallbacks: ["openai/gpt-6.1-sol"]   # tried by OpenRouter if the main model is down
+
+editor:
+  # Fact-check: an AI editor reads the script against its sources before it's recorded and corrects wrong lines.
+  # One extra paid OpenRouter call per episode, so it's off until you turn it on.
+  enabled: false
+  engine: "openrouter"
+  model: "openai/gpt-6.1-sol"
 
 tts:
   # kokoro -> free open-source voices, runs on the GitHub Actions CPU, no key needed
@@ -95,7 +106,7 @@ sources:
         who: "David Heinemeier Hansson, creator of Ruby on Rails and co-founder of 37signals (Basecamp, HEY); outspoken on software business and cloud costs." }
     - { name: "Paul Graham (essays, unofficial feed)", handle: "paulg", url: "http://www.aaronsw.com/2002/feeds/pgessays.rss",
         who: "Co-founder of Y Combinator; his essays on startups are widely read." }   # undated: new essays are spotted via episodes/undated_seen.json
-    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml", boost: 500,
+    - { name: "LangChain Blog",        handle: "LangChainAI",   url: "https://www.langchain.com/blog/rss.xml", boost: 200, max_items: 1,   # a vendor's own blog: at most one slot
         who: "The company behind LangChain and LangGraph, widely used frameworks for building LLM agents." }
     - { name: "Google DeepMind Blog",  handle: "DemisHassabis", url: "https://deepmind.google/blog/rss.xml", boost: 500,
         who: "Google's AI research lab, led by Demis Hassabis." }

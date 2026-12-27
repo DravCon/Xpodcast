@@ -10,6 +10,8 @@ from typing import Any
 from xpodcast.common import EPISODES_DIR, episodes_root, log, read_json, utcnow, write_json
 from xpodcast.fetch import check_feeds, fetch_article_text, fetch_feed, fetch_hackernews, normalize_url
 
+from xpodcast.style import recent_topics
+
 from .rank import pick_stories
 from .sources import (BSKY_FEED, TECHMEME_HOME, TECHMEME_RIVER, _get, fetch_bluesky, fetch_techmeme, parse_home,
                       parse_river)
@@ -93,7 +95,7 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
         "candidates": len(items),
         "stories_considered": considered,
         "items": [s.to_dict() for s in stories],
-        "recently_covered": seen_titles[:30],
+        "recently_covered": list(dict.fromkeys(recent_topics(root, day, ep.get("topic_memory_days", 3)) + seen_titles))[:45],
     }
     write_json(out_path, digest)
     log.info("digest: %d headlines -> %d stories -> %d picked -> %s", len(items), considered, len(stories), out_path)

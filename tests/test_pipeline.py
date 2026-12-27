@@ -185,8 +185,10 @@ def _fake_writer(seg_words: int, n_segments: int = 7):
 
 
 def _digest():
-    return {"items": [Item("Simon Willison", "A", "https://a", "2026-12-13T00:00:00+00:00", handle="simonw").to_dict(),
-                      Item("Hacker News", "B", "https://b", "2026-12-13T00:00:00+00:00", points=300).to_dict()]}
+    return {"items": [Item("Simon Willison", "A", "https://a", "2026-12-13T00:00:00+00:00", handle="simonw",
+                           text="Full article. " * 200).to_dict(),
+                      Item("Hacker News", "B", "https://b", "2026-12-13T00:00:00+00:00", points=300,
+                           text="Full article. " * 200).to_dict()]}
 
 
 def test_segmented_script_lands_in_range(cfg, monkeypatch):
