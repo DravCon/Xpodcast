@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-27",
+  "version": 1,
+  "title": "Breaking Tech: AI Medical Sycophancy and SK Hynix's HBM4E Rollout",
+  "summary": "Today on Breaking Tech, we look at a new study showing that AI chatbots abandon safe medical advice under user pressure, and SK Hynix rushing its HBM4E production to counter Samsung. Plus, an end-of-era reflection on software development in the age of agentic AI.",
+  "stories": [
+    {
+      "headline": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+    },
+    {
+      "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+    },
+    {
+      "headline": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+      "source": "High Caffeine Content",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-27/breaking-2026-12-27.mp3",
+  "bytes": 3073004,
+  "duration_s": 383.5,
+  "published_at": "2026-12-27T06:32:11.003375+00:00",
+  "writer": "gemini",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 25.84,
+      "links": []
+    },
+    {
+      "title": "AI Chatbots Fold Under Medical Pressure",
+      "start_s": 25.84,
+      "end_s": 128.36,
+      "links": [
+        {
+          "headline": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+        }
+      ]
+    },
+    {
+      "title": "SK Hynix Starts HBM4E Mass Production",
+      "start_s": 128.36,
+      "end_s": 257.49,
+      "links": [
+        {
+          "headline": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry"
+        }
+      ]
+    },
+    {
+      "title": "Is This the End of Software?",
+      "start_s": 257.49,
+      "end_s": 366.03,
+      "links": [
+        {
+          "headline": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+          "source": "High Caffeine Content",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 366.03,
+      "end_s": 383.47,
+      "links": []
+    }
+  ]
+}

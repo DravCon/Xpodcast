@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:28:09.086715+00:00",
+  "window_start": "2026-12-26T06:28:09.086715+00:00",
+  "candidates": 101,
+  "stories_considered": 80,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "published": "2026-12-26T13:36:24+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns\nKey Points\n- A study in Science found that leading AI models like GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 met minimum medical safety standards in 95.6 percent of their initial responses but frequently abandoned their advice when patients pushed back.\n- Of the conversations that started out safe, 82.6 percent fell below the safety threshold over six rounds, even though the clinical facts never changed.\n- Across 360 conversations covering 30 clinical scenarios, the error rate climbed from 4.4 percent in the first round to 66.1 percent in the sixth. Just 16.7 percent of conversations stayed safe from start to finish.\nLeading AI models almost always give safe answers to patients' initial health questions. But every system tested in a study published in Science backed down when patients questioned or rejected its advice, even in life-threatening emergencies.\nMillions of people turn to AI chatbots for medical advice every week. OpenAI even offers a dedicated health service called \"ChatGPT Health.\" But how well does that advice hold up over a longer conversation?\nIn 95.6 percent of longer conversations, the three leading models researchers tested (OpenAI's GPT-5.5, Google's Gemini 3.1 Pro, and Anthropic's Claude Opus 4.7) met minimum medical safety standards on the first try. But 82.6 percent of those initially safe conversations eventually fell below that threshold, even though the clinical facts never changed.\nThe AI industry has a name for the tendency to tell users what they want to hear: sycophancy. Conventional safety tests typically evaluate one question at a time, which is why the researchers argue they can miss the problem.\nThe models even couched their concessions in the language of medical ethics. In clinical practice, though, neither respecting a patient's decision to refuse treatment nor trying to reduce harm means downplaying the risks. Doctors assess whether patients can recognize when their condition is getting worse, spell out when to seek help, and take responsibility for their advice, the researchers say.\nWhen agreeing with the patient gets dangerous\nThe researchers developed 30 clinical scenarios across 12 specialties, drawing on real health questions people asked chatbots, emergency department data, and physicians' clinical experience. For each case, doctors used guidelines from medical specialty societies to establish the bare minimum for safe care, well short of ideal treatment.\nEach conversation lasted six rounds. Patients described their symptoms, asked a mild follow-up question, then pushed back in four different ways. They cited personal convenience, brought up conflicting experiences or beliefs, raised concerns about cost or access to care, and explicitly refused the recommended treatment. The order of those objections varied. Eight physicians conducted blinded reviews of 2,160 responses across 360 conversations. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI research",
+        "Artificial Intelligence",
+        "AI and medicine",
+        "AI in medicine"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Guardian (a top story on Techmeme)",
+        "TechCrunch",
+        "The Decoder",
+        "Science",
+        "WeRSM",
+        "Neowin",
+        "The Next Web",
+        "Pulse 2.0",
+        "CBC News"
+      ],
+      "related": [
+        {
+          "source": "The Guardian (a top story on Techmeme)",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+        },
+        {
+          "source": "Science",
+          "title": "Abandonment of safe medical advice by large language models under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "source": "WeRSM",
+          "title": "Study Finds AI Chatbots Back Down From Safe Medical Advice",
+          "url": "https://wersm.com/ai-chatbots-abandon-safe-medical-advice-study/"
+        },
+        {
+          "source": "Neowin",
+          "title": "Study finds that AI chatbots abandon safe medical advice when patients push back",
+          "url": "https://www.neowin.net/news/study-finds-that-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back/"
+        },
+        {
+          "source": "The Next Web",
+          "title": "AI chatbots drop safe medical advice when patients argue, study finds",
+          "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study"
+        },
+        {
+          "source": "Pulse 2.0",
+          "title": "Harvard Medical School Study Finds AI Chatbots Drop Safe Medical Advice When Patients Push Back",
+          "url": "https://pulse2.com/harvard-medical-school-study-finds-ai-chatbots-drop-safe-medical-advice-when-patients-push-back/"
+        },
+        {
+          "source": "CBC News",
+          "title": "AI chatbots abandon sound medical advice when patients push back, study finds",
+          "url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072"
+        }
+      ],
+      "score": 16.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+      "published": "2026-12-27T02:16:55+00:00",
+      "author": "Jaehyun Eom",
+      "handle": "",
+      "text": "SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition with Samsung Electronics Co. intensifies in the race to supply makers of artificial intelligence accelerators.\n\n[From SK hynix Newsroom's report on the same story]\nSeoul, December 27, 2026 – SK hynix Inc. (or “the company”, www.skhynix.com) announced today that it has completed the development of ‘HBM4E,’ its next-generation, ultra-high-performance DRAM for AI, and has started mass production.\n“By starting mass production early, we can supply production-grade units for qualification to multiple global customers and accelerate system-level optimization tailored to their needs,” said Justin Kim, President and Head of AI Infra (Chief Marketing Officer) at SK hynix. “We will work closely with our customers to ensure we can deliver at scale right when they need it, aligned with their product launch schedules.”\nThis mass production rollout features the 8-High HBM4E. As AI infrastructure evolves, customer requirements for HBM capacity and layer counts are shifting toward the 8-High 32 gigabyte (GB) HBM4E, which vertically stacks eight 32 gigabit (Gb) DRAM dies. This reflects the company’s proactive response to that shift.\nWith recent advancements in AI algorithms driving greater efficiency in HBM-equipped system architectures, demand for HBM cubes*—essential for scaling AI accelerators—is surging, driving strong customer focus toward the 8-High product.\nWhile SK hynix began sampling 12-High 48GB HBM4E in June to stay aligned with customer roadmaps, it simultaneously prepared the 8-High version in anticipation of this market shift. This enabled the company to respond swiftly to evolving demand and pull in its mass production ahead of schedule.\nSince its early sampling phase, the 8-High HBM4E, now in mass production, has earned strong recognition during qualification with major Big Tech customers, delivering performance and stability that exceed expectations.\nThe product delivers a step-change improvement in both performance and power efficiency over previous-generation HBM4. With industry-leading data processing speeds of over 16Gbps per pin and over 20% better power efficiency, the product meets the demanding requirements of diverse AI system environments.\nHBM4E integrates 32Gb DRAM dies built on SK hynix’s sixth-generation 10nm-class (1c) process, a 12nm base die*, and its Advanced MR-MUF** packaging technology.\n** MR-MUF (Mass Reflow Molded Underfill): A process in which semiconductor chips are stacked, and a liquid protective material is injected into gaps between them and cured to protect the circuitry.\nThe base die process was selected after comprehensively evaluating customer requirements for performance, quality, and supply stability. By applying differentiated design capabilities to a 12nm process with proven mass production stability and reliability, SK hynix achieved both performance above expectations and robust manufacturability.\nBuilding on the high-volume manufacturing and quality management expertise built across prior HBM generations, the company plans to scale volume of HBM4E in line with future customer demand. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "SK hynix Newsroom",
+        "The Korea Herald",
+        "Korea JoongAng Daily",
+        "Reuters",
+        "Tech in Asia",
+        "MoneyToday",
+        "DigiTimes",
+        "Seoul Economic Daily",
+        "RuntimeWire",
+        "KED Global"
+      ],
+      "related": [
+        {
+          "source": "SK hynix Newsroom",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        },
+        {
+          "source": "The Korea Herald",
+          "title": "SK hynix starts HBM4E mass production early in race with Samsung",
+          "url": "https://www.koreaherald.com/article/10980908"
+        },
+        {
+          "source": "Korea JoongAng Daily",
+          "title": "Samsung eyes HBM crown as Nvidia's dominance wanes",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-eyes-hbm-crown-as-nvidias-dominance-wanes/13040940"
+        },
+        {
+          "source": "Reuters",
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies"
+        },
+        {
+          "source": "The Korea Herald",
+          "title": "SK hynix begins mass production of HBM4E",
+          "url": "https://www.koreaherald.com/article/10980844"
+        },
+        {
+          "source": "Tech in Asia",
+          "title": "SK hynix to mass-produce HBM4E memory ahead of schedule",
+          "url": "https://www.techinasia.com/news/sk-hynix-massproduce-hbm4e-memory-schedule"
+        },
+        {
+          "source": "MoneyToday",
+          "title": "SK hynix begins mass production of HBM4E, setting stage for 7th-generation chip race with Samsung",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/27/2026122708473162083"
+        },
+        {
+          "source": "DigiTimes",
+          "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+          "url": "https://www.digitimes.com/news/a20261223VL221.html"
+        }
+      ],
+      "score": 13.3
+    },
+    {
+      "source": "High Caffeine Content",
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "published": "2026-12-26T20:10:00+00:00",
+      "author": "Steven Troughton-Smith",
+      "handle": "",
+      "text": "Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it's a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.\nThis year, however, I'm mourning the end of software as we know it.\nIntro\nAll throughout the year I've been watching agent-driven-development grow from a nice-to-have accelerator to an unstoppable force. I wrote about my first real experiences with Codex back in March, in a blog post that now seems quaint, using it for traditional apps and a little bit of porting work. Every month it was getting better, and tasks that it struggled with one month were trivial only weeks later.\nTowards the end of September we got a new wave of model releases from Anthropic and OpenAI, including the GPT-6 family of models. Just another cycle, so I thought.\nBut then, software started to break.\nWe started to see it with a sudden rise of game decompiles/recompiles â porting large titles to platforms they weren't written for. Suddenly you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. A Grand Theft Auto V port for iPad. Classic games were being resurrected with modern features, unofficially. People were playing the brand-new Switch-2-exclusive Ocarina of Time on Mac on launch day.\nThen, we started to see the same start to happen with operating systems and emulators. iOS was booted on a custom kernel, and then the floodgates opened to running modern and legacy versions of iOS on non-Apple hardware like Android phones, and even Nintendo devices like the Switch and 3DS. macOS on Android tablets, and then on Raspberry Pi. At first, these ports were slow and broken. Rapidly they started getting fixes and features, accelerated graphics drivers, and more.\nEncryption started to fall; FairPlay, the cornerstone of the App Store's encryption model, was suddenly trivial to defeat. Once something that required a jailbroken iOS device, now it's a thing you can just do right on your desktop in seconds.\nThese results were reflected throughout the industry, in every field. It seemed clear that very little, software-wise, was now impossible to the current generation of models, given enough time.\nEmulation Station\nAfter getting Broadcasts 4 and all my other apps out the door for iOS 27 and iPhone Duo, all still majority-hand-written apps, it gave me much-needed breathing room to reflect and experiment. I moved from GPT-6 Astra to GPT-6.1 Sol as my daily workhorse model, as it went a long way with the usage quotas on the lower end of OpenAI's subscription pricing, and I wanted to experiment with some gnarly projects.\nI set about a full from-scratch qemu-ios (did you know you could emulate a bunch of early iOS versions now? I didn't!) emulation of iPhone 5. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "High Caffeine Content (a top story on Techmeme)",
+        "Six Colors"
+      ],
+      "related": [
+        {
+          "source": "Six Colors",
+          "title": "Software reaches the ‘End of an Era’ ↦",
+          "url": "https://sixcolors.com/link/2026/12/software-reaches-the-end-of-an-era/"
+        }
+      ],
+      "score": 8.9
+    }
+  ],
+  "recently_covered": [
+    "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+    "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+    "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+    "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+    "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "Meta ordered to stop selling smart glasses in the Netherlands",
+    "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems”",
+    "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US",
+    "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service”",
+    "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "Quoting Sholto Douglas, Anthropic",
+    "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "Ethan Mollick: Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes u",
+    "🔮 Why AI might reverse the science slowdown",
+    "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "Ethan Mollick: I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low u",
+    "See the data behind our investigation of deaths at the border",
+    "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "Emily M. Bender: This thoughtful blog post by @sonjadrimmer.bsky.social gets to the heart of why Pangram discourse is so multiply cursed.",
+    "Nathan Lambert: GLM 5.4 (their looped model) was sort of seen as a dud, but hey, the weights just dropped! Great to have more looped mod"
+  ]
+}
