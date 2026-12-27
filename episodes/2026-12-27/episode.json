@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-27",
+  "version": 1,
+  "title": "Agent Cheating, Hybrid KV Sinks, and Recursive Self-Improvement",
+  "summary": "We dive into Goodfire's interpretability research on model cheating, new arXiv work on hybrid KV cache sinks, and the challenges of recursive self-improvement in agent harnesses.",
+  "stories": [
+    {
+      "headline": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/goodfire-2/"
+    },
+    {
+      "headline": "Quoting Sholto Douglas, Anthropic",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32186"
+    },
+    {
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+      "headline": "Ethan Mollick: Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes u",
+      "source": "Ethan Mollick on Bluesky",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226"
+    },
+    {
+      "headline": "🔮 Why AI might reverse the science slowdown",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-27/daily-brief-2026-12-27.mp3",
+  "bytes": 7697738,
+  "duration_s": 960.9,
+  "published_at": "2026-12-27T06:20:49.234114+00:00",
+  "writer": "gemini",
+  "tts": "kokoro",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 24.03,
+      "links": []
+    },
+    {
+      "title": "Do AI Models Know When They're Cheating?",
+      "start_s": 24.03,
+      "end_s": 144.82,
+      "links": [
+        {
+          "headline": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/goodfire-2/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic's Over-Compliant Opus 5.6",
+      "start_s": 144.82,
+      "end_s": 314.57,
+      "links": [
+        {
+          "headline": "Quoting Sholto Douglas, Anthropic",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ]
+    },
+    {
+      "title": "ReSink Fixes Hybrid LLM KV Caches",
+      "start_s": 314.57,
+      "end_s": 476.05,
+      "links": [
+        {
+          "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.32186"
+        }
+      ]
+    },
+    {
+      "title": "Can Agents Improve Their Own Harnesses?",
+      "start_s": 476.05,
+      "end_s": 601.95,
+      "links": [
+        {
+          "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41450"
+        }
+      ]
+    },
+    {
+      "title": "Ethan Mollick and Josh Gans on AI Papers",
+      "start_s": 601.95,
+      "end_s": 778.65,
+      "links": [
+        {
+          "headline": "Ethan Mollick: Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes u",
+          "source": "Ethan Mollick on Bluesky",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5kgr2xnt226"
+        }
+      ]
+    },
+    {
+      "title": "Azeem Azhar on AI Unjamming Science",
+      "start_s": 778.65,
+      "end_s": 940.87,
+      "links": [
+        {
+          "headline": "🔮 Why AI might reverse the science slowdown",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 940.87,
+      "end_s": 960.91,
+      "links": []
+    }
+  ]
+}
