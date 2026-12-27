@@ -23,8 +23,9 @@ log = logging.getLogger("xpodcast")
 logging.getLogger("phonemizer").setLevel(logging.ERROR)
 
 
-def gemini_generate(model: str, body: dict[str, Any], timeout: int = 300) -> dict[str, Any]:
-    """POST generateContent. If Google has retired `model`, retry once with the model its error suggests."""
+def gemini_generate(model: str, body: dict[str, Any], timeout: int = 300, attempts: int = 6) -> dict[str, Any]:
+    """POST generateContent. If Google has retired `model`, retry once with the model its error suggests.
+    Rate limits and outages are retried up to `attempts` times, waiting a little longer each time."""
     import re
 
     import requests
@@ -34,13 +35,13 @@ def gemini_generate(model: str, body: dict[str, Any], timeout: int = 300) -> dic
         raise RuntimeError("GEMINI_API_KEY is not set (get a free key at https://aistudio.google.com/apikey)")
     import time
 
-    for attempt in range(6):
+    for attempt in range(attempts):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         resp = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=timeout)
         if resp.status_code == 200:
             return resp.json()
-        if resp.status_code in (429, 500, 503) and attempt < 5:  # free-tier rate limit / transient
-            wait = 15 * (attempt + 1)
+        if resp.status_code in (429, 500, 503) and attempt < attempts - 1:  # free-tier rate limit / transient
+            wait = min(15 * (attempt + 1), 90)
             log.warning("Gemini %s for %s; retrying in %ss", resp.status_code, model, wait)
             time.sleep(wait)
             continue

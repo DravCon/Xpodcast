@@ -10,6 +10,7 @@ from typing import Any
 
 
 from .common import PROMPTS_DIR, ROOT, gemini_generate, log
+from .style import max_words_for, used_up_tics
 
 WORDS_PER_MINUTE = 148  # measured: Kokoro voices, including pauses
 SPEAKING_RATE = {"kokoro": 148, "gemini": 167}  # measured words per minute for each voice engine
@@ -86,7 +87,7 @@ PLAN_TASK = """
 TASK (part 1 of the episode): plan today's show.
 - "segments": the {seg_lo} to {seg_hi} stories to cover, most important first. Pick fewer if the material is thin: a weak story is worse than a shorter show. Each has "items" (the Item numbers it draws on), a short "headline" of 3-8 words that works as a chapter title (e.g. "Seagate sells out its hard drives"), an "angle": one sentence on what the hosts should dig into, and "product_takeaway": true for at most two segments where there's a genuinely useful lesson for someone who builds products, false for the rest.
 - "intro_lines": the opening, about {intro_words} words: welcome, the date, and a teaser of the top 2-3 segments.
-- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off. The thing to watch must be about something none of the segments cover (an upcoming date, decision or release), so it adds something new instead of retelling a story.
+- "outro_lines": the close, about {outro_words} words: one thing to watch, then a short sign-off. The thing to watch must be about something none of the segments cover (an upcoming date, decision or release), so it adds something new instead of retelling a story. It must come from the source material above: say who reported it, and never make up or assume an upcoming event. If nothing in the material fits, close on one open question from today's stories instead. Don't reuse a closing item listed as already covered.
 - "title": a short, specific episode title. "summary": 2-3 sentence show notes.
 """
 
@@ -100,7 +101,7 @@ Angle: {angle}
 
 Length: {words} words of dialogue (between {lo} and {hi}). Cover what happened and why it matters. {ending} Make it a lively back-and-forth: mostly short turns, at least two quick reaction lines, and one moment of humor or friendly disagreement.
 The previous line of the show was ({prev_speaker}): "{prev_text}"
-{introduced}{opening} Never use the phrase "speaking of", and don't build a wordplay bridge from the last line. Do not welcome listeners, recap other stories, or sign off. Return only "lines".
+{introduced}{overused}{opening} Never use the phrase "speaking of", and don't build a wordplay bridge from the last line. Do not welcome listeners, recap other stories, or sign off. Return only "lines".
 """
 
 
@@ -147,6 +148,13 @@ def build_system_prompt(config: dict[str, Any], day: date) -> str:
     )
 
 
+def _clip(text: str, limit: int | None) -> str:
+    return text if limit is None or len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + " […]"
+
+
+PLAN_CHARS = 1800  # text shown per story when planning; each segment then gets its stories' full text
+
+
 def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str:
     """Render the digest (or only the given 1-based item numbers) as plain text the model can read."""
     blocks = []
@@ -179,7 +187,7 @@ def build_material(digest: dict[str, Any], only: list[int] | None = None) -> str
         blocks.append(
             f"### Item {n}: {it['title']}\n"
             f"{' '.join(meta)}\nPublished: {it['published']}\nURL: {it['url']}\n\n"
-            f"{it.get('text') or '(no article text available — use the title only, do not guess details)'}"
+            f"{_clip(it.get('text') or '', None if only is not None else PLAN_CHARS) or '(no article text available — use the title only, do not guess details)'}"
         )
     text = "Today's source material:\n\n" + "\n\n---\n\n".join(blocks)
     if only is None and digest.get("recently_covered"):
@@ -372,7 +380,8 @@ def run_write(config: dict[str, Any], digest: dict[str, Any], day: date,
             raise
         log.warning("writer %s failed (%s); falling back to %s for today's episode", engine, exc, fallback)
         script = _write_once(config, digest, day, fallback, None)
-        script["writer_fallback_reason"] = str(exc)[:300]
+        # The repo is public: keep the reason, drop links and ids from the provider's message.
+        script["writer_fallback_reason"] = re.sub(r"https?://\S+", "[link]", str(exc))[:300]
         return script
 
 
@@ -443,6 +452,12 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
         need = max(150, remaining // (len(segments) - k + 1))
         ratio = (got_total / asked_total) if asked_total else 1.0
         ask = int(min(700, need / max(ratio, 0.4)))
+        chars = sum(len(digest["items"][i - 1].get("text") or "") for i in seg["items"])
+        per_char = config["episode"].get("words_per_source_char", 0)
+        if per_char and ask > max_words_for(chars, per_char):
+            ask = max_words_for(chars, per_char)
+            log.info("  segment %d: only %d characters of source text, so at most %d words", k, chars, ask)
+        overused = used_up_tics([ln["text"] for part in (intro, *seg_lines) for ln in part])
         user = build_material(digest, only=seg["items"]) + SEGMENT_TASK.format(
             num=k, total=len(segments), headline=seg["headline"], angle=seg["angle"],
             words=ask, lo=int(ask * 0.85), hi=int(ask * 1.15),
@@ -450,6 +465,8 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
             ending=ENDING_TAKEAWAY if seg.get("product_takeaway") else ENDING_OTHER,
             introduced=(f"Already introduced earlier in the show, so don't repeat who they are: "
                         f"{', '.join(introduced)}.\n" if introduced else ""),
+            overused=("These habits are used up for this episode, so don't use them again in any form: "
+                      f"{'; '.join(overused)}.\n" if overused else ""),
             opening=OPENING_LINKED if k in linked else OPENING_CLEAN,
         )
         lines = normalize_lines(call(user, segment_schema(host_names)).get("lines", []), host_names)

@@ -58,6 +58,12 @@ Each day's files are saved in `episodes/<date>/`:
 - `script.json`: the dialogue
 - `episode.json`: audio link and show notes
 
+## Quality reviews
+
+- **Daily (free, automatic).** After each episode, `python -m reviewer daily` scores it out of 100 and saves `review.json` beside it. It checks for the backup writer or voices, late or short episodes, stories stretched out of too little text, repeated subjects and worn-out phrases. If something serious went wrong (backup writer, backup voices, no episode) it opens a GitHub issue. The score doesn't judge accuracy or how good the conversation is.
+- **Fact-check before recording (paid, on).** Turn it off with `editor.enabled: false` in a show's config. An AI editor compares the script with its sources, corrects wrong lines and scores each story. One extra OpenRouter call per episode.
+- **Weekly.** A scheduled Claude task follows [`reviewer/WEEKLY.md`](reviewer/WEEKLY.md): it reads the week's scripts against their sources, rates both shows, and makes at most two changes to the prompts or settings. `python -m reviewer guard` stops it from touching code, hosts, AI models or anything that costs money. Reports and a change log are in [`reviews/`](reviews/).
+
 ## Switching the AI writer (OpenRouter)
 
 [OpenRouter](https://openrouter.ai) gives you one API key for hundreds of models, so you can swap the script writer without code changes.

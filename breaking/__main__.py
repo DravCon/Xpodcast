@@ -31,10 +31,12 @@ def cmd_fetch(cfg, day):
 
 
 def cmd_write(cfg, day):
+    from reviewer.editor import fact_check
     from xpodcast.write import run_write
 
     d = episode_dir(day, cfg)
-    script = run_write(cfg, read_json(d / "digest.json"), day)
+    digest = read_json(d / "digest.json")
+    script = fact_check(cfg, digest, run_write(cfg, digest, day))
     write_json(d / "script.json", script)
     return script
 

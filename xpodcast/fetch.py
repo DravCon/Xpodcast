@@ -14,6 +14,7 @@ import feedparser
 import requests
 
 from .common import EPISODES_DIR, Item, episodes_root, log, read_json, utcnow, write_json
+from .style import recent_topics
 
 USER_AGENT = "Mozilla/5.0 (compatible; xpodcast/0.1; personal podcast feed reader)"
 HN_SEARCH = "https://hn.algolia.com/api/v1/search"
@@ -345,11 +346,12 @@ def recently_used_urls(day: date, days: int, root=None) -> set[str]:
     return seen
 
 
-def select(items: list[Item], seen: set[str], max_items: int, max_per_source: int = 4) -> list[Item]:
+def select(items: list[Item], seen: set[str], max_items: int, max_per_source: int = 4,
+           caps: dict[str, int] | None = None) -> list[Item]:
     """De-duplicate and rank: people you follow first, then newsletters, papers and HN by weight.
 
     No single source (other than Hacker News) gets more than `max_per_source` slots,
-    so one prolific blog can't crowd everything else out.
+    so one prolific blog can't crowd everything else out. `caps` sets a lower limit for some sources.
     """
     merged: dict[str, Item] = {}
     for it in items:
@@ -374,13 +376,26 @@ def select(items: list[Item], seen: set[str], max_items: int, max_per_source: in
     chosen: list[Item] = []
     per_source: dict[str, int] = {}
     for it in sorted(merged.values(), key=score, reverse=True):
-        if it.source != "Hacker News" and per_source.get(it.source, 0) >= max_per_source:
+        if it.source != "Hacker News" and per_source.get(it.source, 0) >= (caps or {}).get(it.source, max_per_source):
             continue
         per_source[it.source] = per_source.get(it.source, 0) + 1
         chosen.append(it)
         if len(chosen) == max_items:
             break
     return chosen
+
+
+def fill_thin_articles(items: list[Item], max_chars: int, want: int = 800) -> None:
+    """Many feeds (LangChain, OpenAI, DeepMind...) carry only a one-line summary. Read the article itself,
+    so a story isn't stretched out of a single sentence. Posts and papers are complete as they are."""
+    need = [it for it in items if it.kind not in ("social", "paper") and len(it.text) < want]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        texts = list(pool.map(lambda it: fetch_article_text(it.url, max_chars), need))
+    got = 0
+    for it, text in zip(need, texts):
+        if len(text) > len(it.text):
+            it.text, got = text, got + 1
+    log.info("article text added for %d of %d short stories", got, len(need))
 
 
 def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
@@ -406,14 +421,23 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
 
     skip = [re.compile(p, re.I) for p in config.get("exclude_titles", [])]
     items = [it for it in items if not any(p.search(it.title) for p in skip)]
-    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3), root), ep.get("max_items", 20),
-                    ep.get("max_per_source", 4))
+    max_items = ep.get("max_items", 20)
+    caps = {s["name"]: int(s["max_items"]) for s in sources.get("rss", []) if "max_items" in s}
+    chosen = select(items, recently_used_urls(day, ep.get("skip_days_seen", 3), root), max_items + 10,
+                    ep.get("max_per_source", 4), caps)
+    fill_thin_articles(chosen, max_chars)
+    floor = ep.get("min_chars_per_item", 0)  # still only a headline or a blurb: nothing to talk about
+    thin = [it for it in chosen if it.kind != "social" and len(it.text) < floor]
+    for it in thin:
+        log.info("  dropped, only %d characters of text: %s (%s)", len(it.text), it.title, it.source)
+    chosen = [it for it in chosen if it not in thin][:max_items]
     digest = {
         "date": day.isoformat(),
         "generated_at": utcnow().isoformat(),
         "window_start": since.isoformat(),
         "candidates": len(items),
         "items": [it.to_dict() for it in chosen],
+        "recently_covered": recent_topics(root, day, ep.get("topic_memory_days", 6)),
     }
     write_json(out_path, digest)
     log.info("digest: %d candidates -> %d selected -> %s", len(items), len(chosen), out_path)

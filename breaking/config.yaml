@@ -30,7 +30,9 @@ episode:
   min_score: 6                # minimum coverage score to count as news. Roughly: one major outlet plus a
                               # Techmeme pick, or several outlets. Stories only on Hacker News don't qualify.
   max_chars_per_item: 3000
+  words_per_source_char: 0.25 # a story gets at most 120 words + this x its source text, so thin stories stay short
   skip_days_seen: 2           # don't repeat a story from the last 2 episodes (unless there's news)
+  topic_memory_days: 3        # show the writer the topics and closing items of the last 3 episodes
 
 # What the listener cares most about (shown to the writer).
 interests:
@@ -70,6 +72,13 @@ writer:
   anthropic_model: "claude-opus-5-5"
   openrouter_model: "openai/gpt-6.2-sol"
   openrouter_fallbacks: ["openai/gpt-6.1-sol"]
+
+editor:
+  # Fact-check: an AI editor reads the script against its sources before it's recorded and corrects wrong lines.
+  # One extra paid OpenRouter call per episode (Avinash turned it on, 27 Dec 2026). Set to false to stop paying for it.
+  enabled: true
+  engine: "openrouter"
+  model: "openai/gpt-6.1-sol"
 
 tts:
   engine: "gemini"          # paid Gemini voices; Kokoro is the automatic backup

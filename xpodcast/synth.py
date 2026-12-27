@@ -221,7 +221,7 @@ def synth_gemini(lines: list[dict], voices: dict[str, str], model: str, breaks: 
             body = {"contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech_config}}
         try:
-            resp = gemini_generate(model, body, timeout=600)
+            resp = gemini_generate(model, body, timeout=600, attempts=9)  # patience beats robot voices
         except RuntimeError as exc:
             if structured or "speech_metadata" not in str(exc):
                 raise

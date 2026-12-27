@@ -38,6 +38,7 @@ permissions:
   contents: write   # commit episodes/ and create releases for the MP3s
   pages: write      # publish feed.xml to GitHub Pages
   id-token: write
+  issues: write     # the daily review opens an issue when something serious went wrong
 
 concurrency:
   group: daily-episode
@@ -94,6 +95,14 @@ jobs:
           XPODCAST_WRITER_MODEL: ${{ inputs.writer_model || vars.XPODCAST_WRITER_MODEL }}
           XPODCAST_TTS: ${{ (inputs.tts && inputs.tts != 'default') && inputs.tts || vars.XPODCAST_TTS }}
         run: python -m xpodcast run --publish github ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
+
+      # Free checks, no AI calls. Never blocks the episode, which is already published.
+      - name: Review episode
+        if: always()
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m reviewer daily --show main --issue ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
 
       - name: Save episode notes to the repo
         if: always()
