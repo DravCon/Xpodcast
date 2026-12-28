@@ -32,11 +32,12 @@ def cmd_fetch(cfg, day):
 
 def cmd_write(cfg, day):
     from reviewer.editor import fact_check
+    from xpodcast.note import add_note
     from xpodcast.write import run_write
 
     d = episode_dir(day, cfg)
     digest = read_json(d / "digest.json")
-    script = fact_check(cfg, digest, run_write(cfg, digest, day))
+    script = add_note(cfg, fact_check(cfg, digest, run_write(cfg, digest, day)))
     write_json(d / "script.json", script)
     return script
 
@@ -44,10 +45,12 @@ def cmd_write(cfg, day):
 def cmd_synth(cfg, day, out_dir: Path):
     from xpodcast.synth import run_synth
 
-    script = read_json(episode_dir(day, cfg) / "script.json")
+    script_path = episode_dir(day, cfg) / "script.json"
+    script = read_json(script_path)
     out_dir.mkdir(parents=True, exist_ok=True)
     mp3 = out_dir / f"{cfg['show'].get('id', 'breaking')}-{day.isoformat()}.mp3"
     info = run_synth(cfg, script, mp3)
+    write_json(script_path, script)  # the spoken note changes if the backup voices stepped in
     write_json(out_dir / f"{cfg['show'].get('id', 'breaking')}-{day.isoformat()}.audio.json", info)
     return mp3, info
 

@@ -250,6 +250,7 @@ def write_with_anthropic(system: str, material: str, schema: dict, model: str) -
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 USAGE = {"prompt_tokens": 0, "completion_tokens": 0, "cost": 0.0}  # running totals for OpenRouter calls
+SERVED: list[str] = []  # models that really answered on OpenRouter (it may use a second choice without an error)
 
 
 def write_with_openrouter(system: str, material: str, schema: dict, model: str,
@@ -294,6 +295,7 @@ def write_with_openrouter(system: str, material: str, schema: dict, model: str,
             try:
                 out = parse_json(content)
                 log.debug("openrouter served by %s", data.get("model"))
+                SERVED.append(str(data.get("model") or model))
                 return out
             except ValueError as exc:
                 last = f"unparseable JSON from {data.get('model')}: {exc}; starts {content[:120]!r}"
@@ -390,6 +392,7 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
     """Plan the show, then write each story segment to a word budget so the episode lands in range."""
     host_names = [h["name"] for h in config["hosts"][:2]]
     wcfg = config.get("writer", {})
+    SERVED.clear()
 
     def call(user: str, schema: dict[str, Any]) -> dict[str, Any]:
         if engine == "gemini":
@@ -522,6 +525,8 @@ def _write_once(config: dict[str, Any], digest: dict[str, Any], day: date, engin
     script["date"] = day.isoformat()
     model_used = model_override or (wcfg.get("openrouter_model") if engine == "openrouter" else None)
     script["writer"] = engine + (f":{model_used}" if model_used else "")
+    if engine == "openrouter":
+        script["writer_models"] = sorted(set(SERVED))
     log.info("script: %d lines, %d words (~%.0f min), %d segments",
              len(script["lines"]), script["word_count"], script["word_count"] / wpm, len(segments))
     return script

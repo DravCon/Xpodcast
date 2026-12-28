@@ -14,6 +14,7 @@ import requests
 import soundfile as sf
 
 from .common import CACHE_DIR, gemini_generate, log
+from .note import update_voices
 
 SAMPLE_RATE = 24000
 KOKORO_RELEASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
@@ -318,6 +319,7 @@ def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) ->
         except Exception as exc:  # free-tier limits, retired model, etc. — never miss an episode
             log.warning("Gemini TTS failed (%s); falling back to Kokoro voices", exc)
             engine = "kokoro"
+            update_voices(config, script, engine)
             audio, starts = kokoro()
     else:
         raise ValueError(f"Unknown TTS engine: {engine}")
