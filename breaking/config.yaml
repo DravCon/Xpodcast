@@ -1,5 +1,5 @@
 # Breaking Tech — edit this file to change sources, hosts, voices and length.
-# (The main show, Kotwal's Daily Podcast, is configured in the repo's top-level config.yaml.)
+# (The main show, Kotwal's Tech Podcast, is configured in the repo's top-level config.yaml.)
 
 show:
   title: "Breaking Tech"

@@ -82,7 +82,7 @@ def run_fetch(config: dict[str, Any], day: date, out_path) -> dict[str, Any]:
     root = episodes_root(config)
     items = collect(config, since, root / "undated_seen.json")
     seen_urls, seen_titles = recently_covered(root, day, ep.get("skip_days_seen", 2))
-    # Don't repeat what the main show (Kotwal's Daily Podcast) covered this morning or yesterday.
+    # Don't repeat what the main show (Kotwal's Tech Podcast) covered this morning or yesterday.
     main_urls, main_titles = recently_covered(EPISODES_DIR, day, 1, start=0)
     seen_urls |= main_urls
     seen_titles += main_titles

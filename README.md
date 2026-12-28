@@ -1,4 +1,4 @@
-# Xpodcast: Kotwal's Daily Podcast
+# Xpodcast: Kotwal's Tech Podcast
 
 A free, private two-host podcast, out on Wednesdays and Saturdays, on what the most credible people in AI and tech are saying, building and arguing about. (The day's breaking news is the job of the second show, [Breaking Tech](breaking/README.md).)
 

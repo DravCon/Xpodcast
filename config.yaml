@@ -1,7 +1,7 @@
 # Xpodcast configuration — edit this file to change sources, hosts, voices and length.
 
 show:
-  title: "Kotwal's Daily Podcast"
+  title: "Kotwal's Tech Podcast"
   # Optional custom square artwork (PNG/JPG, ideally 3000x3000) committed to the repo.
   # Leave empty to use a generated cover.
   cover_image: "art/kotwals-cover.png"   # drawn in art/kotwals.html; render with python art/render.py

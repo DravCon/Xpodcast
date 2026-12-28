@@ -8,6 +8,12 @@ on:
       models:
         description: "Gemini TTS models, comma-separated"
         default: "gemini-2.5-pro-preview-tts,gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts"
+      word:
+        description: "Or: a name to hear in several spellings, e.g. Kotwal"
+        required: false
+      spellings:
+        description: "Spellings of that name to compare, comma-separated"
+        required: false
 
 permissions:
   contents: write
@@ -27,5 +33,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MODELS: ${{ inputs.models }}
+          WORD: ${{ inputs.word }}
+          SPELLINGS: ${{ inputs.spellings }}
         run: |
-          { echo "## Voice samples"; echo '```'; python -m xpodcast voice-samples --models "$MODELS" --publish github --out samples; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"
+          { echo "## Voice samples"; echo '```'; python -m xpodcast voice-samples --models "$MODELS" --word "$WORD" --spellings "$SPELLINGS" --publish github --out samples; echo '```'; } | tee -a "$GITHUB_STEP_SUMMARY"

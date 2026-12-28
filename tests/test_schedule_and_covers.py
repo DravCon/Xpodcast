@@ -65,7 +65,7 @@ def test_covers_are_valid_different_and_get_a_new_name(tmp_path):
 def test_name_is_respelled_only_for_the_voices():
     synth.set_pronunciations(load_config(MAIN))
     try:
-        assert synth.speakable("Welcome to Kotwal's Daily Podcast.") == "Welcome to Kohtwaal's Daily Podcast."
+        assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to Kohtwaal's Daily Podcast."
         assert synth.speakable("Kotwal’s show, Kotwalia") == "Kohtwaal’s show, Kotwalia"
     finally:
         synth.set_pronunciations({})
