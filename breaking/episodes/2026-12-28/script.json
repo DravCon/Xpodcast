@@ -1,0 +1,552 @@
+{
+  "title": "Breaking Tech: Cryptography Guards, Taiwan Chip Warnings, and AI Debt",
+  "summary": "Google DeepMind rolls out encryption safeguards for Gemini, Donald Trump warns against the new chip export bill, and Wall Street faces record AI debt insurance costs.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Monday, December 28, 2026. I'm Ava."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And I'm Leo. Today, Google DeepMind rolls out new safeguards to stop Gemini from helping break encryption."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Plus, Donald Trump warns congressional Republicans that a new chip export bill makes a Chinese attack on Taiwan inevitable."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Wall Street pays record prices to insure AI debt as credit default swap costs surge."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Let's get into what broke."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google DeepMind is locking down its models."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right, the company is rolling out new safeguards to stop Gemini from helping break widely used cryptography."
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to The Decoder, this covers the latest Carbon and Neon models, and an explicit policy prohibition is on the way."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, why now?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says common encryption methods aren't as secure as once thought against attackers using AI or quantum computers."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ah, the cryptanalysis arms race. Though let us be real, if an attacker wants to break crypto, a polite chatbot refusal is a pretty minor speed bump."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Maybe, but developers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That is the crucial carveout. You can still use it to help transition your stack to quantum-resistant cryptography."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google expects it to affect only a limited number of specific requests."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here is your product takeaway. If your team relies on LLMs for internal security tooling or crypto migrations, audit your prompt pipelines now to ensure defensive workflows do not accidentally trigger these new model blocks."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Turning to Washington, Axios reports that a message sent on behalf of President Trump warns congressional Republicans that the newly passed chip export control bill could make a Chinese attack on Taiwan inevitable."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, didn't he literally just say on Thursday that he would sign it?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "He did. But this holiday text message to lawmakers strikes a very different tone, claiming the legislation pushes the US and China from peace to a warlike setting in minutes."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a massive shift in a matter of days."
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to the message sent on his behalf, China's potential invasion went from something that would never happen while he is president to an inevitable outcome because of these controls."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ah, yes, because geopolitics always turns on a single legislative pivot."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Keep in mind, both the House and Senate passed these export controls unanimously, largely with advanced AI chips and Nvidia's hardware in the spotlight."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. And the stakes for the semiconductor supply chain are existential."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The bill becomes law unless Trump vetoes it before the end of the year, though The Information reports he might refuse to sign it rather than issue a formal veto."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So we are looking at a pocket veto or a silent standoff right as the deadline ticks down."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Over in Asia, hackers launched a wave of holiday cyberattacks targeting financial systems, including more than fifty Chinese payment firms."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right, according to Bloomberg and Caixin, these attacks happened on Christmas Eve."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The reports say hackers used artificial intelligence to break into settlement accounts, exploiting in-house systems to send unauthorized transfer orders to banks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, millions lost?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "At least one firm lost millions of yuan, which translates to hundreds of thousands of dollars, according to the Caixin reports."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That is an expensive holiday gift."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Industry sources told Caixin it is the first case of its kind on the Chinese mainland during this global surge of AI-assisted financial cyberattacks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I am always skeptical when every single breach gets branded as AI-powered."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Financial regulators did issue cautions on Friday urging institutions to bolster their defenses, and internal teams were bracing for follow-up attacks over the weekend."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, banks across the Asia-Pacific region were already on high alert and forcing cybersecurity staff to work through the holidays."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And it hits right as consumer trust in AI financial tools is under a microscope."
+    },
+    {
+      "speaker": "Leo",
+      "text": "True, but a data breach of settlement accounts is a whole different beast than whether someone trusts an AI agent to compare credit offers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "For security teams right now, the priority is patching those in-house transfer systems before Monday morning markets open."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Over in Europe, Mistral AI is dealing with a security breach."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Oh? What got hit?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to Bloomberg, an unidentified third party accessed some Vibe sandboxes created between November third and fourth."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Yikes."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The company told users that the incident potentially exposed source code, files, and session histories."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Session histories and source code are basically the crown jewels for a developer platform. That is a brutal window of exposure."
+    },
+    {
+      "speaker": "Ava",
+      "text": "It definitely rattles confidence in sandbox isolation, especially for an enterprise-focused lab like Mistral."
+    },
+    {
+      "speaker": "Leo",
+      "text": "True, but sandboxes are literally designed to be disposable. If containment held outside the sandbox environment, the blast radius might be contained."
+    },
+    {
+      "speaker": "Ava",
+      "text": "We will have to see if Mistral shares more details on how the attacker broke through in the first place."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Yeah, exactly. Right now we just know it happened in November, which means whoever did it has had weeks to poke around whatever they pulled."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Turning to the financial side of the AI boom, Wall Street is paying record prices to insure debt from major tech companies."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That is right. According to the Financial Times and Coinpaper, the cost of credit default swaps for firms like Oracle, Meta, and Nvidia hit record highs in December."
+    },
+    {
+      "speaker": "Ava",
+      "text": "What do those numbers actually look like?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Oracle's five-year default protection exceeded 420 basis points amid growing infrastructure financing concerns. Meanwhile, smaller infrastructure players like CoreWeave saw spreads previously exceeding 1,000 basis points."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Wait, a thousand basis points?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Yep. Protecting ten million dollars of CoreWeave debt costs over one point one million dollars annually. For Oracle, it is over three hundred fifty thousand dollars."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That is a steep insurance policy. Why are investors rushing to buy this protection right now?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "It reflects mounting anxiety over the sheer scale of the artificial intelligence investment cycle. Morgan Stanley reports that AI-related capital expenditure reached about one trillion dollars in 2026, backed by more than six hundred sixty billion dollars in financing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the bank expects debt issuance to hit nine hundred forty billion dollars in 2027."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. But we should also add a bit of nuance here. Elevated credit default swaps do not automatically mean a company is about to go under."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right, investors use them to hedge broader tech and AI infrastructure exposure, not just as a bet on a specific bankruptcy."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Spot on. Still, the fact that hedging costs are climbing this fast shows that the market is getting nervous about how all this heavy infrastructure spending is being financed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Especially with capital expenditures projected to blow past one point six trillion dollars next year."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That is the real number to watch. If capex keeps scaling at that rate while default protection costs keep ticking up, credit markets are going to demand even higher premiums to back the next wave of data centers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic and OpenAI models have reached one hundred percent on the ARC-AGI-3 puzzle benchmark, according to the New York Times."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A hundred percent? That scale moved fast since March."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. When the ARC Prize Foundation introduced the puzzle tests designed by AI researcher François Chollet, the best score was below one percent."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And now they hit the ceiling."
+    },
+    {
+      "speaker": "Ava",
+      "text": "WinBuzzer reports that Anthropic’s Claude Opus five point six and OpenAI’s GPT six point three Astra hit that mark using software that preserves their reasoning between moves."
+    },
+    {
+      "speaker": "Leo",
+      "text": "State persistence is everything here. Once you let them carry their internal monologue across moves instead of dropping it, puzzle-solving shifts from random guessing to actual strategy."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The New York Times notes that to score one hundred percent, a system had to finish every level of all fifty-five games and match human efficiency in move counts."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Which is the brutal part. A model can brute-force a win if you give it infinite turns, but doing it efficiently means it actually understands the mechanics."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Even with standard software that leaves models to write their own reminders, Opus led at eighty-six point six percent, outperforming Astra at eighty-three percent."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Anthropic taking the efficiency crown is starting to feel like a recurring theme."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Independent research group Epoch AI calls the test flawed because models are told to win while also being rewarded for fewer moves."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Of course Epoch finds a flaw. Benchmarks get saturated and the goalposts start wobbling the second AI actually passes them."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The New York Times also compared models against a human writer who solved all twenty-five public puzzles, and reported that the models outperformed the writer on every single one."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Pour one out for human puzzle writers. We had a good run."
+    },
+    {
+      "speaker": "Ava",
+      "text": "François Chollet expected AI to beat the test eventually, but according to the Times, the breakthrough came sooner than he thought."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For anyone building products with multi-step agents, stop treating every API call as a blank slate. If your architecture doesn't preserve intermediate reasoning and state between steps, your agents are going to choke the moment they hit a novel puzzle."
+    },
+    {
+      "speaker": "Ava",
+      "text": "New Mexico Attorney General Raul Torrez is quickly becoming the most feared figure in Big Tech."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Twenty-six billion dollars in judgments against Meta in a single year will do that."
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to the Wall Street Journal and the Seoul Economic Daily, Torrez secured about twenty-six billion dollars total from Meta across multiple cases."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ouch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That includes a child-safety case ordering nearly nine hundred forty-two million dollars in damages and a mental health fund, plus a twenty-five billion dollar penalty in October over privacy and content moderation."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And he didn't just sit back and wait for paperwork. His office ran undercover investigations using decoy accounts."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. They set up profiles posing as minors, and Torrez recalled being shocked at how fast sexual predators responded to the accounts."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Meta argued those disguised accounts raised ethical problems, but Torrez countered that it simply exposed how effectively the platform connects children with predators."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Now he is expanding his targets. Torrez is pursuing a lawsuit against Snap and recently joined four bipartisan state attorneys general in suing major artificial intelligence developers."
+    },
+    {
+      "speaker": "Leo",
+      "text": "He even compared the AI race to nuclear weapons and asked supporters who voted to hand tech executives such enormous power."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Torrez told the Journal that tech companies do whatever it takes to grow, and when problems arise, they try to paper them over with money later."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, twenty-six billion is a lot of paper. Let's see if other state attorneys general copy his playbook for AI developers next year."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Kawasaki Heavy Industries says humanoids are almost meaningless for mass production."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ouch. Tell that to the venture capitalists funding five different humanoid startups every week."
+    },
+    {
+      "speaker": "Ava",
+      "text": "According to the Financial Times, the company's chief argues that general-purpose humanoid robots simply cannot beat specialized hardware on the factory floor."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Finally, someone in robotics is saying the quiet part out loud. Why build a two-legged robot to turn a valve when a fixed arm does it faster and cheaper?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. He claims specialized machines will keep winning the assembly line."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I mean, he runs a robotics company, so he has a vested interest in traditional industrial arms. But he is not wrong about manufacturing physics."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So let us see if humanoid hype survives actual factory reality next year."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That is all for today. What should our listener watch tomorrow?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Keep an eye on whether the chip export bill becomes law before the end of the year, as it will take effect unless the president vetoes it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Thanks for listening. We'll be back tomorrow with more breaking tech."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+    },
+    {
+      "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "headline": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+    },
+    {
+      "headline": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    },
+    {
+      "headline": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "headline": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "source": "New York Times",
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share"
+    },
+    {
+      "headline": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T"
+    },
+    {
+      "headline": "Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Google restricts Gemini from breaking encryption",
+      "line": 5,
+      "links": [
+        {
+          "headline": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+        }
+      ]
+    },
+    {
+      "title": "Trump warns GOP on chip export bill",
+      "line": 15,
+      "links": [
+        {
+          "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        }
+      ]
+    },
+    {
+      "title": "AI-powered cyber attacks hit Asian firms",
+      "line": 25,
+      "links": [
+        {
+          "headline": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+        }
+      ]
+    },
+    {
+      "title": "Mistral hit by Vibe sandbox breach",
+      "line": 38,
+      "links": [
+        {
+          "headline": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+        }
+      ]
+    },
+    {
+      "title": "Record costs for AI debt insurance",
+      "line": 48,
+      "links": [
+        {
+          "headline": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        }
+      ]
+    },
+    {
+      "title": "AI models ace ARC-AGI-3 puzzle benchmark",
+      "line": 62,
+      "links": [
+        {
+          "headline": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+          "source": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share"
+        }
+      ]
+    },
+    {
+      "title": "New Mexico AG targets Big Tech",
+      "line": 78,
+      "links": [
+        {
+          "headline": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T"
+        }
+      ]
+    },
+    {
+      "title": "Kawasaki CEO calls humanoids meaningless",
+      "line": 90,
+      "links": [
+        {
+          "headline": "Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 97,
+      "links": []
+    }
+  ],
+  "word_count": 1905,
+  "date": "2026-12-28",
+  "writer": "gemini",
+  "writer_fallback_reason": "OpenRouter refused the request (HTTP 403: {\"message\": \"Key limit exceeded (total limit). Manage it using [link] $5.02 of $5.00 used; does not reset. Limit: Per-API key limit.\", \"code\": 403, \"metadata\": {\"limit_source\": \"openrouter_key_limit\", \"remedy_hint\": \"Raise or remove this API key's usage limi"
+}

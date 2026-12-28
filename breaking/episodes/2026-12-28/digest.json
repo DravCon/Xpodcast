@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:56:20.666407+00:00",
+  "window_start": "2026-12-27T00:56:20.666407+00:00",
+  "candidates": 101,
+  "stories_considered": 81,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "published": "2026-12-27T18:35:03+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption\nGoogle Deepmind is restricting the use of Gemini to break encryption. The company has begun rolling out safeguards for its latest models, Carbon and Neon, and plans to update its usage policy accordingly.\nSome common encryption methods are \"not as secure as previously thought\" against attackers using AI or quantum computers, according to Google Deepmind. The risk is rising particularly quickly as attackers bring AI to cryptanalysis, the practice of trying to break encryption, the company says. The safeguards are designed to prevent people from using Gemini to break widely used cryptographic schemes or undermine the mathematical assumptions those schemes rely on.\nDevelopers and researchers can still use Gemini for defensive security work, teaching, and mathematical proofs, as well as to help with the transition to quantum-resistant cryptography, Google DeepMind says. The company expects the safeguards to affect only \"a limited number of very specific requests,\" though it acknowledges that Gemini may \"occasionally\" turn down legitimate ones.\nUS agencies including the NSA and CISA have already urged a faster transition to quantum-resistant encryption, likely prompted in part by findings from Anthropic and OpenAI. Back in December, the two companies issued a joint statement announcing stricter safeguards for cryptanalysis.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "cryptanalysis",
+        "cryptography",
+        "Google"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Google DeepMind (a top story on Techmeme)",
+        "TechCrunch",
+        "The Decoder",
+        "9to5Google",
+        "Google DeepMind",
+        "Gizmodo",
+        "The Information",
+        "SiliconANGLE",
+        "Coinpaper",
+        "Business Insider",
+        "Neowin",
+        "iClarified",
+        "TestingCatalog AI News",
+        "Blockchain.News",
+        "RuntimeWire",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Google DeepMind (a top story on Techmeme)",
+          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Google Says It's Adding Safeguards to Gemini Aimed at Preventing a Cryptography Apocalypse",
+          "url": "https://gizmodo.com/google-says-its-adding-safeguards-to-gemini-aimed-at-preventing-a-cryptography-apocalypse-2000856815"
+        },
+        {
+          "source": "The Information",
+          "title": "Google Bars Gemini From Helping Break Encryption",
+          "url": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+          "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "source": "Coinpaper",
+          "title": "Google Restricts Gemini's Ability to Break Encryption as AI Security Risks Grow",
+          "url": "https://coinpaper.com/41461/google-restricts-gemini-s-ability-to-break-encryption-as-ai-security-risks-grow"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+          "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12"
+        },
+        {
+          "source": "Neowin",
+          "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+          "url": "https://www.neowin.net/news/google-rolls-out-new-gemini-safeguards-to-prevent-ai-from-breaking-encryption/"
+        }
+      ],
+      "score": 20.3
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00",
+      "author": "Anthony Ha",
+      "handle": "",
+      "text": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios.\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "Donald Trump"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "TechCrunch",
+        "Tom's Hardware",
+        "The Hill",
+        "Wall Street Journal",
+        "The Information",
+        "The Daily Caller",
+        "RedState",
+        "Raw Story",
+        "The Parnas Perspective",
+        "Mediaite",
+        "NewsMax.com",
+        "Seeking Alpha",
+        "Taipei Times",
+        "ZeroHedge News",
+        "Benzinga",
+        "CNBC",
+        "NBC News",
+        "SiliconANGLE",
+        "Al Jazeera",
+        "JusttheNews.com",
+        "USA Today",
+        "Associated Press",
+        "Forbes",
+        "Yahoo Finance",
+        "New York Post",
+        "Axios",
+        "Fox Business",
+        "Reuters",
+        "The Washington Sun",
+        "MS NOW"
+      ],
+      "related": [
+        {
+          "source": "Axios (a top story on Techmeme)",
+          "title": "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan “inevitable”, days after he said he'd sign it",
+          "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+        },
+        {
+          "source": "The Hill",
+          "title": "Trump says he will not sign chip export bill because it's ‘not necessary’",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+          "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?st=BFaCM1&reflink=desktopwebshare_permalink"
+        },
+        {
+          "source": "The Information",
+          "title": "Trump Won't Veto Chip Export Bill but Refuses to Sign It",
+          "url": "https://www.theinformation.com/briefings/white-house-warns-chip-bill-makes-chinese-attack-taiwan-inevitable"
+        },
+        {
+          "source": "The Daily Caller",
+          "title": "Trump Flips On ‘Hostile And Insulting Legislation’ Congress Unanimously Passed To Combat Chip Smuggling By China",
+          "url": "https://dailycaller.com/2026/12/27/donald-trump-flips-signing-congress-export-controls-modernization-act-2026-china-smuggling-chips"
+        },
+        {
+          "source": "RedState",
+          "title": "Trump Changes Course, Has a Rather Ominous Warning for Republicans Over China Chip Bill",
+          "url": "https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952"
+        },
+        {
+          "source": "Raw Story",
+          "title": "‘Absolutely appalling’: Shock as Trump blurts out belligerent ‘nonsense’ on China threats",
+          "url": "https://www.rawstory.com/trump-china-2678865816/"
+        }
+      ],
+      "score": 18.0
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+      "published": "2026-12-27T02:53:41+00:00",
+      "author": "Bloomberg News",
+      "handle": "",
+      "text": "From China’s payment systems to Japanese government data, hackers attacked new targets over the holiday weekend across Asia even as regulators and companies stepped up vigilance during the festive period.\n\n[From PYMNTS.com's report on the same story]\nHackers have reportedly used artificial intelligence to break into settlement accounts at 50-plus Chinese payment companies.\n\t\nOne of these firms lost millions of yuan (or hundreds of thousands of dollars), according to reports that originated with Chinese news outlet Caixin on Saturday (Dec. 26) and cited by multiple other publications, Reuters included.\nThese attacks happened Thursday (Dec. 24), industry sources told Caixin, with attackers exploiting the companies’ in-house systems to send transfer orders to banks.\nThe report said this is the first case of its kind on the Chinese mainland since a worldwide surge in AI-assisted cyberattacks on the financial world. A payment industry source told Caixin an internal team was anticipating another attack during the weekend. Financial regulators cautioned institutions Friday (Dec. 25) to bolster their defenses against growing cyber threats, the report said, citing an additional industry source.\nThe news follows reports from last week that banks across Asia were readying themselves for a wave of holiday season cyberattacks. A report by Bloomberg News surveyed banks and regulators across the Asia-Pacific region and found that some lenders are requiring their cybersecurity staff to work through the holidays, boosting resources to address the growing threat and calling on customers to be careful as they shop for gifts.\nThe measures come after a series of cyberattacks and digital outages across the Asia-Pacific region, according to the Bloomberg report.\nAgainst this backdrop of AI-driven cyberattacks, banks have a “commercial interest in understanding how consumers regard the technology,” PYMNTS wrote last week. This is especially true as artificial intelligence becomes more visible in customers’ interactions with their financial services providers.\nThe PYMNTS Intelligence report “Giving AI Credit: How Far Consumers Will Let Agents Go” found in October that 63% of consumers would permit AI to compare credit offers, while 49% would allow it to complete and send in an application subject to their approval.\nOf the consumers willing to trust at least one provider of an AI credit assistant, 68% chose their primary bank, versus 31% who picked AI platforms. And 42% of respondents would trust none of the providers listed in the study.\n“The research establishes that consumers differentiate among applications of AI and the companies providing them,” PYMNTS wrote. “For banking executives, the findings suggest that the commercial acceptance of AI services warrants examination at the level of individual products and functions.”\nFor all daily PYMNTS AI coverage, subscribe to At The Prompt.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "TechCrunch",
+        "Bloomberg",
+        "Reuters",
+        "PYMNTS.com",
+        "SiliconANGLE",
+        "Semafor",
+        "South China Morning Post",
+        "Security Affairs",
+        "The Economic Times",
+        "Livemint",
+        "Hindustan Times"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Hackers Employ AI to Breach 50 Chinese Payments Firms",
+          "url": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+          "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/"
+        },
+        {
+          "source": "Semafor",
+          "title": "Cyberattack wave hits China, Japan",
+          "url": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        },
+        {
+          "source": "Security Affairs",
+          "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+          "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Multiple banks report cyberattack incidents in December 2026: Know your rights and what you can do in emergency cases",
+          "url": "https://economictimes.indiatimes.com/wealth/invest/multiple-banks-report-cyberattack-incidents-in-december-2026-know-your-rights-and-what-you-can-do-in-emergency-cases/articleshow/137054274.cms"
+        }
+      ],
+      "score": 17.1
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "published": "2026-12-27T23:05:00+00:00",
+      "author": "Albertina Torsoli",
+      "handle": "",
+      "text": "Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported.\n\n[From Al Jazeera's report on the same story]\nIran threatens US AI infrastructure if war resumes. What is at stake?\nIran’s spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.\nIran’s Islamic Revolutionary Guard Corps (IRGC) has warned US officials that renewed military action in the new year could trigger retaliation against the country’s artificial intelligence (AI) infrastructure.\nIn an address directed at the US public on Friday, the IRGC’s spokesman, Hossein Mohebbi, warned that air strikes on the country could have disastrous consequences for the US’s AI investments in the region. Although Mohebbi did not specify which assets Tehran had its sights set on, he guaranteed that it would turn them “into ashes”.\nIran’s latest cyber threat arrives as Washington has declared its interest in establishing itself as a leader in the field, with US President Donald Trump announcing the “Super Intelligence” task force, the American president’s preferred term for AI, in October that would guarantee US dominance and protect US innovation.\nWhat AI assets does the US have in the region?\nIn March, Iran’s Tasnim news agency said the IRGC had published a list of Iran’s “new targets,” which included cloud infrastructure in the region belonging to Google, Microsoft, and Oracle in Israel, as well as similar centres in the Gulf states.\nLater that same month, Iran listed additional US firms in a Telegram statement, including Google, Meta, and Apple, as well as the Emirati AI company G42, a primary regional partner for US AI hardware, cloud, and model deployments.\nThe United Arab Emirates (UAE) has strengthened its relationship with the US through key technological projects that offer US-based AI companies the necessary space, or “campuses”, to build out data centres. The move has placed AI among the UAE’s core national strategies, with heavy investment in US technology firms.\nOne of the flagship projects is a collaboration with G42, an artificial intelligence and cloud holding company. G42 will oversee the construction of Stargate UAE, a planned one-gigawatt computer cluster in Abu Dhabi, with the likes of OpenAI and Nvidia.\nSaudi Arabia has also followed a similar model to the UAE. The country is building its own AI model, Humain, which launched in May 2025 and was backed by the Public Investment Fund and Saudi Aramco, the state-owned oil company. Saudi Arabia has proposed a six-gigawatt Humain al-Saad “campus” in Riyadh.\nMicrosoft has committed heavily to the region as well, announcing in November 2025 that its total UAE investment would reach $15bn by the end of 2029, according to the Reuters news agency. This September, it announced via a blog post that it would invest more than $10bn in Kuwait, Qatar, Saudi Arabia, and the UAE through 2030, with a new, albeit vague, focus on “digital resilience”.\nAmazon Web Services (AWS) also agreed to cooperate with Humain, providing up to 50 megawatts of capacity for Saudi Arabia’s first AI zone by 2028. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Bloomberg",
+        "Reuters",
+        "Al Jazeera",
+        "El País",
+        "Business Wire",
+        "CoinDesk",
+        "The Block",
+        "crypto.news",
+        "CryptoNinjas",
+        "The Information",
+        "Crypto Adventure",
+        "Bitcoin Insider",
+        "PYMNTS.com",
+        "The Financial News Network",
+        "Inside Bitcoins",
+        "Cointelegraph",
+        "Tom's Hardware",
+        "TechCrunch",
+        "Seoul Economic Daily",
+        "Digital Trends",
+        "Tom's Guide",
+        "Türkiye Today",
+        "Bitcoin News",
+        "Gizmodo",
+        "International Business Times",
+        "NewsMax.com",
+        "CoinGape",
+        "The Crypto Basic"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "France's Mistral says security incident hit sandboxes",
+          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
+        },
+        {
+          "source": "El País",
+          "title": "Jared Kushner's shady business dealings: From Gulf funds to the defense industry",
+          "url": "https://english.elpais.com/usa/2026-12-26/jared-kushners-shady-business-dealings-from-gulf-funds-to-the-defense-industry.html"
+        },
+        {
+          "source": "Business Wire",
+          "title": "Variational and Circle Announce Strategic Partnership to Bring Derivatives Trading to Arc",
+          "url": "https://www.businesswire.com/news/home/20261222982162/en/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+          "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal"
+        },
+        {
+          "source": "The Block",
+          "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+          "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+        },
+        {
+          "source": "crypto.news",
+          "title": "Crypto VC funding: Circle backs Variational with $100M, VPERP raises $15M",
+          "url": "https://crypto.news/crypto-vc-funding-variational-vperp-118m/"
+        },
+        {
+          "source": "CryptoNinjas",
+          "title": "Circle Invests In Variational to Turn Arc Into a Global Derivatives Trading Hub",
+          "url": "https://www.cryptoninjas.net/news/circle-invests-in-variational-to-turn-arc-into-a-global-derivatives-trading-hub/"
+        }
+      ],
+      "score": 14.0
+    },
+    {
+      "source": "Financial Times",
+      "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "published": "2026-12-27T20:15:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks\n\n[From Coinpaper's report on the same story]\nKey takeaways\n- Credit default swap costs for major AI companies reached record levels in recent weeks.\n- Oracle's five-year default protection exceeded 420 basis points amid infrastructure financing concerns.\n- Morgan Stanley expects AI-related debt issuance to reach $940 billion in 2027.\nWall Street is becoming increasingly concerned about the financial risks associated with the artificial intelligence investment boom. The cost of protecting corporate debt against default has reached record levels for several major technology companies, including Nvidia and Oracle.\nAccording to credit market data reported by the Financial Times, Oracle's five-year credit default swap (CDS) spread exceeded 420 basis points in December, while protection costs for Nvidia also reached new highs in recent weeks.\nWhy Investors Are Paying More to Insure AI Debt\nCredit default swaps allow investors to obtain financial protection against specified credit events, including corporate defaults. Rising CDS spreads generally reflect increasing demand for protection, deteriorating credit sentiment or both.\nAt 420 basis points, the annualized spread-equivalent cost of protecting $10 million of Oracle debt reaches $420,000. The increase follows a prolonged period of rising financing costs for the cloud infrastructure provider.\nFinancially weaker AI infrastructure companies face even greater pressure, with CoreWeave's CDS spreads previously exceeding 1,000 basis points.\n| Company | Spread | Annual cost | \n|---|---|---|\n| CoreWeave | 11.59% | $1,159,200 | \n| Oracle | 3.55% | $355,100 | \n| Broadcom | 1.64% | $164,200 | \n| Nvidia | 1.30% | $130,300 | \n| AMD | 1.29% | $128,600 | \nExplore historical CDS spreads and independent transaction comparisons\n| Company | Dec. 18 | Dec. 21 | Dec. 23 | Change* | \n|---|---|---|---|---|\n| CoreWeave | 1,169.2 | 1,147.4 | 1,159.2 | −10.0 | \n| Oracle | 349.0 | 348.1 | 355.1 | +6.1 | \n| Broadcom | 164.4 | 165.2 | 164.2 | −0.2 | \n| Nvidia | 128.7 | 127.1 | 130.3 | +1.6 | \n| AMD | 129.1 | 127.4 | 128.6 | −0.5 | \n| Company | Bloomberg | Trade median | Trades | \n|---|---|---|---|\n| Oracle | 348.1 | 345 | 2 | \n| Broadcom | 165.2 | 165 | 2 | \n| Nvidia | 127.1 | 126 | 1 | \nHowever, elevated CDS spreads do not necessarily indicate an imminent default. Investors can also use these instruments to hedge broader exposure to technology companies and AI infrastructure investments.\nAI Debt Issuance Could Reach $940 Billion in 2027\nAccording to Morgan Stanley, AI-related capital expenditure reached approximately $1 trillion in 2026, supported by more than $660 billion in financing across public and private credit markets.\nThe investment bank expects capital expenditure to exceed $1.6 trillion in 2027, while debt issuance could reach $940 billion. This represents a substantial expansion despite earlier signs of financing stress in the AI credit market.\nOracle's latest quarterly results illustrate the financial challenge. […]",
+      "points": 169,
+      "comments_url": "https://news.ycombinator.com/item?id=51077249",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Hacker News (169 points)",
+        "Coinpaper"
+      ],
+      "related": [
+        {
+          "source": "Coinpaper",
+          "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt",
+          "url": "https://coinpaper.com/41455/wall-street-is-paying-record-prices-to-insure-nvidia-and-oracle-debt"
+        }
+      ],
+      "score": 8.99
+    },
+    {
+      "source": "New York Times",
+      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release",
+      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share",
+      "published": "2026-12-27T07:01:00+00:00",
+      "author": "Dylan Freedman",
+      "handle": "",
+      "text": "Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.\n\n[From WinBuzzer's report on the same story]\n- Puzzle Test: Anthropic’s Claude and OpenAI’s GPT both scored 100% on ARC-AGI-3 puzzle games with software that preserves their reasoning between moves.\n- Human Target: Full marks require finishing every level and meeting a human target for efficiency in each game.\n- Shared Setup: With the same basic software for every model, Claude Opus 5.6 led at 86.6%, ahead of GPT-6.3 Astra at 83%.\nAI models from Anthropic and OpenAI have now scored 100% on a puzzle test that leaves players to figure out both the rules and how to win. When the ARC Prize Foundation introduced ARC-AGI-3 in March, the best AI score was below 1%.\nThe trick is to learn from each move and put those discoveries to work on harder levels. In the foundation’s December results, Anthropic’s Claude Opus 5.6 and OpenAI’s GPT-6.3 Astra hit the ceiling when their makers’ software let them carry their reasoning from one move to the next.\nThat ceiling is a human target. To score 100%, a system has to finish every level of all 55 games and play each game at least as efficiently as successful human players, measured in moves.\nEven with the foundation’s standard software, which leaves it up to the model to write itself reminders, the best score has climbed to 86.6%. Opus took that lead on December 21. In the 100% runs, estimated costs were lower for Opus than for Astra.\nIndependent research group Epoch AI calls the test flawed. The models are told only to win, yet the test also rewards them for using fewer moves.\nNew York Times Says AI Beat Its Writer on All 25 Public Puzzles\nWinning alone was hard enough for earlier models. The foundation offers 25 public puzzles alongside the 55 unpublished ones it uses for the rankings. In one public game, the aim is to copy a pattern in the top left corner.\nBy its fourth move, Claude Opus 4.7 had figured out that one control rotated a bucket. By the sixth, it knew another dipped it in paint. But the foundation’s analysis found that Claude never put the two together. It needed to turn the bucket the right way before dipping it.\nEight of 11 human players beat that game. The newer Opus 5.6 scored 100% on it at every level of reasoning effort tested, even with the standard software.\nThe New York Times reported that one of its writers eventually solved all 25 public puzzles. In the paper’s comparison, models from OpenAI, Google and Anthropic outperformed the writer on every one. According to the Times, ARC creator François Chollet expected AI to beat the test eventually, but the breakthrough came sooner than he thought.\nA Memory Boost for the Same Model\nPart of that advance came from letting models remember their reasoning between moves. On the standard setup, a model can look back at its notes, but it loses the private reasoning behind them after each move. The alternative, called the Provider Adapter, uses each company’s own tools to preserve that reasoning. It can also condense a long game history. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "WinBuzzer",
+        "ARC Prize"
+      ],
+      "related": [
+        {
+          "source": "WinBuzzer",
+          "title": "How AI Scores Rose Quickly From Under 1% to 100% on ARC-AGI-3's Hard Puzzle Games",
+          "url": "https://winbuzzer.com/2026/12/27/how-ai-scores-rose-from-under-1-percent-to-100-percent-on-arc-agi-3-puzzle-games-xcxwbn/"
+        },
+        {
+          "source": "ARC Prize",
+          "title": "ARC-AGI-3",
+          "url": "https://arcprize.org/arc-agi/3"
+        }
+      ],
+      "score": 7.9
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers",
+      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?st=Pufc3T",
+      "published": "2026-12-28T00:45:00+00:00",
+      "author": "Jim Carlton",
+      "handle": "",
+      "text": "Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons.\n\n[From Seoul Economic Daily's report on the same story]\nNew Mexico Attorney General Raul Torrez has emerged as the figure Big Tech watches most warily. He won a string of lawsuits against Meta Platforms (META) this year over child safety and data privacy, securing damage awards totaling about $26 billion (roughly 35 trillion won).\nAccording to The Wall Street Journal on Dec. 26 local time, Torrez this year won a child-safety case against Meta that ordered $942 million in damages (about 1.2625 trillion won) and the creation of a fund to mitigate harm to adolescent mental health. In October, a New Mexico court also ordered Meta to pay $25 billion over allegations that it misled users about its privacy protections and content moderation practices.\nTorrez has drawn attention for a strategy of aggressive evidence-gathering and jury trials that expose corporate failings in public. Before filing the Meta lawsuit in December 2023, the New Mexico attorney general's office conducted an undercover investigation by setting up decoy accounts on Facebook and Instagram posing as minors, including a 13-year-old girl. The accounts drew more than 6,000 followers and were flooded with sexual messages, revealing shocking conditions. \"I was shocked at how fast sexual predators responded to the accounts,\" Torrez recalled.\nMeta argued that the investigation using disguised accounts raised ethical problems, but Torrez's side countered: \"New Mexico's undercover investigation did not put children at risk.\" His side added that it \"only confirmed how effectively Mark Zuckerberg's products connect children with pedophiles.\"\nA Reaper for Snapchat and AI Companies Too: \"They Only Try to Paper Over Problems With Money\"\nTorrez is known as a reaper not only to Meta but to other technology companies. He is currently pursuing a lawsuit against Snap over allegations that Snapchat exposed minors to sexual crimes. More recently, he joined four bipartisan state attorneys general from Rhode Island, New Hampshire and Kentucky in suing major artificial intelligence developers. The aim is to force safety measures in preparation for threats AI models could pose to humanity. At a recent meeting with supporters, he took aim at technology company executives, asking, \"Who appointed these people?\" and saying, \"I want to ask whether anyone voted to hand them such enormous power,\" stressing the need to check and monitor Big Tech.\nThe WSJ reported that Torrez's critical stance toward Big Tech was shaped in part by a brief stint at a dot-com company while he was attending Stanford Law School. Torrez said technology companies \"do whatever it takes to grow, and when problems arise, they try to paper them over with money later.\"\nAssessments of his aggressive approach are split. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "Seoul Economic Daily"
+      ],
+      "related": [
+        {
+          "source": "Seoul Economic Daily",
+          "title": "New Mexico Attorney General Wins $26 Billion From Meta, Rattling Big Tech",
+          "url": "https://en.sedaily.com/world/2026/12/28/new-mexico-attorney-general-wins-26-billion-from-meta"
+        }
+      ],
+      "score": 7.0
+    },
+    {
+      "source": "Financial Times",
+      "title": "Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+      "published": "2026-12-27T06:15:00+00:00",
+      "author": "Harry Dempsey",
+      "handle": "",
+      "text": "Robots' ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Sky News"
+      ],
+      "related": [
+        {
+          "source": "Sky News",
+          "title": "Humanoid robots: How close is the takeover?",
+          "url": "https://news.sky.com/story/humanoid-robots-how-close-is-the-takeover-13625064"
+        }
+      ],
+      "score": 6.4
+    }
+  ],
+  "recently_covered": [
+    "AI Chatbots Fold Under Medical Pressure",
+    "SK Hynix Starts HBM4E Mass Production",
+    "Is This the End of Software?",
+    "(closing item) That is all for today. What should our listener watch tomorrow? Keep an eye out for early reactions to the upcoming year-end enterprise software spending disclo",
+    "Beijing warns over chip controls",
+    "Coinbase confirms corporate funds stolen",
+    "Google finds an Anacron backdoor",
+    "Amazon lets an AI recommend",
+    "China fast-tracks AI data rules",
+    "(closing item) One thing to watch tomorrow: whether X’s redesigned article reader and editor land on Android. Digital Trends reports that both are already live on the iPhone, ",
+    "Dutch Court Halts Meta Glasses Sales",
+    "Trump Says He’ll Sign Chip Bill",
+    "New York Tightens Data Center Rules",
+    "Pentagon Expands Contractors’ Cyber Role",
+    "Meta Filing Exposes Publisher Traffic Debate",
+    "(closing item) One thing to keep an eye on over the weekend: the case against data center company Megaspeed in Singapore. RedState, citing court records reviewed by The New Yo",
+    "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+    "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+    "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+    "China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship”",
+    "Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals",
+    "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10",
+    "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+    "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+    "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+    "Quoting Sholto Douglas, Anthropic",
+    "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "Ethan Mollick: Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes u",
+    "🔮 Why AI might reverse the science slowdown"
+  ]
+}

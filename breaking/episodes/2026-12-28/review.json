@@ -1,0 +1,17 @@
+{
+  "show": "Breaking Tech",
+  "date": "2026-12-28",
+  "score": 75,
+  "serious": true,
+  "minutes": 11.4,
+  "stories": 8,
+  "issues": [
+    {
+      "check": "backup writer",
+      "points": 25,
+      "serious": true,
+      "detail": "Written by the weaker backup model (gemini): the writer's API key has hit its spending limit"
+    }
+  ],
+  "fact_check": null
+}
