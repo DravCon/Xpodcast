@@ -74,6 +74,7 @@ def test_note_is_corrected_when_the_voices_fall_back(cfg, tmp_path, monkeypatch)
 
     def kokoro(lines, *a, **k):
         read_out.extend(ln["text"] for ln in lines)
+        assert synth.speakable("Kotwal") == "Kohtwaal"  # switched to a spelling the backup voices can read
         return np.zeros(synth.SAMPLE_RATE, dtype=np.float32), [0.0] * len(lines)
     monkeypatch.setattr(synth, "synth_gemini", no_gemini)
     monkeypatch.setattr(synth, "synth_kokoro", kokoro)

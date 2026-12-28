@@ -63,7 +63,10 @@ def test_covers_are_valid_different_and_get_a_new_name(tmp_path):
 
 
 def test_name_is_respelled_only_for_the_voices():
-    synth.set_pronunciations(load_config(MAIN))
+    for path in (MAIN, BREAKING):
+        synth.set_pronunciations(load_config(path), "gemini")
+        assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to कोतवाल's Tech Podcast."
+    synth.set_pronunciations(load_config(MAIN), "kokoro")  # its English voices can't read Hindi script
     try:
         assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to Kohtwaal's Tech Podcast."
         assert synth.speakable("Kotwal’s show, Kotwalia") == "Kohtwaal’s show, Kotwalia"

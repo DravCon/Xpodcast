@@ -4,6 +4,7 @@ Newest first. Each entry says how the next review will tell whether it worked.
 
 | Date | File | Change | Problem | How we'll know |
 |---|---|---|---|---|
+| 2026-12-28 | `config.yaml`, `breaking/config.yaml` | Gemini voices get "Kotwal" in Hindi script; backup voices get "Kohtwaal" | Avinash compared three samples and chose this one | - |
 | 2026-12-28 | `config.yaml` | Renamed "Kotwal's Daily Podcast" to "Kotwal's Tech Podcast" | It's no longer daily | - |
 | 2026-12-28 | `config.yaml`, `prompts/script_writer.md`, `daily.yml` | Main show moves from daily to Wednesdays and Saturdays, with 5-7 ideas instead of 6-9 | Not enough strong ideas for every day; both shows felt alike | Story-choice and depth scores go up; no repeats |
 | 2026-12-28 | `config.yaml`, `breaking/config.yaml` | Say "Kotwal" as KOHT-waal | Voices said KAHT-wul | Avinash confirms by ear |

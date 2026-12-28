@@ -52,7 +52,7 @@ exclude_titles: []
 
 # Names the voices get wrong -> a spelling they say right. Only the voices see it; show notes keep the real spelling.
 pronunciations:
-  Kotwal: "Kohtwaal"          # KOHT-waal, not KAHT-wul
+  Kotwal: { gemini: "कोतवाल", kokoro: "Kohtwaal" }   # Avinash picked the Hindi spelling by ear; the backup voices can't read it
 
 hosts:
   - name: "Ava"
