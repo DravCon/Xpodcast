@@ -64,9 +64,13 @@ def test_covers_are_valid_different_and_get_a_new_name(tmp_path):
 
 def test_name_is_respelled_only_for_the_voices():
     for path in (MAIN, BREAKING):
-        synth.set_pronunciations(load_config(path), "gemini")
-        assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to कोतवाल's Tech Podcast."
-    synth.set_pronunciations(load_config(MAIN), "kokoro")  # its English voices can't read Hindi script
+        for engine in ("gemini", "kokoro"):
+            synth.set_pronunciations(load_config(path), engine)
+            assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to Kote-vaal's Tech Podcast."
+    both = {"pronunciations": {"Kotwal": {"gemini": "कोतवाल", "kokoro": "Kohtwaal"}}}  # a spelling per engine also works
+    synth.set_pronunciations(both, "gemini")
+    assert synth.speakable("Kotwal") == "कोतवाल"
+    synth.set_pronunciations(both, "kokoro")
     try:
         assert synth.speakable("Welcome to Kotwal's Tech Podcast.") == "Welcome to Kohtwaal's Tech Podcast."
         assert synth.speakable("Kotwal’s show, Kotwalia") == "Kohtwaal’s show, Kotwalia"
