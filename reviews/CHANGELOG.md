@@ -4,6 +4,8 @@ Newest first. Each entry says how the next review will tell whether it worked.
 
 | Date | File | Change | Problem | How we'll know |
 |---|---|---|---|---|
+| 2026-12-28 | `breaking/sources.py` | Read each Techmeme story separately, even when several share one block of the page | Unrelated articles were attached to the first story in a block, which raised its rank and could reach the script; other stories lost their coverage | Related articles in `digest.json` are about the same story |
+| 2026-12-28 | `xpodcast/write.py`, `prompts/script_writer.md` | Never close on a company's offer; credit quoted words to the person who wrote them | Dec 28: closed on a LangChain offer; credited Armin Ronacher's words to Simon Willison | Weekly accuracy score |
 | 2026-12-27 | `config.yaml`, `breaking/config.yaml` | Turn on the fact-check before recording | Dec 27 errors: iOS instead of macOS, an invented closing item | `fact_check` in `script.json` shows useful corrections; fewer errors in the weekly review |
 | 2026-12-27 | `xpodcast/fetch.py`, `config.yaml` | Read the full article when a feed has only a blurb; leave out stories that still have under 400 characters | 19 of 107 stories in the main show were built on under 800 characters, one on 146 | "stretched stories" disappears from the daily review |
 | 2026-12-27 | `xpodcast/write.py` | Cap a story's length by how much source text it has | same | same |
