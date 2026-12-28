@@ -15,7 +15,7 @@ from xpodcast.common import ROOT
 
 PROMPTS = {"prompts/script_writer.md", "breaking/prompt.md"}
 CONFIGS = {"config.yaml", "breaking/config.yaml"}
-LOCKED = ("show", "paths", "hosts", "writer", "tts", "editor")            # voices, models, spending, publishing
+LOCKED = ("show", "paths", "hosts", "writer", "tts", "editor", "pronunciations")            # voices, models, spending, publishing
 CEILINGS = {"max_minutes": None, "max_items": None, "max_chars_per_item": None, "max_segments": None}  # never above today's
 
 

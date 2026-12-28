@@ -55,7 +55,15 @@ jobs:
       - uses: actions/checkout@v4
       - id: check
         run: |
-          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; } && [ -f "episodes/$(date -u +%F)/episode.json" ]; then
+          # Automatic runs keep to show.publish_days in config.yaml; "Run workflow" by hand works any day.
+          days=$(sed -n 's/^  publish_days: *\[\([^]]*\)\].*/\1/p' config.yaml | tr -d ' "' | tr A-Z a-z)
+          today=$(date -u +%a | tr A-Z a-z)
+          auto=false
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; then auto=true; fi
+          if $auto && [ -n "$days" ] && [[ ",$days," != *",$today,"* ]]; then
+            echo "No episode today ($today): this show runs on $days."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif $auto && [ -f "episodes/$(date -u +%F)/episode.json" ]; then
             echo "Today's episode already exists; nothing to do."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else

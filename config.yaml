@@ -4,11 +4,12 @@ show:
   title: "Kotwal's Daily Podcast"
   # Optional custom square artwork (PNG/JPG, ideally 3000x3000) committed to the repo.
   # Leave empty to use a generated cover.
-  cover_image: ""
+  cover_image: "art/kotwals-cover.png"   # drawn in art/kotwals.html; render with python art/render.py
+  publish_days: [wed, sat]    # days with an episode (India time). Remove this line to publish every day.
   spoken_note: true           # open every episode by saying whether there was a fallback, who wrote it, fact-check and voices
   description: >-
-    A private daily two-host podcast on what the most credible people in AI and tech are
-    saying, building and arguing about. (Breaking news is covered by Breaking Tech.)
+    A private two-host podcast on what the most credible people in AI and tech are saying,
+    building and arguing about. New on Wednesdays and Saturdays. (Breaking Tech covers the daily news.)
   author: "Xpodcast"
   language: "en-us"
   # Public URL where feed.xml is served (GitHub Pages). Leave empty to auto-detect
@@ -18,14 +19,16 @@ show:
 episode:
   min_minutes: 15           # episode length range
   max_minutes: 20
-  lookback_hours: 72        # blogs and newsletters post weekly, so look back 3 days (covered stories are skipped)
+  min_segments: 5           # fewer, better ideas than when it was daily
+  max_segments: 7
+  lookback_hours: 100       # Saturday to Wednesday is 4 days, plus a little overlap (covered stories are skipped)
   max_items: 20             # max stories handed to the script writer
   max_per_source: 3         # no single blog/newsletter takes more than 3 of those
   max_chars_per_item: 5000  # article text kept per story
   min_chars_per_item: 400   # a story with less text than this (after reading the article) is left out; Bluesky posts are exempt
   words_per_source_char: 0.25  # a story gets at most 120 words + this x its source text, so thin stories stay short
-  skip_days_seen: 4         # don't re-cover a story discussed in the last N episodes
-  topic_memory_days: 6      # show the writer the topics of the last N episodes, so it doesn't repeat a subject
+  skip_days_seen: 14        # don't re-cover a story discussed in the last N days
+  topic_memory_days: 21     # show the writer the topics of the last N days (6 episodes), so it doesn't repeat a subject
 
 # Titles to always skip (regex, case-insensitive): company newsletters and promo roundups.
 # The last one skips small package releases such as "datasette-sparklines 0.1".
@@ -37,6 +40,10 @@ interests:
   - practical AI engineering, agents and developer tools
   - startups, indie hacking and the business of software
   - programming craft and systems
+
+# Names the voices get wrong -> a spelling they say right. Only the voices see it; show notes keep the real spelling.
+pronunciations:
+  Kotwal: "Kohtwaal"          # KOHT-waal, not KAHT-wul
 
 hosts:
   - name: "Maya"

@@ -13,7 +13,7 @@ from typing import Any
 import requests
 
 from .common import EPISODES_DIR, log, read_json
-from .synth import SAMPLE_RATE, host_styles, synth_gemini, to_mp3
+from .synth import SAMPLE_RATE, host_styles, set_pronunciations, synth_gemini, to_mp3
 
 MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -39,6 +39,7 @@ def opening_lines(max_words: int = 230) -> tuple[str, list[dict[str, Any]]]:
 
 
 def run_samples(config: dict[str, Any], models: list[str], out_dir: Path) -> list[dict[str, Any]]:
+    set_pronunciations(config)
     day, lines = opening_lines()
     voices = {h["name"]: h["gemini_voice"] for h in config["hosts"][:2]}
     out_dir.mkdir(parents=True, exist_ok=True)

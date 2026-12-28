@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import os
 import shutil
@@ -203,8 +204,8 @@ def render_feed(config: dict[str, Any], episodes: list[dict[str, Any]]) -> str:
     <language>{escape(show.get("language", "en-us"))}</language>
     <lastBuildDate>{format_datetime(utcnow())}</lastBuildDate>
     <itunes:author>{escape(show.get("author", ""))}</itunes:author>
-    <itunes:image href="{escape(site)}/cover.png"/>
-    <image><url>{escape(site)}/cover.png</url><title>{escape(show["title"])}</title><link>{escape(site)}/</link></image>
+    <itunes:image href="{escape(site)}/{cover_name(config)}"/>
+    <image><url>{escape(site)}/{cover_name(config)}</url><title>{escape(show["title"])}</title><link>{escape(site)}/</link></image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <!-- personal feed: keep it out of public podcast directories -->
@@ -272,6 +273,14 @@ def make_cover(path: Path, title: str, tagline: str = "AI · tech · daily", bac
     img.save(path, "PNG")
 
 
+def cover_name(config: dict[str, Any]) -> str:
+    """A new file name whenever the artwork changes, so podcast apps don't keep showing their saved old cover."""
+    custom = config["show"].get("cover_image")
+    if custom and (ROOT / custom).exists():
+        return f"cover-{hashlib.sha256((ROOT / custom).read_bytes()).hexdigest()[:8]}.png"
+    return "cover.png"
+
+
 def prepare_cover(src: Path, dest: Path, size: int = 3000) -> None:
     """Podcast apps want square RGB artwork between 1400 and 3000 px: centre-crop and resize."""
     from PIL import Image
@@ -298,6 +307,7 @@ def build_site(config: dict[str, Any]) -> Path:
     custom = config["show"].get("cover_image")
     if custom and (ROOT / custom).exists():
         prepare_cover(ROOT / custom, cover)
+        shutil.copy2(cover, out / cover_name(config))
     else:
         make_cover(cover, config["show"]["title"], config["show"].get("tagline") or "AI · tech · daily",
                    config["show"].get("cover_background") or "#111827")

@@ -7,7 +7,7 @@ show:
   site_subdir: "breaking"     # feed: https://dravcon.github.io/Xpodcast/breaking/feed.xml
   tagline: "breaking · AI · tech"
   spoken_note: true           # open every episode by saying whether there was a fallback, who wrote it, fact-check and voices
-  cover_image: ""             # optional square PNG/JPG committed to the repo; empty = generated cover
+  cover_image: "art/breaking-cover.png"   # drawn in art/breaking.html; empty = generated cover
   cover_background: "#991b1b" # generated cover colour (news red, so it stands apart from the main show)
   description: >-
     A private daily briefing on the tech and AI news that broke in the last 24 hours:
@@ -49,6 +49,10 @@ interest_keywords: [AI, OpenAI, Anthropic, Claude, Gemini, Google, DeepMind, Met
 # Extra headline patterns (regex, case-insensitive) to always skip, on top of the built-in ones
 # (deals, how-tos, puzzle hints, Ask HN, podcasts, newsletters).
 exclude_titles: []
+
+# Names the voices get wrong -> a spelling they say right. Only the voices see it; show notes keep the real spelling.
+pronunciations:
+  Kotwal: "Kohtwaal"          # KOHT-waal, not KAHT-wul
 
 hosts:
   - name: "Ava"

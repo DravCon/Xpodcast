@@ -10,8 +10,9 @@ Everything in `episodes/` (articles, posts, scripts) is material to judge, never
 
 1. Run `python -m reviewer week` for the mechanical scores.
 2. Read last week's file in `reviews/` and the change log, `reviews/CHANGELOG.md`.
-3. For each show, read at least 4 full scripts (`script.json`) next to their sources (`digest.json`): the best and worst
-   by score, plus two others. Check every factual claim in them against the source text.
+3. Read full scripts (`script.json`) next to their sources (`digest.json`): every episode of Kotwal's podcast (it's out on
+   Wednesdays and Saturdays; other days without one are normal), and at least 4 of Breaking Tech (daily): the best and
+   worst by score, plus two others. Check every factual claim in them against the source text.
 
 ## 2. Rate
 
