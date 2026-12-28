@@ -78,28 +78,37 @@ def parse_river(page: str) -> list[dict[str, Any]]:
 
 def parse_home(page: str) -> dict[str, dict[str, Any]]:
     """Techmeme's front page, keyed by permalink id: each top story's rank, summary, the other
-    outlets covering it ("More:") and how many people are discussing it (X, Bluesky, forums...)."""
+    outlets covering it ("More:") and how many people are discussing it (X, Bluesky, forums...).
+
+    One block of the page ("clus") can hold several stories: related ones, and near the bottom a run of
+    unrelated ones. Each has its own CLASS="itc1" container, so split there, or the first story in a
+    block would be credited with every other story's coverage."""
     stories: dict[str, dict[str, Any]] = {}
-    blocks = re.split(r'CLASS="clus">', page, flags=re.I)[1:]
+    blocks = re.split(r'CLASS="itc1"', page, flags=re.I)[1:]
     for rank, block in enumerate(blocks):
-        pml = re.search(r'<A NAME="a([^"]+)"', block, flags=re.I)
+        pml = re.search(r'CLASS="itc2" ID="([^"]+)"', block, flags=re.I)
         lead = re.search(r'CLASS="ourh" HREF="([^"]+)">(.*?)</A>', block, flags=re.S | re.I)
         if not (pml and lead):
             continue
         after = block[lead.end():]
         summary = re.search(r"&mdash;&nbsp;(.*?)</DIV>", after, flags=re.S | re.I)
-        more, talk = [], 0
+        more, talk, seen = [], 0, set()
         for sec in re.finditer(r'<DIV CLASS="drhed">([^<:]+):</DIV>(.*?)(?=<DIV CLASS="drhed">|$)', after,
                                flags=re.S | re.I):
             entries = re.findall(r'<DIV CLASS="di"><CITE>(.*?)</CITE>.*?<A HREF="([^"]+)">(.*?)</A>', sec.group(2),
                                  flags=re.S | re.I)
             if sec.group(1).strip().lower() == "more":
                 for cite, url, title in entries:
+                    if url in seen:  # the page has a short and a full version of each list
+                        continue
+                    seen.add(url)
                     outlet, _ = _cite(cite)
                     more.append({"source": outlet, "url": html.unescape(url),
                                  "title": _text(title).split(" — ")[0][:200]})
             else:  # X, Bluesky, Threads, Mastodon, LinkedIn, Forums: people talking about it
-                talk += len(entries)
+                urls = {url for _, url, _ in entries} - seen
+                seen |= urls
+                talk += len(urls)
         stories[pml.group(1)] = {"rank": rank, "summary": _text(summary.group(1)) if summary else "",
                                  "more": more, "talk": talk}
     return stories

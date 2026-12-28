@@ -64,6 +64,20 @@ def test_parse_techmeme_river_and_front_page():
     assert sources.techmeme_heat(story) > sources.techmeme_heat(None)
 
 
+def test_front_page_block_with_several_stories_keeps_their_coverage_apart():
+    def story(pml, title, outlet, twice=False):
+        more = (f'<DIV CLASS="dbpt"><DIV CLASS="drhed">More:</DIV><DIV CLASS="di"><CITE><A HREF="https://o/">{outlet}</A>:</CITE> '
+                f'<A HREF="https://o/{pml}">{outlet} on it</A></DIV></DIV>')
+        return (f'<DIV CLASS="itc1"><DIV CLASS="itc2" ID="{pml}"><STRONG><A CLASS="ourh" HREF="https://x/{pml}">{title}</A></STRONG>&nbsp; &mdash;&nbsp; '
+                f'About {title}.</DIV>' + more * (2 if twice else 1))
+    page = ('<DIV CLASS="clus"><A NAME="a261227p1"></A>' + story("261227p1", "Lead story", "Reuters")
+            + '<DIV CLASS="clus"><A NAME="a261227p14"></A><A NAME="a261227p8"></A>' + story("261227p14", "Mistral breach", "AFP", twice=True) + story("261227p8", "Gulf data centers", "Al Jazeera"))
+    home = sources.parse_home(page)
+    assert {k: [m["source"] for m in v["more"]] for k, v in home.items()} == {
+        "261227p1": ["Reuters"], "261227p14": ["AFP"], "261227p8": ["Al Jazeera"]}
+    assert [v["rank"] for v in home.values()] == [0, 1, 2] and home["261227p8"]["summary"] == "About Gulf data centers."
+
+
 def test_fetch_techmeme_keeps_window_and_adds_coverage(monkeypatch):
     class R:
         def __init__(self, text):
