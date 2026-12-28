@@ -4,6 +4,9 @@ Newest first. Each entry says how the next review will tell whether it worked.
 
 | Date | File | Change | Problem | How we'll know |
 |---|---|---|---|---|
+| 2026-12-28 | `config.yaml`, `prompts/script_writer.md`, `daily.yml` | Main show moves from daily to Wednesdays and Saturdays, with 5-7 ideas instead of 6-9 | Not enough strong ideas for every day; both shows felt alike | Story-choice and depth scores go up; no repeats |
+| 2026-12-28 | `config.yaml`, `breaking/config.yaml` | Say "Kotwal" as KOHT-waal | Voices said KAHT-wul | Avinash confirms by ear |
+| 2026-12-28 | `art/` | New, clearly different covers | The two shows looked alike | - |
 | 2026-12-28 | `xpodcast/note.py`, both configs | Open every episode with a spoken note on fallbacks, writer, fact-check and voices | Avinash asked for it: two days of backup-writer episodes gave no sign of it | The note matches `script.json` and `episode.json` |
 | 2026-12-28 | `breaking/sources.py` | Read each Techmeme story separately, even when several share one block of the page | Unrelated articles were attached to the first story in a block, which raised its rank and could reach the script; other stories lost their coverage | Related articles in `digest.json` are about the same story |
 | 2026-12-28 | `xpodcast/write.py`, `prompts/script_writer.md` | Never close on a company's offer; credit quoted words to the person who wrote them | Dec 28: closed on a LangChain offer; credited Armin Ronacher's words to Simon Willison | Weekly accuracy score |

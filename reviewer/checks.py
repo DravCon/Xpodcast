@@ -19,6 +19,11 @@ IST = timezone(timedelta(hours=5, minutes=30))
 READY_BY_HOUR = 8  # India time
 
 
+def publishes_on(config: dict[str, Any], day: date) -> bool:
+    days = config["show"].get("publish_days")
+    return not days or day.strftime("%a").lower() in [str(d).lower() for d in days]
+
+
 def segments(script: dict[str, Any]) -> list[dict[str, Any]]:
     """The script's chapters, each with its own lines."""
     ch = script.get("chapters", [])
@@ -88,7 +93,8 @@ def check_episode(config: dict[str, Any], day: date) -> dict[str, Any]:
     regulars = {w for s in src.get("rss", []) + [a for a in src.get("bluesky", {}).get("accounts", []) if isinstance(a, dict)]
                 for w in re.findall(r"[A-Za-z]+", s.get("name", ""))}
     closing = " ".join(ln["text"] for ln in segs[-1]["lines"]) if segs and not segs[-1].get("links") else ""
-    for back in range(1, 7):
+    memory = max(6, config["episode"].get("topic_memory_days", 6))
+    for back in range(1, memory + 1):
         p = root / (day - timedelta(days=back)).isoformat() / "script.json"
         if not p.exists():
             continue
@@ -97,7 +103,7 @@ def check_episode(config: dict[str, Any], day: date) -> dict[str, Any]:
             for o in old:
                 if o.get("links") and same_topic(s["title"], o["title"]):
                     repeats.append(f"\"{s['title']}\" is close to \"{o['title']}\" {back} day(s) earlier")
-        if back <= 3 and closing and old and not old[-1].get("links"):
+        if back <= 7 and closing and old and not old[-1].get("links"):
             both = _names(closing, regulars) & _names(" ".join(ln["text"] for ln in old[-1]["lines"]), regulars)
             if len(both) >= 2 or any(re.search(r"[a-z][A-Z]", w) for w in both):  # a product name like CodeMender
                 repeats.append(f"the closing item repeats the one from {back} day(s) earlier ({', '.join(sorted(both)[:3])})")
@@ -128,7 +134,10 @@ def week_table(config: dict[str, Any], end: date, days: int = 7) -> str:
     rows = [f"**{config['show']['title']}**\n", "| Date | Score | Issues |", "|---|---|---|"]
     scores = []
     for i in reversed(range(days)):
-        r = check_episode(config, end - timedelta(days=i))
+        day = end - timedelta(days=i)
+        if not publishes_on(config, day) and not (episodes_root(config) / day.isoformat() / "episode.json").exists():
+            continue  # an off day, not a missing episode
+        r = check_episode(config, day)
         scores.append(r["score"])
         rows.append(f"| {r['date']} | {r['score']} | {', '.join(x['check'] for x in r['issues']) or 'none'} |")
-    return "\n".join(rows) + f"\n\nAverage: {sum(scores) / len(scores):.0f}/100\n"
+    return "\n".join(rows) + f"\n\nAverage: {sum(scores) / max(1, len(scores)):.0f}/100\n"

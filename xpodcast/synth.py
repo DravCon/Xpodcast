@@ -47,9 +47,20 @@ def contract(text: str) -> str:
     return _CONTRACT_RE.sub(repl, text)
 
 
+PRONOUNCE: dict[str, str] = {}  # word -> spelling that makes the voices say it right (config `pronunciations`)
+
+
+def set_pronunciations(config: dict[str, Any]) -> None:
+    PRONOUNCE.clear()
+    PRONOUNCE.update(config.get("pronunciations") or {})
+
+
 def speakable(text: str) -> str:
-    """Light clean-up so TTS doesn't read junk aloud, and sounds spoken rather than written."""
+    """Light clean-up so TTS doesn't read junk aloud, and sounds spoken rather than written.
+    Only what the voices receive changes: transcripts and show notes keep the normal spelling."""
     text = contract(text)
+    for word, spoken in PRONOUNCE.items():
+        text = re.sub(rf"\b{re.escape(word)}\b", spoken, text)
     text = re.sub(r"https?://\S+", "", text)
     text = re.sub(r"[*_#`>\[\]]", "", text)
     text = text.replace("&", " and ").replace("%", " percent")
@@ -298,6 +309,7 @@ def host_styles(hosts: list[dict[str, Any]]) -> dict[str, str]:
 
 
 def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) -> dict[str, Any]:
+    set_pronunciations(config)
     tcfg = config.get("tts", {})
     engine = os.environ.get("XPODCAST_TTS") or tcfg.get("engine", "kokoro")
     hosts = config["hosts"][:2]

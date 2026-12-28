@@ -1,6 +1,6 @@
 # Xpodcast: Kotwal's Daily Podcast
 
-A free, private, daily two-host podcast on what the most credible people in AI and tech are saying, building and arguing about. (The day's breaking news is the job of the second show, [Breaking Tech](breaking/README.md).)
+A free, private two-host podcast, out on Wednesdays and Saturdays, on what the most credible people in AI and tech are saying, building and arguing about. (The day's breaking news is the job of the second show, [Breaking Tech](breaking/README.md).)
 
 Every morning a GitHub Action:
 
@@ -34,7 +34,7 @@ Running cost: **$0**. GitHub Actions and Pages are free for public repos, Kokoro
    - Overcast: **+** → *Add URL*
    - Pocket Casts: Search → paste the URL
 
-After that a new episode is ready by **7 AM India time** every morning. The run starts at 5:53 AM IST (00:23 UTC). To change it, edit the `cron` line in `.github/workflows/daily.yml`; cron times are in UTC, which is IST minus 5:30.
+After that a new episode is ready by **7 AM India time** on Wednesdays and Saturdays (`show.publish_days` in `config.yaml`; Breaking Tech is daily). The run starts at 5:53 AM IST (00:23 UTC). To change it, edit the `cron` line in `.github/workflows/daily.yml`; cron times are in UTC, which is IST minus 5:30.
 
 ## Customize
 

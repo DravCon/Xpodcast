@@ -488,7 +488,7 @@ def test_thin_day_runs_short_instead_of_padding(cfg, monkeypatch):
     script = write.run_write(cfg, _digest(), date(2026, 12, 13))
     import re
     asks = [int(re.search(r"Length: (\d+) words", c).group(1)) for c in calls[1:]]
-    assert asks[0] < 520              # each story near its normal length (~400-500), not ~800 to fill 15 minutes
+    assert asks[0] < 650              # each story near its normal length (~500-600), not ~800+ to fill 15 minutes
     assert script["word_count"] < 2220
 
 
