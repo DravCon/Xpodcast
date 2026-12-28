@@ -38,6 +38,30 @@ def opening_lines(max_words: int = 230) -> tuple[str, list[dict[str, Any]]]:
     return latest.parent.name, lines
 
 
+def pronunciation_sample(config: dict[str, Any], word: str, spellings: list[str], out_dir: Path) -> Path:
+    """One MP3 to choose a spelling by ear: both hosts say the show's welcome with each spelling of `word`.
+    Every spelling is its own request, so the voices don't settle on one pronunciation for all of them."""
+    import numpy as np
+
+    from .synth import PRONOUNCE
+
+    set_pronunciations(config)
+    hosts = config["hosts"][:2]
+    title, parts = config["show"]["title"], []
+    for n, spelling in enumerate(spellings, 1):
+        PRONOUNCE[word] = spelling
+        lines = [{"speaker": hosts[0]["name"], "text": f"Option {n}. Welcome back to {title}."},
+                 {"speaker": hosts[1]["name"], "text": f"This is {title}, with me, {hosts[1]['name']}."}]
+        audio, _ = synth_gemini(lines, {h["name"]: h["gemini_voice"] for h in hosts}, config["tts"]["gemini_model"],
+                                styles=host_styles(hosts))
+        parts += [audio, np.zeros(SAMPLE_RATE, dtype=np.float32)]
+    set_pronunciations(config)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    path = out_dir / f"say-{word.lower()}.mp3"
+    to_mp3(np.concatenate(parts), path)
+    return path
+
+
 def run_samples(config: dict[str, Any], models: list[str], out_dir: Path) -> list[dict[str, Any]]:
     set_pronunciations(config)
     day, lines = opening_lines()

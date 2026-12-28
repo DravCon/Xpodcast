@@ -89,6 +89,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--paste", help="following: text file copied from x.com/<you>/following")
     p.add_argument("--csv", default=str(ROOT / "data" / "following.csv"), help="following: output CSV")
     p.add_argument("--models", help="bakeoff: comma-separated writers, e.g. gemini,openai/gpt-6.2-sol")
+    p.add_argument("--word", help="voice-samples: a name to try with --spellings instead of comparing models")
+    p.add_argument("--spellings", help="voice-samples: comma-separated spellings of --word")
     p.add_argument("--free", action="store_true", help="openrouter-models: only free models")
     p.add_argument("--match", help="openrouter-models: only ids containing this text (comma-separated)")
     p.add_argument("-v", "--verbose", action="store_true")
@@ -113,8 +115,14 @@ def main(argv: list[str] | None = None) -> int:
 
         build_site(cfg)
     elif a.command == "voice-samples":
-        from .voice_sample import run_samples, tts_models
+        from .voice_sample import pronunciation_sample, run_samples, tts_models
 
+        if a.word and a.spellings:
+            path = pronunciation_sample(cfg, a.word, [x.strip() for x in a.spellings.split(",") if x.strip()], Path(a.out))
+            if a.publish == "github":
+                from .publish import upload_to_github_release
+                print(upload_to_github_release(day, path, "Voice samples", cfg["show"]["title"], tag_prefix="voice-samples"))
+            return 0
         try:
             print("Gemini TTS models this key can use:", ", ".join(tts_models()))
         except Exception as exc:
