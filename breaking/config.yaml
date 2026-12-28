@@ -6,6 +6,7 @@ show:
   id: "breaking"              # used in release tags (breaking-YYYY-MM-DD) and episode IDs
   site_subdir: "breaking"     # feed: https://dravcon.github.io/Xpodcast/breaking/feed.xml
   tagline: "breaking · AI · tech"
+  spoken_note: true           # open every episode by saying whether there was a fallback, who wrote it, fact-check and voices
   cover_image: ""             # optional square PNG/JPG committed to the repo; empty = generated cover
   cover_background: "#991b1b" # generated cover colour (news red, so it stands apart from the main show)
   description: >-

@@ -5,6 +5,7 @@ show:
   # Optional custom square artwork (PNG/JPG, ideally 3000x3000) committed to the repo.
   # Leave empty to use a generated cover.
   cover_image: ""
+  spoken_note: true           # open every episode by saying whether there was a fallback, who wrote it, fact-check and voices
   description: >-
     A private daily two-host podcast on what the most credible people in AI and tech are
     saying, building and arguing about. (Breaking news is covered by Breaking Tech.)

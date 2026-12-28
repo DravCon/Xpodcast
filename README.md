@@ -58,6 +58,10 @@ Each day's files are saved in `episodes/<date>/`:
 - `script.json`: the dialogue
 - `episode.json`: audio link and show notes
 
+## Spoken production note
+
+Every episode opens with a short note: whether there was a fallback, who wrote it, what the fact-check did, and whose voices you hear. The text comes from what really happened ([`xpodcast/note.py`](xpodcast/note.py)), not from the AI writer. Turn it off with `show.spoken_note: false`.
+
 ## Quality reviews
 
 - **Daily (free, automatic).** After each episode, `python -m reviewer daily` scores it out of 100 and saves `review.json` beside it. It checks for the backup writer or voices, late or short episodes, stories stretched out of too little text, repeated subjects and worn-out phrases. If something serious went wrong (backup writer, backup voices, no episode) it opens a GitHub issue. The score doesn't judge accuracy or how good the conversation is.
