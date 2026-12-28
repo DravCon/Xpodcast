@@ -1,0 +1,17 @@
+{
+  "show": "Kotwal's Daily Podcast",
+  "date": "2026-12-28",
+  "score": 75,
+  "serious": true,
+  "minutes": 13.3,
+  "stories": 6,
+  "issues": [
+    {
+      "check": "backup writer",
+      "points": 25,
+      "serious": true,
+      "detail": "Written by the weaker backup model (gemini): the writer's API key has hit its spending limit"
+    }
+  ],
+  "fact_check": null
+}

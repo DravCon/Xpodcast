@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-28",
+  "version": 1,
+  "title": "Decoupled Minds and Production Agony",
+  "summary": "Maya and Theo break down Simon Willison's take on technical debt in the age of coding agents, Google DeepMind's new cryptanalysis safeguards for Gemini, Azeem Azhar's look at superintelligence versus narrow tools, and the real infrastructure nightmares of running agents in production.",
+  "stories": [
+    {
+      "headline": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
+    {
+      "headline": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "headline": "🔮 The reads that shaped our 2026",
+      "source": "Exponential View (Azeem Azhar)",
+      "url": "https://www.exponentialview.co/p/key-reads-2026"
+    },
+    {
+      "headline": "Everything You Need to Take an Agent to Production",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
+    },
+    {
+      "headline": "Endings and Beginnings",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+      "headline": "Emily M. Bender: Someone with a literally 0-follower account tried to do a hostile QT of a post in this three year old thread. Rereading ",
+      "source": "Emily M. Bender on Bluesky",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lyjxaoz22g"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-28/daily-brief-2026-12-28.mp3",
+  "bytes": 6402124,
+  "duration_s": 799.1,
+  "published_at": "2026-12-28T00:55:14.651257+00:00",
+  "writer": "gemini",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 23.81,
+      "links": []
+    },
+    {
+      "title": "Technical Debt in the Agent Era",
+      "start_s": 23.81,
+      "end_s": 105.74,
+      "links": [
+        {
+          "headline": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+        }
+      ]
+    },
+    {
+      "title": "Cryptanalysis Safeguards for Frontier Models",
+      "start_s": 105.74,
+      "end_s": 265.05,
+      "links": [
+        {
+          "headline": "Dedicated cryptanalysis safeguards for Gemini",
+          "source": "Google DeepMind Blog",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "title": "Superintelligence Versus Narrow Tools",
+      "start_s": 265.05,
+      "end_s": 442.54,
+      "links": [
+        {
+          "headline": "🔮 The reads that shaped our 2026",
+          "source": "Exponential View (Azeem Azhar)",
+          "url": "https://www.exponentialview.co/p/key-reads-2026"
+        }
+      ]
+    },
+    {
+      "title": "Serving Persistent Agents in Production",
+      "start_s": 442.54,
+      "end_s": 574.51,
+      "links": [
+        {
+          "headline": "Everything You Need to Take an Agent to Production",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
+        }
+      ]
+    },
+    {
+      "title": "Open Source Communities and Generative AI",
+      "start_s": 574.51,
+      "end_s": 710.82,
+      "links": [
+        {
+          "headline": "Endings and Beginnings",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        }
+      ]
+    },
+    {
+      "title": "Three Years of Stochastic Parrots",
+      "start_s": 710.82,
+      "end_s": 778.32,
+      "links": [
+        {
+          "headline": "Emily M. Bender: Someone with a literally 0-follower account tried to do a hostile QT of a post in this three year old thread. Rereading ",
+          "source": "Emily M. Bender on Bluesky",
+          "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lyjxaoz22g"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 778.32,
+      "end_s": 799.13,
+      "links": []
+    }
+  ]
+}
