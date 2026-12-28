@@ -50,9 +50,13 @@ def contract(text: str) -> str:
 PRONOUNCE: dict[str, str] = {}  # word -> spelling that makes the voices say it right (config `pronunciations`)
 
 
-def set_pronunciations(config: dict[str, Any]) -> None:
+def set_pronunciations(config: dict[str, Any], engine: str = "gemini") -> None:
+    """A spelling can differ per voice engine: Gemini reads Hindi script, Kokoro's English voices can't."""
     PRONOUNCE.clear()
-    PRONOUNCE.update(config.get("pronunciations") or {})
+    for word, spoken in (config.get("pronunciations") or {}).items():
+        spoken = spoken.get(engine) if isinstance(spoken, dict) else spoken
+        if spoken:
+            PRONOUNCE[word] = spoken
 
 
 def speakable(text: str) -> str:
@@ -309,7 +313,6 @@ def host_styles(hosts: list[dict[str, Any]]) -> dict[str, str]:
 
 
 def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) -> dict[str, Any]:
-    set_pronunciations(config)
     tcfg = config.get("tts", {})
     engine = os.environ.get("XPODCAST_TTS") or tcfg.get("engine", "kokoro")
     hosts = config["hosts"][:2]
@@ -317,6 +320,7 @@ def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) ->
     log.info("voicing %d lines with %s (%d chapter breaks)", len(script["lines"]), engine, len(breaks))
 
     def kokoro():
+        set_pronunciations(config, "kokoro")
         speeds = {h["name"]: h.get("kokoro_speed", tcfg.get("speed", 1.0)) for h in hosts}
         langs = {h["name"]: h.get("kokoro_lang", "en-us") for h in hosts}  # en-gb for the British (bf_/bm_) voices
         return synth_kokoro(script["lines"], {h["name"]: h["kokoro_voice"] for h in hosts}, speeds, breaks, langs)
@@ -324,6 +328,7 @@ def run_synth(config: dict[str, Any], script: dict[str, Any], out_path: Path) ->
     if engine == "kokoro":
         audio, starts = kokoro()
     elif engine == "gemini":
+        set_pronunciations(config, "gemini")
         try:
             audio, starts = synth_gemini(script["lines"], {h["name"]: h["gemini_voice"] for h in hosts},
                                          tcfg.get("gemini_model", "gemini-2.5-flash-preview-tts"), breaks,
