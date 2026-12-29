@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-29",
+  "version": 1,
+  "title": "Singapore Charges Megaspeed, Anthropic Halts Device Test",
+  "summary": "Singapore has filed criminal charges against Megaspeed over an alleged transfer of servers containing Nvidia chips, and Anthropic says it switched off a device-checking test in Claude Desktop. We also cover the Pentagon’s removal of Chinese memory maker CXMT from its military companies list, the Ansible Galaxy outage, and Amazon’s fixes to its health assistant.",
+  "stories": [
+    {
+      "headline": "Megaspeed now faces criminal charges in Singapore",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+    },
+    {
+      "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+    },
+    {
+      "headline": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates",
+      "source": "Lava",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "headline": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-29/breaking-2026-12-29.mp3",
+  "bytes": 5462563,
+  "duration_s": 681.8,
+  "published_at": "2026-12-29T00:56:04.993313+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 45.71,
+      "links": []
+    },
+    {
+      "title": "Singapore files charges against Megaspeed",
+      "start_s": 45.71,
+      "end_s": 165.33,
+      "links": [
+        {
+          "headline": "Megaspeed now faces criminal charges in Singapore",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic halts Claude Desktop test",
+      "start_s": 165.33,
+      "end_s": 286.25,
+      "links": [
+        {
+          "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon removes Chinese memory maker",
+      "start_s": 286.25,
+      "end_s": 339.15,
+      "links": [
+        {
+          "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        }
+      ]
+    },
+    {
+      "title": "Ansible Galaxy stays offline",
+      "start_s": 339.15,
+      "end_s": 503.06,
+      "links": [
+        {
+          "headline": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates",
+          "source": "Lava",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ]
+    },
+    {
+      "title": "Amazon fixes health assistant flaws",
+      "start_s": 503.06,
+      "end_s": 652.92,
+      "links": [
+        {
+          "headline": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 652.92,
+      "end_s": 681.82,
+      "links": []
+    }
+  ]
+}

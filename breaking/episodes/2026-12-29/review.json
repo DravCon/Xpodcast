@@ -1,0 +1,74 @@
+{
+  "show": "Breaking Tech",
+  "date": "2026-12-29",
+  "score": 97,
+  "serious": false,
+  "minutes": 11.4,
+  "stories": 5,
+  "issues": [
+    {
+      "check": "worn-out phrases",
+      "points": 3,
+      "serious": false,
+      "detail": "\"X isn't the same as Y\" / \"that doesn't tell us...\" / \"that doesn't mean...\" x4"
+    }
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 2,
+    "fixed": 2,
+    "changes": [
+      {
+        "line": 63,
+        "problem": "The supplied sources do not identify the National People’s Congress Standing Committee or say its session runs through Thursday. The Thursday deadline is unsupported.",
+        "before": "One thing to watch before Thursday: what comes out of the first reading of China’s draft AI law. Xinhua reports the draft went to the National People’s Congress Standing Committee on Monday, and that the session runs through Thursday.",
+        "after": "One thing to watch this week: China’s draft AI law. The Information, citing Xinhua, reports that China’s top legislature will review the draft this week. Xinhua’s report says the draft was submitted on December twenty-eighth."
+      },
+      {
+        "line": 64,
+        "problem": "The supplied material does not say Xinhua described safety-risk management across an AI system’s whole life. That unsupported attribution also supplies the premise for the post-launch watch point.",
+        "before": "It’s a draft, not a law. Xinhua says it calls for managing safety risks across the whole life of an AI system. Watch for any detail on what that would require teams to do after launch.",
+        "after": "It’s a draft, not a law. The Information says it sets up tiered AI governance and liability for failing to meet safety obligations. Watch for what those proposed obligations would mean for teams building AI."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Singapore files charges against Megaspeed",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic halts Claude Desktop test",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Pentagon removes Chinese memory maker",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "Ansible Galaxy stays offline",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Amazon fixes health assistant flaws",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: China’s draft AI law",
+        "accuracy": 2,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A careful, conversational episode that consistently distinguishes allegations from findings, but its closing adds legislative timing and policy details absent from the supplied sources."
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "title": "Singapore Charges Megaspeed, Anthropic Halts Device Test",
+  "summary": "Singapore has filed criminal charges against Megaspeed over an alleged transfer of servers containing Nvidia chips, and Anthropic says it switched off a device-checking test in Claude Desktop. We also cover the Pentagon’s removal of Chinese memory maker CXMT from its military companies list, the Ansible Galaxy outage, and Amazon’s fixes to its health assistant.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected two lines. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech for Tuesday, December twenty-ninth, twenty twenty-six. The BBC reports that Singapore has filed criminal charges against Megaspeed in a case involving hundreds of servers with Nvidia chips."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the Singapore charges aren’t about U.S. export rules, TechCrunch reports. That distinction matters for what prosecutors actually have to prove."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Then, The Register reports that Anthropic says it turned off a device-checking test in Claude Desktop. And Bloomberg reports that the Pentagon has taken Chinese memory maker C X M T off its military companies list."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Singapore has filed two criminal charges against Megaspeed over the alleged illegal transfer of servers containing Nvidia chips. The BBC reports that Singapore is the first country to charge the company. TechCrunch puts the number of servers at five hundred and seventy-six, worth about a hundred and sixty-two million dollars."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, five hundred and seventy-six servers?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And there are three companies to keep straight. TechCrunch reports that Aperia is accused of lying to get the servers. Prosecutors say Megaspeed then teamed up with Aperia to sell them to a third company, Superphi. TechCrunch says police allege Superphi knew the servers had been obtained through fraud."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Three companies. I'm already drawing arrows."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Keep the U.S. on a separate page. TechCrunch reports that the Singapore charges aren't about American export rules. The BBC says they concern the movement of criminal proceeds. In this case, the servers are what authorities allege were obtained through criminal conduct."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So Singapore is asking how those servers were obtained and who helped move them. The BBC says the U.S. is still investigating a different question: whether Megaspeed helped ship Nvidia chips to China in violation of American export controls. The new charges don't settle that question."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the case goes beyond Megaspeed. The BBC cites Singapore police as saying it's the seventh company charged in their Nvidia chip probe, and that five individuals have also been charged. The BBC reports that Superphi was charged in November."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what's on the calendar?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "February twenty-second, according to the BBC. Prosecutors agreed to an eight-week adjournment after Megaspeed's lawyers said they'd had little time to understand the charges. Prosecutors said they'd notified the company of their intent to file charges on December twenty-third. Megaspeed's lawyer said no charges were attached to the summons it received."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a hearing date, not a verdict. What I'd watch for is how Megaspeed responds to the specific allegation that it worked with Aperia to move servers that prosecutors say had already been obtained through fraud."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic has turned off a device inspection test in Claude Desktop. The Register reports that Anthropic technical staffer Addy Osmani said the test ran on some Desktop accounts to catch account farms and people reselling access to Claude."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Some Desktop accounts. That's the key."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Osmani said the test didn't read chats. But The Register also describes a broader set of findings posted online: a device inspection module in Claude Desktop and a separate data collection mechanism in the Claude Code command-line tool."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And those are two different claims. Anthropic acknowledged the Desktop test. That's not confirmation of what the Claude Code tool collected, or even of which checks ran on any one machine."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The post cited by The Register listed a hundred and twenty-eight data points and checks across the two apps. The list included device identifiers, hardware and network information, and, for Claude Code, account and Git repository information."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's quite a list."
+    },
+    {
+      "speaker": "Ava",
+      "text": "It is. But a list of what the software can check isn't a record of what Anthropic received."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And 'it didn't read your chats' answers one important question. It doesn't tell a developer what the app learned about their work machine. You don't have to open the diary to learn a lot about its owner."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The researchers behind the findings said they no longer found the module in the latest Windows and Mac builds of Claude Desktop, according to The Register. Osmani said Anthropic would share more about how it works if the company decides to make it part of abuse prevention."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd put that disclosure before the rollout, not after. Tell customers what gets checked, what stays on the device, what gets sent back, and how long you keep it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Without handing resellers a guide to dodging the checks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Sure. You can say you check device identifiers without publishing the exact rules that flag an account."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would you change in the release process?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Make the customer notice a launch requirement. Before you switch on a device check, have engineering verify that the notice matches what the app actually sends. If you can't explain why a field needs to leave the device, don't ship that collection."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Pentagon has removed Chinese memory maker C X M T from its list of companies accused of aiding China's military, Bloomberg reports."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, what prompted that?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Reuters says in its headline that the U.S. cited an August appeals court ruling. C X M T sued earlier this year, according to that same headline."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So we know the U.S. cited the ruling. The headline doesn't tell us what the judges decided."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And Bloomberg calls the removal a surprise, coming after Beijing and Washington clashed over impending restrictions on A I chips."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Same neighborhood, different paperwork."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Exactly. What's changed for C X M T is that it no longer carries that specific Pentagon designation. That matters for the company, but it doesn't tell us whether Washington is changing those chip restrictions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's the distinction to watch. If those restrictions change, look for an announcement about the rules themselves, not just a name coming off this list."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Ansible Galaxy is staying offline. The security firm Lava says the Ansible Community team publicly confirmed on December twenty-eighth that a security incident affected the registry, and said it would keep Galaxy offline while the incident is investigated."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That confirms the incident and explains the outage. It doesn't tell us whether anyone downloaded compromised code. Lava is warning that malicious updates could have been distributed through collections people already trusted. That's a risk, not a finding that those updates went out."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Here's Lava's timeline. The firm dates the attack to December seventh and says an attacker used a previously unknown vulnerability to gain access to Galaxy's production infrastructure. Lava says it discovered the breach on December twenty-sixth and told Red Hat that same day. Galaxy has been offline since."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, December seventh?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. That's the date Lava gives for the attack, not the day the registry went offline. And it's where the firm's advice starts: verify the integrity of any collections you downloaded from Galaxy since December seventh, including downloads through a mirror or a cache."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So 'we didn't download it directly from Galaxy' doesn't settle it. Lava's advice is about where the collection came from and when you got it, not just which service handed it to you."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And if you don't work with Ansible, Lava describes Galaxy as the public registry for shared automation code. Teams pull in bundles of that code, called collections, to do things like configure servers, manage network equipment and set up storage or GPU clusters."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The whole point is to not configure a thousand machines by hand. Which, as someone who gets annoyed setting up one printer, I fully support."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Let's keep you away from the printer."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. But scale is exactly why Lava is flagging this. Infrastructure automation runs with some of the highest privileges in an organization. Lava says a single workflow can make changes across thousands of machines and devices. A compromised collection running in that workflow could inherit those same permissions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Lava also points to its own free scanning tool while Galaxy is down. The firm says it can check collections and roles directly from GitHub for things like risky code, misconfigurations and exposed secrets. But Lava explicitly says that scan doesn't replace checking the integrity of the collections you've already downloaded."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are different checks. Looking for risky code isn't the same as verifying that what you got is what you were supposed to get."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Lava says it's withholding the technical details of the vulnerability while it coordinates disclosure with Red Hat, and says it'll update its report when it has more information."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The question I'd watch for in that update is whether any collections were actually altered and made available for download. That's the difference between a confirmed breach of the registry and a confirmed compromise of the code teams pulled from it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Amazon has fixed flaws in its Health AI assistant, according to SiliconANGLE. The report says researchers at Rein Security got the assistant to treat them as if they had operator privileges. Amazon says Rein overstates the risk to patient data."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And this is an assistant people use to get to their medical records and prescriptions. SiliconANGLE reports that it started with One Medical members and opened up to all U.S. customers in March, through Amazon's site and app."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what did Rein actually see?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "SiliconANGLE reports that the assistant disclosed its internal instructions, details about how its systems were put together, and code for about fifty-eight internal tools. Those tools cover things like appointments, prescriptions, insurance and billing."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fifty-eight?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "About fifty-eight, according to the report. That's code for the tools, not a count of patient records. SiliconANGLE also reports that one test request reached an internal One Medical system before it was rejected."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And while Amazon disputes how much danger patient data was in, the reporting we have doesn't confirm that any patient records were actually exposed. The clearest finding is about what the assistant was willing to reveal and what it tried to do."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Rein's diagnosis, as reported by SiliconANGLE, is that the assistant trusted information users could influence. Saved memories and health notes are useful for picking up where you left off. The mistake was letting that kind of information carry weight in a decision about what the assistant was allowed to do."
+    },
+    {
+      "speaker": "Ava",
+      "text": "I want my assistant to remember me. I don't want it to remember that I've promoted myself."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Especially if you signed your own promotion letter."
+    },
+    {
+      "speaker": "Ava",
+      "text": "SiliconANGLE says Amazon shipped an initial fix in June. Rein's follow-up testing found that it blocked specific wording while leaving the underlying trust problem in place. SiliconANGLE reports that Amazon has since fixed the issues."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That first fix is the part I'd look at in a product review. Did we stop the behavior we saw in the report, or did we change who gets to make the decision? For a sensitive action, you want the answer to come from a system that checks permissions independently of the chat."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the assistant can use a health note to understand what someone's asking for, but the note should have no say in whether the assistant can pull a record or change an appointment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. And I'd make that a release requirement, not a reminder in the assistant's instructions. Take one sensitive action your assistant can request and check where it's authorized. If the service that owns the action doesn't independently verify the signed-in user's permission, keep that action disabled until it does."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch this week: China’s draft AI law. The Information, citing Xinhua, reports that China’s top legislature will review the draft this week. Xinhua’s report says the draft was submitted on December twenty-eighth."
+    },
+    {
+      "speaker": "Leo",
+      "text": "It’s a draft, not a law. The Information says it sets up tiered AI governance and liability for failing to meet safety obligations. Watch for what those proposed obligations would mean for teams building AI."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. See you tomorrow."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Megaspeed now faces criminal charges in Singapore",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    },
+    {
+      "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+    },
+    {
+      "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+    },
+    {
+      "headline": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates",
+      "source": "Lava",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+      "headline": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Singapore files charges against Megaspeed",
+      "line": 4,
+      "links": [
+        {
+          "headline": "Megaspeed now faces criminal charges in Singapore",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        },
+        {
+          "headline": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic halts Claude Desktop test",
+      "line": 14,
+      "links": [
+        {
+          "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon removes Chinese memory maker",
+      "line": 28,
+      "links": [
+        {
+          "headline": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+        }
+      ]
+    },
+    {
+      "title": "Ansible Galaxy stays offline",
+      "line": 36,
+      "links": [
+        {
+          "headline": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates",
+          "source": "Lava",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ]
+    },
+    {
+      "title": "Amazon fixes health assistant flaws",
+      "line": 50,
+      "links": [
+        {
+          "headline": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 64,
+      "links": []
+    }
+  ],
+  "word_count": 1962,
+  "date": "2026-12-29",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 2,
+    "fixed": 2,
+    "changes": [
+      {
+        "line": 63,
+        "problem": "The supplied sources do not identify the National People’s Congress Standing Committee or say its session runs through Thursday. The Thursday deadline is unsupported.",
+        "before": "One thing to watch before Thursday: what comes out of the first reading of China’s draft AI law. Xinhua reports the draft went to the National People’s Congress Standing Committee on Monday, and that the session runs through Thursday.",
+        "after": "One thing to watch this week: China’s draft AI law. The Information, citing Xinhua, reports that China’s top legislature will review the draft this week. Xinhua’s report says the draft was submitted on December twenty-eighth."
+      },
+      {
+        "line": 64,
+        "problem": "The supplied material does not say Xinhua described safety-risk management across an AI system’s whole life. That unsupported attribution also supplies the premise for the post-launch watch point.",
+        "before": "It’s a draft, not a law. Xinhua says it calls for managing safety risks across the whole life of an AI system. Watch for any detail on what that would require teams to do after launch.",
+        "after": "It’s a draft, not a law. The Information says it sets up tiered AI governance and liability for failing to meet safety obligations. Watch for what those proposed obligations would mean for teams building AI."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Singapore files charges against Megaspeed",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic halts Claude Desktop test",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Pentagon removes Chinese memory maker",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "Ansible Galaxy stays offline",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Amazon fixes health assistant flaws",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: China’s draft AI law",
+        "accuracy": 2,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A careful, conversational episode that consistently distinguishes allegations from findings, but its closing adds legislative timing and policy details absent from the supplied sources."
+  },
+  "spoken_note": true
+}
