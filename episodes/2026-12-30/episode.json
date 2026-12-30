@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-30",
+  "version": 1,
+  "title": "Dead Air and Desktop Trust",
+  "summary": "A conference concierge benchmark asks how long callers wait for an answer, and Latent Space looks at developer trust after a limited Claude Desktop test. Two preprints rethink how models read space and how training updates shrink, while a year-end media review and Simon Willison’s Datasette retrospective ask what happens when it gets easier to make more.",
+  "stories": [
+    {
+      "headline": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/dailygram/"
+    },
+    {
+      "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44721"
+    },
+    {
+      "headline": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-declaude/"
+    },
+    {
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41456"
+    },
+    {
+      "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.34357"
+    },
+    {
+      "headline": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ai-media-2026/"
+    },
+    {
+      "headline": "Datasette video advent calendar retrospective",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "headline": "Simon Willison: I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra a",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2026-12-30/daily-brief-2026-12-30.mp3",
+  "bytes": 8365267,
+  "duration_s": 1044.3,
+  "published_at": "2026-12-30T00:56:58.110367+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 49.13,
+      "links": []
+    },
+    {
+      "title": "The Caller Hears Dead Air",
+      "start_s": 49.13,
+      "end_s": 194.74,
+      "links": [
+        {
+          "headline": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/dailygram/"
+        },
+        {
+          "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44721"
+        }
+      ]
+    },
+    {
+      "title": "Claude Desktop Tests Developer Trust",
+      "start_s": 194.74,
+      "end_s": 375.18,
+      "links": [
+        {
+          "headline": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-declaude/"
+        }
+      ]
+    },
+    {
+      "title": "One Model Maps and Answers",
+      "start_s": 375.18,
+      "end_s": 535.12,
+      "links": [
+        {
+          "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41456"
+        }
+      ]
+    },
+    {
+      "title": "When Steady Updates Get Smaller",
+      "start_s": 535.12,
+      "end_s": 669.71,
+      "links": [
+        {
+          "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34357"
+        }
+      ]
+    },
+    {
+      "title": "Where AI Entertainment Finds an Audience",
+      "start_s": 669.71,
+      "end_s": 841.69,
+      "links": [
+        {
+          "headline": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ai-media-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Daily Demos Can Bury Launches",
+      "start_s": 841.69,
+      "end_s": 1009.26,
+      "links": [
+        {
+          "headline": "Datasette video advent calendar retrospective",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        },
+        {
+          "headline": "Simon Willison: I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra a",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 1009.26,
+      "end_s": 1044.29,
+      "links": []
+    }
+  ]
+}

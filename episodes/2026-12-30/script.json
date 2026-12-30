@@ -1,0 +1,577 @@
+{
+  "title": "Dead Air and Desktop Trust",
+  "summary": "A conference concierge benchmark asks how long callers wait for an answer, and Latent Space looks at developer trust after a limited Claude Desktop test. Two preprints rethink how models read space and how training updates shrink, while a year-end media review and Simon Willison’s Datasette retrospective ask what happens when it gets easier to make more.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected three lines. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Tech Podcast for Wednesday, December thirtieth, twenty twenty-six. We’ve got a voice benchmark that makes you count the silence, a Claude Desktop test that has developers asking what their app is doing, and a model that builds a map while the video keeps coming."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Let’s start with the silence. If I call a conference concierge to ask where my next talk is, I’d like the answer before I’ve wandered into the wrong room."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And even when the model starts answering, you still haven’t heard a word. That’s the bit I want to unpack."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Kwindla Hultman Kramer, co-founder of Daily and head of open source at Deepgram, built a voice benchmark around a conference concierge. You ask which talk to go to next. It finds the right session and gives you the right room. But how long were you standing there wondering if it heard you?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Long enough and I'm asking a volunteer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Kramer discussed it on Latent Space, in an episode sponsored by GiveDirectly, with co-host Shawn Wang, the AI engineer who popularized the term 'AI engineer.' Kramer's target is one and a half seconds to the first answer token at the ninety-fifth percentile. So he's looking at the slow end, not just a typical call."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And some of the most accurate models miss that target. If two models reliably get the room right, I'd rather have the one that tells me while I'm still standing there."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. But before you pick the faster model, check where the stopwatch stops. That first token is the start of the model's answer. You still have to turn it into sound and get it to the caller."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. The model won. The caller's still on hold."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Now put that next to a preprint from Haoxing Chen and colleagues. Their open-source speech model, LLaDA three point oh Live, is full duplex: it can listen while it's talking. And it can keep the conversation going while a search runs in the background."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The authors report about ten milliseconds to the first audio frame from the speech decoder, the part that makes the sound. On a conversational benchmark, they also report six hundred milliseconds for interruption and nine hundred ninety milliseconds for resumption."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So one clock is for a component, and the others tell you how the model handles being cut off and getting going again. I wouldn't put ten milliseconds on a slide and tell the support team that's how fast their callers will hear an answer."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Especially if an ambulance goes by, like in the Latent Space discussion. The transcript can look fine even if the caller didn't catch the answer."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So before you choose a model, run the same questions through each candidate on your actual call setup. Record what the caller hears. Time from the end of the question to the first intelligible word of the answer, not an 'uh' or a filler greeting. Compare the ninety-fifth percentile alongside answer accuracy. See if you'd still pick the same model."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Shawn Wang decided the DeClaude backlash was worth taking seriously, even as Anthropic closed above two trillion dollars in market value. He usually tries to filter out social media outrage. This time, he put it in the headline."
+    },
+    {
+      "speaker": "Theo",
+      "text": "A two-trillion-dollar company can survive a very bad Monday on Hacker News. What made this one different?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Start with Claude Desktop. A tester posting as Wild Variable Zero One reported that a module called Umber Finch made a hundred and fifty-three system queries and produced a hundred and thirty-six-field report. That was one offline test on Windows."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on — offline?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. The tester reported what the module did on that machine. That doesn't tell us what got sent back to Anthropic, or how widely the module ran. For the scope of the test, we have Anthropic's disclosure."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay. What did they confirm?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Anthropic says it ran a test from December fifteenth through the twenty-seventh on fewer than ten percent of Claude Desktop accounts across its Free, Pro, Max and Ultra plans. It excluded Team, Enterprise, the API and Claude Code in the terminal. But a personal account on a work laptop could qualify."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah. Your account, not necessarily your machine."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. The check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn't read chats, documents or what you typed. It turned the test off and says it's deleting the data, subject to legal retention requirements."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Anthropic said it was looking for account farms and resellers. Wang also notes that other Windows apps collect similar signals to catch abuse. That's a plausible reason to run the check. I can still see why you'd rather hear about it from Anthropic than from somebody testing the app offline."
+    },
+    {
+      "speaker": "Maya",
+      "text": "By Monday, five of the top twenty-two Hacker News stories were about Anthropic. The top story was a guide to canceling Claude and moving your work elsewhere. For Wang, it was the pileup that made this harder to dismiss, not any single post."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Although upvoting a cancellation guide does remain the least labor-intensive way to not cancel anything."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. Wang remembers developer sentiment swinging the other way at the end of twenty twenty-five, before Anthropic's valuation climbed sharply. He's asking whether this swing could show up in revenue growth. He's not saying it already has."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And that earlier swing could've reflected people liking the models. A rising valuation afterward doesn't tell you which way the influence ran."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Especially because Wang still rates Claude's top models highly. He also thinks rivals are good enough. You can think Claude is the best and still decide you don't want its desktop app on your laptop."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part I'd watch. Do people who already built their workflows around Claude actually move them and stay gone? Right now we know some developers are angry. We don't know how many are willing to do the packing."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yiran Guan and colleagues have a new preprint about a video model that can map what it's seeing and answer questions while the footage is still coming in. The model's called Uspace, and the twist is that it doesn't hand off the mapping to a separate model."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on—what counts as a map here?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "For each frame, it estimates how far away things are across the image, plus where the camera is and which way it's pointing. Think of walking past a chair. The chair slides across your view, but that doesn't mean somebody moved the chair."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Depending on who's behind you."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But following the same features from one frame to the next gives the model clues about how the camera moved and how far away the chair is. Guan's team adds a component called StreamLink that lets the vision encoder connect the current frame to earlier ones before passing the visual information to the language model."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ah, so it doesn't have to wait for the whole clip."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. It makes one pass as the frames arrive. Small pieces attached to the model read out depth and camera pose from its internal representations. The model uses those same representations to answer questions and to decide when it has seen enough to speak."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I like that last bit. If I ask what's behind the chair, an instant answer is not a feature when the camera hasn't gone behind the chair."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The authors report ninety-six point one percent accuracy on the answer-timing benchmark and about thirty-three milliseconds per frame on one GPU. They also report that training the model to predict geometry improved its spatial reasoning."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the result I didn't want to skim past. Learning to estimate the shape of the scene seems to help it talk about the scene. But how good is it at the mapping job on its own?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "On camera pose, it matched a dedicated streaming reconstruction model called Cut Three R on one benchmark. On video depth, it beat that model on the KITTI benchmark. And without swapping weights, it scored seventy-four point two on a spatial reasoning benchmark, the highest among the multimodal language models they compared."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's a good case that one model can do both jobs. I'd stop short of firing the specialist. Matching it on camera pose in one dataset and beating it on depth in another leaves room for things to go sideways when both estimates have to stay right through the same long clip."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So here's the head-to-head I want: give both setups the same stream, let the camera leave the chair and come back much later, then check whether the geometry still lines up and whether the answer does too."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Chengxiang Huang and colleagues have a new preprint about Muon, an optimizer used to train neural networks. They noticed that even when you hold the learning rate steady, the updates can get smaller in a way that matters."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Smaller compared to what?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Compared to the weights they're changing. Muon reshapes the update direction using a step called orthogonalization. For a given weight matrix, the update's length is set by the learning rate and the matrix's shape. And in the researchers' runs, those updates stayed roughly the same size while the weights kept growing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, the denominator grows."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Add an inch to a foot of rope and you've made a noticeable change. Add an inch to a hundred feet of rope and nobody's asking you to rewind the tape measure."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd still ask, but I'm terrible company at a hardware store."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The authors call it implicit step decay. You didn't schedule that relative step to shrink. You got a schedule anyway, because the weights grew. So they tried flipping it around: what if you decide how big a fraction to move at each step, then let the update length follow from that?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "So if one matrix has twice the weight norm of another, it gets twice the update length to hit the same fraction. And you can change that fraction over training on purpose."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. That's Angle-Scheduled Muon. It keeps Muon's update direction and changes how far it goes. The extra work is measuring norms, or lengths. No extra gradients, no second round of orthogonalization."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, that's neat. What did they actually train?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Language models and image classifiers. The preprint reports consistent improvements over Muon and recent Muon variants, with limited overhead."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Two kinds of tasks makes me more curious. But I'd want to give ordinary Muon a fair shot at tuning its learning-rate schedule. Maybe a better schedule closes most of the gap."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Or maybe the tricky bit is that two matrices can grow at different rates. One learning-rate schedule has to contend with both."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the comparison I'd like to see: tune both with the same budget, then check which matrices actually move by different fractions. If the performance gap survives, I'd be much more interested in making that fraction an explicit training knob."
+    },
+    {
+      "speaker": "Maya",
+      "text": "An AI-generated song became a viral K-pop dance challenge this year, and by the third quarter, AI-generated shows occupied eighteen of the twenty most-watched spots on paid microdrama apps. Swyx puts those two examples side by side in Latent Space's year-end review, sponsored by Union AI. They make a pretty good case that some of this stuff has found an audience."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Some of it. That word's doing honest work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Let's start with the song. It's called “GG EZ,” by Japanese creator M. Sasuke. BTS's Jung Kook racked up more than ninety-one million views across his social accounts, and the song finished sixth on Billboard Japan's year-end Heatseekers chart. Then a human-performed remake became a meme of its own."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, the remake is my favorite part."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? The thing people passed around wasn't just a recording. It was a dance you could do, and then a song somebody could remake. Each new version gave people another way into it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And if I'm watching Jung Kook dance, you have at least two suspects: the song and Jung Kook. I have a lead on which one to interview first."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. The chart finish gives us another sign the song itself caught on. But you can love that particular track, or love the joke around it, without going looking for a playlist full of AI music."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So what makes the microdramas a stronger case?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "It's not one hit. Owl and Company's research found that across sixteen leading microdrama apps outside China, AI-generated titles went from three percent of new releases in the first quarter to sixty-seven percent in the third. And that top twenty ranking is about what people actually watched on paid microdrama apps, not just what studios put out."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. Eighteen spots is hard to wave away."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. Swyx's argument is that short, serialized formats are a promising fit for fast production and experimentation. You can try another premise or put out another installment quickly. And here, some of those shows got enough viewing to land at the top."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Though when the release slate changes that fast, so does the menu. If I'm picking dinner from a page full of pizzas, odds are I'm ordering pizza. How often do I come back for the one I tried?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the wrinkle in the review. On ReelShort, live-action productions were more likely to stay popular over time. That's one app, but it puts a useful question mark next to the top twenty."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah, the song shows what can happen when people make a hit their own. The shows give us a bunch of titles people chose to watch, and a reason to ask how long they stuck around."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the fun part is that those are two very different ways to win an audience. A dance can take on a whole new life when somebody else does it. With a serial, the harder test might be getting people to come back for the same characters after the menu fills up again."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison set out to record a month of software demos and accidentally gave himself ten launch deadlines. Willison, who co-created Django and built Datasette, says the videos helped him get much faster at making screencasts. He also thinks the calendar was a lousy way to give those launches their due."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Ten? I thought advent calendars came with chocolate, not scope creep."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That was the plan! From December first through the twenty-fifth, the idea was to show something the Datasette ecosystem had shipped that year. A lot of the work was documented in readmes, release notes, and the occasional blog post. Willison wanted people to be able to see the features in action."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And how many did he record himself?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Twenty-two. Alex Garcia made the other three. Willison says he'd been dragging his heels about putting out videos, and the daily reps got him to a workflow where he could make five minutes of edited video in as little as half an hour."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's good."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the deadline turned out to be useful for the software, too. All ten of those major additions were finished in December. Having a demo slot gave him a reason to get each one over the line."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I'll defend the scope creep a little. A demo date is a nice forcing function. At some point you have to stop saying 'the flow basically works' and actually click the button."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. But look at what was tucked into the calendar. Day eighteen showed tools for finding government open data and pulling it into Datasette. Day twenty-three launched Datasette Edit, a browser tool where you can import and clean data, then export it as a SQLite database."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Huh. I'd send those to different people."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. And each came out as another day in the same series. Willison compared it to OpenAI's twelve-day promotion in twenty twenty-four, where launches like Sora shared the schedule with smaller updates like Santa mode. He thought the bigger releases got drowned out, and in hindsight he saw the same problem with his own calendar."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I wouldn't read that as a measured drop in reach. It's his retrospective. But picture coming back after skipping a few days: the dates will help you find where you left off. They won't help you figure out which demo solves a problem you have."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the bit I'd borrow as a product manager. Keep the demo date as the team's deadline. Just give yourself a separate decision about how to announce the feature."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. When you plan the next batch of demos, mark the releases that need their own announcement before you fill in the calendar. Keep recording on schedule, but give each of those launches a standalone post with the user task in the headline. 'Clean a dataset in your browser' gives me a reason to click. 'Day twenty-three' gives me a reason to wonder what happened on day twenty-two."
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch: which open models gain traction beyond their launch announcements. Nathan Lambert recently celebrated NemoChonk reaching number one on his trending-model dashboard. That gives us one concrete snapshot of what's attracting attention, rather than a calendar of what's coming next."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Trending isn't the same as proving useful. I'll be curious which models come with enough detail for someone outside the lab to try them on their own work."
+    },
+    {
+      "speaker": "Maya",
+      "text": "That’s it for Kotwal’s Tech Podcast. Happy New Year, and we’ll see you Saturday."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/dailygram/"
+    },
+    {
+      "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44721"
+    },
+    {
+      "headline": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-declaude/"
+    },
+    {
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41456"
+    },
+    {
+      "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.34357"
+    },
+    {
+      "headline": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ai-media-2026/"
+    },
+    {
+      "headline": "Datasette video advent calendar retrospective",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
+    {
+      "headline": "Simon Willison: I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra a",
+      "source": "Simon Willison on Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "The Caller Hears Dead Air",
+      "line": 4,
+      "links": [
+        {
+          "headline": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/dailygram/"
+        },
+        {
+          "headline": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44721"
+        }
+      ]
+    },
+    {
+      "title": "Claude Desktop Tests Developer Trust",
+      "line": 16,
+      "links": [
+        {
+          "headline": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-declaude/"
+        }
+      ]
+    },
+    {
+      "title": "One Model Maps and Answers",
+      "line": 32,
+      "links": [
+        {
+          "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.41456"
+        }
+      ]
+    },
+    {
+      "title": "When Steady Updates Get Smaller",
+      "line": 45,
+      "links": [
+        {
+          "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34357"
+        }
+      ]
+    },
+    {
+      "title": "Where AI Entertainment Finds an Audience",
+      "line": 59,
+      "links": [
+        {
+          "headline": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ai-media-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Daily Demos Can Bury Launches",
+      "line": 74,
+      "links": [
+        {
+          "headline": "Datasette video advent calendar retrospective",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        },
+        {
+          "headline": "Simon Willison: I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra a",
+          "source": "Simon Willison on Bluesky",
+          "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 88,
+      "links": []
+    }
+  ],
+  "word_count": 2913,
+  "date": "2026-12-30",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 3,
+    "fixed": 3,
+    "changes": [
+      {
+        "line": 0,
+        "problem": "The Uspace source describes processing streaming video and answering questions, not spoken interaction; “while you talk to it” implies an unsupported audio capability.",
+        "before": "Welcome to Kotwal’s Tech Podcast for Wednesday, December thirtieth, twenty twenty-six. We’ve got a voice benchmark that makes you count the silence, a Claude Desktop test that has developers asking what their app is doing, and a model that builds a map while you talk to it.",
+        "after": "Welcome to Kotwal’s Tech Podcast for Wednesday, December thirtieth, twenty twenty-six. We’ve got a voice benchmark that makes you count the silence, a Claude Desktop test that has developers asking what their app is doing, and a model that builds a map while the video keeps coming."
+      },
+      {
+        "line": 87,
+        "problem": "The supplied Lambert excerpts contain no January release forecast, Lunar New Year prediction, or list naming Kimi, Zhipu, RedNote and BYD.",
+        "before": "One thing to watch in January: Nathan Lambert, who studies open models and post-training, expects a wave of Chinese model releases ahead of Lunar New Year. He named Kimi and Zhipu, and some less obvious names, like RedNote and B Y D.",
+        "after": "One thing to watch: which open models gain traction beyond their launch announcements. Nathan Lambert recently celebrated NemoChonk reaching number one on his trending-model dashboard. That gives us one concrete snapshot of what's attracting attention, rather than a calendar of what's coming next."
+      },
+      {
+        "line": 88,
+        "problem": "Calling Lambert's purported prediction “a forecast” reinforces an attribution absent from the sources.",
+        "before": "That’s a forecast, not a release calendar. I’ll be curious which releases come with enough detail for someone outside the lab to try them on their own work.",
+        "after": "Trending isn't the same as proving useful. I'll be curious which models come with enough detail for someone outside the lab to try them on their own work."
+      }
+    ],
+    "scores": [
+      {
+        "story": "The Caller Hears Dead Air",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Claude Desktop Tests Developer Trust",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One Model Maps and Answers",
+        "accuracy": 4,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "When Steady Updates Get Smaller",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Where AI Entertainment Finds an Audience",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Daily Demos Can Bury Launches",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 1,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "The episode is otherwise carefully sourced, conversational and appropriately qualified, but the closing invents a release forecast and the introduction implies an unsupported speech capability for Uspace."
+  },
+  "spoken_note": true
+}

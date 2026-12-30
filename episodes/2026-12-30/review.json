@@ -1,0 +1,86 @@
+{
+  "show": "Kotwal's Tech Podcast",
+  "date": "2026-12-30",
+  "score": 97,
+  "serious": false,
+  "minutes": 17.4,
+  "stories": 6,
+  "issues": [
+    {
+      "check": "worn-out phrases",
+      "points": 3,
+      "serious": false,
+      "detail": "\"X isn't the same as Y\" / \"that doesn't tell us...\" / \"that doesn't mean...\" x4"
+    }
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 3,
+    "fixed": 3,
+    "changes": [
+      {
+        "line": 0,
+        "problem": "The Uspace source describes processing streaming video and answering questions, not spoken interaction; “while you talk to it” implies an unsupported audio capability.",
+        "before": "Welcome to Kotwal’s Tech Podcast for Wednesday, December thirtieth, twenty twenty-six. We’ve got a voice benchmark that makes you count the silence, a Claude Desktop test that has developers asking what their app is doing, and a model that builds a map while you talk to it.",
+        "after": "Welcome to Kotwal’s Tech Podcast for Wednesday, December thirtieth, twenty twenty-six. We’ve got a voice benchmark that makes you count the silence, a Claude Desktop test that has developers asking what their app is doing, and a model that builds a map while the video keeps coming."
+      },
+      {
+        "line": 87,
+        "problem": "The supplied Lambert excerpts contain no January release forecast, Lunar New Year prediction, or list naming Kimi, Zhipu, RedNote and BYD.",
+        "before": "One thing to watch in January: Nathan Lambert, who studies open models and post-training, expects a wave of Chinese model releases ahead of Lunar New Year. He named Kimi and Zhipu, and some less obvious names, like RedNote and B Y D.",
+        "after": "One thing to watch: which open models gain traction beyond their launch announcements. Nathan Lambert recently celebrated NemoChonk reaching number one on his trending-model dashboard. That gives us one concrete snapshot of what's attracting attention, rather than a calendar of what's coming next."
+      },
+      {
+        "line": 88,
+        "problem": "Calling Lambert's purported prediction “a forecast” reinforces an attribution absent from the sources.",
+        "before": "That’s a forecast, not a release calendar. I’ll be curious which releases come with enough detail for someone outside the lab to try them on their own work.",
+        "after": "Trending isn't the same as proving useful. I'll be curious which models come with enough detail for someone outside the lab to try them on their own work."
+      }
+    ],
+    "scores": [
+      {
+        "story": "The Caller Hears Dead Air",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Claude Desktop Tests Developer Trust",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One Model Maps and Answers",
+        "accuracy": 4,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "When Steady Updates Get Smaller",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Where AI Entertainment Finds an Audience",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Daily Demos Can Bury Launches",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 1,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "The episode is otherwise carefully sourced, conversational and appropriately qualified, but the closing invents a release forecast and the introduction implies an unsupported speech capability for Uspace."
+  }
+}
