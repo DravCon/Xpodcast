@@ -1,0 +1,545 @@
+{
+  "title": "Google Discloses Gemini Code Theft",
+  "summary": "Google says an attacker copied code for two Gemini models, and Bloomberg reports that five tech CEOs will testify at a House hearing on AI safety. Anthropic apologizes for its Claude device checks, a federal judge puts single-stock perpetuals on hold, and Moore Threads unveils a graphics card aimed at gaming and local AI.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected four lines. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It's Wednesday, December thirtieth, twenty twenty-six. Google says an attacker copied code for two Gemini models from a test environment over Christmas. And Bloomberg reports that five tech CEOs are headed to Capitol Hill for a hearing on AI safety."
+    },
+    {
+      "speaker": "Leo",
+      "text": "We'll separate what Google says was taken from what it hasn't accounted for publicly. Plus, The Decoder reports that Anthropic is apologizing over its Claude device checks. We already knew the desktop test was stopped. Now there's more to know about mobile and what happens to the data."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says an attacker copied code for two of its AI models, Gemini 4 Carbon and Hydrogen, from a standalone cloud testing environment. According to 9to5Google, the company disclosed the breach Tuesday and says the theft happened on Christmas Eve and Christmas Day."
+    },
+    {
+      "speaker": "Leo",
+      "text": "From a test environment?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s right. Google says the attacker exploited a flaw involving an employee credential. The Register reports that Google blocked the attacker’s access to the test environment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What about people using Gemini?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says its products are running normally and it’s seen no signs of model tampering or unauthorized access to customer, user, or training data."
+    },
+    {
+      "speaker": "Leo",
+      "text": "But that doesn’t tell us everything that was copied. The Register points out that Google didn’t say whether the attacker accessed the models’ weights. Those are the numbers the model learns during training that shape how it responds. Access to those weights hasn’t been confirmed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And 9to5Google says Carbon is still Google’s highest-end model. So much for ‘just the test environment.’"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Yeah, ‘test’ is a label, not a lock. You don’t need customer data in an environment for the stuff in it to be worth protecting."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Google says it’s working with law enforcement. I’d watch for whether Google clarifies exactly what was copied. In the meantime, what’s one thing a product team can do?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Pick the most valuable artifact in your test environment and review who can download it. Remove download access for anyone who doesn’t need it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Five tech CEOs have agreed to testify before the House Energy and Commerce Committee on February ninth. Bloomberg reports the hearing will focus on the safety of their AI technology."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Who's on the list?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "NBC News names Sam Altman of OpenAI, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Mark Zuckerberg of Meta, and Elon Musk of SpaceX. NBC calls it the first major AI hearing of the incoming Democratic-controlled Congress."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's quite a seating chart."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And incoming chair Frank Pallone wants more than a photo of it. In his announcement, quoted by NBC News, he said Americans want Congress to set rules for AI, and promised what he called strong, enforceable guardrails."
+    },
+    {
+      "speaker": "Leo",
+      "text": "NBC's exit poll gives you a sense of the pressure. More than half of voters said AI and data centers were a major factor in their vote for Congress. That tells you voters were paying attention, not which rules they'd back."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. So what would count as a real commitment at the hearing?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd listen for whether the CEOs would commit to independent safety testing before releasing their most powerful models, and whether they'd agree to report serious incidents afterward. Then ask who checks that they followed through."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So 'we take safety seriously' doesn't make the cut?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "It makes the opening statement. The question for February ninth is what these executives are willing to let regulators verify, and what they're willing to make mandatory rather than voluntary."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic has apologized for not telling Claude users enough about its device checks. The Decoder reports that Anthropic also disclosed similar checks in its iPhone and Android apps and says it’s deleting the data it collected, except where the law requires it to keep it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "On phones, too?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yes. The Decoder says Anthropic disabled those checks and plans to remove the code in upcoming app updates. The company says a rise in account abuse prompted the experiment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what did it actually collect?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "CyberInsider reports that the desktop test reached fewer than ten percent of accounts on Claude’s personal plans using the desktop app. Anthropic says the data varied by device and included hardware identifiers, security settings, and whether someone used a VPN or proxy."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And there’s a distinction here. CyberInsider reports that Anthropic acknowledged the code could inspect more than it actually collected. What the software can see and what the company keeps are two different privacy questions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Decoder says Anthropic is tightening its review of software updates. But what should users be told before an anti-abuse test reaches their devices?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Tell me what you’ll check, why you need it, and how long you’ll keep it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Without handing fraud rings the answer key."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. You can say you check for VPN use without publishing how that signal affects a fraud decision."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what goes on the release checklist?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Make the advance notice a launch requirement. Before you switch on the test, have the reviewer compare that notice with the actual list of data the code can access. If the code reaches further than the notice says, narrow the code or fix the notice before rollout."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Meta AI chief Alexandr Wang is apologizing for what he said at a private event last summer. “It was totally dumb and wrong and that’s on me,” he wrote, in a post quoted by The Verge after The New York Times reported on a recording of the event."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What did he say?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Times says Wang told a room of startup founders, “Humans are so stupid,” and said AI was definitely going to be better at building businesses than humans. He also talked about AI replacing workers and governments potentially redistributing the wealth it created."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, that’s one way to greet a room full of founders."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Now compare that with Mark Zuckerberg’s public pitch. In a manifesto quoted by The Verge, Zuckerberg said AI would give everyone powerful tools to start businesses and make it possible to try ideas that used to be too hard or expensive."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Same technology, very different roles for the humans. In one version, you get better tools to build a company. In the other, the tools get better at building it than you do."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. But those remarks weren’t a Meta announcement. In a statement quoted by The Verge, Wang said his comments were taken out of context and explored provocative scenarios. Event organizer Neil Mehta also said he’d asked Wang to explore uncomfortable possibilities."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the apology was for the language. In the statement The Verge published, Wang didn’t dismiss the risks. He said he believes they can be mitigated."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the question isn’t whether Meta just announced a future without jobs. It didn’t. It’s what Wang thinks would keep the future he described in private from overtaking the one Zuckerberg is pitching in public."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A federal judge in Manhattan has blocked U.S. regulators’ approval of single-stock perpetual contracts on Kalshi, Bitnomial and Coinbase. Reuters reports that the judge ruled Tuesday that the Commodity Futures Trading Commission had unlawfully classified the contracts as futures."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what’s actually on hold?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Trading in the specific single-stock contracts covered by those approvals, according to American Banker. The order isn’t a shutdown of the three platforms. It blocks the approvals the commission issued last month, Reuters reports."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. It’s about the contracts, not the companies. And American Banker says the fight is over whether these contracts count as futures or swaps. That distinction matters because it could determine whether the futures commission or the Securities and Exchange Commission has jurisdiction."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s a lot of work for one noun."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Two nouns, technically. But the judge’s concern wasn’t just what to call them. American Banker quotes Judge Lorna Schofield saying the commission issued the approvals without explanation. She warned that billions of dollars in economic activity were at stake and cited risks to the stability of the stock market."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And that’s the judge’s warning about the risk, not a report that the contracts have already destabilized the market."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly."
+    },
+    {
+      "speaker": "Ava",
+      "text": "PYMNTS reports that the futures commission’s chair, Michael Selig, vowed to appeal. So for now, those approvals are blocked. What’s still at stake is which agency gets to make the call on these contracts in the first place."
+    },
+    {
+      "speaker": "Ava",
+      "text": "China’s Moore Threads has unveiled the S one eighty, a graphics card with ninety-six gigabytes of graphics memory. Tom’s Hardware reports it’s the most on any consumer graphics card, and Moore Threads is pitching it for both gaming and running large AI models locally."
+    },
+    {
+      "speaker": "Leo",
+      "text": "On one card?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "On one card. And Moore Threads is putting it in the same conversation as Nvidia’s GeForce RTX fifty eighty, at least on paper."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For people running AI on their own machines, the memory is the headline. More of it gives you room to fit a larger model on the card. But fitting the model and getting it to run quickly are two different things."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So a bigger garage doesn’t make the car faster."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Though first you do have to get the car in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Tom’s Hardware says Moore Threads is claiming nine hundred twenty gigabytes per second of memory bandwidth, roughly in the RTX fifty eighty’s ballpark. But Nvidia’s RTX Pro six thousand has the same ninety-six gigabytes of capacity and nearly twice the bandwidth, according to the outlet."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s the distinction. Capacity is how much you can hold. Bandwidth is how fast you can move it. And as Tom’s Hardware points out, theoretical compute figures don’t tell you what a game or an AI model will actually do on the card."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And there’s no price or availability to go on yet."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So I’d watch for independent tests on both fronts: how it stacks up against the fifty eighty in games, and how fast it runs the larger models that make all that memory interesting in the first place. Then we need to know what it costs and when anyone can buy one."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Researchers have disclosed a twenty-six-year-old flaw in the GNU C Library, better known as glibc. SiliconANGLE reports that it can give local users administrator privileges on most major Linux distributions. The flaw has been patched."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Twenty-six years?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Old enough to complain about how fast software used to be."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the key word in SiliconANGLE's report is local. This isn't a report of someone taking over a machine straight from the internet. The issue is what someone who already has local access can do with it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The researchers showed a local user becoming root, the Linux administrator account, without a password."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big jump."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So why does that matter if they're already on the machine?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Because letting someone use a machine isn't the same as letting them run it. On a shared Linux system, that distinction is what keeps an ordinary account from changing system settings or accessing files that belong to other users. Root can do both."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And SiliconANGLE says most major distributions, not every Linux installation. So where should teams check?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Start with the security updates from your Linux distribution. Check the advisory for the version you're running, then verify that the fixed glibc package is actually installed. A patch being available and a machine being patched are two different things."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So the thing to watch now isn't the age of the bug. It's whether the fix has reached the machines that need it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX is seeking U.S. permission for the network, and PCMag identifies the proposal as Lunarlink."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Bloomberg says the network would provide communications for operations on and near the lunar surface. For now, SpaceX is requesting permission—that's a proposal, not an approved network. That's Breaking Tech. Thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+    },
+    {
+      "headline": "Google cries thief as attacker steals code from two AI models",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    },
+    {
+      "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    },
+    {
+      "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    },
+    {
+      "headline": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+      "source": "CyberInsider",
+      "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+    },
+    {
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "headline": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
+    },
+    {
+      "headline": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "headline": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+      "source": "glib*hit",
+      "url": "https://glibchit.com/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Google Discloses Gemini Code Theft",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        },
+        {
+          "headline": "Google cries thief as attacker steals code from two AI models",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+        }
+      ]
+    },
+    {
+      "title": "House Sets AI Safety Hearing",
+      "line": 13,
+      "links": [
+        {
+          "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Apologizes for Device Checks",
+      "line": 23,
+      "links": [
+        {
+          "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+        },
+        {
+          "headline": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+          "source": "CyberInsider",
+          "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+        }
+      ]
+    },
+    {
+      "title": "Meta AI Chief Apologizes",
+      "line": 35,
+      "links": [
+        {
+          "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "title": "Judge Halts Single-Stock Perpetuals",
+      "line": 44,
+      "links": [
+        {
+          "headline": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "title": "Moore Threads Unveils High-Memory GPU",
+      "line": 53,
+      "links": [
+        {
+          "headline": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        }
+      ]
+    },
+    {
+      "title": "Researchers Disclose Longstanding Linux Bug",
+      "line": 63,
+      "links": [
+        {
+          "headline": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+          "source": "glib*hit",
+          "url": "https://glibchit.com/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 74,
+      "links": []
+    }
+  ],
+  "word_count": 1982,
+  "date": "2026-12-30",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 4,
+    "fixed": 4,
+    "changes": [
+      {
+        "line": 16,
+        "problem": "NBC reports Pallone's hearing announcement; the source does not say he made these remarks directly to NBC News.",
+        "before": "And incoming chair Frank Pallone wants more than a photo of it. He told NBC News that Americans want Congress to set rules for AI, and that he's ready to deliver what he called strong, enforceable guardrails.",
+        "after": "And incoming chair Frank Pallone wants more than a photo of it. In his announcement, quoted by NBC News, he said Americans want Congress to set rules for AI, and promised what he called strong, enforceable guardrails."
+      },
+      {
+        "line": 40,
+        "problem": "The Verge quotes Wang's statement, but the supplied source does not establish that he spoke directly to the outlet.",
+        "before": "Right. But those remarks weren’t a Meta announcement. Wang told The Verge his comments were taken out of context and that he was exploring provocative scenarios. Event organizer Neil Mehta also said he’d asked Wang to explore uncomfortable possibilities.",
+        "after": "Right. But those remarks weren’t a Meta announcement. In a statement quoted by The Verge, Wang said his comments were taken out of context and explored provocative scenarios. Event organizer Neil Mehta also said he’d asked Wang to explore uncomfortable possibilities."
+      },
+      {
+        "line": 73,
+        "problem": "The supplied PCMag excerpt does not give a satellite count. The claim that the proposal calls for 605 satellites is unsupported by the provided material.",
+        "before": "One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX is seeking U.S. permission for the network, and PCMag says the proposal calls for six hundred and five satellites.",
+        "after": "One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX is seeking U.S. permission for the network, and PCMag identifies the proposal as Lunarlink."
+      },
+      {
+        "line": 74,
+        "problem": "The supplied PCMag excerpt does not describe separate satellites serving the surface and spacecraft traveling between Earth and the Moon. Bloomberg supports only communications for operations on and near the lunar surface.",
+        "before": "PCMag reports that some would serve the lunar surface, while others would connect spacecraft traveling between Earth and the Moon. For now, that's a proposal, not an approved network. That's Breaking Tech. Thanks for listening.",
+        "after": "Bloomberg says the network would provide communications for operations on and near the lunar surface. For now, SpaceX is requesting permission—that's a proposal, not an approved network. That's Breaking Tech. Thanks for listening."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Google Discloses Gemini Code Theft",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "House Sets AI Safety Hearing",
+        "accuracy": 4,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic Apologizes for Device Checks",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Meta AI Chief Apologizes",
+        "accuracy": 4,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Judge Halts Single-Stock Perpetuals",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Moore Threads Unveils High-Memory GPU",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Researchers Disclose Longstanding Linux Bug",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: SpaceX Lunar Network",
+        "accuracy": 2,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A clear, conversational episode that generally distinguishes reporting from analysis, but needs two attribution fixes and removal of unsupported lunar-network details."
+  },
+  "spoken_note": true
+}

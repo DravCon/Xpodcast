@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "version": 1,
+  "title": "Google Discloses Gemini Code Theft",
+  "summary": "Google says an attacker copied code for two Gemini models, and Bloomberg reports that five tech CEOs will testify at a House hearing on AI safety. Anthropic apologizes for its Claude device checks, a federal judge puts single-stock perpetuals on hold, and Moore Threads unveils a graphics card aimed at gaming and local AI.",
+  "stories": [
+    {
+      "headline": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+    },
+    {
+      "headline": "Google cries thief as attacker steals code from two AI models",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    },
+    {
+      "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+    },
+    {
+      "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    },
+    {
+      "headline": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+      "source": "CyberInsider",
+      "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+    },
+    {
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "headline": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
+    },
+    {
+      "headline": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+      "source": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "headline": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+      "source": "glib*hit",
+      "url": "https://glibchit.com/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-30/breaking-2026-12-30.mp3",
+  "bytes": 5451792,
+  "duration_s": 680.5,
+  "published_at": "2026-12-30T01:02:24.621890+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 45.97,
+      "links": []
+    },
+    {
+      "title": "Google Discloses Gemini Code Theft",
+      "start_s": 45.97,
+      "end_s": 129.03,
+      "links": [
+        {
+          "headline": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"
+        },
+        {
+          "headline": "Google cries thief as attacker steals code from two AI models",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+        }
+      ]
+    },
+    {
+      "title": "House Sets AI Safety Hearing",
+      "start_s": 129.03,
+      "end_s": 209.55,
+      "links": [
+        {
+          "headline": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Apologizes for Device Checks",
+      "start_s": 209.55,
+      "end_s": 303.67,
+      "links": [
+        {
+          "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+        },
+        {
+          "headline": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+          "source": "CyberInsider",
+          "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/"
+        }
+      ]
+    },
+    {
+      "title": "Meta AI Chief Apologizes",
+      "start_s": 303.67,
+      "end_s": 390.95,
+      "links": [
+        {
+          "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "title": "Judge Halts Single-Stock Perpetuals",
+      "start_s": 390.95,
+      "end_s": 475.63,
+      "links": [
+        {
+          "headline": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "title": "Moore Threads Unveils High-Memory GPU",
+      "start_s": 475.63,
+      "end_s": 567.17,
+      "links": [
+        {
+          "headline": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        }
+      ]
+    },
+    {
+      "title": "Researchers Disclose Longstanding Linux Bug",
+      "start_s": 567.17,
+      "end_s": 649.18,
+      "links": [
+        {
+          "headline": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+          "source": "glib*hit",
+          "url": "https://glibchit.com/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 649.18,
+      "end_s": 680.45,
+      "links": []
+    }
+  ]
+}

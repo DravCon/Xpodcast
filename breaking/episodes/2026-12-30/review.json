@@ -1,0 +1,91 @@
+{
+  "show": "Breaking Tech",
+  "date": "2026-12-30",
+  "score": 100,
+  "serious": false,
+  "minutes": 11.3,
+  "stories": 7,
+  "issues": [],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 4,
+    "fixed": 4,
+    "changes": [
+      {
+        "line": 16,
+        "problem": "NBC reports Pallone's hearing announcement; the source does not say he made these remarks directly to NBC News.",
+        "before": "And incoming chair Frank Pallone wants more than a photo of it. He told NBC News that Americans want Congress to set rules for AI, and that he's ready to deliver what he called strong, enforceable guardrails.",
+        "after": "And incoming chair Frank Pallone wants more than a photo of it. In his announcement, quoted by NBC News, he said Americans want Congress to set rules for AI, and promised what he called strong, enforceable guardrails."
+      },
+      {
+        "line": 40,
+        "problem": "The Verge quotes Wang's statement, but the supplied source does not establish that he spoke directly to the outlet.",
+        "before": "Right. But those remarks weren’t a Meta announcement. Wang told The Verge his comments were taken out of context and that he was exploring provocative scenarios. Event organizer Neil Mehta also said he’d asked Wang to explore uncomfortable possibilities.",
+        "after": "Right. But those remarks weren’t a Meta announcement. In a statement quoted by The Verge, Wang said his comments were taken out of context and explored provocative scenarios. Event organizer Neil Mehta also said he’d asked Wang to explore uncomfortable possibilities."
+      },
+      {
+        "line": 73,
+        "problem": "The supplied PCMag excerpt does not give a satellite count. The claim that the proposal calls for 605 satellites is unsupported by the provided material.",
+        "before": "One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX is seeking U.S. permission for the network, and PCMag says the proposal calls for six hundred and five satellites.",
+        "after": "One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX is seeking U.S. permission for the network, and PCMag identifies the proposal as Lunarlink."
+      },
+      {
+        "line": 74,
+        "problem": "The supplied PCMag excerpt does not describe separate satellites serving the surface and spacecraft traveling between Earth and the Moon. Bloomberg supports only communications for operations on and near the lunar surface.",
+        "before": "PCMag reports that some would serve the lunar surface, while others would connect spacecraft traveling between Earth and the Moon. For now, that's a proposal, not an approved network. That's Breaking Tech. Thanks for listening.",
+        "after": "Bloomberg says the network would provide communications for operations on and near the lunar surface. For now, SpaceX is requesting permission—that's a proposal, not an approved network. That's Breaking Tech. Thanks for listening."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Google Discloses Gemini Code Theft",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "House Sets AI Safety Hearing",
+        "accuracy": 4,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic Apologizes for Device Checks",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Meta AI Chief Apologizes",
+        "accuracy": 4,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Judge Halts Single-Stock Perpetuals",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Moore Threads Unveils High-Memory GPU",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Researchers Disclose Longstanding Linux Bug",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: SpaceX Lunar Network",
+        "accuracy": 2,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A clear, conversational episode that generally distinguishes reporting from analysis, but needs two attribution fixes and removal of unsupported lunar-network details."
+  }
+}
