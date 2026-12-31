@@ -1,0 +1,73 @@
+{
+  "show": "Breaking Tech",
+  "date": "2026-12-31",
+  "score": 100,
+  "serious": false,
+  "minutes": 11.5,
+  "stories": 7,
+  "issues": [],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 1,
+    "fixed": 1,
+    "changes": [
+      {
+        "line": 72,
+        "problem": "The supplied source is The New York Times, not Reuters. It says a judge rejected the companies’ attempt to block the California restrictions, but does not establish a January 1 effective date or identify the judge as federal.",
+        "before": "One thing to watch tomorrow: California’s new social media restrictions for kids under sixteen. Reuters reports that the law is set to take effect January first after a federal judge rejected an attempt by Google, Meta, and TikTok to block it.",
+        "after": "One thing to watch: California’s new social media restrictions for kids under sixteen. The New York Times reports that a judge rejected an attempt by Google, Meta, and TikTok to block the law."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Snap Settles Child Safety Lawsuit",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Musk Says Claude Access Restored",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Coinbase Details Christmas Day Loss",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Agencies Urge Faster Encryption Migration",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Chip Stocks Double in Hong Kong",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Alibaba Tests Long Image Edits",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic Reportedly Foils Intrusion Attempts",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 3,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A carefully attributed, conversational episode that consistently distinguishes claims from evidence, with one closing line needing correction for its source and unsupported timing."
+  }
+}

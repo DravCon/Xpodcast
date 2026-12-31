@@ -1,0 +1,507 @@
+{
+  "title": "Snap’s Teen Safety Deal and the Claude Dispute",
+  "summary": "Axios reports that Snap reached a child safety settlement worth up to 500 million dollars, and Bloomberg reports that Elon Musk says SpaceX’s access to Anthropic’s models has been restored. We also cover Coinbase’s newly disclosed corporate loss, a federal push to speed up post-quantum migration, and Alibaba’s claim that its new image model can keep details intact through more than a hundred edits.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected one line. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Thursday, December thirty-first, twenty twenty-six. Axios reports that Snap has reached a child safety settlement worth up to five hundred million dollars. And Bloomberg reports that Elon Musk says SpaceX’s access to Anthropic’s models is back after a dispute over how they were used."
+    },
+    {
+      "speaker": "Leo",
+      "text": "For Snap, the product question is which teen protections come on by default. We’ll get into that, and we’ll look at what Coinbase is now saying about its Christmas Day loss. CoinDesk puts it at about eighty-seven and a half million dollars, all from the company’s own funds."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Axios reports that Snap has settled a child safety lawsuit with a bipartisan group of thirty-nine state and local attorneys general. Snap agreed to pay up to five hundred million dollars, according to CNBC."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's the ceiling."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the deal changes what teens get out of the box. Snap says teen accounts are already private by default, with location sharing off. To message directly, users already need to accept each other as friends or have an existing connection through saved phone contacts."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what's new?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Snap says it's adding safeguards designed to make teens harder for strangers to find or contact, including tools to identify and block suspicious accounts. For viewing, Snap is promising default tools including daily time limits, nighttime restrictions and a quiet mode during school hours."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A quiet mode. My group chats could use one."
+    },
+    {
+      "speaker": "Ava",
+      "text": "You're on your own there. But Snap says parents will get more granular time limits through Family Center. That's separate from the defaults teens are supposed to get without a parent setting anything up."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that's the distinction to watch. A limit that kicks in on its own is different from a setting a parent has to find. Snap lists the tools, but its announcement doesn't spell out how long that default daily limit will be."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So how would you test that?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Create a fresh teen test account, leave parental controls untouched, and check whether the viewing limit actually kicks in."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Elon Musk says SpaceX has its Claude access back. Bloomberg reports that Musk says SpaceX and Anthropic resolved their dispute over access to Anthropic’s AI models."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Resolved how?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Bloomberg’s report doesn’t spell that out. The New York Times, citing sources, reports that SpaceX secretly used Anthropic’s models to train Grok for more than a year. The Times says SpaceX shut off access for its own employees and Tesla’s after Anthropic complained."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Tesla’s employees too?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s what the Times reports. But Musk’s account of restored access, as reported by Bloomberg, is about SpaceX. It doesn’t tell us whether Tesla employees got access back."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So let’s not send the all-clear to both offices."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Bloomberg says Musk took issue with the Times report. That doesn’t settle the allegation about how Grok was trained."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. Getting Claude back for employees is one thing. Whether Anthropic’s models were used to train Grok is another. What I’d watch for is whether Anthropic confirms access is back and says whether there are any new conditions."
+    },
+    {
+      "speaker": "Ava",
+      "text": "CoinDesk reports that Coinbase put its Christmas Day loss at about eighty-seven point five million dollars. Coinbase says an attacker took the money by exploiting a flaw in how the exchange credits Solana deposits."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, whose money?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Coinbase’s. According to PYMNTS, the company says only corporate funds were affected. No customer assets or accounts were involved."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Big distinction. PYMNTS reports that Coinbase credited deposits it hadn’t actually received. So customer accounts weren’t the target of the loss, but the system that decides when a deposit counts got it wrong."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And PYMNTS says Coinbase spotted the discrepancy eight minutes after the first fraudulent deposit. Engineers later paused Solana syncing, and Coinbase restored Solana processing about two and a half hours after spotting the discrepancy."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Eight minutes is fast. It’s also not the same as stopping it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. That’s the change to watch. PYMNTS reports that Coinbase added a safeguard that automatically pauses Solana processing when it sees a significant discrepancy. It doesn’t wait for an operator. Coinbase also says it added checks on account ownership before crediting deposits."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Good. A pager can wake you up. It can’t hit the brakes."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And an automatic pause means legitimate deposits may have to wait, too. So the product decision isn’t just when to stop. It’s what you show people while their money is in limbo."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here’s a test for your next release: in staging, make your deposit records disagree with your balance records. Check that new credits stop without anyone touching a switch, and that the customer sees the deposit as pending, not as money they can spend."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The NSA and four other federal agencies are urging companies to move faster on post-quantum cryptography. But 9to5Mac reports that the agencies haven’t changed their assessment: recent discoveries by American AI labs don’t pose an immediate and widespread threat."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Faster, not panic."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. The new part, according to 9to5Mac, is that the agencies are naming what needs attention. They want immediate action on some older technologies, and a fast move away from certain elliptic curves, including P two fifty-six. Apple already backed a faster transition earlier this month, and iMessage still uses that curve."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, didn’t Apple already upgrade iMessage?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "It did. 9to5Mac says Apple rolled out its post-quantum upgrade, called P Q Three, in twenty twenty-four. According to Apple’s technical explanation, iMessage combines P two fifty-six with post-quantum cryptography to set up the keys that keep your messages private. It uses both again to refresh those keys as you chat."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So that’s who can read the message. Not who sent it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Exactly. 9to5Mac says your iPhone signs each message with a traditional P two fifty-six key protected by the Secure Enclave. That lets your friend’s iPhone check that it came from a device associated with your number or email."
+    },
+    {
+      "speaker": "Leo",
+      "text": "It checks the device. It doesn’t check who borrowed your phone to send that terrible pun."
+    },
+    {
+      "speaker": "Ava",
+      "text": "I’m still blaming you. But the timing matters: Apple says someone could save encrypted messages and try to read them years later. Impersonating the sender would have to happen during the conversation. And 9to5Mac says the statement offers no evidence that iMessage has been compromised."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The date to watch, per 9to5Mac, is the end of twenty twenty-seven. After that, NIST will no longer approve that traditional signature method using P two fifty-six alone for new signatures. The open question is what Apple does about that separate sender check."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Two Chinese chip stocks more than doubled in their Hong Kong debuts Wednesday. Bloomberg reports that XTX Technology and CVA Innovation capped the city's biggest year for initial public offerings since twenty ten."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Both more than doubled?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "At the close, yes. The Standard puts XTX at eighty-one Hong Kong dollars and fifteen cents, up just over a hundred and fourteen percent from its offer price. CVA closed at eighty-one Hong Kong dollars and fifty cents, up nearly a hundred and ten percent."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Quite a first day."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And The Standard reports they raised about nine hundred and seventy-three million Hong Kong dollars between them. CVA designs chips for cars and consumer electronics. XTX designs memory chips used in electronics, communications equipment and cars."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The Standard's subscription numbers tell you where the demand was strongest. Retail orders for CVA came in at more than six thousand times the shares on offer to those investors. Its international offering wasn't even twice subscribed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Okay, so maybe don't book the world tour just yet."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Not off the stock chart, anyway. The Standard says CVA's chairman called the listing the start of its global capital expansion. That's the company's plan, not something the closing price proves."
+    },
+    {
+      "speaker": "Ava",
+      "text": "XTX gave The Standard something more concrete to watch. Its chief executive said the company would step up investment in Hong Kong, where it already has a research center, and plans to open a sales office there to serve overseas markets."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the first-day demand is on the board. For XTX, the next thing to watch is whether that sales office opens."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Alibaba has unveiled Qwen Image three point five, a model that generates and edits images. The Decoder reports that the Qwen team says it can preserve details down to the pixel across more than a hundred successive edits."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, a hundred?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "That's the team's claim. In one demo described by The Decoder, the Mona Lisa tries on five hundred outfits without losing her smile or moving her folded hands."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Finally, a fitting that doesn't end with somebody saying, ‘What do I do with my hands?’"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Decoder also describes a handwritten letter that grows one character at a time over a hundred and fifty-eight steps. The opening lines stay the same."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That gets at a real design problem. Say you like the layout and just want to change the jacket. If that edit also shifts the lettering, now you've got a second round of work just to get back what you already approved."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And The Decoder reports that the model can generate images with transparency built in. The Qwen team says you can recolor an existing icon without losing its transparent background."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. No cutting it out again."
+    },
+    {
+      "speaker": "Ava",
+      "text": "But the long editing runs The Decoder describes are Alibaba's own demos. Five hundred outfits is a memorable number. It doesn't tell you how often you'll have to redo an edit on your own artwork."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd like to see someone take an actual campaign graphic through a round of feedback. Swap the product photo, fix a line of copy, then change the background. At the end, check the things nobody asked to change. I'd learn more from whether the logo is still right than from whether the Mona Lisa can pull off another coat."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic detected and stopped attempts to break into its systems, according to Reuters. The report describes the attempts as similar to the ones Google disclosed and says Anthropic has no indication anything was stolen."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Good news, with an asterisk."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Two pieces there. Reuters reports that Anthropic foiled the attempts it detected. And on theft, the wording is narrower: no indication anything was taken."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd keep that asterisk in the headline. In a reasonably large font."
+    },
+    {
+      "speaker": "Ava",
+      "text": "This is radio, Leo."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fine. I'll say it louder: no indication. That's where the evidence stands in the Reuters account. Proof that nothing left Anthropic's systems would be a stronger conclusion."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And at Google, there was a confirmed loss. Dong-A Ilbo reports that Alphabet disclosed that code for two Gemini models, Hydrogen and Carbon, was stolen. The paper says Google hasn't specified exactly which portions were taken."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's why this update matters beyond Anthropic. The Google disclosure puts model code itself at the center of the story. And now Reuters is reporting that another major AI lab detected similar attempts, but with a different outcome for the attempts it caught."
+    },
+    {
+      "speaker": "Ava",
+      "text": "How far can we take that word, similar?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Only as far as Reuters takes it. The account we have describes similar attempts, but doesn't establish who was behind them or whether the two cases were connected. I'd leave the question of a shared attacker open."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what's the next detail you'd want from Anthropic?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd want to know what Anthropic was able to check after it blocked the attempts. Could it account for access to the systems it examined, or were there gaps in what it could verify? That's what would put some weight behind those two words, no indication."
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to watch: California’s new social media restrictions for kids under sixteen. The New York Times reports that a judge rejected an attempt by Google, Meta, and TikTok to block the law."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The New York Times reports that the law covers features like autoplay and personalized recommendations. So watch what changes in those two parts of the experience for younger users in California."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. Happy New Year, and thanks for listening."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+    },
+    {
+      "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+    },
+    {
+      "headline": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+    },
+    {
+      "headline": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
+    },
+    {
+      "headline": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+    },
+    {
+      "headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    },
+    {
+      "headline": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Snap Settles Child Safety Lawsuit",
+      "line": 3,
+      "links": [
+        {
+          "headline": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+        }
+      ]
+    },
+    {
+      "title": "Musk Says Claude Access Restored",
+      "line": 13,
+      "links": [
+        {
+          "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase Details Christmas Day Loss",
+      "line": 21,
+      "links": [
+        {
+          "headline": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+        }
+      ]
+    },
+    {
+      "title": "Agencies Urge Faster Encryption Migration",
+      "line": 31,
+      "links": [
+        {
+          "headline": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
+        }
+      ]
+    },
+    {
+      "title": "Chip Stocks Double in Hong Kong",
+      "line": 41,
+      "links": [
+        {
+          "headline": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+        }
+      ]
+    },
+    {
+      "title": "Alibaba Tests Long Image Edits",
+      "line": 51,
+      "links": [
+        {
+          "headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Reportedly Foils Intrusion Attempts",
+      "line": 61,
+      "links": [
+        {
+          "headline": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 73,
+      "links": []
+    }
+  ],
+  "word_count": 2006,
+  "date": "2026-12-31",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 1,
+    "fixed": 1,
+    "changes": [
+      {
+        "line": 72,
+        "problem": "The supplied source is The New York Times, not Reuters. It says a judge rejected the companies’ attempt to block the California restrictions, but does not establish a January 1 effective date or identify the judge as federal.",
+        "before": "One thing to watch tomorrow: California’s new social media restrictions for kids under sixteen. Reuters reports that the law is set to take effect January first after a federal judge rejected an attempt by Google, Meta, and TikTok to block it.",
+        "after": "One thing to watch: California’s new social media restrictions for kids under sixteen. The New York Times reports that a judge rejected an attempt by Google, Meta, and TikTok to block the law."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Snap Settles Child Safety Lawsuit",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Musk Says Claude Access Restored",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Coinbase Details Christmas Day Loss",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Agencies Urge Faster Encryption Migration",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Chip Stocks Double in Hong Kong",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Alibaba Tests Long Image Edits",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Anthropic Reportedly Foils Intrusion Attempts",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 3,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A carefully attributed, conversational episode that consistently distinguishes claims from evidence, with one closing line needing correction for its source and unsupported timing."
+  },
+  "spoken_note": true
+}

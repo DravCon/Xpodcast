@@ -1,0 +1,1107 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:51:48.719224+00:00",
+  "window_start": "2026-12-30T00:51:48.719224+00:00",
+  "candidates": 175,
+  "stories_considered": 140,
+  "items": [
+    {
+      "source": "Bloomberg",
+      "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "published": "2026-12-30T15:58:50+00:00",
+      "author": "Mark Bergen",
+      "handle": "",
+      "text": "Elon Musk said SpaceX and Anthropic PBC had resolved their differences over access to Anthropic’s artificial intelligence models, taking issue with a New York Times report that Musk’s company had been cut off from the technology after using it improperly.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "Bloomberg",
+        "Engadget",
+        "SiliconANGLE",
+        "Reuters",
+        "Forbes",
+        "The Hill",
+        "Gizmodo",
+        "Mediaite",
+        "Hindustan Times",
+        "The Comeback",
+        "Daring Fireball",
+        "International Business Times",
+        "The Daily Caller",
+        "Forbes Australia",
+        "MobileSyrup",
+        "Moneycontrol",
+        "24/7 Wall St.",
+        "Barron's Online",
+        "Telegraph",
+        "Forbes Middle East",
+        "ZeroHedge News",
+        "Ukrainian National News",
+        "Decrypt",
+        "Raw Story",
+        "Business Insider",
+        "Proactive",
+        "Newser",
+        "Investor's Business Daily",
+        "iThinkDifferent",
+        "The Information",
+        "Implicator.ai",
+        "Newsmax",
+        "The Decoder",
+        "Electrek",
+        "Yahoo Finance",
+        "The Coin Republic"
+      ],
+      "related": [
+        {
+          "source": "New York Times (a top story on Techmeme)",
+          "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share"
+        },
+        {
+          "source": "Reuters",
+          "title": "Musk says he cut off Anthropic at SpaceX, Tesla over ‘tainted data’ dispute",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "source": "Forbes",
+          "title": "SpaceX Engineers Caught Secretly Training Grok On Anthropic's Claude, Report Says",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/"
+        },
+        {
+          "source": "The Hill",
+          "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+          "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Report: SpaceX suspended employees' access to Anthropic models over AI distillation",
+          "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Elon Musk's SpaceX Secretly Used Claude to Train Grok: Report",
+          "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014"
+        },
+        {
+          "source": "Mediaite",
+          "title": "‘Worst Piece of Sh*t Rag’: Musk Unloads on NYT After Report Alleges His Engineers Got Caught Copying Rival AI",
+          "url": "https://www.mediaite.com/media/news/worst-piece-of-sht-rag-musk-unloads-on-nyt-after-report-alleges-his-engineers-got-caught-copying-rival-ai/"
+        },
+        {
+          "source": "Hindustan Times",
+          "title": "Musk says SpaceX's access to Anthropic AI models restored, Tesla signs long-term deal",
+          "url": "https://www.hindustantimes.com/world-news/us-news/musk-says-spacexs-access-to-anthropic-ai-models-restored-tesla-signs-long-term-deal-101798674074169.html"
+        }
+      ],
+      "score": 20.0
+    },
+    {
+      "source": "Axios",
+      "title": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+      "published": "2026-12-30T14:35:00+00:00",
+      "author": "Sara Fischer",
+      "handle": "",
+      "text": "Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit.\n\n[From Snap Newsroom's report on the same story]\nSnap and Attorneys General Announce New Protections for Teens on Snapchat\nToday we are pleased to announce an agreement with a bipartisan group of 39 Attorneys General across the U.S. to strengthen teen safety on Snapchat.\n“Today’s agreement introduces stronger protections for teens and more control for parents,” said Zachary Briers, General Counsel of Snap Inc. “We're grateful to the bipartisan group of Attorneys General for working with us to reach this agreement. We will continue working with additional states in the new year, including those with incoming Attorneys General, to extend these protections nationwide.”\nSnapchat was created to strengthen real friendships and help people share life's moments without the pressure of popularity or public approval. Privacy and safety have been central to that experience from the start. The agreement builds on that foundation with the following commitments:\n- Stronger Protections for Teen Accounts. Today, teen accounts are private by default, with location sharing off by default. Snapchatters must mutually accept each other as friends or have a preexisting connection through saved phone contacts before they can communicate directly. We are adding safeguards designed to make it harder for strangers to find or interact with teens, including advanced tools to identify and block potentially suspicious accounts.\n- Time Limits and Quiet Hours: New default tools will help teens manage their content viewing, including daily time limits, nighttime restrictions, school-hour quiet mode, take-a-break reminders, algorithmic feed control, and autoplay control.\n- Additional Parental Controls: We are expanding Family Center to help parents directly oversee and manage their teen's Snapchat experience, which will provide:\n- Greater visibility into their teen's friends, indications of how they may be connected, the accounts their teen follows, and accounts the teen has blocked or reported. Parents will also see whether and with whom their teen shares their location.\n- Notification if their teen befriends an adult or engages in concerning search behavior.\n- More detailed insights into how their teen spends time on Snapchat, including periodic updates on usage and attempted changes to protective settings.\n- New parental controls to set more granular time limits and sensitive content restrictions, and manage content recommendations, algorithmic feeds, Streaks, and Chat retention.\n- Age-Appropriate Content: We are tightening content recommendations in Discover and Spotlight and will continue preventing teens from following or interacting with certain accounts to help ensure age-appropriate experiences for teens. Reaction counts on teen posts will be disabled by default, and teens will be blocked from using filters that replicate cosmetic surgery results.\n- Age Assurance: We are enhancing our U.S. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Axios (a top story on Techmeme)",
+        "BBC",
+        "Snap Newsroom",
+        "CNBC",
+        "State of California",
+        "Politico",
+        "The Guardian",
+        "Gizmodo",
+        "CNET",
+        "US Securities and Exchange Commission",
+        "The Record",
+        "Times of India",
+        "Mashable",
+        "Digital Trends",
+        "Reuters",
+        "CBS News",
+        "Al Jazeera",
+        "Chicago Tribune",
+        "New York Post",
+        "The Boston Globe",
+        "The A.V. Club",
+        "The Daily Caller",
+        "Bloomberg",
+        "Daily Sabah",
+        "Newser",
+        "USA Today",
+        "Barron's Online",
+        "The Verge",
+        "Forbes Middle East",
+        "Los Angeles Times",
+        "The Hill",
+        "Tennessee State Government",
+        "Channel NewsAsia",
+        "The Independent",
+        "Variety",
+        "WBUR",
+        "AppleInsider",
+        "Australian Financial Review",
+        "Wall Street Journal",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "Snap Newsroom",
+          "title": "Snap and Attorneys General Announce New Protections for Teens on Snapchat",
+          "url": "https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat"
+        },
+        {
+          "source": "CNBC",
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+        },
+        {
+          "source": "State of California",
+          "title": "Attorney General Bonta Secures Settlement with Parent Company of Snapchat, Continues Landmark Safety Transformation of Social Media Industry",
+          "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues"
+        },
+        {
+          "source": "BBC",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.com/news/articles/cwm22x8rrjvgo"
+        },
+        {
+          "source": "Politico",
+          "title": "Snapchat to pay $350M in second major social media settlement with U.S. states",
+          "url": "https://www.politico.com/news/2026/12/30/snapchat-350m-settlement-01231166"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Snapchat Owner to Pay $337 Million and Apply Daily Limits for Minors in Social Media Addiction Case",
+          "url": "https://gizmodo.com/snapchat-owner-to-pay-337-million-and-apply-daily-limits-for-minors-in-social-media-addiction-case-2000858933"
+        },
+        {
+          "source": "CNET",
+          "title": "Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims",
+          "url": "https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/"
+        }
+      ],
+      "score": 15.9
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+      "published": "2026-12-30T22:56:06+00:00",
+      "author": "Zac Hall",
+      "handle": "",
+      "text": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.\nEarlier this month, Apple and seven other tech companies backed a US push to speed up the switch to post-quantum cryptography.\nAt the time, the US government said discoveries by American AI labs didn’t pose “an immediate and widespread threat” to the cryptography in question.\n“Our assessment has not changed,” the agencies say today.\nThe agencies call for immediate action on the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups, and pairing-based elliptic curve cryptography.\nSeparately, they urge companies to move quickly away from certain elliptic curves, including P-256 and Ed25519.\nHow Apple uses P-256 in iMessage\nApple added post-quantum encryption to iMessage with iOS 17.4 in 2024. Apple calls the upgrade PQ3, and its technical explanation describes two uses for P-256.\niMessage combines P-256 with post-quantum cryptography to set up the encryption keys that keep your messages private. It uses both again to periodically refresh those keys as you chat.\nYour iPhone also signs each iMessage using a traditional algorithm called ECDSA and a P-256 key protected by the Secure Enclave.\nThat signature lets your friend’s iPhone verify that the message came from a device associated with your phone number or email address.\nAs Apple explained at the time, someone could save encrypted messages today and try to read them years later. Impersonating the sender would have to happen during the conversation, however.\nThe National Institute of Standards and Technology now recommends moving away from P-256. After December 31, 2027, NIST will no longer approve ECDSA with P-256 alone for new signatures.\nToday’s statement offers no evidence that anyone has compromised iMessage or can decrypt past conversations protected by PQ3.\nYou can read more here.\nDo more with your Apple products\nAirPods 5 | Apple’s newest wireless headphones\nApple AirTag 2 | Add Find My tracking to keys, bags, bikes, more\nAirPods Pro 3 | Apple’s best wireless headphones",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "9to5Mac",
+        "National Security Agency/Central Security Service",
+        "CyberScoop",
+        "New York Times",
+        "The Record",
+        "CBS News",
+        "RuntimeWire",
+        "Bitcoin Magazine"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+          "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+        },
+        {
+          "source": "National Security Agency/Central Security Service",
+          "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "source": "CyberScoop",
+          "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+          "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+        },
+        {
+          "source": "New York Times",
+          "title": "N.S.A. Warns of A.I.'s Threat to Encryption for Messaging, Banking and More",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html?unlocked_article_code=1.b1E.VDf6.11aM9d5Kgplh&smid=url-share"
+        },
+        {
+          "source": "The Record",
+          "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+          "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+        },
+        {
+          "source": "CBS News",
+          "title": "NSA urges companies to shift to upgraded encryption for national security systems, warning of AI attacks",
+          "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "NIST sets 2027 cutoff for new standalone uses of P-256 and Ed25519",
+          "url": "https://runtimewire.com/article/nist-moves-up-cutoff-for-standalone-p-256-and-ed25519-in-new-protection-to-end"
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's",
+          "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "source": "Silver Bulletin",
+      "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "published": "2026-12-30T22:10:00+00:00",
+      "author": "Nate Silver",
+      "handle": "",
+      "text": "Nobody asked for this AI future\nFew people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.\nThis will probably be the last Silver Bulletin newsletter of 2026. Since there’s been a lot of news this week, I figured it was best to go out with a bang and forsake the usual year-in-review/coming attractions column. But we do have very ambitious plans for 2027, including adding new staff and launching new models — plus we still need to review how polls and forecasts did in 2026. The business had a really good year, and I’d like to personally thank you so much for following our coverage.\nIndeed, I’m writing from the other side of the International Date Line1, so I’ll get my first glimpses of 2027 before almost all of you. It’s been predicted for some time, such as in the AI 2027 scenario, that in the next year we’ll really see AI knock the world off its axis.\nEven down here, it feels hard to escape. Yesterday, Microsoft AI CEO Mustafa Suleyman issued a series of 15 predictions for 2027, including an “intelligence take off” and AI being able to perform most digital knowledge workers’ tasks, but also serious loss of control and cybersecurity incidents.\nI think that’s useful context for understanding the intense reaction that many people had yesterday to the New York Times’s story that Alexandr Wang, the chief AI officer at Meta, had used the term “retards” in describing humans at a gathering of startup founders earlier this year. I don’t think Wang’s choice of the “r-word” is the most important thing he said, for what it’s worth, and I’d very much like to hear the full audio recording of the event to get a fuller sense for not just the context but the tone.\nBut while there’s a journalism ethics story here — spoiler alert, I think the Times mostly played fair — I’m going to save the inside-baseball discussion as an addendum at the end of this newsletter because it’s orders of magnitude less important than the broader public’s completely reasonable anxieties about the effect that AI is going to have on all of our lives. (Some Silicon Valley types found that out the hard way when they tried to defend Wang on X, which is usually a pretty tech-friendly platform.)\nThe 3 big reasons everyone found Wang’s remarks so triggering\nIn my view, the backlash to Wang resulted from three big problems that will be hard for Silicon Valley to overcome without a seismic change in its approach and not just its rhetoric.\nFundamental problem #1: as Ruxandra Teslo has covered, overwhelming majorities of people don’t want to live in a world without work — let alone one accompanied by other kinds of human disempowerment. Not to get too anthropological, but modern humans have a strong revealed preference for spending some of their time, far more than is necessary for subsistence, on productive work that betters their lives. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Silver Bulletin (a top story on Techmeme)",
+        "Spyglass",
+        "Telegraph",
+        "The Guardian",
+        "Wall Street Journal",
+        "The Independent",
+        "Times of India",
+        "BBC",
+        "Breitbart",
+        "Forbes",
+        "Business Insider",
+        "San Francisco Chronicle",
+        "Bloomberg"
+      ],
+      "related": [
+        {
+          "source": "Spyglass",
+          "title": "Mulleted Meme Man Mutters Mean Message",
+          "url": "https://spyglass.org/grow-up-ai-leaders/"
+        },
+        {
+          "source": "Telegraph",
+          "title": "Meta AI chief said humans are ‘r—ds’ who will be replaced by tech",
+          "url": "https://www.telegraph.co.uk/business/2026/12/30/meta-ai-chief-humans-replaced-by-tech/"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "Meta's AI Chief Under Fire for Remarks Disparaging Humans",
+          "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?st=N76gvQ"
+        },
+        {
+          "source": "The Independent",
+          "title": "Meta's AI chief apologises for vile slur about ‘stupid’ humans who will be replaced by computers",
+          "url": "https://www.the-independent.com/tech/meta-ai-alexandr-wang-apology-post-mark-zuckerberg-b3110199.html"
+        },
+        {
+          "source": "Times of India",
+          "title": "Meta AI CEO Alexandr Wang apologises, and calls himself ‘totally dumb and wrong’ after what he told a room filled with start-up founders at a public event goes ‘viral’",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/meta-ai-ceo-alexandr-wang-apologises-and-calls-himself-totally-dumb-and-wrong-after-what-he-told-a-room-filled-with-start-up-founders-at-a-public-event-goes-viral/articleshow/137163641.cms"
+        },
+        {
+          "source": "BBC",
+          "title": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+        },
+        {
+          "source": "Breitbart",
+          "title": "Meta AI Chief Alexandr Wang Caught on Tape Calling Humans ‘Retards,’ Predicting End Of Capitalism",
+          "url": "https://www.breitbart.com/tech/2026/12/30/meta-ai-chief-alexandr-wang-caught-on-tape-calling-humans-retards-predicting-end-of-capitalism/"
+        }
+      ],
+      "score": 14.6
+    },
+    {
+      "source": "The Verge",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "published": "2026-12-30T18:25:25+00:00",
+      "author": "Richard Lawler",
+      "handle": "",
+      "text": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that “at the time of listing, is reasonably expected to resolve principally based on a death of an individual.”\nTrump signs ban on prediction market gambling involving war and death\nFederally regulated prediction markets can’t offer contracts that are ‘reasonably expected’ to hinge on someone’s death.\nThe move comes just weeks after a soldier was convicted on wire fraud charges but acquitted on charges of unlawful use of confidential government information over his Polymarket bets on the capture of Nicolás Maduro. Even more recently, this week the analytics firm BETINT flagged 61 brand new Polymarket accounts with incredibly well-timed wagers tied to the US strike on Cuba.\nWhile Polymarket has argued elsewhere that it’s a “publisher,” and that the speech and trading around its contracts are protected by the First Amendment, Kalshi’s website says “violent” markets related to war, death, and kidnapping are banned and not allowed by the CFTC. Politico reports that Kalshi already referenced the new law in a filing to the Supreme Court yesterday (PDF), arguing that it undermines arguments by states like Nevada that they should be allowed to regulate wagers on sports instead of the CFTC.\nThe Death Bets Act’s Senate cosponsors Adam Schiff (D-CA) and John Curtis (R-UT) have also introduced the Prediction Markets Are Gambling Act (S.4160) to ban sports betting and casino-style gambling contracts that make up the vast majority of activity on prediction markets. A recent report from the CFTC said that through September, sports wagers and parlays accounted for about 86 percent of prediction market trading volume this year.\nCurtis said in November when S.4035 passed the Senate unanimously that “These platforms must not be allowed to exploit federal financial regulations to circumvent state and tribal gambling laws. Calling something a financial contract does not change the fact that it is gambling.”",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Business",
+        "Law",
+        "News",
+        "Policy",
+        "Politics"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Politico (a top story on Techmeme)",
+        "The Verge",
+        "The Block",
+        "Gizmodo",
+        "Business Insider",
+        "Washington Examiner",
+        "Axios",
+        "Cointelegraph",
+        "Mashable",
+        "The Hill",
+        "Yahoo Finance",
+        "NEXTPredict",
+        "Bitcoin Insider",
+        "Newsmax",
+        "RG"
+      ],
+      "related": [
+        {
+          "source": "Politico (a top story on Techmeme)",
+          "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death",
+          "url": "https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024"
+        },
+        {
+          "source": "The Block",
+          "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+          "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Trump Signs Law Banning Prediction Market Bets on Warfare and Death",
+          "url": "https://gizmodo.com/trump-signs-law-banning-prediction-market-bets-on-warfare-and-death-2000858945"
+        },
+        {
+          "source": "Business Insider",
+          "title": "‘They are everywhere’: Dems target prediction markets for '28 attacks",
+          "url": "https://www.businessinsider.com/democrat-presidential-hopefuls-target-prediction-markets-2028-attacks-2026-12"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "Trump signs bill banning prediction market bets on deaths and wars",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/"
+        },
+        {
+          "source": "Axios",
+          "title": "Trump signs law banning prediction market bets on war and death",
+          "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban"
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+          "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report"
+        },
+        {
+          "source": "Mashable",
+          "title": "Bets on war, deaths, terrorism banned under new law",
+          "url": "https://mashable.com/tech/trump-bans-death-betting-prediction-markets"
+        }
+      ],
+      "score": 14.6
+    },
+    {
+      "source": "@mustafasuleyman",
+      "title": "AI predictions for 2027: frontier models use 100x more compute than in early 2026, RSI causes an “intelligence takeoff”, open-weight models fall behind, more",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "published": "2026-12-30T09:10:00+00:00",
+      "author": "Mustafa Suleyman",
+      "handle": "",
+      "text": "15 Predictions for AI in 2027\n\n[From Seeking Alpha's report on the same story]\nMicrosoftâs (MSFT) AI chief Mustafa Suleyman warned that artificial intelligence is on track to become \"far smarter and more capable than any human\" by the end of 2027, describing the technology as an \"alien intelligence\" that could fundamentally reshape humanityâs future.\nSuperintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoftâs Suleyman\nMicrosoft Corporation (MSFT) StockGOOG, AMZN, NVDA, META, GOOGL, OPENAI, ANTBy: Preeti Singh, SA News Editor53 Comments\nQuick Insights\n- Suleyman warns that rapid progress, autonomous self-improvement, self-sustaining agents, and weak safeguards could cause a serious loss-of-control incident.\n- He calls for safety to take priority over commercial interests, risk-based access controls, regulation, audits, international cooperation, and a possible pause with safety milestones.\n- He expects AI to automate many digital knowledge-work tasks, improve diagnosis and scientific research, and displace workers; he argues that a token tax and tax relief for lower-income people could address unequal gains.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@mustafasuleyman (a top story on Techmeme)",
+        "Seeking Alpha",
+        "Business Standard",
+        "Talking Points Memo",
+        "ZeroHedge News",
+        "UnHerd",
+        "The Guardian",
+        "Mashable",
+        "Yahoo Finance",
+        "Gizmodo",
+        "Cautious Optimism",
+        "Windows Report",
+        "Amol Rajan Connection on YouTube"
+      ],
+      "related": [
+        {
+          "source": "Seeking Alpha",
+          "title": "Superintelligence, 100K+ humanoid robots, and cyberattacks: 15 AI predictions for 2027 from Microsoft's Suleyman",
+          "url": "https://seekingalpha.com/news/4687420-15-ai-predictions-for-2027-from-microsofts-suleyman"
+        },
+        {
+          "source": "Business Standard",
+          "title": "How far could AI go in 2027? Microsoft AI CEO shares outlook",
+          "url": "https://www.business-standard.com/technology/artificial-intelligence/how-far-could-ai-go-in-2027-microsoft-ai-ceo-shares-outlook-126123000608_1.html"
+        },
+        {
+          "source": "Talking Points Memo",
+          "title": "Clear and Present Danger: The AI Broligarchy",
+          "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "“Deeply Shaken” Microsoft AI Boss Says “Alien Intelligence” Is Coming: His 15 Predictions For 2027",
+          "url": "https://www.zerohedge.com/ai/deeply-shaken-microsoft-ai-boss-says-alien-intelligence-coming-his-15-predictions-2027"
+        },
+        {
+          "source": "UnHerd",
+          "title": "2027: the year AI takes over Superintelligent bots would be hard to control",
+          "url": "https://unherd.com/2026/12/2027-the-year-ai-takes-over/"
+        },
+        {
+          "source": "The Guardian",
+          "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+        },
+        {
+          "source": "Mashable",
+          "title": "Microsoft AI CEO's predictions for 2027 are straight out of science fiction (and that should frighten you)",
+          "url": "https://mashable.com/tech/microsoft-ceo-mustafa-suleyman-ai-predictions-2027"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic's 43,000 AI agents outnumber its 5,300 human workers 8 to 1 and compress a month's work into 3.8 hours",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-43-000-ai-agents-175000631.html"
+        }
+      ],
+      "score": 14.3
+    },
+    {
+      "source": "ET Tech (India)",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
+      "published": "2026-12-30T03:20:48+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday, citing people familiar with the matter.\n\n[From Semafor's report on the same story]\nThe News\nAs AI moves toward recursive self-improvement, itâs also reimagining the infrastructure that runs it. It may soon be impossible to be just a frontier lab like OpenAI, a chip company like Nvidia, or a hyperscaler â the tech giants of the future might have to be all three.\nThe core physical elements supporting the AI boom, from cooling systems to the networking of chips to the design of server racks, âcan be optimized a lot better now with our models,â Richard Ho, the VP of hardware at OpenAI, said in a recent interview with Semafor.\nOpenAI plans to open a data center in Ohio in 2028 that will showcase AIâs role in the physical side of the revolution that has upended the tech industry and society. The facility, reportedly with 8 gigawatts of IT compute capacity, will house OpenAIâs JalapeÃ±o accelerators, which were designed in record time with the help of the companyâs AI models.\nOpenAIâs JalapeÃ±o chips represent a crucial step for the company as it hurtles toward an IPO in a market already spooked by the high costs of AI infrastructure. An in-house chip effort allows the company to bring down the cost of inference and increase its margins through customizations and efficiencies that it can only get by designing purpose-built accelerators.\nBut chips are useless unless they can be powered and efficiently networked together. That aspect of the process is essential, Ho said.\nHistorically, data center design was the domain of specialists, Ho said, and many of the disciplines were so complex that they were siloed. Now, thanks to AI, those silos are going away. âIt has expertise across a wide number of these domain spaces and is able to find optimizations across a number of them,â Ho said.\nThat includes helping with the vexing issue of supply chain disruptions, brought on by the insatiable demand for AI compute coming from nearly every sector of the economy.\nOpenAI is now using models to project the answers to supply chain questions, Ho said, such as: âDo I have enough connectors? Do I have enough screws for the racks? Do we have the right lasers to connect to the things?â\nThe data center of the future\nFor now, all AI data centers look somewhat similar, mainly because the racks have to follow the same general standards that computers have used for decades.\nBut in the future, Ho said, that could change as AI finds more efficient ways to organize chips. Today, chips are connected largely via copper lines. But faster and more energy-efficient optical connections are gaining traction in new data center builds.\nChips are also increasingly being designed around high-bandwidth memory, crucial for modern AI models. Ho said weâre only at the very beginning of AI changing the silicon that powers it.\nâIf you were to give it full freedom across the entire stack, what could it do? Thatâs an interesting question,â Ho said. âI havenât done that.â […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Information (a top story on Techmeme)",
+        "ET Tech (India)",
+        "Semafor",
+        "CNBC",
+        "SiliconANGLE",
+        "TheStreet",
+        "Ventureburn",
+        "ZeroHedge News",
+        "Proactive",
+        "24/7 Wall St.",
+        "Barron's Online",
+        "Reuters",
+        "Seeking Alpha"
+      ],
+      "related": [
+        {
+          "source": "The Information (a top story on Techmeme)",
+          "title": "Filings: Oracle is borrowing up to $15.7B from Broadcom; sources say Oracle intends to buy OpenAI's custom Jalapeño data center chips developed with Broadcom",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
+        },
+        {
+          "source": "Semafor",
+          "title": "OpenAI's chip guru considers going ‘full vertical’",
+          "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical"
+        },
+        {
+          "source": "CNBC",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+          "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/"
+        },
+        {
+          "source": "TheStreet",
+          "title": "Michael Burry has blunt warning for Oracle stock investors",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-blunt-warning-oracle-163300996.html"
+        },
+        {
+          "source": "Ventureburn",
+          "title": "Oracle Secures $15.7 Billion From Broadcom For Jalapeño OpenAI's Custom AI Chips",
+          "url": "https://ventureburn.com/oracle-secures-15-7-billion-broadcom-openai-jalapeno-chips/"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "Oracle Borrows $15.7 Billion From Broadcom To Buy Broadcom's Own Chips",
+          "url": "https://www.zerohedge.com/markets/oracle-borrows-157-billion-broadcom-buy-broadcoms-own-chips"
+        },
+        {
+          "source": "Proactive",
+          "title": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html"
+        }
+      ],
+      "score": 14.1
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "published": "2026-12-30T23:30:00+00:00",
+      "author": "Stephen Alpher",
+      "handle": "",
+      "text": "Coinbase said a Christmas Day attacker exploited a flaw in how it credits Solana deposits, draining about $87.5 million of the exchange's own money.\n\n[From PYMNTS.com's report on the same story]\nIn the attack, the hacker used the flaw to cause Coinbase’s systems to credit deposits the company never received, credited those deposits to accounts the hacker controlled and then withdrew the funds, according to the post.\nCoinbase detected the discrepancy eight minutes after the first fraudulent deposit. The company’s on-call engineers opened an incident 12 minutes after that, paused Solana syncing 11 minutes later and deployed a fix 53 minutes later. Coinbase blocked the accounts involved in the attack and reenabled Solana about 2.5 hours after detecting the discrepancy, per the post.\nThe incident affected only Coinbase’s corporate funds. No customer assets or accounts were involved, according to the post.\nCoinbase blocked the accounts involved, shared the transactions and addresses with law enforcement and other cryptocurrency exchanges, and notified several members of the ecosystem about the issue and how to fix it, per the post.\n“We have added additional checks for better precision on account ownership prior to crediting a deposit,” Coinbase said of the other actions it took in response to the incident. “We added an automatic safeguard that pauses Solana processing when there is a significant discrepancy without waiting for an operator.”\nCoinbase Chief Security Officer Jeff Lunglhofer confirmed the hack the day it happened, without specifying a dollar amount. Lunglhofer said only that a “small amount” of corporate cash had been taken, while media reports placed the figure at $80 million or $86.4 million. One reported said that $86 million is higher than Coinbase’s net operating income for the company’s most recent quarter.\nThis hack joined a series of incidents in which digital assets businesses have been targeted by hackers.\nTRM Labs said in a Dec. 14 report on cryptocurrency theft that 2026 has been the “biggest year in history in terms of total value stolen by criminals.”\nIt was reported Wednesday that hackers stole $36 million from Bittensor, a blockchain focused on rewards for builders of artificial intelligence (AI) services.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "CoinDesk (a top story on Techmeme)",
+        "Coinbase",
+        "The Information",
+        "PYMNTS.com",
+        "Cointelegraph",
+        "CNBC",
+        "NewsBTC",
+        "Bitcoin Magazine",
+        "Unchained",
+        "The Coin Republic",
+        "Bitcoinist.com",
+        "Yahoo Finance",
+        "Decrypt",
+        "Cryptonews",
+        "Bitcoin Insider",
+        "Windows Report",
+        "CryptoPotato"
+      ],
+      "related": [
+        {
+          "source": "Coinbase",
+          "title": "Update on our December 25 2026 incident",
+          "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
+        },
+        {
+          "source": "The Information",
+          "title": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
+          "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Coinbase Says Flaw in Deposit Process Allowed $87.5 Million Hack",
+          "url": "https://www.pymnts.com/cryptocurrency/2026/coinbase-says-flaw-in-deposit-process-allowed-87-5-million-hack/"
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
+        },
+        {
+          "source": "CNBC",
+          "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+          "url": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html"
+        },
+        {
+          "source": "NewsBTC",
+          "title": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit",
+          "url": "https://www.newsbtc.com/news/fake-solana-deposits-coinbase-loss/"
+        },
+        {
+          "source": "Bitcoin Magazine",
+          "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+          "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss"
+        },
+        {
+          "source": "Unchained",
+          "title": "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
+          "url": "https://unchainedcrypto.com/coinbase-says-fake-solana-deposits-let-attacker-withdraw-87-5-million-on-christmas-day/"
+        }
+      ],
+      "score": 13.2
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines",
+      "url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV",
+      "published": "2026-12-30T11:10:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor\n\n[From HotAir's report on the same story]\nNo single individual has done more to help Ukraine defend itself against Russian aggression than Elon Musk.\nHe stepped in with help that kept the Ukrainians in the fight early in the war, and his Starlink satellite system is a vital component of Ukraine's defense strategy.\nStill, when Musk discovered that Ukraine was violating Starlink's terms of service by using the system in offensive strikes, he ordered that Starlink service be cut off to any mobile system that moved at the speed of a fast car...about 80 miles per hour.\n@jonathanchait This is called seizing the means of production. Thanks for showing your Communism clearly for all to see. You think it would be better because I guess we all know that the government does everything better and with such high quality.\n— Bartemy Jones (@BartemyS) December 30, 2026\nMusk also has been reluctant to allow Ukraine to use Starlink to hit targets inside Russia, which has created a storm of criticism both for his actions and for the fact that one man has so much control over a vital communications asset.\nWhy should Elon Musk be allowed to have so much power, one wonders?\nThe answers are actually quite simple, and the question itself is misguided. Let me explain.\nOn the sidelines of a NATO summit in Turkey, Volodymyr Zelensky pitched a bold idea to Donald Trump.\nRussian ballistic missiles were pounding Ukraine’s cities. The Ukrainian president wanted to send drones into Russia to destroy the missile launchers. The hitch: Elon Musk’s company SpaceX SPCX -2.87%decrease; red down pointing triangle provided satellite communications to Ukrainian forces only inside Ukraine. To take the fight over the border, Zelensky would need new permissions.\nTrump was supportive of the idea, according to people familiar with the meeting in Ankara in July. He pulled out his mobile phone to call Musk right away.\nMusk didn’t pick up.\nWhen Trump reached the SpaceX founder later, Musk initially sounded amenable to providing the access, but then he backtracked, people familiar with the matter said.\nWhat Trump and Zelensky hadn’t reckoned with: Moscow was hinting it could retaliate against Musk’s satellite network.\nRussia’s invasion of Ukraine, nearing its fifth anniversary, is showing how a nation’s defense can depend on access to satellite internet on the battlefield and beyond, a technology that Musk dominates globally through SpaceX’s uniquely expansive Starlink network of low-orbit satellites.\nThat has given Musk an unprecedented role as a private citizen with sway over major geopolitical conflicts. Trump, Zelensky and Russian President Vladimir Putin have jockeyed for favor with him, interviews with more than two dozen present and former government and military officials or advisers from the U.S., Ukraine and Russia show.\n“How can one private citizen in his commercial ability be able to effectuate foreign policy, even if it’s against the policy of the United States?” said Texas Republican Rep. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "HotAir",
+        "New York Post",
+        "Meduza",
+        "Kyiv Post",
+        "CircleID",
+        "Above the Law"
+      ],
+      "related": [
+        {
+          "source": "HotAir",
+          "title": "Elon Musk Is Right to Limit Ukrainian Use of Starlink for Some Purposes",
+          "url": "https://hotair.com/david-strom/2026/12/30/elon-musk-is-right-to-limit-ukrainian-use-of-starlink-for-some-purposes-n3822346"
+        },
+        {
+          "source": "New York Post",
+          "title": "Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine's use of Starlink: report",
+          "url": "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/"
+        },
+        {
+          "source": "Meduza",
+          "title": "Kremlin warned Elon Musk that Russia could target Starlink satellites over Ukrainian strikes, WSJ reports",
+          "url": "https://meduza.io/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports"
+        },
+        {
+          "source": "Kyiv Post",
+          "title": "It's Already Too Late for Pentagon and Others to Bring Musk Under Control",
+          "url": "https://www.kyivpost.com/opinion/94242"
+        },
+        {
+          "source": "CircleID",
+          "title": "Kremlin Warned Musk That Starlink Satellites Could Become Targets, WSJ Reports",
+          "url": "https://circleid.com/posts/kremlin-warned-musk-that-starlink-satellites-could-become-targets-wsj-reports"
+        },
+        {
+          "source": "Above the Law",
+          "title": "Elon Musk Will Arbitrarily Switch Off Your Cybercab Just Like He Arbitrarily Switched Off Ukraine's Starlink Access",
+          "url": "https://abovethelaw.com/2026/12/elon-musk-will-arbitrarily-switch-off-your-cybercab-just-like-he-arbitrarily-switched-off-ukraines-starlink-access/"
+        }
+      ],
+      "score": 9.7
+    },
+    {
+      "source": "Reuters",
+      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+      "published": "2026-12-30T19:05:00+00:00",
+      "author": "A.J. Vicens",
+      "handle": "",
+      "text": "Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …\n\n[From 동아일보's report on the same story]\nGoogle, whose artificial intelligence technology is designed to detect and prevent cyberattacks, has itself fallen victim to hackers who stole code from two of its latest AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The stolen material includes code for a security-focused model that Google had initially restricted to select users over concerns that its capabilities could be exploited for malicious purposes. As AI-driven cyberattacks increasingly hit financial institutions and government agencies, the breach at one of the world's leading AI developers underscores the growing exposure of the technology industry to increasingly sophisticated cyber threats.\nAlphabet, Google's parent company, disclosed to the U.S. Securities and Exchange Commission on Dec. 29 that hackers had stolen code from its advanced AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. It is the first time a major U.S. technology company has publicly acknowledged that its AI technology was stolen in a cyberattack. The Financial Times reported that the FBI had also received a report from Google and was investigating the incident.\nGoogle said the hackers exploited a vulnerability involving a Google employee's login credentials on Dec. 24 and 25. Using the compromised credentials, they infiltrated a separate cloud environment used to test Gemini and copied the code for both models. Code consists of the instructions that tell a computer what to do and how to do it. Its theft can expose proprietary technology, including the architecture and underlying operating mechanisms of an AI system.\nThe two affected models, Hydrogen and Carbon, were unveiled only about two months ago. Carbon, introduced in October, is particularly capable of identifying security vulnerabilities in software. Concerned that the model could be exploited to facilitate cyberattacks, Google initially restricted access to select security researchers before making it available to the general public only last month. Its code has now fallen into hackers' hands.\nGoogle has not disclosed exactly what portions of the code were stolen. If the attackers also obtained the models' weights, which encode the knowledge acquired through training, they could potentially reproduce some of Google's AI capabilities, strip away built-in safeguards and exploit the technology to launch further cyberattacks.\nThe breach has heightened concerns about cyberattacks targeting the core technologies behind AI development. Until now, much of the debate over AI-related technology theft has centered on so-called unauthorized distillation, in which competitors extract the outputs of a rival's trained AI model and use them to train their own systems. The latest incident points to a more direct threat: hackers penetrating an AI developer's internal systems to steal the model code itself.\nGoogle is not the only AI company facing such threats. French AI developer Mistral said Dec. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "동아일보",
+        "SiliconANGLE",
+        "iThinkDifferent"
+      ],
+      "related": [
+        {
+          "source": "동아일보",
+          "title": "Hackers steal code from Google's latest AI models",
+          "url": "https://www.donga.com/en/article/all/20261231/6520933/1"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
+          "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "Anthropic Reportedly Blocked Google-Style Hacking Attempts",
+          "url": "https://www.ithinkdiff.com/anthropic-blocked-hacking-attempts-google-breach/"
+        }
+      ],
+      "score": 9.5
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+      "published": "2026-12-30T21:00:00+00:00",
+      "author": "Sangmi Cha",
+      "handle": "",
+      "text": "Two Chinese chip suppliers capped Hong Kong's biggest year for initial public offerings since 2010 with blockbuster trading debuts.\n\n[From The Standard's report on the same story]\nChinese chip designers Shenzhen CVA Innovation (6155) and XTX Technology (6678) jumped after making their Hong Kong trading debuts on Wednesday, after raising a combined HK$973.1 million from their initial public offerings.\nCVA Innovation opened at HK$80.80, up 107.8 percent from its HK$38.88 offer price. The share ticked up, closing at 109.62 percent to HK$81.5.\nXTX opened at HK$60.75, up 60.4 percent from its HK$37.88 offer price. It traded higher at market close by rising 114.23 percent to HK$81.15.\nCVA Innovation eyes global capital expansion\nCVA Innovation raised HK$451.1 million. Its retail tranche was 6,378.59 times subscribed and its international offering was 1.76 times covered. CVA designs chips used in cars and consumer electronics.\nCVA’s chairman, Chen Xi, said at the listing ceremony that Hong Kong is embracing artificial intelligence and that listing in Hong Kong marks the start of the company’s global capital expansion. Xi noted that CVA will fully support Hong Kong’s development into an international innovation center.\nXTX bets on Hong Kong as global launchpad\nXTX raised HK$522 million. Its retail tranche was 403.3 times subscribed and its international offering was 1.38 times covered. The company designs memory chips used in electronics, communications equipment and cars.\nXTX’s chief executive Mark Long Dongqing said Hong Kong is the cornerstone of the company’s strategic international expansion. He was also candid that even though the market is thin and it may not be the best season for a new share debut, the company is confident about its financial performance in the future, and therefore decided to list as scheduled.\nLong noted that the company established an R&D center at Hong Kong Science Park back in 2021 and will step up investment in the city after its listing. The company also plans to set up a sales office there to cover global markets and support overseas expansion.\nCommenting on the latest chip price hikes, he said it was primarily driven by AI demand, and he expects supply-chain tightness to remain difficult to ease in the short term.\nLong added that the company has long-standing partnerships with both Semiconductor Manufacturing International Technology (0981) and Hua Hong Grace Semiconductor (1347), which manufacture its core product lines. Going forward, it will continue to optimize its supply-chain deployment to ensure business continuity and supply-chain security.\nSeparately, Chinese technology firms PRM Technology and Hefei Youibot Robotics, which were also scheduled to debut on Wednesday, postponed their Hong Kong listings, citing market conditions.\nReuters and staff reporter",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "Reuters",
+        "The Standard",
+        "The Economic Times",
+        "chinadailyhk",
+        "The Manila Times",
+        "South China Morning Post"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
+          "url": "https://www.reuters.com/world/asia-pacific/chinese-chip-designers-cva-innovation-xtx-technology-surge-hong-kong-debuts-2026-12-30/"
+        },
+        {
+          "source": "The Standard",
+          "title": "Chinese chip designers CVA Innovation and XTX Technology surge on Hong Kong debuts",
+          "url": "https://www.thestandard.com.hk/finance/article/352682/Chinese-chip-designers-CVA-Innovation-and-XTX-Technology-surge-on-Hong-Kong-debuts"
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Chinese chipmakers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+          "url": "https://m.economictimes.com/markets/us-stocks/news/chinese-chipmakers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts/articleshow/137162525.cms"
+        },
+        {
+          "source": "chinadailyhk",
+          "title": "Mainland chip designers CVA Innovation, XTX Technology surge in HK debuts",
+          "url": "https://www.chinadailyhk.com/hk/article/644967"
+        },
+        {
+          "source": "The Manila Times",
+          "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+          "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts/2499230"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+          "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar"
+        }
+      ],
+      "score": 9.1
+    },
+    {
+      "source": "The Decoder",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "published": "2026-12-30T13:26:54+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits\nAlibaba ATH has unveiled Qwen-Image-3.5, a new AI model for generating and editing images.\nAlibaba says the model generates images faster than its predecessor, follows instructions more closely, and does a better job of leaving specified parts of an image untouched. It can generate images from text or other images and handle long sequences of edits, one prompt at a time.\nThe biggest improvement, according to the Qwen team, is how well the model preserves earlier edits as users make new ones. Qwen-Image-3.5 can reportedly maintain pixel-level precision across more than 100 successive edits.\nIn one of Alibaba's demos, the Mona Lisa tries on 500 different outfits without losing her smile or moving her folded hands. In another, a handwritten letter grows one character at a time over 158 steps, with the opening lines unchanged throughout.\nA 42-step demo of the box-pushing puzzle game Sokoban shows why that consistency matters. Each prompt consists of a single arrow key, and the model has to keep track of each box's position from one image to the next to determine whether the next move is possible.\nQwen-Image-3.5 also accepts up to 10 reference images per request, letting users mix and match people, clothing, accessories, props, and settings. A fashion model could wear a red coat from one photo and sunglasses from another while posing in front of a staircase from a third, for example. The Qwen team says the model preserves each subject's distinctive features while keeping scale, perspective, and lighting consistent across the scene.\nTransparent backgrounds without cutting out the subject\nTraditional background removal tools can struggle with fine details and partial transparency. The Qwen team cites examples like light passing through a glass teapot, the fine hairs on a cat's ears, and glow effects in video games. Qwen-Image-3.5 skips the background removal step altogether by generating RGBA images directly, with an alpha channel that specifies how transparent each pixel is. According to the team, users can drop the resulting PNG files straight into posters, presentations, websites, or game engines.\nUsers can generate individual graphics on transparent backgrounds from text prompts or edit existing ones, changing the color of an icon, for instance, without losing the transparency. The model can also combine materials from several reference images against a transparent background.\nMultilingual designs and web search in agent mode\nThe Qwen team says the model can render text directly in images in dozens of languages, including Chinese, English, Japanese, Korean, Spanish, Portuguese, German, French, Arabic, and Hindi. In the demos, several writing systems appear side by side on directional signs in an international exhibition hall and on a poster with greetings in 10 languages. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Alibaba",
+        "Image AI",
+        "Qwen"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Qwen (a top story on Techmeme)",
+        "The Decoder",
+        "Unite.AI",
+        "AIM"
+      ],
+      "related": [
+        {
+          "source": "Qwen (a top story on Techmeme)",
+          "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images",
+          "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Alibaba's Qwen-Image-3.5 Targets Consistency Beyond 100 Edits",
+          "url": "https://www.unite.ai/alibabas-qwen-image-3-5-targets-consistency-beyond-100-edits/"
+        },
+        {
+          "source": "AIM",
+          "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing",
+          "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing"
+        }
+      ],
+      "score": 8.8
+    },
+    {
+      "source": "New York Times",
+      "title": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her",
+      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html?unlocked_article_code=1.b1E.yNvP.qJjKsKgTDKnS&smid=url-share",
+      "published": "2026-12-30T11:30:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "[From New York Post's report on the same story]\nNvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: ‘We had a short celebration’\nSee more of our coverage in your search results.\nNvidia boss Jensen Huang hitched a ride to China aboard Air Force One with President Trump in May — then reportedly stayed behind in Beijing to meet his former lover, a suspected Chinese spy, at a luxury hotel.\n“We had a short celebration, if you will,” Huang told House investigators Dec. 1, saying he and Alice Huang were marking a new chapter in her life as she weighed her next career move.\nBefore the billionaire even boarded the presidential jet, Secretary of State Marco Rubio went to Trump’s cabin to remind him that US officials suspected Alice of smuggling computer chips and feeding intelligence to Beijing, the New York Times reported Wednesday.\nAdvertisement\nTrump went ahead with plans to pick up the Nvidia CEO at a refueling stop in Anchorage, Alaska.\nRubio spoke to Jensen on the flight, too – but never brought up the intelligence about Alice, according to the Times.\nThe 63-year-old executive told Congress it was his own sales staff who brought Alice, 44, to see him at Beijing’s Mandarin Oriental after Trump left town.\nAdvertisement\nAmong the jobs she had in mind was one working for her ex.\nAlice, who had recently parted ways with Singapore-based data center operator Megaspeed, wanted Nvidia to put her in charge of dealing with the Chinese government, the Times reported.\nJensen denied ever discussing his dealings with Trump or other US officials with Alice.\nAdvertisement\nAsked when the two were last physically intimate, he replied, “I believe 2025.”\n“During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the US government,” Jensen said in written Senate testimony.\nBeijing has denied the spying allegations.\nTrump, however, had been privy to concerns about the married Nvidia co-founder’s relationship with Alice for months before the China trip, according to the Times.\nAdvertisement\nIn the fall of 2025, senior officials briefed the president on Alice’s contacts with China’s Ministry of State Security and her ties to Jensen, the newspaper reported.\nTrump viewed the affair as a minor sex scandal and later wanted to see a picture of Alice, the Times reported, citing people familiar with his reaction.\nThe intelligence helped keep Jensen off the White House’s original guest list for the trip to Beijing.\nAdvertisement\nBut when Trump saw press accounts of the snub, he extended a last-minute invitation himself, according to the report.\nBy the night before the summit, Jensen was in Trump’s sprawling suite on the 27th floor of the Four Seasons in Beijing as the president insisted that the American CEOs join him for talks with Chinese leader Xi Jinping, the Times reported.\nJensen made it into the room on May 14, but there was no chair for him at the table. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "New York Post",
+        "The Hill",
+        "The Daily Beast",
+        "24/7 Wall St.",
+        "Australian Financial Review",
+        "Mediaite"
+      ],
+      "related": [
+        {
+          "source": "New York Post",
+          "title": "Nvidia boss Jensen Huang flew to China with Trump, then met suspected spy lover at luxury hotel: ‘We had a short celebration’",
+          "url": "https://nypost.com/2026/12/30/business/nvidia-boss-jensen-huang-flew-to-china-with-trump-then-met-suspected-spy-lover-at-luxury-hotel-we-had-a-short-celebration/"
+        },
+        {
+          "source": "The Hill",
+          "title": "Snap settles with states over social media addiction claims",
+          "url": "https://thehill.com/homenews/6308952-snap-settles-social-media-addiction-claims/"
+        },
+        {
+          "source": "The Daily Beast",
+          "title": "Trump's Jaw-Dropping Reaction to Sex-Mad CEO's Mistress Revealed",
+          "url": "https://www.thedailybeast.com/trumps-jaw-dropping-reaction-to-jensen-huangs-mistress-alice-huang-revealed"
+        },
+        {
+          "source": "24/7 Wall St.",
+          "title": "'You Can't Put the Genie Back in the Bottle,' Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/t-put-genie-back-bottle-141748976.html"
+        },
+        {
+          "source": "Australian Financial Review",
+          "title": "How Jensen Huang's affair sparked a Chinese fashion craze",
+          "url": "https://www.afr.com/world/asia/how-jensen-huang-s-affair-sparked-a-chinese-fashion-craze-20261231-p61p9h"
+        },
+        {
+          "source": "Mediaite",
+          "title": "Trump Reportedly Dismissed Jensen Huang China Spy Affair as ‘Trivial Sex Scandal’ When First Warned and Asked to See a Pic of Mistress",
+          "url": "https://www.mediaite.com/media/news/trump-reportedly-dismissed-jensen-huang-china-spy-affair-as-trivial-sex-scandal-when-first-warned-and-asked-to-see-a-pic-of-mistress/"
+        }
+      ],
+      "score": 8.7
+    },
+    {
+      "source": "New York Times",
+      "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+      "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+      "published": "2026-12-31T00:21:07+00:00",
+      "author": "Kate Conger",
+      "handle": "",
+      "text": "A new California law prohibits social media companies from offering features like autoplay videos and personalized recommendations to users younger than 16.\n\n[From Bloomberg Law's report on the same story]\nCalifornia is free to enforce a new law prohibiting social media companies from providing personalized feeds to children after TikTok Inc., Google LLCâs YouTube, and Meta Platforms Inc. failed to win an order blocking the measure. \nJudge Edward Davila of the US District Court for the Northern District of California ruled Wednesday that the tech companies are unlikely to win their arguments that the state law, AB 1709, violates their First Amendment rights and is preempted by a federal internet speech law.\nAB 1709, signed this fall by outgoing Gov. Gavin Newsom (D), is set to take effect ...\nLearn more about Bloomberg Law or Log In to keep reading:\nSee Breaking News in Context\nBloomberg Law provides trusted coverage of current events enhanced with legal analysis.\nAlready a subscriber?\nLog in to keep reading or access research tools and resources.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "Social Media",
+        "Computers and the Internet",
+        "Regulation and Deregulation of Industry",
+        "Law and Legislation",
+        "Liability for Products",
+        "Youth"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Reuters (a top story on Techmeme)",
+        "New York Times",
+        "Bloomberg Law"
+      ],
+      "related": [
+        {
+          "source": "Reuters (a top story on Techmeme)",
+          "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1",
+          "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/"
+        },
+        {
+          "source": "Bloomberg Law",
+          "title": "Social Media Giants Can't Block California Addictive Feeds Law",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/social-media-giants-cant-block-california-addictive-feeds-law-25"
+        }
+      ],
+      "score": 8.7
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors",
+      "url": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?st=q55kgo&reflink=desktopwebshare_permalink",
+      "published": "2026-12-30T07:20:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele\n\n[From The Daily Caller's report on the same story]\nChicago lawmakers voted Tuesday to nearly double the city’s tax on online sports betting, days before one sportsbook plans to leave Illinois after blaming a growing tax burden and other challenges for its exit.\nThe increase from 10.25% to 20% comes as states including Maryland, New Jersey and Louisiana demand a larger share of the money sportsbooks make from online wagers. For local governments, the taxes offer a growing source of revenue; for operators, the increases raise questions about how much they can pay while competing with larger rivals and prediction markets.\nThe Chicago City Council approved the increase as part of its 2027 budget, with records projecting the sports betting tax will generate $77 million. The vote followed a struggle over how to close a nearly $900 million budget shortfall.\nThe higher city tax is scheduled to take effect in 2027. It applies to revenue from mobile wagers placed within Chicago and adds to Illinois’ own taxes on sportsbooks.\nCirca Sports, a Las Vegas-based operator, plans to stop accepting retail and mobile bets in Illinois on Dec. 31. The company said the state’s graduated tax, a per-wager levy and Chicago’s existing tax contributed to its decision, along with competition from prediction markets and challenges at its retail location.\n“Taken together, along with other challenges at our retail location, these developments have made it impossible for Circa Sports to operate a profitable and sustainable business in Illinois,” the company said in its announcement.\nCirca’s announcement preceded Tuesday’s budget vote. The company did not attribute its departure solely to the newly approved increase, and its Illinois business was much smaller than those of industry leaders DraftKings and FanDuel.\nIllinois replaced a flat 15% tax on sportsbook revenue with a graduated system ranging from 20% to 40%, depending on an operator’s annual adjusted revenue. In 2025, the state added a separate tax of 25 cents on each operator’s first 20 million online wagers per fiscal year and 50 cents on each bet above that threshold, according to the state’s tax handbook.\nThe per-bet levy applies regardless of whether the sportsbook wins or loses an individual wager. Circa said it raised its minimum bet to $10 in response, while some competitors added surcharges for customers.\nChicago’s tax applies on top of the state charges to qualifying bets placed inside city limits. Because the taxes use different measures, the city’s percentage, state percentage and per-bet charge cannot be added together to calculate every operator’s effective tax rate.\nThe Illinois fight is one example of a broader push to collect more from an industry that expanded rapidly after the Supreme Court struck down a federal restriction on state-authorized sports betting in 2018.\nMaryland raised the tax on mobile sportsbooks from 15% to 20% in 2025. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "TechCrunch",
+        "The Daily Caller"
+      ],
+      "related": [
+        {
+          "source": "The Daily Caller",
+          "title": "Chicago Hikes Sports Betting Tax As States, Local Governments Demand Bigger Cut Of Online Gambling Boom",
+          "url": "https://dailycaller.com/2026/12/30/chicago-hikes-sports-betting-tax-as-states-demand-bigger-cut-of-gambling-boom"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Is Kalshi stacked against the little guy?",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+        }
+      ],
+      "score": 8.3
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "published": "2026-12-30T23:09:50+00:00",
+      "author": "Marcus Mendes",
+      "handle": "",
+      "text": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\nFirefox grows in Europe\nOver the past few years, there’s been no shortage of back-and-forth between Apple and the European Commission when it comes to the company’s compliance with the DMA’s rules.\nThat includes multiple rounds of discussions over whether Apple’s proposed compliance measures meet the European Commission’s requirements, and a €500 million fine (which Apple is appealing) for restricting developers’ ability to direct users to alternative offers outside the App Store.\nAmong the many changes Apple has made to comply with the DMA is a browser choice screen. Under these rules, companies designated as gatekeepers for their browser services must prompt users in the EU to choose their default browser from a list that includes options from competing providers.\nHere’s how Apple explains the feature on iPhone and iPad:\nTo meet the requirements in the Digital Markets Act (DMA) in the European Union, iOS and iPadOS include a choice screen that provides an additional way to choose a default web browser from a list of options. The screen is displayed the first time a user in the EU opens Safari on their iPhone or iPad running a minimum of iOS 17.4 or iPadOS 18.2.\nThe list of alternatives varies by country and comprises up to 11 of the most-downloaded eligible browsers on that platform in that country in the prior year. Unsurprisingly, Mozilla’s Firefox appears in all of them, and according to the company’s CEO, that added visibility is paying off.\nHere’s Fortune:\n“We’ve gained over 8 million users just from the DMA,” Mozilla CEO Anthony Enzor-DeMeo told Fortune recently. (He just completed his first full year as CEO of Mozilla, having replaced Laura Chambers, who remains a board member.)\n“What is bad is when people don’t choose what happens to their data, that they are somewhat kind of opted into deceptive practices, and so what the DMA does, in my view, is really just remind people that you have a choice, like you can choose to do what you want,” Enzor-DeMeo said.\n“When you are given the option to remove the Big Tech monopoly, suddenly things shift,” he said.\nThe report added that Firefox holds a 5% share of the browser market in Europe, compared with just 3% in the U.S.\nEnzor-DeMeo’s statements come a little more than one year after Opera said that in the 12 months ended October last year, the company saw an 88% surge in daily active iOS users across Europe, thanks in part to the changes mandated by the DMA.\nAt the time, Opera added that this growth followed a 57% overall jump in the first 12-month period, with key markets such as France seeing a 5-fold increase in active users since the introduction of the DMA.\nWhich browser do you use? Let us know in the comments.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Fortune (a top story on Techmeme)",
+        "9to5Mac",
+        "Thurrott"
+      ],
+      "related": [
+        {
+          "source": "Fortune (a top story on Techmeme)",
+          "title": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue",
+          "url": "https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"
+        },
+        {
+          "source": "Thurrott",
+          "title": "Firefox Gained 8 Million New Users in 2026 Because of the EU DMA",
+          "url": "https://www.thurrott.com/cloud/web-browsers/mozilla-firefox/345368/firefox-gained-8-million-new-users-in-2026-because-of-the-eu-dma"
+        }
+      ],
+      "score": 8.2
+    }
+  ],
+  "recently_covered": [
+    "Google Discloses Gemini Code Theft",
+    "House Sets AI Safety Hearing",
+    "Anthropic Apologizes for Device Checks",
+    "Meta AI Chief Apologizes",
+    "Judge Halts Single-Stock Perpetuals",
+    "Moore Threads Unveils High-Memory GPU",
+    "Researchers Disclose Longstanding Linux Bug",
+    "(closing item) One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX ",
+    "Singapore files charges against Megaspeed",
+    "Anthropic halts Claude Desktop test",
+    "Pentagon removes Chinese memory maker",
+    "Ansible Galaxy stays offline",
+    "Amazon fixes health assistant flaws",
+    "(closing item) One thing to watch this week: China’s draft AI law. The Information, citing Xinhua, reports that China’s top legislature will review the draft this week. Xinhua",
+    "Google restricts Gemini from breaking encryption",
+    "Trump warns GOP on chip export bill",
+    "AI-powered cyber attacks hit Asian firms",
+    "Mistral hit by Vibe sandbox breach",
+    "Record costs for AI debt insurance",
+    "AI models ace ARC-AGI-3 puzzle benchmark",
+    "New Mexico AG targets Big Tech",
+    "Kawasaki CEO calls humanoids meaningless",
+    "(closing item) That is all for today. What should our listener watch tomorrow? Keep an eye on whether the chip export bill becomes law before the end of the year, as it will t",
+    "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+    "Google cries thief as attacker steals code from two AI models",
+    "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+    "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+    "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password",
+    "Megaspeed now faces criminal charges in Singapore",
+    "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+    "Anthropic under fire for hoovering up metadata on Claude users",
+    "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+    "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates",
+    "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+    "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+    "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+    "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "Datasette video advent calendar retrospective"
+  ]
+}

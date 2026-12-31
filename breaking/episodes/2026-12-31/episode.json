@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-31",
+  "version": 1,
+  "title": "Snap’s Teen Safety Deal and the Claude Dispute",
+  "summary": "Axios reports that Snap reached a child safety settlement worth up to 500 million dollars, and Bloomberg reports that Elon Musk says SpaceX’s access to Anthropic’s models has been restored. We also cover Coinbase’s newly disclosed corporate loss, a federal push to speed up post-quantum migration, and Alibaba’s claim that its new image model can keep details intact through more than a hundred edits.",
+  "stories": [
+    {
+      "headline": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+    },
+    {
+      "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+    },
+    {
+      "headline": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+    },
+    {
+      "headline": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
+    },
+    {
+      "headline": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+    },
+    {
+      "headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    },
+    {
+      "headline": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2026-12-31/breaking-2026-12-31.mp3",
+  "bytes": 5525826,
+  "duration_s": 689.7,
+  "published_at": "2026-12-31T00:56:31.066003+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 45.64,
+      "links": []
+    },
+    {
+      "title": "Snap Settles Child Safety Lawsuit",
+      "start_s": 45.64,
+      "end_s": 122.56,
+      "links": [
+        {
+          "headline": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement"
+        }
+      ]
+    },
+    {
+      "title": "Musk Says Claude Access Restored",
+      "start_s": 122.56,
+      "end_s": 181.74,
+      "links": [
+        {
+          "headline": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+        }
+      ]
+    },
+    {
+      "title": "Coinbase Details Christmas Day Loss",
+      "start_s": 181.74,
+      "end_s": 274.94,
+      "links": [
+        {
+          "headline": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
+        }
+      ]
+    },
+    {
+      "title": "Agencies Urge Faster Encryption Migration",
+      "start_s": 274.94,
+      "end_s": 384.31,
+      "links": [
+        {
+          "headline": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
+        }
+      ]
+    },
+    {
+      "title": "Chip Stocks Double in Hong Kong",
+      "start_s": 384.31,
+      "end_s": 475.93,
+      "links": [
+        {
+          "headline": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+        }
+      ]
+    },
+    {
+      "title": "Alibaba Tests Long Image Edits",
+      "start_s": 475.93,
+      "end_s": 565.06,
+      "links": [
+        {
+          "headline": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic Reportedly Foils Intrusion Attempts",
+      "start_s": 565.06,
+      "end_s": 661.69,
+      "links": [
+        {
+          "headline": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 661.69,
+      "end_s": 689.71,
+      "links": []
+    }
+  ]
+}
