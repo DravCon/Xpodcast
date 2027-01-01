@@ -97,11 +97,11 @@ sources:
     - { name: "Import AI (Jack Clark)", handle: "jackclarkSF",   url: "https://jack-clark.net/feed/",
         who: "Co-founder of Anthropic; writes Import AI, a long-running weekly newsletter on AI research and policy." }   # importai.substack.com blocks GitHub servers
     - { name: "Latent Space (swyx)",   handle: "swyx",          url: "https://www.latent.space/feed",
-        who: "swyx (Shawn Wang), AI engineer who popularised the term 'AI engineer'; co-hosts the Latent Space podcast and newsletter." }
+        who: "A newsletter and podcast for AI engineers, co-hosted by swyx (Shawn Wang). Others write many of its posts, so credit 'Latent Space', not swyx, unless the text itself shows who is speaking." }
     - { name: "Andrej Karpathy",       handle: "karpathy",      url: "https://karpathy.bearblog.dev/feed/",
         who: "Founding member of OpenAI and former director of AI at Tesla; known for clear explanations of how neural networks and LLMs work." }
     - { name: "Hamel Husain",          handle: "HamelHusain",   url: "https://hamel.dev/index.xml",
-        who: "Machine learning engineer and consultant, known for practical work on evaluating LLM applications." }
+        who: "Blog of Hamel Husain, machine learning engineer and consultant known for practical work on evaluating LLM applications. Guests write some posts: credit 'Hamel Husain's blog' unless the text shows he wrote it." }
     - { name: "Answer.AI (Jeremy Howard)", handle: "jeremyphoward", url: "https://www.answer.ai/index.xml",
         who: "Jeremy Howard, co-founder of fast.ai and founder of the Answer.AI research lab." }
     - { name: "fast.ai",               handle: "jeremyphoward", url: "https://www.fast.ai/index.xml",
@@ -134,7 +134,7 @@ sources:
     - { name: "AI as Normal Technology (Narayanan & Kapoor)", kind: newsletter, url: "https://www.normaltech.ai/feed",
         who: "Arvind Narayanan and Sayash Kapoor, Princeton computer scientists and authors of 'AI Snake Oil'; known for evidence-based skepticism of AI claims." }
     - { name: "Exponential View (Azeem Azhar)",     kind: newsletter, url: "https://www.exponentialview.co/feed",
-        who: "Azeem Azhar, technology analyst and founder of Exponential View." }
+        who: "Newsletter founded by technology analyst Azeem Azhar. His team writes some issues, so credit 'Exponential View', not Azhar, unless the text shows he wrote it." }
     - { name: "TLDR AI",                            kind: newsletter, url: "https://tldr.tech/api/rss/ai", boost: 200,
         who: "A daily roundup of AI links." }   # link roundup: lower weight
     - { name: "Lil'Log (Lilian Weng)",              kind: newsletter, url: "https://lilianweng.github.io/index.xml",

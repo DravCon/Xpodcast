@@ -4,6 +4,8 @@ Newest first. Each entry says how the next review will tell whether it worked.
 
 | Date | File | Change | Problem | How we'll know |
 |---|---|---|---|---|
+| 2027-01-01 | `config.yaml` | Describe Latent Space, Exponential View and Hamel Husain's blog as publications with several writers, to be credited by name unless the text shows who wrote it | Articles by other people were credited to the founder 6 times between 18 and 30 December (e.g. Meg Tanaka's to Swyx) | Check `author` in `digest.json` against who the script credits: no mismatches |
+| 2027-01-01 | `breaking/prompt.md` | One caveat per story, then something new; replaces "call out hype about twice in the episode" | "An option, not a stake" style corrections in nearly every story, over 10 an episode on 29 Dec, 30 Dec and 1 Jan | Count those lines: at most one per story, with unconfirmed claims still marked as such |
 | 2026-12-28 | `config.yaml`, `breaking/config.yaml` | All voices get "Kotwal" as "Kote-vaal" | Avinash compared three samples and chose this one, because it works in the backup voices too | - |
 | 2026-12-28 | `config.yaml` | Renamed "Kotwal's Daily Podcast" to "Kotwal's Tech Podcast" | It's no longer daily | - |
 | 2026-12-28 | `config.yaml`, `prompts/script_writer.md`, `daily.yml` | Main show moves from daily to Wednesdays and Saturdays, with 5-7 ideas instead of 6-9 | Not enough strong ideas for every day; both shows felt alike | Story-choice and depth scores go up; no repeats |
