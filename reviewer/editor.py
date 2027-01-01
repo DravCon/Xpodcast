@@ -10,7 +10,7 @@ from __future__ import annotations
 from typing import Any
 
 from xpodcast.common import log
-from xpodcast.write import build_material, write_with_gemini, write_with_openrouter
+from xpodcast.write import PLAN_CHARS, _clip, build_material, write_with_gemini, write_with_openrouter
 
 from .checks import segments
 
@@ -87,8 +87,10 @@ def fact_check(config: dict[str, Any], digest: dict[str, Any], script: dict[str,
     try:
         used = {s["url"] for s in script.get("stories", [])}
         nums = [n for n, it in enumerate(digest["items"], 1) if it["url"] in used]
-        others = "\n".join(f"- {it['source']}: {it['title']}: {(it.get('text') or '')[:300]}"
-                           for n, it in enumerate(digest["items"], 1) if n not in nums)
+        # The closing is written from the plan, so show the other items exactly as the planner saw them (same text,
+        # same related headlines). With less, the editor "corrects" true closings it simply can't see the source of.
+        planned = {**digest, "items": [{**it, "text": _clip(it.get("text") or "", PLAN_CHARS)} for it in digest["items"]]}
+        others = build_material(planned, only=[n for n in range(1, len(digest["items"]) + 1) if n not in nums])
         user = (build_material(digest, only=nums) + "\n\n---\n\nOther items the closing may draw on:\n" + others
                 + "\n\n---\n\nSCRIPT\n" + numbered(script))
         if ecfg.get("engine", "openrouter") == "gemini":

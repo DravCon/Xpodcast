@@ -4,6 +4,7 @@ Newest first. Each entry says how the next review will tell whether it worked.
 
 | Date | File | Change | Problem | How we'll know |
 |---|---|---|---|---|
+| 2027-01-01 | `reviewer/editor.py` | The fact-check sees the same text and related headlines as the writer for stories outside the main segments, not just 300 characters (approved by Avinash) | It removed true closing items in all 5 episodes it checked: 9 of its 12 corrections were wrong | Compare each closing correction in `fact_check` with `digest.json`: none removes something the sources say |
 | 2027-01-01 | `config.yaml` | Describe Latent Space, Exponential View and Hamel Husain's blog as publications with several writers, to be credited by name unless the text shows who wrote it | Articles by other people were credited to the founder 6 times between 18 and 30 December (e.g. Meg Tanaka's to Swyx) | Check `author` in `digest.json` against who the script credits: no mismatches |
 | 2027-01-01 | `breaking/prompt.md` | One caveat per story, then something new; replaces "call out hype about twice in the episode" | "An option, not a stake" style corrections in nearly every story, over 10 an episode on 29 Dec, 30 Dec and 1 Jan | Count those lines: at most one per story, with unconfirmed claims still marked as such |
 | 2026-12-28 | `config.yaml`, `breaking/config.yaml` | All voices get "Kotwal" as "Kote-vaal" | Avinash compared three samples and chose this one, because it works in the backup voices too | - |
