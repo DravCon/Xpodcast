@@ -1,0 +1,86 @@
+{
+  "show": "Breaking Tech",
+  "date": "2027-01-01",
+  "score": 95,
+  "serious": false,
+  "minutes": 11.2,
+  "stories": 7,
+  "issues": [
+    {
+      "check": "repeats",
+      "points": 5,
+      "serious": false,
+      "detail": "the closing item repeats the one from 1 day(s) earlier (Happy, Year)"
+    }
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 2,
+    "fixed": 2,
+    "changes": [
+      {
+        "line": 75,
+        "problem": "The supplied 1News excerpt does not mention an expected January return for Australian online shopping or an unconfirmed New Zealand reopening date.",
+        "before": "One thing to watch this month: when Woolworths brings online grocery shopping back after the December cyberattacks. One News reports that online shopping in Australia was expected to return before the end of January. In New Zealand, Woolworths told the outlet there’s still no confirmed date.",
+        "after": "One thing to keep in view: the fallout from Woolworths’ December cyberattacks. One News reports that its New Zealand supermarkets lost about ninety million New Zealand dollars in sales after attackers disrupted stock in the lead-up to Christmas."
+      },
+      {
+        "line": 76,
+        "problem": "The sources do not mention DoorDash delivery or support a milestone for restoring direct online orders.",
+        "before": "The company told One News it’s already offering DoorDash delivery from most of its New Zealand stores. The milestone to watch is when shoppers can order directly from Woolworths again.",
+        "after": "And Woolworths says the wider sales hit was roughly a billion Australian dollars across the group. That’s a reminder that a cyberattack’s impact can show up on supermarket shelves, not just on a company’s computers."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Grok 5 Enters Beta",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "ChatGPT Sent Local Code",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Starcloud Gets Satellite Approval",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "FAA Gets Startup Stake Option",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "River AI Releases Open Weights",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Tesla Shows Optimus Playing Soccer",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Apple Challenges OpenAI’s Document Search",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: Woolworths",
+        "accuracy": 1,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "The main stories are carefully attributed and conversationally strong, but the closing introduces unsupported reopening dates and delivery details that need replacement."
+  }
+}

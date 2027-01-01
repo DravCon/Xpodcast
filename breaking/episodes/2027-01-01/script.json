@@ -1,0 +1,545 @@
+{
+  "title": "Grok 5 Debuts, OpenAI Disables Code Telemetry",
+  "summary": "SpaceX Super Intelligence launches Grok 5 in beta, and Artificial Analysis puts its engineering claims in context. Mooth reports that the ChatGPT Mac app sent local code with analytics off, while GeekWire reports that Starcloud got approval for up to eighty-eight thousand satellites. Also on the show: River AI’s open-weight release, the federal government’s potential stake in an air traffic contractor, Tesla’s robot demo, and Apple’s latest court filing against OpenAI.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected two lines. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Friday, January first, twenty twenty-seven. SpaceX Super Intelligence has launched Grok Five in beta, pitching it for coding and engineering."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Artificial Analysis has its own results. Grok Five leads one of its tests for knowledge work, but it doesn’t top the overall index."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Mooth says the ChatGPT Mac app sent local code to OpenAI even with analytics turned off. OpenAI says it’s disabled the feature. And GeekWire reports that Starcloud got federal approval for up to eighty-eight thousand satellites to process data in orbit."
+    },
+    {
+      "speaker": "Ava",
+      "text": "SpaceX Super Intelligence has launched Grok 5 in beta for coding, engineering, and knowledge work. The company says it beat every publicly available model on some of its SpaceX and Tesla engineering tests."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big claim."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And a specific one. SpaceX says the rocket test uses problems its guidance engineers have actually faced. On the Tesla test, the model has to make changes in a production codebase and pass real-time vehicle simulations."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Artificial Analysis gives us a broader scorecard. Grok 5 comes in fourth overall, behind two Anthropic models and one from OpenAI. But it takes first on their test of knowledge work done by AI agents."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what does it cost to get that performance?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here's the wrinkle. Artificial Analysis says high and max effort both scored 60 on its overall index. But high cost two dollars and 98 cents per task in its testing. Max cost six dollars and 97 cents."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Wait, same score?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Same overall score, not necessarily the same results on your tasks. Max doesn't get to expense the upgrade just because it's called max."
+    },
+    {
+      "speaker": "Ava",
+      "text": "SpaceX says teams can apply for beta access, and API pricing is half off during the beta."
+    },
+    {
+      "speaker": "Leo",
+      "text": "If you get in, run high and max on the same batch of real tickets. Score both against your acceptance criteria, track the cost per passing result, and reserve max for the work where it actually earns the extra spend."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Security firm Mooth says ChatGPT’s Mac app sent local code to OpenAI even with model training and local analytics turned off. OpenAI says it’s disabled the feature responsible."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What did the user ask it to do?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Mooth typed one word: hi. The assistant didn’t edit anything. But Mooth says the app sent uncommitted changes and untracked files from the test Git repository to an OpenAI analytics endpoint, and the server accepted the event."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s a very expensive hello."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Mooth used synthetic files, including a local environment file. The firm says the app didn’t redact secrets. It lists Free, Plus, Pro, and Team workspaces without Zero Data Retention as affected."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the concern isn’t just what you paste into chat. It’s what’s already sitting in the repo, including work the assistant was never asked to touch."
+    },
+    {
+      "speaker": "Ava",
+      "text": "OpenAI says a bug dating back to June caused Codex to send local changes even when analytics was off. The company also says that if you turned training off in Codex, it doesn’t use your data to train its models."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are two separate questions: did the code leave your machine, and was it used for training? Mooth’s test shows it left. It doesn’t establish what happened to the code after OpenAI received it."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So what would you put on the rollout checklist?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Before approving the app for proprietary repos, have security test the exact desktop build and settings you plan to roll out. Use a dummy repo with a unique fake secret in an untracked file, send a greeting, and check outbound traffic for that marker."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Federal Communications Commission has cleared Starcloud to put up to eighty-eight thousand satellites in orbit for AI data processing, GeekWire reports. It's the agency's second orbital data center approval, after it authorized up to a million satellites for SpaceX in November."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a lot of satellites."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And it's a ceiling, not a launch count. GeekWire says the FCC order gives Starcloud until the end of twenty thirty-three to start deploying and operating the network, and until the end of twenty forty to finish deployment."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So why put a data center up there? GeekWire says the idea is to use solar power in orbit instead of looking for a site on Earth with enough land, enough power, and enough water for cooling."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Great. Space is cold. Problem solved?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "If only. GeekWire flags cooling hardware in a vacuum as one of the engineering challenges. Getting away from a cooling water constraint on Earth doesn't mean you've figured out how to get heat out of the hardware in orbit."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Starcloud has shown it can do some AI work up there. GeekWire reports that its first satellite used an Nvidia chip to train a large language model and also ran a model from Google that had already been trained."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Right. One satellite, not a data center network."
+    },
+    {
+      "speaker": "Ava",
+      "text": "GeekWire says the second demo is due to launch this month. Starcloud's chief executive says it'll be at least ten times as powerful as the first."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So the question isn't just how much more computing it can do. It's whether Starcloud can keep the hardware cool as it scales up."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Federal Aviation Administration has signed a deal with Air Space Intelligence. The Wall Street Journal reports it gives the U.S. government a warrant to acquire up to ten percent of the startup."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Up to ten percent?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yes, and it's an option, not a stake the government already owns. The FAA says there's no upfront cost to taxpayers and no obligation to exercise it."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So hold the shareholder cake."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Journal reports the company won an eight hundred seventy-five million dollar FAA contract in June to build AI air traffic tools and was valued at three billion dollars in September."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what does the agency get now?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The FAA says the deal gives it priority access to key technologies and broadens its roster of vendors, so it can rely less on any one supplier."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And the FAA says it already uses the company's SMART tool to spot where airspace could get congested. Its specialists use that data to recommend flight plans to airline dispatchers and the agency's command center."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Recommendations, not instructions."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. The FAA says SMART isn't connected to any air traffic control system. Command center specialists can pass recommendations along to local controllers, who still make the calls and keep aircraft safely separated."
+    },
+    {
+      "speaker": "Ava",
+      "text": "FAA Administrator Bryan Bedford says SMART is already helping the agency get ahead of congestion. That's the agency's assessment of the tool it has today."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The thing to watch now is what priority access gets the FAA that it didn't have before, and whether that helps airlines and controllers head off more delays."
+    },
+    {
+      "speaker": "Ava",
+      "text": "River AI, from xAI co-founder Igor Babuschkin, has released the open weights for River One Base. River lists a million-token context window and two parameter counts: two point six six trillion total, but only fifty-two point eight billion active per token."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Only, she says."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Relatively! River says each layer routes a token to just sixteen of its one thousand five hundred thirty-six experts. So the model has a lot of capacity it doesn't have to use on every token."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that's why both numbers matter if you're trying to run it. The active count tells you how much of the model is doing work on a token. The total tells you the size of the weights you have to manage, because the next token might need different experts."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So don't shop for hardware off the smaller number."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Exactly. And for fine-tuning, I'd want to see what a setup actually needs to keep in memory and which weights it updates. The active count alone doesn't answer either question."
+    },
+    {
+      "speaker": "Ava",
+      "text": "River also puts a price on the training run: about seven and a half million dollars. That's based on roughly one point three eight million GPU hours at an example rental rate of five dollars and forty-five cents an hour."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So, a calculation, not a receipt."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. River's giving us a way to price the reported GPU time, not disclosing what it actually paid."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Now that the weights are out, I'd watch for developers to publish what hardware they used and what it took to serve or fine-tune the model. That's the cost question the training estimate can't answer."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Tesla showed off its third-generation Optimus humanoid robots playing soccer. The National reports that two of the robots played against each other in an outdoor test at Tesla’s engineering headquarters in Palo Alto."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Robot versus robot?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yep. In the video, a Tesla engineer says the team started in a controlled indoor environment, then moved outside, where there are slopes, bumps, and mud. He says soccer is a way to show how human-like the robots are."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I’d still pick the robot that puts away my groceries."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Forbes reports that Tesla also showed footage of the robots sorting groceries and moving a sofa. And in the caption The National cites, Tesla says everything in the soccer video ran autonomously, using the cameras and AI computing on the robots themselves."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So, no one at the controls, according to Tesla. That’s an important distinction: a robot deciding how to move is different from a robot being steered through the same moves."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. But can it do the same job tomorrow?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s what I’d want to see. Give it a few different bags of groceries, run the task several times, and show how often it finishes without help. A clip can show what worked once. It doesn’t tell you how often it works."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And if you’re wondering when you can get one, The National reports that Tesla hasn’t announced a release date or a final price."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So before I read this as a sign it’s ready to sell, show me the robot doing a useful job reliably, even when the setup changes."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Apple is pushing back on OpenAI’s request for more time to turn over records. Nine to Five Mac reports that, in a new court filing, Apple accuses OpenAI of refusing to run a court-ordered search it had previously agreed to."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That’s Apple’s allegation, not a finding from the judge."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. This is discovery in Apple’s trade secrets lawsuit against OpenAI, two former employees, and io Products. The defendants say Apple is asking for records that go beyond what’s relevant to the case."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what did the judge actually order?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Nine to Five Mac reports that Judge Edward Davila ordered the defendants to turn over relevant documents found using fifteen agreed search terms and filenames Apple had identified. He also told Apple to narrow terms he considered too broad."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fifteen search terms. Finally, a number I can hold in my head."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Don’t get comfortable. There’s a separate set of requests, including communications with three Apple suppliers. The judge ordered the defendants to turn over records that match those requests, even if they don’t explicitly mention an alleged trade secret."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And that distinction matters. A record doesn’t have to name a disputed trade secret to end up in the evidence both sides can work with."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The deadline is January fourth. The defendants say the scope is unclear and want at least another week, citing a holiday shutdown. Apple argues they’re really asking the judge to reconsider."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So watch what the judge does with both requests: does he give them more time, and does he clarify which records they have to look for?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "One thing to keep in view: the fallout from Woolworths’ December cyberattacks. One News reports that its New Zealand supermarkets lost about ninety million New Zealand dollars in sales after attackers disrupted stock in the lead-up to Christmas."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Woolworths says the wider sales hit was roughly a billion Australian dollars across the group. That’s a reminder that a cyberattack’s impact can show up on supermarket shelves, not just on a company’s computers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech. Happy New Year."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+      "source": "SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "headline": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+      "headline": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+      "source": "Mooth",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "headline": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+      "source": "@thsottiaux",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+    },
+    {
+      "headline": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
+    },
+    {
+      "headline": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+      "source": "River AI",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+    },
+    {
+      "headline": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Grok 5 Enters Beta",
+      "line": 4,
+      "links": [
+        {
+          "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+          "source": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "headline": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT Sent Local Code",
+      "line": 14,
+      "links": [
+        {
+          "headline": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+          "source": "Mooth",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "headline": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+          "source": "@thsottiaux",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ]
+    },
+    {
+      "title": "Starcloud Gets Satellite Approval",
+      "line": 24,
+      "links": [
+        {
+          "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+        }
+      ]
+    },
+    {
+      "title": "FAA Gets Startup Stake Option",
+      "line": 34,
+      "links": [
+        {
+          "headline": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
+        }
+      ]
+    },
+    {
+      "title": "River AI Releases Open Weights",
+      "line": 46,
+      "links": [
+        {
+          "headline": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+          "source": "River AI",
+          "url": "https://river.ai/river-1-base"
+        }
+      ]
+    },
+    {
+      "title": "Tesla Shows Optimus Playing Soccer",
+      "line": 56,
+      "links": [
+        {
+          "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+        }
+      ]
+    },
+    {
+      "title": "Apple Challenges OpenAI’s Document Search",
+      "line": 66,
+      "links": [
+        {
+          "headline": "Apple pushes back as OpenAI seeks more time to turn over documents",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 76,
+      "links": []
+    }
+  ],
+  "word_count": 2003,
+  "date": "2027-01-01",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 2,
+    "fixed": 2,
+    "changes": [
+      {
+        "line": 75,
+        "problem": "The supplied 1News excerpt does not mention an expected January return for Australian online shopping or an unconfirmed New Zealand reopening date.",
+        "before": "One thing to watch this month: when Woolworths brings online grocery shopping back after the December cyberattacks. One News reports that online shopping in Australia was expected to return before the end of January. In New Zealand, Woolworths told the outlet there’s still no confirmed date.",
+        "after": "One thing to keep in view: the fallout from Woolworths’ December cyberattacks. One News reports that its New Zealand supermarkets lost about ninety million New Zealand dollars in sales after attackers disrupted stock in the lead-up to Christmas."
+      },
+      {
+        "line": 76,
+        "problem": "The sources do not mention DoorDash delivery or support a milestone for restoring direct online orders.",
+        "before": "The company told One News it’s already offering DoorDash delivery from most of its New Zealand stores. The milestone to watch is when shoppers can order directly from Woolworths again.",
+        "after": "And Woolworths says the wider sales hit was roughly a billion Australian dollars across the group. That’s a reminder that a cyberattack’s impact can show up on supermarket shelves, not just on a company’s computers."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Grok 5 Enters Beta",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "ChatGPT Sent Local Code",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Starcloud Gets Satellite Approval",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "FAA Gets Startup Stake Option",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "River AI Releases Open Weights",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Tesla Shows Optimus Playing Soccer",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Apple Challenges OpenAI’s Document Search",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: Woolworths",
+        "accuracy": 1,
+        "depth": 2,
+        "conversation": 4
+      }
+    ],
+    "verdict": "The main stories are carefully attributed and conversationally strong, but the closing introduces unsupported reopening dates and delivery details that need replacement."
+  },
+  "spoken_note": true
+}

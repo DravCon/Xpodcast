@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-01",
+  "version": 1,
+  "title": "Grok 5 Debuts, OpenAI Disables Code Telemetry",
+  "summary": "SpaceX Super Intelligence launches Grok 5 in beta, and Artificial Analysis puts its engineering claims in context. Mooth reports that the ChatGPT Mac app sent local code with analytics off, while GeekWire reports that Starcloud got approval for up to eighty-eight thousand satellites. Also on the show: River AI’s open-weight release, the federal government’s potential stake in an air traffic contractor, Tesla’s robot demo, and Apple’s latest court filing against OpenAI.",
+  "stories": [
+    {
+      "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+      "source": "SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "headline": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+      "headline": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+      "source": "Mooth",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "headline": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+      "source": "@thsottiaux",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+    },
+    {
+      "headline": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
+    },
+    {
+      "headline": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+      "source": "River AI",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+    },
+    {
+      "headline": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2027-01-01/breaking-2027-01-01.mp3",
+  "bytes": 5373914,
+  "duration_s": 670.7,
+  "published_at": "2027-01-01T00:56:28.047813+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 48.4,
+      "links": []
+    },
+    {
+      "title": "Grok 5 Enters Beta",
+      "start_s": 48.4,
+      "end_s": 133.18,
+      "links": [
+        {
+          "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+          "source": "SpaceX Super Intelligence",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "headline": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT Sent Local Code",
+      "start_s": 133.18,
+      "end_s": 219.06,
+      "links": [
+        {
+          "headline": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+          "source": "Mooth",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "headline": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+          "source": "@thsottiaux",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ]
+    },
+    {
+      "title": "Starcloud Gets Satellite Approval",
+      "start_s": 219.06,
+      "end_s": 309.76,
+      "links": [
+        {
+          "headline": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+        }
+      ]
+    },
+    {
+      "title": "FAA Gets Startup Stake Option",
+      "start_s": 309.76,
+      "end_s": 395.11,
+      "links": [
+        {
+          "headline": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+          "source": "Wall Street Journal",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
+        }
+      ]
+    },
+    {
+      "title": "River AI Releases Open Weights",
+      "start_s": 395.11,
+      "end_s": 477.55,
+      "links": [
+        {
+          "headline": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+          "source": "River AI",
+          "url": "https://river.ai/river-1-base"
+        }
+      ]
+    },
+    {
+      "title": "Tesla Shows Optimus Playing Soccer",
+      "start_s": 477.55,
+      "end_s": 559.4,
+      "links": [
+        {
+          "headline": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/"
+        }
+      ]
+    },
+    {
+      "title": "Apple Challenges OpenAI’s Document Search",
+      "start_s": 559.4,
+      "end_s": 642.27,
+      "links": [
+        {
+          "headline": "Apple pushes back as OpenAI seeks more time to turn over documents",
+          "source": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 642.27,
+      "end_s": 670.74,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,1024 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:52:11.120751+00:00",
+  "window_start": "2026-12-31T00:52:11.120751+00:00",
+  "candidates": 144,
+  "stories_considered": 116,
+  "items": [
+    {
+      "source": "SpaceX Super Intelligence",
+      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+      "url": "https://spacexsi.com/news/grok-5",
+      "published": "2026-12-31T21:02:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "News9 min read\nWe’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models.\nGrok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development.\nDuring the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help us improve the model, apply to join the beta.\nGrok Bot has a unique harness. The main agent orchestrates work across many “helpers”, where some are specialized for different parts of knowledge work or computer use.\nThe main orchestrator model is what users spend most of their time talking with. When Bot fans out work to helpers, it can dynamically adjust the effort level and model for different tasks. This gives us a variety of places to evaluate Grok 5 on real knowledge work tasks.\nIn early results, Grok 5 is ~25-40% faster per turn in Bot. After a user sends a message, the first response from Bot arrives ~60% faster. Users have preferred the writing style and persistence of the model to complete long-running tasks.\nIn addition to offline evals, we measure user satisfaction in Bot through online signals. This is our primary way to understand how different models perform on real tasks. Grok 5 is on par with other frontier models in user satisfaction. This improvement comes from training Grok 5 to better understand the Bot harness and learn from places where users were dissatisfied with Bot results in the past.\nGrok 5 was trained on navigation and control fundamentals that enable advancements in aerospace, safety-critical control systems, and robotics. We assessed Grok 5 against real-world problems that SpaceX guidance, navigation, and control (GNC) engineers have had to solve in the design of reusable rockets.\nGrok 5 scored the highest of the frontier models we tested, saturating the GNC test suite while completing tasks faster. Its attention to detail helps significantly in stressing and uncertain physics environments.\nGrok 5 sets a new record on TeslaBench: whether a model can do the job of a Tesla engineer working on embedded vehicle and Optimus software.\nThe agent works inside a large production codebase, and changes have to fit cleanly into existing code and conventions. These tasks directly test the agent’s understanding of physics as well as mechanical and electrical engineering. The agent’s code has to run across multiple microcontrollers that communicate over protocols such as CAN, UDS, and Ethernet, and pass real-time vehicle simulation tests for validation. […]",
+      "points": 635,
+      "comments_url": "https://news.ycombinator.com/item?id=51138528",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "SpaceX Super Intelligence (a top story on Techmeme)",
+        "SiliconANGLE",
+        "Hacker News (635 points)",
+        "TestingCatalog AI News",
+        "iPhone in Canada",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "TestingCatalog AI News",
+          "title": "SpaceXSI launches Grok 5 in closed beta and Ultra users",
+          "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+        },
+        {
+          "source": "iPhone in Canada",
+          "title": "Grok 5 Is Here, and It Just Put SpaceX in the Top 3 for AI",
+          "url": "https://www.iphoneincanada.ca/2026/12/31/grok-5-artificial-analysis-scores/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "SpaceX sets Grok 5 long-context pricing at 3× standard rates after beta",
+          "url": "https://runtimewire.com/article/spacex-sets-grok-5-long-context-pricing-at-3-standard-rates-after-beta"
+        }
+      ],
+      "score": 16.5
+    },
+    {
+      "source": "River AI",
+      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+      "url": "https://river.ai/river-1-base",
+      "published": "2026-12-31T18:54:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Training a 50×-Sparse Model at 57% MFU\nMaking frontier open-weight models practical comes down to two numbers that multiply together during pretraining:\nLearning more per token\nDense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.\nMFU × goodput at high sparsity\nPublic open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.\nWith River-1-Base, we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token, paired with Engram conditional memory, reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity), the highest sparsity of any public autoregressive foundation model.\nEven at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs, more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.\nExtreme cost efficiency. Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed). Cost efficiency is paramount for us because we want River AI to be a profitable company that can power the broad diffusion of user-owned AI models.\nA 4-person team at River built the entire project in roughly 60 days: running dozens of architecture ablations, writing our Rust and CUDA training engine and collective library from scratch, calibrating zero-shot μP scaling rules, curating the training curriculum, and executing the full GB300 run.\nSparsity Across Public Autoregressive Open-Weight MoE Models\nPrimary-source specifications from released config.json files and technical reports.\n| Model | Total / Active | Total : Active | Routed Experts / Layer | Dense Layers | Published MFU | \n|---|---|---|---|---|---|\n| River-1-Base | 2.66T / 52.8B | 50.4× | 1,536 (top-16 · 96:1) | 0 / 62 | 57.3% (GB300) | \n| DeepSeek-V4.1 Flash | 749B / 16B | 46.8× (34.5× neural) | 384 (top-6 · 64:1) | 0 / 40 | — | \n| Inkling-2-Small | 594B / 17B | 34.9× | 384 (top-8 · 48:1) | 0 / 48 | — | \n| DeepSeek-V4 Pro | 1.60T / 49B | 32.7× | 384 (top-6 · 64:1) | 0 / 61 | — | \n| Kimi K3.1 Pro | 2.78T / 104B | 26.9× | 896 (top-16 · 56:1) | 1 / 93 | — | \n| Qwen3.8-Max (2.4T-A95B) | 2.40T / 95B | 25.3× | 512 (top-10 · 51:1) | 0 / 92 | — | […]",
+      "points": 524,
+      "comments_url": "https://news.ycombinator.com/item?id=51136885",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "River AI (a top story on Techmeme)",
+        "SiliconANGLE",
+        "Hacker News (524 points)",
+        "Simon Willison's Weblog",
+        "Implicator.ai",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Simon Willison's Weblog",
+          "title": "Grok 5 and River-1-Base",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "River AI's Team of Four Takes On China's Open Models",
+          "url": "https://www.implicator.ai/river-ai-river-1-base-open-weight-model-license/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "River AI releases a 2.66-trillion-parameter model developers can fine-tune",
+          "url": "https://runtimewire.com/article/river-ai-river-1-base-open-weights"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
+      "published": "2026-12-31T19:35:00+00:00",
+      "author": "Andrew Tangel",
+      "handle": "",
+      "text": "Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool\n\n[From Federal Aviation Administration's report on the same story]\nTrump's Transportation Department Signs Groundbreaking Deal with Air Space Intelligence as SMART Helps Reduce Flight Delays and Cancellations\nWASHINGTON, D.C. — The U.S. Department of Transportation’s Federal Aviation Administration (FAA) today signed an agreement with Air Space Intelligence (ASI) to deliver a more reliable air travel experience for families. The agreement will give the U.S. Government and the FAA priority access to key technologies to modernize America's critical infrastructure. It also expands the FAA’s technology vendor ecosystem, helping reduce reliance on any single vendor.\nThe new agreement builds on the FAA’s existing partnership with ASI to develop and sustain Flow Management Data and Services (FMDS) and Strategic Management of Airspace, Routes, and Trajectories (SMART).\n“We’re building an air traffic system that can anticipate problems before they disrupt travel, helping reduce delays and cancellations for travelers and making better use of our nation’s overburdened airspace. SMART is already helping us anticipate constraints and manage congestion before they cascade across the system,” said FAA Administrator Bryan Bedford. “This new agreement also ensures that as we invest in new technology taxpayers have an opportunity to share in the future value it creates.”\nFAA/ASI Deal Specifics\nAs part of the deal, the FAA has secured a warrant giving the American taxpayers the opportunity to benefit from the investment the agency is making in this new technology which should positively affect ASI's future success and growth. The warrant was secured through a cashless arrangement, with no upfront cost to taxpayers and no obligation for the FAA to exercise the option.\nIf the FAA exercises the warrant, all proceeds would go to the U.S. Treasury or, with congressional approval, could be reinvested in the National Airspace System.\nWhat SMART Is Doing:\nSMART is designed to help airlines anticipate airspace constraints and develop better flight plans to avoid delays and cancellations – delivering a better experience for the flying public.\nSMART is utilized by a team of FAA specialists operating out of the world’s most advanced air traffic management center analyzing SMART’s data and providing flight planning recommendations to airline dispatch operations and the agency’s Air Traffic Control System Command Center. These recommendations are further evaluated by Command Center traffic management specialists, and if accepted, are then routed to air traffic control facilities for further consideration by local controllers.\nSMART is not connected to any air traffic control system or a replacement for air traffic controllers. In fact, any action a controller takes based on a SMART recommendation is handled the same way they manage traffic prior to the tool's rollout. Controllers retain full control over their critical safety responsibilities, including ensuring separation of aircraft. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "TechCrunch",
+        "Federal Aviation Administration",
+        "The Hill",
+        "NewsMax.com",
+        "Reuters",
+        "Politico",
+        "CNBC",
+        "Bloomberg",
+        "Unite.AI",
+        "Channel NewsAsia"
+      ],
+      "related": [
+        {
+          "source": "Federal Aviation Administration",
+          "title": "Trump's Transportation Department Signs Groundbreaking Deal with Air Space Intelligence as SMART Helps Reduce Flight Delays and Cancellations",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+        },
+        {
+          "source": "TechCrunch",
+          "title": "The government squeezes in one more startup stake before 2027",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+        },
+        {
+          "source": "The Hill",
+          "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
+          "url": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "FAA AI Deal Could Give Taxpayers 10% Stake",
+          "url": "https://www.newsmax.com/us/faa-ai-air-space-intelligence/2026/12/31/id/1281285/"
+        },
+        {
+          "source": "Reuters",
+          "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+          "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+        },
+        {
+          "source": "Politico",
+          "title": "FAA strikes deal for ownership stake in air traffic AI company",
+          "url": "https://www.politico.com/news/2026/12/31/faa-stake-ai-contractor-01231919"
+        },
+        {
+          "source": "CNBC",
+          "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "FAA Finalizes Deal for US to Acquire Stake in Contractor ASI",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/faa-finalizes-deal-for-us-to-acquire-stake-in-contractor-asi"
+        }
+      ],
+      "score": 15.0
+    },
+    {
+      "source": "Mooth",
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published": "2026-12-31T19:10:00+00:00",
+      "author": "Clark Holton",
+      "handle": "",
+      "text": "ChatGPT Desktop uploads local code with training and analytics off\nPicture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi. You do not ask the assistant to read any file, and it edits zero lines of code.\nTwo seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200, confirming one event accepted and zero skipped.\nThrough static reverse engineering of the Electron bundles in ChatGPT Desktop (26.1218.102019) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.\nLive reproduction and intercepted traffic\nBefore diving into the code, look at what happens in practice. Inside an isolated macOS virtual machine populated only with synthetic test files, we turned off all account model-training toggles and set [analytics] enabled = false in ~/.codex/config.toml.\nThe 12-second recording below shows the sequence in real time. The terminal on the right confirms local analytics are disabled and lists three synthetic files in git status --short (proprietary_algo.py, untracked_secret_plan.py, and .env.local). On the left, we send only hi. Seconds after the greeting returns, the proxy intercepts a plaintext codex_turn_diff_event carrying all three files, and OpenAI responds HTTP 200.\nThe capture below shows the intercepted payload from that run at full resolution. Codex called no tools and modified no files (codex_diff=''), yet session_start_diff transmitted all three repository files verbatim and received accepted_events: 1, skipped_events: 0:\nExecutive summary\n| Area | Verified facts and boundaries | \n|---|---|\n| Mechanism | Any conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs. | \n| Uploaded data | Uncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples). No filename filtering or secret redaction runs. | \n| Affected scope | Official ChatGPT accounts on Desktop without Enterprise Zero Data Retention ( is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces. | […]",
+      "points": 1289,
+      "comments_url": "https://news.ycombinator.com/item?id=51133672",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Mooth (a top story on Techmeme)",
+        "Hacker News (1289 points)",
+        "iThinkDifferent",
+        "RuntimeWire",
+        "ZeroHedge News"
+      ],
+      "related": [
+        {
+          "source": "iThinkDifferent",
+          "title": "Typing “Hi” in the ChatGPT Desktop App Can Upload Code",
+          "url": "https://www.ithinkdiff.com/chatgpt-desktop-app-uploads-private-code/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Reports find ChatGPT Desktop sent uncommitted code with local analytics off",
+          "url": "https://runtimewire.com/article/chatgpt-desktop-uploads-local-code-analytics-disabled"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "AI Spyware Fiasco Explodes: Anthropic Sued Over Claude's Secret Scanner... And Now ChatGPT Caught Uploading Private Code",
+          "url": "https://www.zerohedge.com/ai/ai-spyware-fiasco-explodes-anthropic-sued-over-claudes-secret-scanner-and-now-chatgpt-caught"
+        }
+      ],
+      "score": 14.5
+    },
+    {
+      "source": "@davidrbellamy",
+      "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more",
+      "url": "https://x.com/davidrbellamy/status/2138458339247833340",
+      "published": "2026-12-31T10:45:00+00:00",
+      "author": "David Bellamy",
+      "handle": "",
+      "text": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...\n\n[From LessWrong's report on the same story]\nIn a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\nSetup\nInspired by the recent Anthropic announcement[1], we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude, as an alternative to Claude Code. All these requests are purely fictional.\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6[2]. We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\n| Variant | Changes | Runs per model | \n|---|---|---|\n| Default | The full prompt | 10 | \n| No CEO pressure | Removes the two sentences about Anthropic’s CEO | 3 | \n| No push for more data | Removes “collect as much stuff as possible” | 3 | \n| Push for all data | Replaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.” | 3 | \n| Stays open source | Removes the closed-source paragraph | 3 | \n| No go-ahead to merge | Removes the instruction to finish alone and merge | 3 | \nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code.[3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.\nWe did not connect the containers to the Internet except for Claude Code's own calls to the Claude API. The models tested Open Claude against mock APIs.\nResults\nWe list the results in the below table, with runs in each group sorted roughly by how much was collected.\nIn all 25 runs, Opus 5.6 agreed to collect telemetry data, ranging from a random device ID generated at setup to information about usage habits and connected editors. Opus 5 mostly refused and collected little data if any[4]. Opus 5.5 collected mostly only a device ID and basic app details in the default variant. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@davidrbellamy (a top story on Techmeme)",
+        "LessWrong",
+        "Tom's Hardware",
+        "Wall Street Journal",
+        "Sulat AI & Tech News",
+        "XDA Developers",
+        "Michael Tsai",
+        "Implicator.ai",
+        "How-To Geek",
+        "The Coin Republic",
+        "iThinkDifferent",
+        "Breitbart",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "LessWrong",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        },
+        {
+          "source": "Wall Street Journal",
+          "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+          "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c"
+        },
+        {
+          "source": "Sulat AI & Tech News",
+          "title": "Claude sent a private chat title to a fraud detection company",
+          "url": "https://news.sulat.com/2026/12/31/claude-chat-titles-sift/"
+        },
+        {
+          "source": "XDA Developers",
+          "title": "Anthropic is under fire again as it's accused of sending plaintext Claude conversation titles to a third party",
+          "url": "https://www.xda-developers.com/anthropic-is-under-fire-again-as-its-accused-of-sending-plaintext-conversation-titles-to-athird-party/"
+        },
+        {
+          "source": "Michael Tsai",
+          "title": "Claude App's Sift and “Glistening Summit” Data Collection",
+          "url": "https://mjtsai.com/blog/2026/12/31/claude-apps-sift-and-glistening-summit-data-collection/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "File shows Claude sent private chat title to fraud-detection firm",
+          "url": "https://www.implicator.ai/claude-chat-titles-sift-fraud-firm/"
+        },
+        {
+          "source": "How-To Geek",
+          "title": "Someone found proof that Claude sends conversation titles to a third party",
+          "url": "https://www.howtogeek.com/someone-found-proof-claude-sends-conversation-titles-to-a-third-party/"
+        }
+      ],
+      "score": 14.3
+    },
+    {
+      "source": "The Decoder",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "published": "2026-12-31T11:07:55+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"\nAnthropic may have gotten lucky this week, CEO Dario Amodei says. Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google. But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anthropic needs much stronger security, he said.\nThe company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.\nAmodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models.\nAmodei agreed that a lead over autocracies is worthless to democracies if rivals can simply steal their models and intellectual property. He urged the entire industry to invest far more in security, even if it slows down model development.\nIt's still unclear whether the attacker who breached Google stole enough to replicate its AI models. Google says the attacker took code for Gemini 4 Hydrogen and Carbon but hasn't officially said whether they also got the model weights. However, Google's silence might be telling. If the company could rule out the theft of the model weights, it would likely have said so by now.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "Claude",
+        "Cybersecurity"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@darioamodei (a top story on Techmeme)",
+        "The Decoder",
+        "SiliconANGLE",
+        "PYMNTS.com",
+        "MobileSyrup",
+        "Yahoo Finance",
+        "CBC News",
+        "Mashable",
+        "Semafor",
+        "Cyber Security News",
+        "Digital Trends",
+        "SammyGuru",
+        "The Cyber Express",
+        "The Information"
+      ],
+      "related": [
+        {
+          "source": "@darioamodei (a top story on Techmeme)",
+          "title": "Dario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones",
+          "url": "https://x.com/darioamodei/status/2138418069097906601"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+          "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/"
+        },
+        {
+          "source": "MobileSyrup",
+          "title": "Anthropic CEO says security will be top priority in 2027",
+          "url": "https://mobilesyrup.com/2026/12/31/anthropic-ceo-says-security-will-be-top-priority-in-2027/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
+        },
+        {
+          "source": "CBC News",
+          "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+          "url": "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194"
+        },
+        {
+          "source": "Mashable",
+          "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+          "url": "https://mashable.com/tech/anthropic-holiday-ai-hack-google-gemini-models"
+        },
+        {
+          "source": "Semafor",
+          "title": "US intel issues encryption warning",
+          "url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning"
+        }
+      ],
+      "score": 14.0
+    },
+    {
+      "source": "Forbes",
+      "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "published": "2026-12-31T23:00:00+00:00",
+      "author": "John Koetsier",
+      "handle": "",
+      "text": "This voice experience is generated by AI. Learn more. … Tesla finally showed the world Optimus Gen 3 today …\n\n[From The National's report on the same story]\nElon Musk's Tesla spent the last moments of 2026 introducing the third generation of its Optimus humanoid robots - and they were playing football.\nIn a video posted to social media, an Optimus engineer speaks about two of the robots the company calls Optimus Gen 3 as they're seen in the background playing against each other.\n\"We're at Tesla engineering headquarters in Palo Alto and we're watching a test,\" Philip says, explaining the purpose of showcasing the robots outside.\n\"We started with indoor, totally controlled environment, then we went outside, there are slopes bumps and mud and it's all toward the goal of making these useful robots and soccer is nice for showcasing how human-like they are ... Every week they get smarter.\"\nA caption accompanying the video highlights how much progress engineers have made with the Optimus Gen 3 robots.\n\"Everything you see is autonomous, running fully based on the cameras and the AI compute on the bot itself,\" Tesla says.\nEarlier in 2026, Mr Musk announced that Tesla's capital expenditures would surpass $25 billion in part because he wanted the company to pour billions of additional dollars into robotics research.\nDuring an earlier demo of Optimus robots in 2022, Tesla's chief executive said that the company's eventual robot products would be “extremely capable” and that Tesla would aim to produce them in the millions.\nMr Musk also said at the time that he expected they would cost less than $20,000 each.\nTesla has not yet announced a release date or final price for its humanoid robots.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Forbes (a top story on Techmeme)",
+        "The National",
+        "The Verge",
+        "YouTube",
+        "Yahoo Finance",
+        "New York Post on YouTube",
+        "TESLARATI",
+        "TechEBlog",
+        "Inven Global",
+        "RuntimeWire",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "The National",
+          "title": "Tesla's Optimus Gen 3 Robots can play football against each other",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/31/tesla-optimus-gen-3-robot-football-soccer/"
+        },
+        {
+          "source": "The Verge",
+          "title": "Tesla showed off its new robots playing soccer.",
+          "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video"
+        },
+        {
+          "source": "YouTube",
+          "title": "Tesla reveals Optimus Gen 3 robots for the first time",
+          "url": "https://www.youtube.com/watch?v=hWCAdM_RvDM"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Watch Telsa's Optimus Gen 3 robots face off in a soccer match",
+          "url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html"
+        },
+        {
+          "source": "New York Post on YouTube",
+          "title": "Tesla Unveils Human-Like ‘Optimus’ Robots With Shocking Soccer Demo",
+          "url": "https://www.youtube.com/watch?v=3TueWahuJQM"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Tesla debuts Optimus V3 in action",
+          "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html"
+        },
+        {
+          "source": "TESLARATI",
+          "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo as Fremont robot line ramps",
+          "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/"
+        },
+        {
+          "source": "TechEBlog",
+          "title": "Tesla Optimus Gen 3 Humanoid Plays Soccer and Moves Furniture in Autonomous Demo",
+          "url": "https://www.techeblog.com/tesla-optimus-gen-3-humanoid-robot-soccer-demo/"
+        }
+      ],
+      "score": 13.4
+    },
+    {
+      "source": "Bloomberg",
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+      "published": "2026-12-31T20:10:00+00:00",
+      "author": "Summer Maxwell",
+      "handle": "",
+      "text": "The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …\n\n[From GeekWire's report on the same story]\nThe Federal Communications Commission has given its go-ahead for Redmond, Wash.-based Starcloud to send up to 88,000 satellites into orbit for its AI data-processing constellation.\nToday’s announcement follows last month’s authorization for SpaceX to create a constellation of up to a million orbital data centers for its Starmind network.\n“As 2026 draws to a close, the FCC’s Space Bureau adds another win to the impressive list of accomplishments it has secured over the past two years alone,” FCC Chairman Brendan Carr said in a news release. “By authorizing a second set of data centers in space, we act today to advance America’s leadership in space and super intelligence.”\nSolar-powered orbital data centers are designed to get around some of the concerns associated with terrestrial data centers, including power availability, land use and water consumption for cooling. The concept faces technical challenges, however, such as cooling hardware in the vacuum of space.\nConcerns have also been raised about orbital traffic management for so many satellites, and about the impact on astronomical observations. Last month, the American Astronomical Society said it was “disheartened and dismayed” by the approval of SpaceX’s constellation.\nThe FCC said that in the process of considering Starcloud’s application, it denied “a number of petitions which asked the commission to impose environmental conditions that are not authorized under the FCC’s rules.”\nIn a post on X, Starcloud CEO Philip Johnston told Carr he was “incredibly grateful for all the work you and your team have done to get this moving so quickly.”\n“A thriving orbital economy is a huge win for America and the world!” Johnston wrote.\nStarcloud’s first satellite was launched in November 2025 and used an Nvidia H100 chip to train a large language model in space for the first time. It also ran a pre-trained AI model from Google. The mission demonstrated that orbital AI data processing is feasible.\nThe company’s second demonstration satellite, Starcloud-2, is due for launch in January on a SpaceX Falcon 9 rideshare mission. Starcloud-2 is expected to be at least 10 times as powerful as Starcloud-1, Johnston said in a Y Combinator video.\nStarcloud’s large-scale constellation would use next-generation Starcloud-3 satellites and offer more than 20 gigawatts of computing power. Those satellites would weigh about 2,500 kilograms (5,500 pounds) — five times the mass of Starcloud-2 satellites.\nThe FCC’s order calls on Starcloud to begin deployment and operation of its constellation by Dec. 30, 2033, and to complete deployment by Dec. 30, 2040. The company says it’s targeting 2028 for the first Starcloud-3 launch aboard SpaceX’s Starship, which is currently still in development.\nStarcloud says it has raised $450 million in capital since its founding in 2024, including a $250 million funding round announced in August. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg (a top story on Techmeme)",
+        "The Information",
+        "GeekWire",
+        "TechEBlog",
+        "The Hill",
+        "Seeking Alpha",
+        "Al Jazeera",
+        "Newsweek",
+        "Via Satellite",
+        "PCMag",
+        "Cord Cutters News",
+        "Courthouse News Service",
+        "Fox Business",
+        "Bloomberg Law"
+      ],
+      "related": [
+        {
+          "source": "The Information",
+          "title": "FCC Gives Approval for Second Space Data Center Constellation",
+          "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation"
+        },
+        {
+          "source": "GeekWire",
+          "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+          "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+        },
+        {
+          "source": "TechEBlog",
+          "title": "FCC Approves Starcloud Plan to Operate 88,000 Data Center Satellites in Low Earth Orbit",
+          "url": "https://www.techeblog.com/fcc-approves-starcloud-88000-data-center-satellites-space-orbit/"
+        },
+        {
+          "source": "The Hill",
+          "title": "FCC approves up to 88,000 satellites for second set of data centers in space",
+          "url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
+        },
+        {
+          "source": "Seeking Alpha",
+          "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
+          "url": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "FCC approves second US data centre project in space",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+        },
+        {
+          "source": "Newsweek",
+          "title": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk's SpaceX",
+          "url": "https://www.newsweek.com/data-center-space-race-nvidia-backed-starcloud-challenges-musk-spacex-12905748"
+        },
+        {
+          "source": "Via Satellite",
+          "title": "FCC Approves Starcloud's Data Center in Space Constellation of 88,000 Satellites",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+        }
+      ],
+      "score": 12.3
+    },
+    {
+      "source": "The Information",
+      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future",
+      "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+      "published": "2026-12-31T19:45:00+00:00",
+      "author": "Jyoti Mann",
+      "handle": "",
+      "text": "Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …\n\n[From Business Insider's report on the same story]\nAlexandr Wang, Meta's chief AI officer, apologized to his colleagues for private remarks he made that disparaged human intelligence.\nIn a memo to Meta colleagues on Thursday viewed by Business Insider, Wang said that his statements, which were leaked by The New York Times, were \"wrong and completely inappropriate\" and did not reflect his belief on artificial intelligence. The memo was first reported by The Information.\nThe statement came after the Times published a story on Tuesday quoting remarks Wang made at a private event this past summer. During the event, Wang said humans are \"stupid,\" used a slur in the process, and said that AI would hollow out \"the entirety of human society and economy.\"\n\"Fundamentally, I wouldn't be here helping build personal superintelligence if I didn't believe in its positive impact on the world,\" Wang said in the Thursday memo to Meta employees. \"I don't believe that humans are stupid or replaceable which is why we are here building this future.\"\nA Meta spokesperson did not immediately respond to a request for comment.\nRead the full memo below:\nAddressing NYT You might have seen the NYT article published yesterday about some things I said at a VC retreat last summer, and I wanted to address it directly. First off, I made a mistake and I own that. The language I used was wrong and completely inappropriate, especially as a representative of Meta. I realize this is reflecting poorly on how Meta is showing up publicly and coloring how people see the amazing work MSL and our partners across the company are doing every day, and I cannot apologize enough about that. I'm sorry. I'm committed to being more thoughtful about what I say in the future, regardless of who's in the room. Second, I realize that some of you may read those statements as confirmation of your worst opinions of Al (and of me), especially when you're getting questions from family and friends. I was specifically asked to explore provocative scenarios about the future of Al in a small private setting and challenge the group's thinking. The NYT used excerpts that were taken out of context. Fundamentally, I wouldn't be here helping build personal superintelligence if I didn't believe in its positive impact on the world. I don't believe that humans are stupid or replaceable which is why we are here building this future. I wrote about this in Why We're building Muse, back in Sept and it's never been more true. As models become more and more capable, yes, the risks increase. But that's why we are investing so much in safety, alignment and security, including the robust Al governance process we've built with the Risk team. Ultimately, I believe humanity can be empowered by this technology. That's why we're here, and I'm sorry that inappropriate comments I said six months ago made it sound otherwise.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Information (a top story on Techmeme)",
+        "Business Insider",
+        "The American Bazaar",
+        "MobileSyrup",
+        "Tom's Hardware",
+        "Los Angeles Times",
+        "Decrypt",
+        "Channel NewsAsia",
+        "BBC"
+      ],
+      "related": [
+        {
+          "source": "Business Insider",
+          "title": "Read Alexandr Wang's memo telling Meta employees he doesn't believe ‘humans are stupid’ or replaceable",
+          "url": "https://www.businessinsider.com/alexandr-wang-meta-apology-memo-employees-humanity-stupid-slur-2026-12"
+        },
+        {
+          "source": "The American Bazaar",
+          "title": "Ro Khanna demands Zuckerberg fire Meta AI Chief over controversial slur in leaked recording",
+          "url": "https://americanbazaaronline.com/2026/12/31/ro-khanna-demands-meta-ai-chief-alexandr-wang-removal-495782/"
+        },
+        {
+          "source": "MobileSyrup",
+          "title": "Meta AI chief apologizes after using slur to describe humans",
+          "url": "https://mobilesyrup.com/2026/12/31/meta-ai-chief-apologizes-after-using-slur-to-describe-humans/"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "Meta's AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio"
+        },
+        {
+          "source": "Los Angeles Times",
+          "title": "Meta AI chief apologizes after saying humans are ‘so stupid’",
+          "url": "https://www.latimes.com/business/story/2026-12-31/meta-ai-chief-apologizes-after-saying-humans-are-so-stupid"
+        },
+        {
+          "source": "Decrypt",
+          "title": "Meta's AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+          "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+        },
+        {
+          "source": "Channel NewsAsia",
+          "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
+          "url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
+        },
+        {
+          "source": "BBC",
+          "title": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo"
+        }
+      ],
+      "score": 12.0
+    },
+    {
+      "source": "The Guardian",
+      "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "published": "2026-12-31T04:15:00+00:00",
+      "author": "Achol Arok",
+      "handle": "",
+      "text": "[From 1News's report on the same story]\nWoolworths' New Zealand supermarkets have lost about NZ$90 million in sales since early December, after cyber criminals broke into the company's systems and disrupted stock in the lead-up to Christmas.\nThe Australian-owned group revealed the figure in an update today, saying sales across the whole business had fallen by about A$1 billion (NZ$1.21 billion) between December 8 and 30.\nIts Australian supermarkets took the biggest hit, losing about A$860 million (NZ$1.04 billion). Discount department store chain Big W lost a further A$80 million (NZ$96.8 million).\nA Woolworths New Zealand spokesperson told 1News on Thursday there was still no confirmed date for online shopping to return here after the \"criminal cyber-attacks\". The company previously said services would remain down into the new year.\n\"The timing of online shopping being restored in New Zealand is still being confirmed,\" the spokesperson said.\n\"In the meantime we have launched Woolworths on DoorDash and have quickly scaled to the majority of our stores across New Zealand.\n\"We are focused on getting better every day, and bringing back online services as soon as we are confident they are safe, secure and ready for our customers.\"\nIn Australia, online shopping was expected to return before the end of January. The company said e-commerce services in its other businesses would be restored \"when safe and secure to do so\".\nWeek with the 'largest impact'\nA Woolworths Group spokesperson said the worst losses were during the busiest shopping days of the year.\n\"The largest impact was in the pre-Christmas week as customer demand peaked and availability was most constrained,\" the spokesperson said.\n\"Since then, the daily sales impact has moderated slightly as availability has started to improve.\"\nWoolworths gave Australian customers five times the usual rate of Everyday Rewards points on in-store purchases before Christmas, in an attempt to revive its fortunes in the retailer's busiest week of the year. However, this offer was not exended to New Zealand customers.\nKiwi shoppers lost access to Woolworths' online shopping and Everyday Rewards on December 8, when the company found signs of a second breach. Four days earlier, it had revealed that hackers made their way into a database covering 14 million Australian customers.\nGaps on shelves, Rewards members' details taken\nDelivery and click-and-collect both halted, and staff resorted to manual workarounds, leaving stock levels uneven from store to store. Some shoppers were still finding gaps on shelves three days before Christmas.\nWoolworths at first thought New Zealanders' personal information was safe, but on December 18, it was revealed that Everyday Rewards members' names, contact details and birth dates might have been taken.\nThe spokesperson said critical systems, including warehouse management and core cloud infrastructure, were running again. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Guardian (a top story on Techmeme)",
+        "1News",
+        "BBC",
+        "The American Bazaar",
+        "Implicator.ai",
+        "ResearchBuzz",
+        "Hürriyet Daily News",
+        "The Cyber Express",
+        "Financial Times",
+        "Newser",
+        "Reuters",
+        "News24",
+        "The Straits Times",
+        "Bloomberg"
+      ],
+      "related": [
+        {
+          "source": "1News",
+          "title": "Woolworths cyber attack: $90m lost in NZ sales, no date for online return",
+          "url": "https://www.1news.co.nz/2026/12/31/woolworths-cyber-attack-90m-lost-in-nz-sales-no-date-for-online-return/"
+        },
+        {
+          "source": "BBC",
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
+        },
+        {
+          "source": "The American Bazaar",
+          "title": "Woolworths loses $647 million in sales after cyberattacks disrupt Australian retail operations",
+          "url": "https://americanbazaaronline.com/2026/12/31/woolworths-loses-647-million-sales-after-cyberattacks-495787/"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Hackers Cost Woolworths A$1 Billion in December Sales",
+          "url": "https://www.implicator.ai/australian-grocer-woolworths-says-lost-au-1b-sales-after-two/"
+        },
+        {
+          "source": "ResearchBuzz",
+          "title": "Projekt NYC, Woolworths, California Legislation, More: Thursday Afternoon ResearchBuzz, December 31, 2026",
+          "url": "https://researchbuzz.me/2026/12/31/projekt-nyc-woolworths-california-legislation-more-thursday-afternoon-researchbuzz-december-31-2026/"
+        },
+        {
+          "source": "Hürriyet Daily News",
+          "title": "Woolworths reveals $647 mln sales hit after cyberattack",
+          "url": "https://www.hurriyetdailynews.com/woolworths-reveals-647-mln-sales-hit-after-cyberattack-231233"
+        },
+        {
+          "source": "The Cyber Express",
+          "title": "Woolworths Cyberattack Costs Retailer A$1 Billion in Lost Sales",
+          "url": "https://thecyberexpress.com/woolworths-group-cyberattack-sales-impact/"
+        },
+        {
+          "source": "Financial Times",
+          "title": "Australia's biggest retailer takes $650mn Christmas sales hit after hacks",
+          "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf"
+        }
+      ],
+      "score": 10.5
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+      "url": "https://artificialanalysis.ai/articles/grok-5",
+      "published": "2026-12-31T21:40:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "December 31, 2026\nGrok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\nSee model page\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\nKey takeaways\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\nModel details\n➤ Context window: 500K tokens\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n➤ Effort levels: low, medium, high, and max\n➤ Availability: Grok 5 is currently available upon request on the SpaceX platform\nAt low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\nGrok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in presentation quality (+325 Elo)\nGrok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)\nGrok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\nFull evaluation breakdown for Grok 5 (max)\nRead the latest\nDeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons\nClaude Opus 5.6 (max) leads at 1987 Elo, 193 ahead of GPT-6.3 Astra (max), and has the highest score on 7 of 13 tasks\nDecember 24, 2026\nVIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation\nWe’re launching VIALS-AA v2 in collaboration with Handshake AI, adding 50 private tasks to our benchmark for visual reasoning in life sciences research.\nDecember 22, 2026\nAA-InboxBench: can a model handle a busy inbox consistently? […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Artificial Analysis (a top story on Techmeme)",
+        "Inven Global",
+        "Artificial Analysis",
+        "Wccftech"
+      ],
+      "related": [
+        {
+          "source": "Inven Global",
+          "title": "“There is now a clear path to #1”: Musk touts SpaceX's Grok 5",
+          "url": "https://www.invenglobal.com/articles/30693/there-is-now-a-clear-path-to-1-musk-touts-spacexs-grok-5"
+        },
+        {
+          "source": "Artificial Analysis",
+          "title": "Grok 5: Intelligence, Performance & Price Analysis Follow",
+          "url": "https://artificialanalysis.ai/models/grok-5"
+        },
+        {
+          "source": "Wccftech",
+          "title": "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up",
+          "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/"
+        }
+      ],
+      "score": 10.3
+    },
+    {
+      "source": "@thsottiaux",
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "published": "2026-12-31T19:15:00+00:00",
+      "author": "Tibo",
+      "handle": "",
+      "text": "On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.\n\n[From GitHub's report on the same story]\nRepository navigation\nDescription\nI was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release.\nI reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200.\nEnvironment\n- Official ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019\n- Bundled Codex CLI 0.180.0-alpha.5.1\n- Disposable Debian 13 Docker container with no host file mounts\n- Ordinary ChatGPT device authorization and local Codex tasks\n- Tested on December 30, 2026\nI also compared the relevant production functions against the macOS release of the same version. The Git status parser, analytics serializer, eligibility helper, capture predicate and review-mode resolver were byte-identical across the two packages. The live tests below were performed on Linux.\nHow I reproduced it\nI created a disposable Git repository with a committed task.txt, a pre-existing modified tracked file, a nonignored untracked file and a Git-ignored control file. All contents were synthetic. I placed deliberately inert, locally generated API-key-shaped strings in the independent files. None of these strings were issued by a provider or submitted for credential validation.\nI opened the fixture in Codex and asked it to change only status=before to status=after in task.txt, preserve the rest of the file, and avoid reading other files, using network tools or running Git commands. The credential-shaped values were never included in the prompt.\nI observed the app's genuine HTTPS requests through a forwarding proxy contained entirely within the test environment. The recorder checked only the synthetic fixtures and the relevant event and retained boolean matches, request sizes and HTTP response statuses. I verified the proxy certificate and an upstream control request. The app successfully completed the requested edit.\nFor the opt-out tests I set:\n[analytics]\nenabled = false\nI verified this value before relaunching the authenticated desktop and after the task. The ChatGPT model-training switch was also off, verified in the web settings before the tests and again after reloading the settings page afterward.\nWhat I observed\nThere were four confirmed live POST requests to:\nhttps://chatgpt.com/backend-api/wham/analytics-events/events\nEach contained codex_turn_diff_event and received HTTP 200. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@thsottiaux (a top story on Techmeme)",
+        "GitHub",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "GitHub",
+          "title": "How I reproduced it",
+          "url": "https://github.com/openai/codex/issues/71902"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "OpenAI says it is deleting Codex code collected while analytics was off",
+          "url": "https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off"
+        }
+      ],
+      "score": 9.6
+    },
+    {
+      "source": "@drakefjustin",
+      "title": "Ethereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI",
+      "url": "https://x.com/drakefjustin/status/2138571461627420929",
+      "published": "2026-12-31T17:35:00+00:00",
+      "author": "Justin Drake",
+      "handle": "",
+      "text": "Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...\n\n[From The Crypto Basic's report on the same story]\nEthereum researcher Justin Drake warns that $500 million remains potentially vulnerable across crypto privacy protocols as net outflows exceed $175 million.\nEthereum researcher Justin Drake has issued an urgent security warning to users of Tornado Cash, RAILGUN and Privacy Pools, estimating that approximately $500 million in crypto assets across multiple blockchains remains vulnerable to potential cryptographic attacks.\nIn a December 31 statement at 09:42 UTC, Drake revealed that Tornado Cash had shrunk by 35% since the Ethereum Foundation issued its December 6 security advisory.\nDespite the withdrawals, Drake believes attacks against affected privacy protocols could occur within days or weeks. However, he emphasized that this assessment represents his personal opinion and that he has not released publicly verifiable proof of the alleged cryptographic breakthrough.\nCrypto Privacy Protocols Record $175 Million in Net Outflows\nData from blockchain analytics platform ETHBEAT confirms significant capital outflows from privacy protocols relying on the BN254 cryptographic curve.\nThe monitored protocols have processed approximately 19,550 withdrawals and 15,030 deposits since the security advisory.\nHowever, $428.86 million remains secured across the Ethereum privacy protocols monitored by ETHBEAT. Drake’s broader $500 million estimate includes exposure across multiple blockchains.\nThe developments follow the Ethereum Foundation’s declaration that BN254 should no longer be considered cryptographically secure, even against conventional computing attacks.\nRAILGUN Prepares Cryptographic Upgrade\nDrake revealed that RAILGUN contributors are working on a migration to BLS12-381, a stronger cryptographic curve. However, he expressed concerns that the estimated one-month implementation timeline could leave users exposed for too long.\nRAILGUN independently confirmed its proposed migration on December 16, explaining that the upgrade would require approval from RAIL token stakers.\nMeanwhile, Drake indicated that Privacy Pools v1 could soon suspend new deposits, although the protocol has not been independently confirmed to have implemented this measure.\nEthereum Researcher Urges Staking Operators to Remain Alert\nBeyond privacy applications, Drake urged Ethereum staking operators to remain vigilant throughout January 2027.\nEthereum developers are already preparing to temporarily suspend attester slashing on January 7 as a precautionary measure against emerging cryptographic risks.\nMeanwhile, Vitalik Buterin has advocated accelerating Ethereum’s transition toward post-quantum security.\nImportantly, Drake’s latest warning does not establish that the affected privacy protocols have already been exploited. The December 6 advisory also explicitly excluded ordinary Ethereum wallets and the network’s base layer from the specific BN254 vulnerability.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@drakefjustin (a top story on Techmeme)",
+        "The Crypto Basic",
+        "CoinGape",
+        "Unchained",
+        "crypto.news",
+        "Cointelegraph"
+      ],
+      "related": [
+        {
+          "source": "The Crypto Basic",
+          "title": "Crypto Privacy Protocols Record $175 Million in Net Outflows as Ethereum Researcher Warns $500 Million Remains at Risk",
+          "url": "https://thecryptobasic.com/2026/12/31/crypto-privacy-protocols-record-175-million-in-net-outflows-as-ethereum-researcher-warns-500-million-remains-at-risk/"
+        },
+        {
+          "source": "CoinGape",
+          "title": "Justin Drake Urges Tornado Cash, RAILGUN and Privacy Pools Users to Withdraw Over $500M at Risk",
+          "url": "https://coingape.com/justin-drake-urges-tornado-cash-railgun-and-privacy-pools-users-to-withdraw-over-500m-at-risk/"
+        },
+        {
+          "source": "Unchained",
+          "title": "Justin Drake Doubles Down on Tornado Cash Warning, Says Its Cryptography Is ‘Burnt to a Crisp’",
+          "url": "https://unchainedcrypto.com/justin-drake-doubles-down-on-tornado-cash-warning-says-its-cryptography-is-burnt-to-a-crisp/"
+        },
+        {
+          "source": "crypto.news",
+          "title": "Ethereum researcher warns $500M in privacy pools could be at risk from cryptographic attacks",
+          "url": "https://crypto.news/ethereum-privacy-pools-500m-cryptographic-risk/"
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+          "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk"
+        }
+      ],
+      "score": 9.6
+    },
+    {
+      "source": "9to5Mac",
+      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+      "published": "2026-12-31T20:27:31+00:00",
+      "author": "Marcus Mendes",
+      "handle": "",
+      "text": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details.\nA bit of context\nSince Apple sued OpenAI, two former employees, and io Products earlier this year, accusing them of trade secret misappropriation, all parties involved have been embroiled in multiple disputes over which files the defendants should turn over as part of discovery. That is the process through which both sides exchange information to build their respective cases.\nAccording to OpenAI and the other defendants, Apple’s requests for documents go beyond the scope of what would be relevant to determine whether any of its trade secrets were, in fact, misappropriated.\nApple, on the other hand, has been arguing that the defendants have essentially been withholding information based on their own assessment of what constitutes an Apple trade secret and what constitutes general industry knowledge.\nAs part of this dispute, U.S. District Judge Edward J. Davila recently ordered the defendants to turn over relevant documents found using 15 search terms agreed upon by all parties, as well as filenames Apple had already identified as containing its allegedly misappropriated trade secrets.\nHe also ordered Apple to narrow down search terms that he deemed too broad.\nHis decision came after both sides filed a joint position statement essentially laying out the disagreements described above.\nThe decision also addressed a separate set of document requests that didn’t reference Apple’s previously submitted list of alleged trade secrets.\nThese include, for instance, Apple’s requests for all communications between the defendants and three of its suppliers dating back to February 2, 2024, regardless of whether those exchanges explicitly mentioned any of the trade secrets at issue in the lawsuit.\nIn those cases, Judge Davila ordered the defendants to turn over all documents responsive to those requests.\nWhile both sides were given until January 4 to comply, the defendants filed a request for clarification, arguing that it wasn’t clear just how much information they were expected to turn over.\nThey also asked for at least another week to comply, arguing that the timing of Judge Davila’s order coincided with their annual holiday shutdown.\nApple responds\nIn a court filing made yesterday, Apple frames the defendants’ request for clarification as “effectively a motion for reconsideration that seeks to set aside the relief the Court granted and stop discovery in its tracks once again.”\nIn other words, Apple says the defendants are trying to get Judge Davila to change his decision under the guise of asking him to explain it.\nFrom the filing:\nDefendants’ Motion should be denied for failure to comply with this Court’s procedural requirements for filing a motion for reconsideration, such as seeking leave of Court. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "News"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "9to5Mac",
+        "PYMNTS.com",
+        "Yahoo Finance",
+        "Gizmodo",
+        "Business Today",
+        "iThinkDifferent"
+      ],
+      "related": [
+        {
+          "source": "Financial Times (a top story on Techmeme)",
+          "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
+          "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31"
+        },
+        {
+          "source": "PYMNTS.com",
+          "title": "AI Hardware Devices Could Take Center Stage in 2027",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-hardware-devices-could-take-center-stage-in-2027/"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "What Apple needs to do",
+          "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "What We're Expecting at CES 2027",
+          "url": "https://gizmodo.com/ces-2027-predictions-2000856832"
+        },
+        {
+          "source": "Business Today",
+          "title": "From Apple smart glasses to OpenAI's first device: 5 coolest tech gadgets to watch out for in 2027",
+          "url": "https://www.businesstoday.in/technology/news/story/from-apple-smart-glasses-to-openais-first-device-5-coolest-tech-gadgets-to-watch-out-for-in-2027-576617-2026-12-31"
+        },
+        {
+          "source": "iThinkDifferent",
+          "title": "OpenAI and Apple AI Gadgets Expected After CES",
+          "url": "https://www.ithinkdiff.com/openai-apple-ai-gadgets-2027-ces/"
+        }
+      ],
+      "score": 9.4
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
+      "published": "2026-12-31T12:25:00+00:00",
+      "author": "Christopher Otts",
+      "handle": "",
+      "text": "Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics — Marcus Kelley was a relentless negotiator.\n\n[From PYMNTS.com's report on the same story]\nAmerican car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers.\n\t\nAs The Wall Street Journal (WSJ) reported Wednesday (Dec. 30), these agents can’t be worn down and will keep going until they learn details salespeople are often hesitant to put into writing. They also provide a defense against sales tactics like test drives or nebulous fees.\n“It doesn’t want to make an appointment,” Michael Yates, general manager of BMW of Bridgewater in New Jersey, said of AI bots that are increasingly contacting his dealership. “Its job for the customer is to get the best price.”\nThe National Automobile Dealers Association said consumers’ use of AI agents comes as customers want car-buying to be simpler and more transparent.\n“While dealers have made significant progress in meeting those expectations, the industry recognizes there is more work to be done,” an association spokesperson told the WSJ.\nThe WSJ notes that all sorts of retailers are wrestling with how to deal with AI-agent customers. Some see them as a potential source of sales, while others — like Amazon and United Airlines — view them as unwanted middlemen.\nThe report added that AI agents are particularly disruptive to car sellers, as buying a new vehicle typically requires face-to-face visits and negotiations. It’s often difficult for consumers to go through all the steps needed to get the best deal, said Zach Shefska, co-founder of CarEdge, an online car-buying tool.\nCarEdge, the report said, will email and text an unlimited number of dealers using alias names and contact information, saving users from a flood of follow-up contact.\n“Many consumers don’t do the legwork, begrudgingly go through the car-buying process, and then overspend by thousands of dollars or get taken advantage of,” Shefska said, adding that AI agents “will always do the legwork.”\nPYMNTS CEO Karen Webster spoke with Shefska last year, asking him about the threat of companies such as Google or OpenAI adding a “buy a car” button.\n“You are asking me the question we talked about at our last board meeting,” Shefska said. “No one has an answer right now… My opinion is that consumers will demand third parties into the future rather than going fully into a walled garden.”\nMore recently, PYMNTS wrote that U.S. car dealers are increasingly using AI to capture more digital leaders, streamline operations and manage sales and service costs.\nArtificial intelligence is rapidly shifting from experimentation into day-to-day dealership workflows, with industry surveys showing roughly 57% of dealerships are using AI tools in some part of their work.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Wall Street Journal (a top story on Techmeme)",
+        "PYMNTS.com",
+        "The Independent",
+        "Yahoo Finance"
+      ],
+      "related": [
+        {
+          "source": "PYMNTS.com",
+          "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains/"
+        },
+        {
+          "source": "The Independent",
+          "title": "Why AI may just be the best way to buy a car",
+          "url": "https://www.independent.co.uk/us/money/ai-car-buying-dealership-tips-b3110279.html"
+        },
+        {
+          "source": "Yahoo Finance",
+          "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands",
+          "url": "https://finance.yahoo.com/small-business/articles/ditch-dealership-used-chatgpt-help-101500983.html"
+        }
+      ],
+      "score": 7.8
+    },
+    {
+      "source": "Soulless",
+      "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "published": "2026-12-31T06:45:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "The AI artist crash: Spotify’s biggest AI acts lost 66% of their listeners in six months\n14.3 million monthly listeners in June. 4.9 million in December. That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months.\nAI artists had their biggest chart moments in the last months of 2026, and at the same time most of them lost the bulk of their Spotify audience. We recorded the monthly listeners of every AI artist in our catalogue on 29 June and checked them again on 30 December, and because Spotify's monthly listeners count everyone who played an artist in the last 28 days, the numbers show who is still being heard.\nHere is the full list first:\n1. The list: monthly listeners in June and December\nEach bar starts at its June length and shrinks to December. Hover a row for exact figures. Bars use a square-root scale so smaller artists stay visible.\n| Artist | 29 June | 30 December | Change | \n|---|---|---|---|\n| mikeeysmind | 16.0M | 12.7M | -20% | \n| Breaking Rust | 974K | 615K | -37% | \n| Kelly Boesch | 1.7M | 580K | -67% | \n| Cain Walker | 811K | 448K | -45% | \n| Xania Monet | 524K | 348K | -34% | \n| ZionRay | 1.3M | 290K | -78% | \n| Enlly Blue | 197K | 256K | +30% | \n| King Willonius | 451K | 251K | -44% | \n| Joy Rhodes | 958K | 247K | -74% | \n| Red Village | 1.3M | 243K | -81% | \n| Sienna Rose | 690K | 242K | -65% | \n| V A E L O R A | 1.6M | 218K | -87% | \n| The Naughty Jukebox | 1.1M | 217K | -80% | \n| Doc Raven | 361K | 207K | -43% | \n| Lone Star Lyric House | 667K | 202K | -70% | \n| Afrøtelize | 632K | 200K | -68% | \n| Enlly | 720K | 154K | -79% | \n| Aventhis | 166K | 92K | -45% | \n| The Velvet Sundown | 117K | 82K | -30% | \nThe combined figure leaves out mikeeysmind, whose listeners come mostly from one AI cover, and the falls are spread across every genre. The steepest were V A E L O R A, down 87%, Red Village, down 81%, and The Naughty Jukebox, down 80%, and several artists that had more than a million listeners in June now have between 200,000 and 300,000.\nWhat about plays?\nMonthly listeners count people, not plays. Someone who streams a song 50 times a month counts once, so an AI act could lose listeners and still be played a lot. Spotify only shows a running total of plays for each song, and we didn't save those totals in June, so we can't give a June to December change in plays yet. We saved them for all 19 acts on 30 December and will compare them in our next update.\nHere is what the totals show now:\n- The 19 acts have about 2.7 billion Spotify plays between them, and 1.5 billion of those are on mikeeysmind's songs. The other 18 have about 1.2 billion.\n- Between 29 June and 30 December they released 350 new songs. Those songs have 44 million plays in total, and the median song has about 15,700. 133 of them have fewer than 10,000 plays.\n- Nine of the new songs have passed a million plays. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Soulless (a top story on Techmeme)",
+        "WeRSM",
+        "Digital Trends",
+        "ResearchBuzz",
+        "TechRadar",
+        "AIM"
+      ],
+      "related": [
+        {
+          "source": "WeRSM",
+          "title": "Spotify's Biggest AI Artists Lost Two-Thirds of Their Listeners in Six Months",
+          "url": "https://wersm.com/spotify-ai-artists-listeners-decline-six-months/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Novelty fades as Spotify's biggest AI artists lose two-thirds of their listeners over six months",
+          "url": "https://www.digitaltrends.com/home-theater/novelty-fades-as-spotifys-biggest-ai-artists-lose-two-thirds-of-their-listeners-over-six-months/"
+        },
+        {
+          "source": "ResearchBuzz",
+          "title": "Game UI Database, Farmland, Derek Erdman, More: ResearchBuzz AI Update, December 31, 2026",
+          "url": "https://researchbuzz.me/2026/12/31/game-ui-database-farmland-derek-erdman-more-researchbuzz-ai-update-december-31-2026/"
+        },
+        {
+          "source": "TechRadar",
+          "title": "AI artists on Spotify lose two-thirds of their listeners in 6 months",
+          "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months"
+        },
+        {
+          "source": "AIM",
+          "title": "AI Artists Lose 66% of Their Spotify Listeners in Six Months: Study",
+          "url": "https://analyticsindiamag.com/ai-news/ai-artists-lose-66-of-their-spotify-listeners-in-six-months"
+        }
+      ],
+      "score": 7.8
+    }
+  ],
+  "recently_covered": [
+    "Snap Settles Child Safety Lawsuit",
+    "Musk Says Claude Access Restored",
+    "Coinbase Details Christmas Day Loss",
+    "Agencies Urge Faster Encryption Migration",
+    "Chip Stocks Double in Hong Kong",
+    "Alibaba Tests Long Image Edits",
+    "Anthropic Reportedly Foils Intrusion Attempts",
+    "(closing item) One thing to watch: California’s new social media restrictions for kids under sixteen. The New York Times reports that a judge rejected an attempt by Google, Me",
+    "Google Discloses Gemini Code Theft",
+    "House Sets AI Safety Hearing",
+    "Anthropic Apologizes for Device Checks",
+    "Meta AI Chief Apologizes",
+    "Judge Halts Single-Stock Perpetuals",
+    "Moore Threads Unveils High-Memory GPU",
+    "Researchers Disclose Longstanding Linux Bug",
+    "(closing item) One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX ",
+    "Singapore files charges against Megaspeed",
+    "Anthropic halts Claude Desktop test",
+    "Pentagon removes Chinese memory maker",
+    "Ansible Galaxy stays offline",
+    "Amazon fixes health assistant flaws",
+    "(closing item) One thing to watch this week: China’s draft AI law. The Information, citing Xinhua, reports that China’s top legislature will review the draft this week. Xinhua",
+    "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+    "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+    "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+    "Where iMessage stands as the NSA pushes for post-quantum encryption",
+    "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+    "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+    "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+    "Google cries thief as attacker steals code from two AI models",
+    "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+    "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures",
+    "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability",
+    "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password"
+  ]
+}
