@@ -1,0 +1,512 @@
+{
+  "title": "Claude’s Data Leak and the U.S. Car Ban",
+  "summary": "Anthropic says it mistakenly sent Claude titles and other user data to a fraud prevention vendor, while The Verge reports that an intruder accessed some Plaud customers’ recordings, transcripts, and summaries. The Associated Press reports that President Trump signed a long-term ban on Chinese vehicles. We also cover new AI rules in California and New York, China’s draft AI law, Hakeem Jeffries’s call for a pause on advanced model development, and two open-weight releases from Arcee.",
+  "lines": [
+    {
+      "speaker": "Ava",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and found nothing to correct. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Welcome to Breaking Tech. It’s Saturday, January second, twenty twenty-seven. The Verge reports that Anthropic says Claude sent chat titles to a fraud prevention vendor for more than two years."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And Anthropic says those titles can quote prompts word for word. We’ll look at what the company says it sent and what it’s doing to get that data deleted."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Associated Press reports that President Trump signed a long-term ban on Chinese vehicles. And The Verge reports that an intruder accessed some Plaud customers’ private recordings."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic says it accidentally sent Claude chat, project, and artifact titles to Sift, its fraud detection vendor. The Verge reports that the sharing affected web and desktop users on all plans from June twenty twenty-four through December twenty twenty-six."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, the titles?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yep. Anthropic says Claude usually generates short summaries for chat titles, but those titles can quote prompts word for word. The Decoder also reports that some page addresses may have included prefilled prompts or search terms."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So much for a boring page address."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Decoder reports that Anthropic says it didn't share full conversations, or requests and responses through the API. The Verge reports that the mobile app may also have shared location data in some cases where users had granted location access."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Even without the full chat, a few words copied from a prompt can tell someone what you were working on. So what's happening to the data Sift already got?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Anthropic says it's working with Sift to delete it. The Verge reports that Sift told Anthropic it wasn't using the data for training. And The Decoder reports that Anthropic is auditing what it shares with its other vendors."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Here's a test I'd put in the release checklist: put a unique fake phrase in a chat title and a prefilled prompt, then inspect the actual requests your app sends to vendors. If that phrase shows up, block the release until you've stripped it out."
+    },
+    {
+      "speaker": "Ava",
+      "text": "President Trump has signed a bill banning Chinese vehicles from the United States for at least fifteen years, the Associated Press reports. The BBC puts the end date at twenty forty-two and says the law also applies to vehicles from Russia, Iran and North Korea."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fifteen years. That's a lot of model years."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the BBC says it's not just an import ban. It covers making and selling the vehicles, too, along with related technology. That includes some in-car AI tech."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So does anything change at the dealership?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "Not much right away. The BBC reports that tariffs of more than a hundred percent had already effectively shut Chinese cars out of the US market. You weren't exactly tripping over BYDs on your way to the checkout."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. But a tariff makes it expensive to bring a car in. A ban that also covers manufacturing closes off the idea of building it here instead."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And Trump had entertained that idea. The BBC points to a Fox News interview in September where he said he'd be okay with Chinese carmakers building in America, and stressed that they'd hire American workers."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Well, that was a short test drive."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The BBC says General Motors and the United Auto Workers backed the law. Its authors argued that Chinese state subsidies put other car industries at risk, and alleged that the vehicles could collect data on Americans and sensitive locations."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The immediate test isn't on US car lots. The Hill reports that China has threatened countermeasures. What to watch now is whether Beijing follows through."
+    },
+    {
+      "speaker": "Ava",
+      "text": "AI notetaker Plaud has disclosed a data breach. The Verge reports that Plaud detected it on December fifteenth and says an unauthorized actor accessed some customers’ recordings, transcripts, and AI summaries."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So not just the audio."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. Plaud told The Verge its independent security experts confirmed the unauthorized access to its cloud storage had been shut down. The Verge says Plaud wouldn’t say how many customers or files were affected, how long the access lasted, or what was done with the files."
+    },
+    {
+      "speaker": "Leo",
+      "text": "What should customers look for?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Verge reports that Plaud says it’ll contact affected customers directly. Then watch the Plaud app: the company expects to show which specific files may have been accessed there in the near future. It’s also offering affected customers ninety extra days of service."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Ninety days. I’d check the file list before checking the renewal date."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Fair. And The Verge points out that Plaud’s notification plan reaches account holders, not necessarily the people they recorded. You could be on a file without having a Plaud login to check."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Picture a customer interview. The product manager who recorded it gets the notice. The customer who did most of the talking may never see it. The person who owns the file isn’t the only person with something at stake."
+    },
+    {
+      "speaker": "Ava",
+      "text": "So if you build a recording product, what would you change?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Put a shareable incident notice right next to each affected file. Let the account holder forward it to the people on the recording, with the session date and what may have been exposed, without attaching the audio or transcript."
+    },
+    {
+      "speaker": "Ava",
+      "text": "New rules for AI developers, online platforms, and data centers took effect January first. In New York, Reuters reports that the state's new AI safety law gives developers 72 hours to report critical incidents."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's three days."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the deadline is only part of it. The Verge says New York's RAISE Act also requires frontier AI developers to publish safety frameworks and set out rules for reporting major incidents to the state attorney general. Think OpenAI, Anthropic, Google, and Meta."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The public frameworks give people something to compare before an incident happens: what each developer says it'll do when things go wrong."
+    },
+    {
+      "speaker": "Ava",
+      "text": "California is putting more responsibility on platforms, too. The Verge says the state already required detection tools for AI-generated or altered images, video, and audio. Now large platforms covered by the law can't host that AI content without disclosures."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So it's not just on you to spot the deepfake."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Right. And California has a separate set of rules for the data centers behind all this. The Verge reports that a seven-bill package requires more transparency about energy and water use, and makes data centers pay for electricity infrastructure upgrades."
+    },
+    {
+      "speaker": "Leo",
+      "text": "The cloud has a billing address after all."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A very physical one. The Verge says data centers also have to meet environmental standards before they can qualify for a streamlined court process."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's where I'd watch what happens next in California: when a data center needs more power, what upgrades does it have to pay for? That's when the rule goes from words on paper to a line in the budget."
+    },
+    {
+      "speaker": "Ava",
+      "text": "China has published a draft of its first comprehensive AI law. Bloomberg reports that it calls for keeping AI under human control and would let Beijing hit back at foreign restrictions it considers discriminatory and harmful to China's interests."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a lot for one bill."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And the safety side has teeth. The Guardian reports that the draft would give Beijing the power to shut down AI systems. It calls for preventing extreme risks, including models slipping out of human control or launching autonomous cyberattacks."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So what does a developer have to show before a system goes live?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Guardian says the draft stops short of requiring independent safety testing. An outside assessment isn't mandatory under the proposal."
+    },
+    {
+      "speaker": "Leo",
+      "text": "A shutdown power tells you who can pull the plug. It doesn't tell you what evidence would convince them to leave it in. That's the part I'd want spelled out for developers."
+    },
+    {
+      "speaker": "Ava",
+      "text": "A rare request for more paperwork from you."
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd settle for a clear test."
+    },
+    {
+      "speaker": "Ava",
+      "text": "On the foreign restrictions, Bloomberg describes a proposed authority to retaliate. That's worth watching outside China, too: a law about how AI systems are run inside the country could also become a tool for responding to what other governments do."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And I'd watch the next version for two specifics: how Beijing decides a foreign restriction crosses that line, and what regulators would need to see before ordering an AI system shut down. The draft tells us Beijing wants both powers. The details will tell us when it's prepared to use them."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Hakeem Jeffries, the Democrat poised to become House speaker, is calling on AI companies to pause development of advanced models. That's from the Financial Times, as reported by Bloomberg."
+    },
+    {
+      "speaker": "Leo",
+      "text": "That's a big ask."
+    },
+    {
+      "speaker": "Ava",
+      "text": "The Financial Times quotes Jeffries calling for a pause until, in his words, 'we can center the safety of the American people and humanity.'"
+    },
+    {
+      "speaker": "Leo",
+      "text": "Bloomberg's account describes a public call, not a concrete proposal. What gives it weight is who's making it: as speaker, Jeffries could help decide whether the House takes it up."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Okay, so what counts as advanced?"
+    },
+    {
+      "speaker": "Leo",
+      "text": "I'd put that at the top of the list. You can't tell which companies would have to stop what until you draw that line. And the word 'pause' is doing a lot of work for four letters."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Five, Leo."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Fair. I'd watch whether Jeffries follows up with something specific: which models he'd include, and what would have to happen before work could resume."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Arcee AI has released two open-weight base models: Neo-Flash and Neo-Lite. Arcee says Flash came out of its latest training run, while Lite was an earlier model it trained for internal use."
+    },
+    {
+      "speaker": "Leo",
+      "text": "And base is the key word. If you're fine-tuning a model for a particular job, these are starting points. You can take the weights, train on examples of the work you need done, and test how well the result handles that job."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Here's what Arcee says went into them. Neo-Lite has 206 billion parameters and was trained on 65 trillion tokens. Neo-Flash has 426 billion parameters and was trained on 18 trillion tokens in about 19 days."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Wait, Lite saw more tokens?"
+    },
+    {
+      "speaker": "Ava",
+      "text": "By Arcee's count, yes. Flash has more total parameters, but the company says both models activate only a fraction of their weights for any given token. And Flash does something different with the weights it uses."
+    },
+    {
+      "speaker": "Leo",
+      "text": "It goes back for seconds."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Thirds, actually. Arcee says Flash passes through the middle 24 layers three times. That takes it from 48 layers to the equivalent of 96 layer steps, without having to give every step its own set of weights."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Think of those layers as a block that transforms the model's working representation of the text. The next pass gets the output of the previous one, so the same block can do more work on a representation that's already changed."
+    },
+    {
+      "speaker": "Ava",
+      "text": "Arcee says it tested looping across five model sizes. When it switched looping on late in pre-training, scores improved in all four of its evaluation categories, with especially strong gains in math and reasoning."
+    },
+    {
+      "speaker": "Leo",
+      "text": "Those are Arcee's own evaluations. For a fair comparison on your task, I'd give both models the same fine-tuning examples, then check their answers against examples neither model saw during that tuning."
+    },
+    {
+      "speaker": "Ava",
+      "text": "And code is one place to try that. Arcee says code made up 40 percent of Flash's pre-training tokens, including examples built around repositories and pull requests. It also says Flash got a later stretch of training at a context length of 512 thousand tokens."
+    },
+    {
+      "speaker": "Leo",
+      "text": "So give it a change that depends on something buried in another file, not just a neat little function in isolation. Then measure whether it gets the change right and how long it takes. The open question is whether Flash's extra passes buy enough better answers to justify the extra work."
+    },
+    {
+      "speaker": "Leo",
+      "text": "One date to put on the calendar: January twenty-fifth. The Verge reports that’s when New York’s new rules on algorithmic social media feeds for kids kick in. If you build a social app, I’d watch what changes in the feed itself. The interesting question is what younger users see when they open the app, not just whether they get a new settings screen."
+    },
+    {
+      "speaker": "Ava",
+      "text": "That’s Breaking Tech for Saturday. Thanks for listening, and enjoy your weekend."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+    },
+    {
+      "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "headline": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+    },
+    {
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "headline": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+    },
+    {
+      "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+      "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+    },
+    {
+      "headline": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens",
+      "source": "Arcee AI",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Claude sent data to Sift",
+      "line": 4,
+      "links": [
+        {
+          "headline": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+        },
+        {
+          "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "title": "U.S. signs long-term vehicle ban",
+      "line": 12,
+      "links": [
+        {
+          "headline": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+        }
+      ]
+    },
+    {
+      "title": "Plaud discloses recording breach",
+      "line": 22,
+      "links": [
+        {
+          "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "title": "State AI rules take effect",
+      "line": 32,
+      "links": [
+        {
+          "headline": "Meet the new tech laws of 2027",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        }
+      ]
+    },
+    {
+      "title": "China publishes draft AI law",
+      "line": 42,
+      "links": [
+        {
+          "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+        },
+        {
+          "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        }
+      ]
+    },
+    {
+      "title": "Jeffries calls for AI pause",
+      "line": 52,
+      "links": [
+        {
+          "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+        }
+      ]
+    },
+    {
+      "title": "Arcee releases two base models",
+      "line": 60,
+      "links": [
+        {
+          "headline": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens",
+          "source": "Arcee AI",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 72,
+      "links": []
+    }
+  ],
+  "word_count": 2017,
+  "date": "2027-01-02",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 0,
+    "fixed": 0,
+    "changes": [],
+    "scores": [
+      {
+        "story": "Claude sent data to Sift",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "U.S. signs long-term vehicle ban",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Plaud discloses recording breach",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "State AI rules take effect",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "China publishes draft AI law",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Jeffries calls for AI pause",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      },
+      {
+        "story": "Arcee releases two base models",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: New York's algorithmic feed rules",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A source-faithful episode with clear attribution, useful technical explanations, and host commentary that stays distinct from reported facts."
+  },
+  "spoken_note": true
+}

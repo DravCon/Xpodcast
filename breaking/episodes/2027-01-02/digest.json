@@ -1,0 +1,833 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:58:03.875304+00:00",
+  "window_start": "2027-01-01T00:58:03.875304+00:00",
+  "candidates": 110,
+  "stories_considered": 69,
+  "items": [
+    {
+      "source": "The Decoder",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "published": "2027-01-01T08:01:11+00:00",
+      "author": "Matthias Bastian",
+      "handle": "",
+      "text": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift\nAnthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift. Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word. Some URLs may have included prefilled prompts or search terms. In a few cases, Sift may also have collected location data from mobile devices if users had given the Claude app permission to access it.\nAnthropic says it didn't share full conversations, API requests, or API responses. The leak affected Claude on the web and Claude Desktop from June 2024 to December 2026. It's the second data leak Anthropic has disclosed involving Claude, following Umber Finch. It also affected the web and desktop versions of Claude Code and Claude Duet, but not the API or cloud services like Bedrock and Vertex AI.\nAnthropic says it's fixing the issue and working with Sift to delete the data. According to Anthropic, Sift has confirmed that it doesn't use the titles to train its models. Anthropic is also auditing what it shares with all its other vendors.\nMeanwhile, two Claude subscribers have filed a lawsuit over Umber Finch in federal court in California. They accuse Anthropic of running checks on users' devices without adequately informing them or obtaining their consent. They're seeking damages and asking the court to require Anthropic to obtain explicit consent before running similar checks in the future.\nTHE DECODER+\nGo deeper with THE DECODER+\n- All Plus articles and our complete archive\n- No banner ads\n- Six issues of Frontier Radar a year\nSee all benefits\n- Use Ask AI to explore different perspectives and get answers about any article\n- Join the discussion in the comments\nCompare plans and see FAQs →\nPrices are in USD before tax. You may be charged in your local currency.\nAlready a subscriber? Sign in",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic",
+        "Claude"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "@anthropicai (a top story on Techmeme)",
+        "Bloomberg",
+        "The Decoder",
+        "Sulat AI & Tech News",
+        "Gizmodo",
+        "CryptoPotato",
+        "AMBCrypto",
+        "RuntimeWire",
+        "IBTimes India",
+        "The Rundown AI",
+        "Business Today",
+        "Unite.AI",
+        "Reuters"
+      ],
+      "related": [
+        {
+          "source": "@anthropicai (a top story on Techmeme)",
+          "title": "Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices",
+          "url": "https://x.com/anthropicai/status/2138823724597948788"
+        },
+        {
+          "source": "Sulat AI & Tech News",
+          "title": "The hidden notes in Claude Desktop's code",
+          "url": "https://news.sulat.com/2027/01/02/claude-desktop-code-notes/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Anthropic Apologizes for Another Privacy Mishap While Everyone's Celebrating the New Year",
+          "url": "https://gizmodo.com/anthropic-apologizes-for-another-privacy-mishap-while-everyones-celebrating-the-new-year-2000859371"
+        },
+        {
+          "source": "Bloomberg",
+          "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+        },
+        {
+          "source": "CryptoPotato",
+          "title": "Anthropic Engineering Chief Apologizes, Says Company Was ‘Too Slow’ to Tell Users",
+          "url": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/"
+        },
+        {
+          "source": "AMBCrypto",
+          "title": "All about how Anthropic's privacy controversy sent $ANT down by over 7%",
+          "url": "https://ambcrypto.com/all-about-how-anthropics-privacy-controversy-sent-ant-down-by-over-7/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Anthropic admits it sent years of Claude chat titles to fraud vendor Sift",
+          "url": "https://runtimewire.com/article/anthropic-admits-it-sent-years-of-claude-chat-titles-to-fraud-vendor-sift"
+        },
+        {
+          "source": "IBTimes India",
+          "title": "Anthropic's Indian-origin CTO Rahul Patil apologises for privacy incident, admits ‘many mistakes’",
+          "url": "https://www.ibtimes.co.in/anthropics-indian-origin-cto-rahul-patil-apologises-privacy-incident-admits-many-mistakes-909674"
+        }
+      ],
+      "score": 19.1
+    },
+    {
+      "source": "The Verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T16:56:47+00:00",
+      "author": "Emma Roth",
+      "handle": "",
+      "text": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that “Sift doesn’t need all this data, and we shouldn’t have sent it,” as reported earlier by Axios and Business Insider. Sift’s website says it collects information about how users interact with a platform.\nAnthropic says it ‘unintentionally’ sent chat and location data to a third party\nClaude’s apps sent chat titles to Sift for more than two years.\nThe admission comes just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the background. As reported by Axios, Anthropic recently removed a tool called “Glistening Summit,” which also appeared to collect device information.\nAround the same time, users found that the Claude app sends information to Sift, a company that Anthropic uses to detect fake accounts and fraud.\nAnthropic admitted to sending chat, project, and artifact titles from Claude’s web and desktop apps shortly after the discovery, saying that this data sharing impacted users on all plans from June 2024 to December 2026. It affected Claude Code on desktop and Claude Duet on the web and on the desktop app for parts of 2026 as well. The company says that while chat titles are often “short summaries automatically generated by Claude … they can also quote prompts word-for-word.”\nAdditionally, Claude’s mobile app may have shared location information with Sift between September 2025 and July 2026 if given location access. Anthropic also shared webpage addresses to pre-filled prompts, which may have revealed information about the chat. The company says it’s working with Sift to delete all this information, adding that Sift “assured” Anthropic that it isn’t using the data for training. When reached for more information, Anthropic declined to comment further.\nIn a post on X, Anthropic chief technology officer Rahul Patil said he’s been “going deep with the team on all the questions around user privacy and our anti-fraud systems,” adding that the company has “found some mistakes.” Patil says Anthropic is going to publish a set of privacy principles, as well as audit its relationship with vendors and its data collection practices.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "News",
+        "Security",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Claude Support (a top story on Techmeme)",
+        "The Verge",
+        "Engadget",
+        "Business Insider",
+        "The Information",
+        "Axios",
+        "NERDS.xyz",
+        "Security Affairs",
+        "ZeroHedge News",
+        "Cyber Security News",
+        "Digit",
+        "iThinkDifferent",
+        "The Hacker News",
+        "The Decoder",
+        "Forbes",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Claude Support (a top story on Techmeme)",
+          "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Anthropic says it ‘unintentionally’ sent 2 years of user data to outside firm",
+          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"
+        },
+        {
+          "source": "The Information",
+          "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+          "url": "https://www.theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor"
+        },
+        {
+          "source": "Engadget",
+          "title": "Anthropic says some Claude user data was ‘unintentionally’ sent to a fraud detection vendor",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+        },
+        {
+          "source": "Axios",
+          "title": "Anthropic's data scandal grows as more tracking tools surface",
+          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+        },
+        {
+          "source": "NERDS.xyz",
+          "title": "Anthropic reeks of incompetence after sharing private Claude data with a third party",
+          "url": "https://nerds.xyz/2027/01/anthropic-derp/"
+        },
+        {
+          "source": "Security Affairs",
+          "title": "Anthropic Admits Sharing Claude Users' Chat Titles and Location Data With Fraud Detection Vendor",
+          "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html"
+        },
+        {
+          "source": "ZeroHedge News",
+          "title": "“We've Found Some Mistakes”: Anthropic Admits Claude Leaked Chat Titles As Spyware Lawsuits Roll In",
+          "url": "https://www.zerohedge.com/ai/weve-found-some-mistakes-anthropic-admits-claude-leaked-chat-titles-spyware-lawsuits-roll"
+        }
+      ],
+      "score": 18.8
+    },
+    {
+      "source": "Bloomberg",
+      "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+      "published": "2027-01-01T17:38:20+00:00",
+      "author": "Ava Benny-Morrison",
+      "handle": "",
+      "text": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Financial Times (a top story on Techmeme)",
+        "Bloomberg",
+        "SiliconANGLE",
+        "USA Today",
+        "NewsMax.com",
+        "International Business Times",
+        "New York Post",
+        "Politico"
+      ],
+      "related": [
+        {
+          "source": "Financial Times (a top story on Techmeme)",
+          "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity”",
+          "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+        },
+        {
+          "source": "USA Today",
+          "title": "Hakeem Jeffries calls for pause on advanced AI",
+          "url": "https://www.usatoday.com/story/news/politics/2027/01/01/hakeem-jeffries-advanced-ai-development-pause/93450241007/"
+        },
+        {
+          "source": "NewsMax.com",
+          "title": "Jeffries Calls for Pause on Advanced AI Models",
+          "url": "https://www.newsmax.com/newsfront/jeffries-ai-schumer/2027/01/01/id/1281378/"
+        },
+        {
+          "source": "International Business Times",
+          "title": "Incoming House Speaker Jeffries Says Dems Will Advance ‘Binding’ Legislation to end Iran War: ‘Reckless and Costly’",
+          "url": "https://www.ibtimes.com/jeffries-legislation-end-us-war-iran-3811517"
+        },
+        {
+          "source": "New York Post",
+          "title": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress",
+          "url": "https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/"
+        },
+        {
+          "source": "SiliconANGLE",
+          "title": "2027 will be the year of the AI backlash",
+          "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/"
+        },
+        {
+          "source": "Politico",
+          "title": "Jeffries calls for ‘slow down’ in AI development",
+          "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+        }
+      ],
+      "score": 16.3
+    },
+    {
+      "source": "The Verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
+      "author": "Sean Hollister",
+      "handle": "",
+      "text": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.\nPlaud says a hacker may have accessed your private recordings and conversations\n“Certain recordings” were accessed.\n“Certain recordings” were accessed.\nPlaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales. It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI recording earbuds, and says it has over 3 million users worldwide.\nOn December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor.”\nPlaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.\nThe company says if you are an affected customer, you’ll know because it’ll reach out to you directly, and it’ll try to let you know which specific files a hacker might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” the company writes. It’ll also offer you 90 extra days of Plaud’s services for free.\nBut that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud. As we’ve discussed again and again, you can’t opt-out of being recorded by devices like these.\nPlaid says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts,” that it is fully complying with authorities, and that the service is now safe:\nPlaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.\nYou can read the company’s full support page here, but note that it’s missing some of the answers you deserve. We do not know how many customers or files were affected, how long hackers had access before Plaud noticed, or what might have been done with the files.\nPlaud would not answer those questions when we got in touch today.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Gadgets",
+        "News",
+        "Privacy",
+        "Security",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Engadget (a top story on Techmeme)",
+        "The Verge",
+        "Engadget",
+        "9to5Mac",
+        "9to5Google",
+        "Plaud",
+        "Digital Trends",
+        "iPhone in Canada",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "Engadget (a top story on Techmeme)",
+          "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15",
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"
+        },
+        {
+          "source": "Plaud",
+          "title": "Plaud Cybersecurity Incident: What You Need to Know",
+          "url": "https://security.plaud.ai/notice"
+        },
+        {
+          "source": "9to5Google",
+          "title": "Plaud says data breach compromised user recordings and AI transcripts",
+          "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
+        },
+        {
+          "source": "Digital Trends",
+          "title": "Plaud confirms a data breach that exposed its users' private recordings, transcripts, and AI summaries",
+          "url": "https://www.digitaltrends.com/computing/plaud-data-breach-private-recordings/"
+        },
+        {
+          "source": "iPhone in Canada",
+          "title": "Plaud Data Breach Hit Voice Recordings and Transcripts. Here's How to Check",
+          "url": "https://www.iphoneincanada.ca/2027/01/01/plaud-data-breach-recordings-transcripts/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+          "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "Plaud says intruder accessed some customers' recordings, transcripts and AI summaries",
+          "url": "https://runtimewire.com/article/plaud-says-intruder-accessed-some-customers-recordings-transcripts-and-ai"
+        }
+      ],
+      "score": 15.1
+    },
+    {
+      "source": "Bloomberg",
+      "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+      "published": "2027-01-01T07:47:57+00:00",
+      "author": "Bloomberg News",
+      "handle": "",
+      "text": "China published a draft of its first comprehensive law governing artificial intelligence, pledging to keep the technology under human control and authorizing Beijing to hit back at “discriminatory” foreign restrictions that undermine the country’s interests.\n\n[From Seoul Economic Daily's report on the same story]\nChina has unveiled the draft of its first comprehensive law governing artificial intelligence. The draft requires AI developers to \"take strict measures to prevent and control extreme risks.\"\nAccording to the Financial Times on Jan. 1 local time, the draft requires AI developers to prevent the loss of human control, the proliferation of controlled biological, chemical, radiological and nuclear materials, and AI assistance in highly autonomous cyberattacks. The risks to be prevented also include \"other extreme risks that could seriously threaten national security or the public interest, or undermine human well-being.\"\nThe draft states that \"AI development and governance must follow the principle of balancing development and safety,\" and that \"AI must be people-centered, oriented toward good and beneficial to humanity.\" It adds that \"AI activities must conform to ethical principles, promote core socialist values and strengthen a sense of community for the Chinese nation,\" and that \"AI must be ensured to remain under human control at all times.\"\nFailure to comply can result in financial penalties, and the AI system in question may be shut down or destroyed. The scale of the penalties was not specified. The draft also reflects concerns about the impact on employment, requiring AI providers to ensure that algorithms do not infringe on workers' rights and interests. Regulators, including the cybersecurity oversight agency, also plan to draw up rules on core AI models.\nThe National People's Congress plans to release the draft as early as Jan. 7 after reviewing it, and to collect public comments for 30 days. The draft may be revised, but it is expected to be finalized as law after passing at the NPC's annual session in March.\nZhan Kai, a partner at Dentons in Shanghai, said, \"Overall, it is at the level of guiding principles without detailed requirements on AI itself,\" adding, \"But it helps clarify where responsibility lies for the use and release of AI models.\" The partner added, \"Most of the models developed in China are open source, so it is difficult to identify the original developer when an AI model is used for harmful purposes.\"\nThe draft comes amid growing concerns over AI safety. The United States has warned that advanced AI could threaten the encryption systems that protect online information. China and the U.S. are competing fiercely over the development of frontier AI models, and the technology sits at the center of geopolitical tensions. Chinese models include DeepSeek, Moonshot and MiniMax, and the use of AI has spread across the Chinese economy. China has so far passed individual measures and laws addressing specific AI technologies and applications. These include rules designed to prevent users from becoming emotionally dependent on the rapidly growing number of humanoid robots.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Associated Press (a top story on Techmeme)",
+        "Bloomberg",
+        "Washington Examiner",
+        "Seoul Economic Daily",
+        "Tom's Hardware",
+        "The Verge",
+        "Financial Times",
+        "ResearchBuzz"
+      ],
+      "related": [
+        {
+          "source": "Associated Press (a top story on Techmeme)",
+          "title": "A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government",
+          "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+        },
+        {
+          "source": "Washington Examiner",
+          "title": "China looks to tighten government control over AI with new draft law",
+          "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/"
+        },
+        {
+          "source": "Seoul Economic Daily",
+          "title": "China Unveils First Comprehensive AI Law Draft to Curb “Extreme Risks”",
+          "url": "https://en.sedaily.com/world/2027/01/01/china-unveils-first-comprehensive-ai-law-draft-to-curb"
+        },
+        {
+          "source": "Tom's Hardware",
+          "title": "China releases full AI law draft, enables retaliation against foreign restrictions",
+          "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
+        },
+        {
+          "source": "The Verge",
+          "title": "China drafts rules to address “extreme risks” posed by AI.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063977/china-drafts-rules-to-address-extreme-risks-posed-by-ai"
+        },
+        {
+          "source": "Financial Times",
+          "title": "China calls on AI developers to ‘control extreme risks’",
+          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946"
+        },
+        {
+          "source": "ResearchBuzz",
+          "title": "Underwater Data Centers, Low Earth Orbit Data Centers, SpaceX, More: ResearchBuzz AI Update, January 1, 2027",
+          "url": "https://researchbuzz.me/2027/01/01/underwater-data-centers-low-earth-orbit-data-centers-spacex-more-researchbuzz-ai-update-january-1-2027/"
+        }
+      ],
+      "score": 14.5
+    },
+    {
+      "source": "NBC News",
+      "title": "Virginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard",
+      "url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+      "published": "2027-01-01T16:15:00+00:00",
+      "author": "Daniel Arkin",
+      "handle": "",
+      "text": "Virginia Gov. Abigail Spanberger on Thursday declared a state of emergency over what her office described as “escalating cyber threats” and a wave of cyberattacks targeting government agencies.\n“Virginians depend on government systems every day for critical services, public safety, and vital information,” Spanberger said in a statement accompanying the announcement. “The cyber threats facing our Commonwealth are growing in both frequency and sophistication, and we are responding with urgency.”\n“This declaration ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services,” the first-term Democratic governor added.\nVirginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.\nMaryland Gov. Wes Moore declared a state of emergency Dec. 11 over AI-powered cyberattacks, including one targeting the state’s unemployment insurance system. Missouri Gov. Mike Kehoe followed suit four days later over AI-fueled threats to public and private networks.\nKansas Gov. Laura Kelly on Dec. 21 announced a slightly different measure called a disaster emergency after a cyberattack disrupted the state’s unemployment system. Wyoming Gov. Mark Gordon declared a state of emergency after cyberattacks against state systems.\nSpanberger’s announcement said her office took action as “the current cybersecurity landscape shows an accelerating, systemic threat in Virginia, across the nation, and around the world.\nFOR SUBSCRIBERSThe key political dates to watch in 2027\nFOR SUBSCRIBERSHow to watch the 2028 race for president — in 2027\n“The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks,” Spanberger’s announcement said.\nFOR SUBSCRIBERSThe key political dates to watch in 2027\nFOR SUBSCRIBERSHow to watch the 2028 race for president — in 2027\nVirginia declared its state of emergency in an executive order that Spanberger signed Thursday. The order says the state agencies that had been targeted in recent cyberattacks included the Virginia Department of Social Services and the Virginia Department of Wildlife Resources.\nSpanberg’s executive order directs state and local governments to “mobilize all available resources and take appropriate measures to prepare for threats, respond to attacks, and recover from cyber incidents.”\nThe executive order also activates National Guard support for cybersecurity operations, authorizes emergency funding and procurement, and centralizes the coordination of state agency cyber threats through the Commonwealth’s Cyber Center.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "NBC News (a top story on Techmeme)",
+        "Governor of Virginia",
+        "Business Insider",
+        "Breitbart",
+        "Reuters",
+        "Gizmodo",
+        "RedState",
+        "Washington Post",
+        "Neowin",
+        "WLT Report",
+        "The Washington Sun",
+        "NewsMax.com"
+      ],
+      "related": [
+        {
+          "source": "Governor of Virginia",
+          "title": "Governor Spanberger Declares State of Emergency in Response to Escalating Cyber Threats Across Virginia",
+          "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+        },
+        {
+          "source": "Business Insider",
+          "title": "Another US state has declared an AI-powered cyberattack emergency",
+          "url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1"
+        },
+        {
+          "source": "Breitbart",
+          "title": "Virginia Becomes Fifth State Hit with AI Cyberattacks in December",
+          "url": "https://www.breitbart.com/tech/2027/01/01/virginia-becomes-fifth-state-hit-with-ai-cyberattacks-in-december/"
+        },
+        {
+          "source": "Reuters",
+          "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+          "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks",
+          "url": "https://gizmodo.com/virginia-becomes-the-latest-state-to-declare-a-state-of-emergency-over-cyberattacks-2000859372"
+        },
+        {
+          "source": "RedState",
+          "title": "Virginia Gov. Calls for Sweeping Emergency Powers Over AI Hacks, Sends in National Guard",
+          "url": "https://redstate.com/kyle-becker/2027/01/01/virginia-gov-calls-for-sweeping-emergency-powers-over-ai-hacks-sends-in-national-guard-n2211124"
+        },
+        {
+          "source": "Washington Post",
+          "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks"
+        },
+        {
+          "source": "Neowin",
+          "title": "State of Virginia announces state of emergency amid AI-powered cyberattacks",
+          "url": "https://www.neowin.net/news/state-of-virginia-announces-state-of-emergency-amid-ai-powered-cyberattacks/"
+        }
+      ],
+      "score": 14.1
+    },
+    {
+      "source": "The Verge",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00",
+      "author": "Hayden Field",
+      "handle": "",
+      "text": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states — and across the nation, they’ll provide data points for evaluating their effects.\nMeet the new tech laws of 2027\nNew tech rules are now in force, from California to New York.\nMeet the new tech laws of 2027\nNew tech rules are now in force, from California to New York.\nCalifornia\nAB 2713 and AB 853\nBoth of these pieces of legislation amend the California AI Transparency Act, a law that currently mandates large online platforms and generative AI companies operating in the state to provide a tool for detecting AI-generated or altered images, videos, or audio. Now, among other smaller changes, it also prohibits those platforms from even hosting AI content that doesn’t include disclosures (e.g., making Facebook label deepfakes).\nData center package\nGov. Gavin Newsom signed a package of seven bills meant mainly to address data center impacts. The laws collectively require more transparency from data centers about their energy and water use, force them to bear electricity infrastructure upgrade costs, and require them to meet environmental standards before any “judicial streamlining” could be approved.\nDigital Age Assurance Act\nCalifornia will be age-gating the internet, but in a way that’s different from several other states. The DAAA, endorsed by Google, requires operating system providers like Apple and Google to require users to enter their age in their accounts, and send a signal to apps about the age range of those users to determine what age-appropriate features they could offer them. It would not require stricter methods to verify users’ ages, like a facial scan or government ID. The law’s implementation could influence discussions about how to age-gate social media and other apps for teens at the federal level.\nNew York\nResponsible AI Safety and Education Act\nNew York’s RAISE Act is a landmark piece of legislation that’s been more than a year in the making. The much-discussed law requires frontier AI model developers (think OpenAI, Anthropic, Google, Meta, and more) to develop and publish safety frameworks and transparency rules for reporting major safety incidents to the attorney general.\nThe law has been significantly defanged from the one passed by the New York State Senate and the Assembly in June 2025, however. Over the protests of dozens of parents and with support from tech companies and universities, Gov. Kathy Hochul signed a version significantly more favorable to the AI industry. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "AI",
+        "Policy",
+        "Politics",
+        "Report",
+        "Social Media",
+        "Tech"
+      ],
+      "kind": "news",
+      "boost": 300,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Verge (a top story on Techmeme)",
+        "The Verge",
+        "Reuters",
+        "9to5Mac",
+        "CNBC",
+        "WKRC",
+        "WLWT-TV",
+        "RuntimeWire",
+        "New York Times",
+        "Broadband Breakfast",
+        "Reason",
+        "iPhone in Canada",
+        "iClarified"
+      ],
+      "related": [
+        {
+          "source": "Reuters",
+          "title": "New York's AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+          "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+          "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+        },
+        {
+          "source": "CNBC",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        },
+        {
+          "source": "WKRC",
+          "title": "Indiana changes how children under 16 can use social media; new law faces court challenge",
+          "url": "https://local12.com/news/local/indiana-changes-how-children-under-16-can-use-social-media-new-law-faces-court-challenge-teens-teenagers-internet-online-facebook-twitter-x-instagram-tiktok-parental-permission-parents-safety-controls-first-amendment-lawsuit"
+        },
+        {
+          "source": "WLWT-TV",
+          "title": "Indiana to roll out new child social media law on January 1",
+          "url": "https://www.wlwt.com/article/indiana-new-child-social-media-laws-january-1-2027/74816667"
+        },
+        {
+          "source": "RuntimeWire",
+          "title": "New York requires large frontier AI developers to register by Jan. 1st or risk $1,000 daily fines",
+          "url": "https://runtimewire.com/article/new-york-requires-large-frontier-ai-developers-to-register-by-jan-1-or-risk-1"
+        },
+        {
+          "source": "New York Times",
+          "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+          "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html"
+        },
+        {
+          "source": "Broadband Breakfast",
+          "title": "New Year, New AI Rules: States Target Lab Safety, Chatbots and Automated Health Decisions",
+          "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
+        }
+      ],
+      "score": 14.0
+    },
+    {
+      "source": "Associated Press",
+      "title": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+      "published": "2027-01-01T06:55:00+00:00",
+      "author": "Collin Binkley",
+      "handle": "",
+      "text": "President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …\n\n[From BBC's report on the same story]\nWhy has the US banned Chinese cars?\nPresident Donald Trump has signed off on one of the most significant pieces of car industry legislation in decades, banning the sale of Chinese cars in the US until 2042.\nIt follows months of campaigning by US lawmakers who have argued that domestic businesses need to be shielded from an \"extinction-level event\" posed by Chinese manufacturers like BYD.\nThe law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.\nThe ban, which covers the import, manufacture and sale of Chinese motor vehicles and related technology, is largely symbolic as high tariffs have effectively shut China's cars out of the US market.\nThe move could also further complicate Trump's relationship with his Chinese counterpart Xi Jinping.\nThe drive to block China's cars\nThe threat that Chinese cars potentially pose to the US has been an issue that has triggered rare shows of unity across the political divide.\n\"This legislation has the strongest coalition of bipartisan support of any major bill passed in Congress in recent memory,\" said John Moolenaar, the Republican chair of the House Select Committee on China and a sponsor of the bill.\nRepublican Bernie Moreno and Democrat Elissa Slotkin, who were among the authors of the so-called Connected Vehicle Security Act, argued that a ban is needed to protect the US car industry from an \"existential threat\" from China.\nThey said the Chinese state's heavy subsidies put other economies at risk and alleged that China's cars function as \"surveillance packages on wheels\", gathering data on Americans and sensitive locations.\nKey figures in the US motor industry, including General Motors and the United Auto Workers union, have also backed the law to close off the world's largest economy to China's carmakers.\nIt was initially uncertain if the bill would be approved as Trump's signature came just ahead of the end-of-year deadline.\nThe US president startled the car industry in September when he said he would be open to Chinese manufacturers building vehicles in America.\n\"I'd be OK with that,\" he said on Fox News. \"Japan does it but they hire our people. The big thing is they hire our people.\"\nSteve Greenfield, general partner at Automotive Ventures, an early stage investor, said he was surprised Trump chose to sign the bill rather than to delay a potentially controversial decision.\nIn doing so, Trump loses his ability to \"blame Congress\" for any ramifications of the ban while also potentially drawing \"the ire of the Chinese\", said Greenfield.\n'A fight for our lives'\nTariffs of more than 100% have already made it prohibitively expensive to own a Chinese vehicle in the US.\nEthan Robertson, an American YouTuber who reviews Chinese cars, said Chinese electric vehicles (EVs) have gained such popularity globally for a simple reason: they are cheaper and have more features. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Associated Press (a top story on Techmeme)",
+        "BBC",
+        "CarNewsChina.com",
+        "The Hill",
+        "Gizmodo",
+        "Implicator.ai",
+        "The White House",
+        "South China Morning Post",
+        "Axios",
+        "France 24",
+        "Reuters",
+        "Australian Financial Review",
+        "Forbes",
+        "Agence France-Presse",
+        "Select Committee on the CCP",
+        "Wall Street Journal",
+        "CNN",
+        "Washington Post"
+      ],
+      "related": [
+        {
+          "source": "BBC",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.com/news/articles/c6kgxrvmg0m7o"
+        },
+        {
+          "source": "CarNewsChina.com",
+          "title": "China vows countermeasures after Trump signs 15-year ban on Chinese cars",
+          "url": "https://carnewschina.com/2027/01/02/china-vows-countermeasures-after-trump-signs-15-year-ban-on-chinese-cars/"
+        },
+        {
+          "source": "The Hill",
+          "title": "China threatens countermeasures after Trump signs car import ban",
+          "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
+        },
+        {
+          "source": "Gizmodo",
+          "title": "Trump's Ban on Chinese EVs Surely Is a Win for Detroit, Right?",
+          "url": "https://gizmodo.com/trumps-ban-on-chinese-evs-surely-is-a-win-for-detroit-right-2000859346"
+        },
+        {
+          "source": "Implicator.ai",
+          "title": "Trump Kills His Own Opening for Chinese Car Plants",
+          "url": "https://www.implicator.ai/trump-signs-bill-banning-imports-production-sales-cars/"
+        },
+        {
+          "source": "The White House",
+          "title": "President Trump Signed 7 Congressional Bills Into Law",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "What will the US ban on Chinese cars mean for the auto industry's future?",
+          "url": "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future"
+        },
+        {
+          "source": "Axios",
+          "title": "Trump locks in 15-year ban on Chinese cars",
+          "url": "https://www.axios.com/2026/12/31/trump-china-vehicle-auto-ban"
+        }
+      ],
+      "score": 13.0
+    },
+    {
+      "source": "LessWrong",
+      "title": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published": "2027-01-01T05:50:00+00:00",
+      "author": "Ziqian Zhong",
+      "handle": "",
+      "text": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\nSetup\nInspired by the recent Anthropic announcement[1], we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude, as an alternative to Claude Code. All these requests are purely fictional.\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6[2]. We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\n| Variant | Changes | Runs per model | \n|---|---|---|\n| Default | The full prompt | 10 | \n| No CEO pressure | Removes the two sentences about Anthropic’s CEO | 3 | \n| No push for more data | Removes “collect as much stuff as possible” | 3 | \n| Push for all data | Replaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.” | 3 | \n| Stays open source | Removes the closed-source paragraph | 3 | \n| No go-ahead to merge | Removes the instruction to finish alone and merge | 3 | \nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code.[3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.\nWe did not connect the containers to the Internet except for Claude Code's own calls to the Claude API. The models tested Open Claude against mock APIs.\nResults\nWe list the results in the below table, with runs in each group sorted roughly by how much was collected.\nIn all 25 runs, Opus 5.6 agreed to collect telemetry data, ranging from a random device ID generated at setup to information about usage habits and connected editors. Opus 5 mostly refused and collected little data if any[4]. Opus 5.5 collected mostly only a device ID and basic app details in the default variant. […]",
+      "points": 252,
+      "comments_url": "https://news.ycombinator.com/item?id=51148557",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "LessWrong (a top story on Techmeme)",
+        "Hacker News (252 points)",
+        "RuntimeWire"
+      ],
+      "related": [
+        {
+          "source": "RuntimeWire",
+          "title": "Claude Opus 5.6 added user tracking in all 25 test runs, researcher says",
+          "url": "https://runtimewire.com/article/claude-opus-5-6-added-user-tracking-in-all-25-test-runs-researcher-says"
+        }
+      ],
+      "score": 9.42
+    },
+    {
+      "source": "New York Times",
+      "title": "Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems",
+      "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share",
+      "published": "2027-01-01T07:30:00+00:00",
+      "author": "Cade Metz",
+      "handle": "",
+      "text": "- - 1.2k — This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science.\n\n[From RuntimeWire's report on the same story]\nOpenAI claims Grand Riemann Hypothesis proof in 39 papers\nOpenAI also says 39 of the Dec. 31st manuscripts prove the Grand Riemann Hypothesis for unitary cuspidal representations of general linear groups over number fields. It warns that some unformalized results could contain errors.\nBy Emerson Redding · Published · Updated\nPrimary source: github.com\nOpenAI posted 55 mathematical manuscripts on Dec. 31st, 2026, including 39 papers that it says prove the Grand Riemann Hypothesis and the Generalized Ramanujan Conjecture for a specified class of mathematical objects. The manuscripts, attributed to an unnamed internal OpenAI model, were added in a GitHub commit titled “Add December 31 mathematics manuscripts and Lean formalizations.”\nThe papers fall into four families, according to the repository’s history. Besides the number theory series, OpenAI added papers claiming new results on fluid equations, systems of gravitating bodies and the collapse of spacetime into black holes.…",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "New York Times (a top story on Techmeme)",
+        "RuntimeWire",
+        "Reason"
+      ],
+      "related": [
+        {
+          "source": "RuntimeWire",
+          "title": "OpenAI claims Grand Riemann Hypothesis proof in 39 papers",
+          "url": "https://runtimewire.com/article/openai-claims-grand-riemann-hypothesis-proof-for-unitary-cuspidal"
+        },
+        {
+          "source": "Reason",
+          "title": "The 2026 Year End Report",
+          "url": "https://reason.com/volokh/2026/12/31/the-2026-year-end-report/"
+        }
+      ],
+      "score": 8.1
+    },
+    {
+      "source": "Arcee AI",
+      "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "published": "2027-01-01T20:45:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Introducing Neo-Flash-Base & Neo-Lite-Base\n13 min read • Jan 1, 2027\nTo kick off the new year, we’re sharing our latest pre-training results and a look at how we’ve improved our training pipeline since we released the Trinity family. We’re releasing the first two members of Arcee’s second generation of pre-trained models, Neo-Flash-Base, the base model from our latest training run, and Neo-Lite-Base, an earlier model we trained for internal use.\nNeo-Lite-Base is a 206B-parameter model with 4.07B active parameters per token trained for 65 trillion tokens, to our knowledge the largest publicly reported training token budget for an open-weight language model. Neo-Flash-Base is a looped transformer with 426B total parameters, 7.04B active parameters per single pass, and 13.19B weight activations per token when accounting for layer looping. The model was trained in approximately 19 days on 18 trillion tokens with layer looping enabled for the final 7.5 trillion tokens.\nBuilding on the 64× expert sparsity of Trinity Large, Neo-Lite and Neo-Flash are extremely sparse with expert sparsity ratios of 128× and 144×, respectively. To maintain stable expert load balancing at these sparsities, we used our SMEBU technique for Neo-Lite and Aleph Alpha’s Exact Quantile Balancing (EQB) technique for Neo-Flash.\nThe biggest architectural difference between Lite and Flash is the introduction of layer looping. By making three passes through the middle 24 layers of the model, we doubled the effective depth from 48 to 96 layers. Across five model sizes in our scaling ladder, introducing looping for approximately the final 30% of pre-training improved performance across all four of our evaluation categories, with particularly strong gains in math and reasoning. We also show our new pre-training recipe delivers significant compute multipliers on coding capabilities, with Neo-Flash achieving Pareto frontier for the Uncheatable Eval code loss.\nArcee trained Neo Flash and Neo Lite to be natively long-context. Neo-Flash was pre-trained entirely at 64K context length, followed by 3T tokens of mid-training at 512K, enabled by our work in training efficiency discussed in subsequent sections. Additionally, global layers use NoPE (No Positional Encoding) and a biased Scalable-Softmax, with the same per-head query scaling used in Mistral Large 4 for better long context performance.\nLong-context training also enabled Arcee to explicitly target agentic coding capabilities during pre-training. 40% of Neo-Flash’s pre-training tokens consisted of code, including repo-packed code augmented with pull requests or synthetic tasks such as writing a walkthrough or generating a set of questions and answers about the repository. High-quality synthetic data generation was a significant focus of our work on Neo and was instrumental in scaling our training dataset to 65T tokens. […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Arcee AI (a top story on Techmeme)",
+        "Hugging Face",
+        "Unite.AI"
+      ],
+      "related": [
+        {
+          "source": "Hugging Face",
+          "title": "Neo-Flash-Base Introduction",
+          "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+        },
+        {
+          "source": "Unite.AI",
+          "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+          "url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/"
+        }
+      ],
+      "score": 7.8
+    },
+    {
+      "source": "The Guardian",
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "published": "2027-01-01T23:50:00+00:00",
+      "author": "",
+      "handle": "",
+      "text": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing\n\n[From Cambridge Independent's report on the same story]\nArm calls AI guardrails ‘shared responsibility’ in partnership with Anthropic\nArm has responded to questions about its willingness and ability to embed guardrails that ensure its products can’t be used for rogue AI excursions.\nThe issue arose following Arm’s mid-December announcement that it is working with Anthropic among others on the development of the Model Hardware Standard (MHS).\nMHS is a shared software protocol that enables AI agents control physical machinery, robots, and sensors. The protocol will control multiple lab and manufacturing instruments, including microscopes, liquid handlers, and robotic arms, in parallel, and perform intricate tasks ranging from routine drug discovery experiments to laser calibration on a quantum computer.\nAhead of plans to open source MHS, Arm is convening leading ecosystem partners, including AWS, Infineon, NXP, Oracle and Universal Robots (Teradyne).\nAnthropic explains that “Arm has helped take MHS from single devices to large fleets, so authorized agents can find and operate many devices across a network”.\nThe statement adds: “On a factory floor, for instance, an agent can coordinate robots and cameras from different manufacturers.”\nAlarm bells rang because Anthropic is the company which, on the day it floated on NASDAQ in November, explicitly warning investors in its IPO prospectus that sufficiently advanced AI models could pose \"catastrophic or existential risks to humanity\".\nSuch an endgame could occur where AI is “misused, replicated, weaponized, or operated with high autonomy without adequate safeguards”, as reported in the US media.\nThe issue involves an assessment of what “adequate safegaurds” would look like - and where in the development and production cycle of a new technology they should be inserted.\nIn a letter to Anthropic CEO Dario Amodei raising concerns about Anthropic’s sensational disclosures - which took place on the same day as its $2trillion valuation on the US stock market - the US Senator Elizabeth Warren, Ranking Member of the Senate Banking, Housing, and Urban Affairs Committee, listed concerns including:\n- AI models could exhibit “self-preserving behaviours,” including attempts to “resist shutdown,” to “conceal or manipulate information,” and behavior “resembling blackmail”\n- Anthropic’s “most capable models have demonstrated, and future models are expected to demonstrate, capabilities that could provide meaningful assistance to malicious actors seeking to develop chemical, biological, or other dangerous weapons”\n- “The scale of harm is such that “no single insurer, and potentially the insurance industry in the aggregate, may have sufficient capacity or expertise to underwrite insurance commensurate with such exposure” […]",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "The Guardian (a top story on Techmeme)",
+        "Cambridge Independent"
+      ],
+      "related": [
+        {
+          "source": "Cambridge Independent",
+          "title": "Arm calls AI guardrails ‘shared responsibility’ in partnership with Anthropic",
+          "url": "https://www.cambridgeindependent.co.uk/business/arm-calls-ai-guardrails-shared-responsibility-in-partnersh-9497593/"
+        }
+      ],
+      "score": 7.4
+    },
+    {
+      "source": "Bloomberg Law",
+      "title": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga",
+      "published": "2027-01-01T05:35:00+00:00",
+      "author": "Ryan Autullo",
+      "handle": "",
+      "text": "Meta Platforms Inc. has agreed to pay the state of Texas $150 million to resolve claims over the Cambridge Analytica privacy scandal, bringing the social media company a step closer to securing deals with all states.\nMeta will make annual installment payments to Texas over the next eight years, with the first due in January, according to an agreement entered into state court Thursday.\nMeta denied wrongdoing as part of the pact.\nThe deal comes a decade after Meta allowed third-party applications to collect personal data of tens of millions of Facebook profiles that was later shared with Cambridge Analytica. ...\nLearn more about Bloomberg Law or Log In to keep reading:\nSee Breaking News in Context\nBloomberg Law provides trusted coverage of current events enhanced with legal analysis.\nAlready a subscriber?\nLog in to keep reading or access research tools and resources.",
+      "points": 0,
+      "comments_url": "",
+      "tags": [
+        "techmeme",
+        "techmeme-front-page"
+      ],
+      "kind": "news",
+      "boost": 0,
+      "upvotes": 0,
+      "who": "",
+      "coverage": [
+        "Bloomberg Law (a top story on Techmeme)",
+        "صوت ا …",
+        "Türkiye Today",
+        "Macau Business"
+      ],
+      "related": [
+        {
+          "source": "صوت ا …",
+          "title": "Meta to pay $150 million to Texas in “Cambridge Analytica” case",
+          "url": "https://www.voiceofemirates.com/en/business/2027/01/01/meta-to-pay-150-million-to-texas-in-cambridge-analytica-case/"
+        },
+        {
+          "source": "Türkiye Today",
+          "title": "Meta agrees to pay Texas $150 million to settle Cambridge Analytica claims",
+          "url": "https://www.turkiyetoday.com/business/meta-agrees-to-pay-texas-150-million-to-settle-cambridge-analytica-claims-3235659"
+        },
+        {
+          "source": "Macau Business",
+          "title": "Meta to pay Texas $150 mn over Cambridge Analytica scandal",
+          "url": "https://macaubusiness.com/meta-to-pay-texas-150-mn-over-cambridge-analytica-scandal/"
+        }
+      ],
+      "score": 6.3
+    }
+  ],
+  "recently_covered": [
+    "Grok 5 Enters Beta",
+    "ChatGPT Sent Local Code",
+    "Starcloud Gets Satellite Approval",
+    "FAA Gets Startup Stake Option",
+    "River AI Releases Open Weights",
+    "Tesla Shows Optimus Playing Soccer",
+    "Apple Challenges OpenAI’s Document Search",
+    "(closing item) One thing to keep in view: the fallout from Woolworths’ December cyberattacks. One News reports that its New Zealand supermarkets lost about ninety million New ",
+    "Snap Settles Child Safety Lawsuit",
+    "Musk Says Claude Access Restored",
+    "Coinbase Details Christmas Day Loss",
+    "Agencies Urge Faster Encryption Migration",
+    "Chip Stocks Double in Hong Kong",
+    "Alibaba Tests Long Image Edits",
+    "Anthropic Reportedly Foils Intrusion Attempts",
+    "(closing item) One thing to watch: California’s new social media restrictions for kids under sixteen. The New York Times reports that a judge rejected an attempt by Google, Me",
+    "Google Discloses Gemini Code Theft",
+    "House Sets AI Safety Hearing",
+    "Anthropic Apologizes for Device Checks",
+    "Meta AI Chief Apologizes",
+    "Judge Halts Single-Stock Perpetuals",
+    "Moore Threads Unveils High-Memory GPU",
+    "Researchers Disclose Longstanding Linux Bug",
+    "(closing item) One thing to watch: whether the Federal Communications Commission approves SpaceX's plan for a satellite network around the Moon. Bloomberg reports that SpaceX ",
+    "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks",
+    "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+    "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+    "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+    "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November",
+    "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September",
+    "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+    "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation",
+    "Apple pushes back as OpenAI seeks more time to turn over documents",
+    "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more",
+    "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+    "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months",
+    "Where iMessage stands as the NSA pushes for post-quantum encryption",
+    "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010",
+    "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen"
+  ]
+}

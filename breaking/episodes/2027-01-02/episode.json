@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-02",
+  "version": 1,
+  "title": "Claude’s Data Leak and the U.S. Car Ban",
+  "summary": "Anthropic says it mistakenly sent Claude titles and other user data to a fraud prevention vendor, while The Verge reports that an intruder accessed some Plaud customers’ recordings, transcripts, and summaries. The Associated Press reports that President Trump signed a long-term ban on Chinese vehicles. We also cover new AI rules in California and New York, China’s draft AI law, Hakeem Jeffries’s call for a pause on advanced model development, and two open-weight releases from Arcee.",
+  "stories": [
+    {
+      "headline": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+    },
+    {
+      "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "headline": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years",
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+    },
+    {
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "headline": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+    },
+    {
+      "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+      "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+    },
+    {
+      "headline": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens",
+      "source": "Arcee AI",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/breaking-2027-01-02/breaking-2027-01-02.mp3",
+  "bytes": 5417704,
+  "duration_s": 676.2,
+  "published_at": "2027-01-02T01:02:41.937217+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 42.34,
+      "links": []
+    },
+    {
+      "title": "Claude sent data to Sift",
+      "start_s": 42.34,
+      "end_s": 121.7,
+      "links": [
+        {
+          "headline": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+        },
+        {
+          "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "title": "U.S. signs long-term vehicle ban",
+      "start_s": 121.7,
+      "end_s": 207.51,
+      "links": [
+        {
+          "headline": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+        }
+      ]
+    },
+    {
+      "title": "Plaud discloses recording breach",
+      "start_s": 207.51,
+      "end_s": 291.66,
+      "links": [
+        {
+          "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "title": "State AI rules take effect",
+      "start_s": 291.66,
+      "end_s": 382.27,
+      "links": [
+        {
+          "headline": "Meet the new tech laws of 2027",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+        }
+      ]
+    },
+    {
+      "title": "China publishes draft AI law",
+      "start_s": 382.27,
+      "end_s": 467.05,
+      "links": [
+        {
+          "headline": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+        },
+        {
+          "headline": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        }
+      ]
+    },
+    {
+      "title": "Jeffries calls for AI pause",
+      "start_s": 467.05,
+      "end_s": 521.54,
+      "links": [
+        {
+          "headline": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says"
+        }
+      ]
+    },
+    {
+      "title": "Arcee releases two base models",
+      "start_s": 521.54,
+      "end_s": 650.55,
+      "links": [
+        {
+          "headline": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens",
+          "source": "Arcee AI",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 650.55,
+      "end_s": 676.22,
+      "links": []
+    }
+  ]
+}

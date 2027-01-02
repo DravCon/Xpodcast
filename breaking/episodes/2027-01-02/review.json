@@ -1,0 +1,73 @@
+{
+  "show": "Breaking Tech",
+  "date": "2027-01-02",
+  "score": 97,
+  "serious": false,
+  "minutes": 11.3,
+  "stories": 7,
+  "issues": [
+    {
+      "check": "worn-out phrases",
+      "points": 3,
+      "serious": false,
+      "detail": "\"I'd want to see...\" / \"I'd watch for...\" / \"I'd like to know...\" x5"
+    }
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 0,
+    "fixed": 0,
+    "changes": [],
+    "scores": [
+      {
+        "story": "Claude sent data to Sift",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "U.S. signs long-term vehicle ban",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Plaud discloses recording breach",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "State AI rules take effect",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "China publishes draft AI law",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "Jeffries calls for AI pause",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      },
+      {
+        "story": "Arcee releases two base models",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "One thing to watch: New York's algorithmic feed rules",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A source-faithful episode with clear attribution, useful technical explanations, and host commentary that stays distinct from reported facts."
+  }
+}
