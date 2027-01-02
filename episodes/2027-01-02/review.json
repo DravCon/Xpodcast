@@ -1,0 +1,80 @@
+{
+  "show": "Kotwal's Tech Podcast",
+  "date": "2027-01-02",
+  "score": 90,
+  "serious": false,
+  "minutes": 17.0,
+  "stories": 7,
+  "issues": [
+    {
+      "check": "repeats",
+      "points": 10,
+      "serious": false,
+      "detail": "the closing item repeats the one from 3 day(s) earlier (Happy, Year); \"Teaching Robots What to Remember\" is close to \"Teach the Task, Not the Robot\" 19 day(s) earlier"
+    }
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 1,
+    "fixed": 1,
+    "changes": [
+      {
+        "line": 48,
+        "problem": "The paper reports 401 H200 GPU-hours, a measure of total compute, not 401 hours of training time on multiple GPUs.",
+        "before": "On the Robo M M E benchmark, they report ninety-three point one percent success after four hundred and one hours of robot training on H two hundred GPUs. GPT Six Astra got ninety-two point one percent there without task-specific training. The three open-weight robot-control models they evaluated ranged from two point six to eighteen point five percent.",
+        "after": "On the Robo M M E benchmark, they report ninety-three point one percent success after four hundred and one H two hundred GPU-hours of supervised robot training. GPT Six Astra got ninety-two point one percent there zero-shot. The three open-weight robot-control models they evaluated ranged from two point six to eighteen point five percent."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Grok Wins on GPU Kernels",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "The Agent Forgot the Export",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "What Weight Edits Actually Fix",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Teaching Robots What to Remember",
+        "accuracy": 4,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Linux Without the Whole Computer",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "The Work Before the Merge",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "A Demo Night Outgrows Itself",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A well-sourced, conversational episode that carefully distinguishes reported results from host interpretation, with one compute-unit correction needed."
+  }
+}

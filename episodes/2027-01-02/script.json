@@ -1,0 +1,589 @@
+{
+  "title": "Grok’s Comeback and the Missing Export",
+  "summary": "Latent Space breaks down how GPU kernel tasks put Grok Five first on an AI research benchmark, while a new media-agent preprint finds that agents sometimes fail to turn in the work at all. Two other preprints test what agents can fix by editing model weights and what robots can learn from demonstrations that show what to remember. Plus: Linux inside WebAssembly, the coding-agent work that never becomes a pull request, and swyx’s story of a demo night that drew two hundred sign-ups.",
+  "lines": [
+    {
+      "speaker": "Maya",
+      "text": "Quick production note: no fallbacks today. The usual writer, GPT 6.2 Sol, wrote this episode. The fact-check ran and corrected one line. The voices are the usual ones, from Gemini."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Welcome to Kotwal’s Tech Podcast for Saturday, January second, twenty twenty-seven. We’re starting with Grok Five’s comeback, an agent test where the finished video might never show up, and a paper about agents reaching inside a model to fix it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And by fix it, sometimes we mean getting it to stop repeating the answer. Useful. Slightly less dramatic."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Honestly, I’d take that fix. But first, Grok made a big jump. The fun bit is how much the story changes when you look at which tasks it actually won."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison, the Django co-creator who tests new AI models hands-on, flagged a big number in the Grok Five release. Artificial Analysis scored it at sixty. That's twenty-five points higher than Grok Four point Seven, SpaceX's previous strongest model."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Twenty-five points? Okay, that's a jump."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It puts Grok Five level with Gemini Four Neon on that index, just behind OpenAI and Anthropic's best models. Willison got into the beta and tried his usual pelican-on-a-bicycle drawing prompt. The score, to be clear, comes from Artificial Analysis. The pelican did not sit the exam."
+    },
+    {
+      "speaker": "Theo",
+      "text": "His loss. I'd give him partial credit for balance."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Latent Space, the newsletter for AI engineers, looked at a different exam: Frontier R S I. That's twenty-four AI research tasks. Grok Five came first with eighty-three point four four out of a hundred and fifty. OpenAI's Astra scored eighty point four one."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And Astra won three of the four categories."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Wait, really?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Yeah. The fourth was GPU kernels. Those are bits of code that tell the GPU how to do the actual number crunching. Nine of the twenty-four tasks were kernel tasks, and Latent Space says Grok beat Astra by thirty-six points there."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So Astra was ahead in more categories, but Grok picked up enough points in that one to win the whole thing."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Right. And I'd keep those two results separate. There’s a big jump over the old Grok on the Artificial Analysis index. Then there's a narrow overall win over Astra on this particular set of research tasks. You can be impressed by both without crowning a new best AI researcher."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I do think the kernel result is more interesting than the crown. If you just read 'first in AI research,' you'd miss the one thing it did especially well."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'll give you that. Now I'd love to see a fresh batch of kernel problems. If Grok opens up that kind of gap again, that's a specialty worth talking about, even if Astra takes the next overall win."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Jiahao Wang, first author of a new preprint called Omni Agents’ Last Exam, and his colleagues gave AI agents eighty-eight professional media tasks across eight domains. These aren't just questions about a clip. The agents have to make something you'd actually hand over, and they need to understand both the sound and the picture to do it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So where's my export?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Exactly. The agents all worked in the same setup, with professional media software and twenty-four specialist models available locally. The graders checked file integrity, re-rendered projects, ran fixed measurements, and used judges that could assess both sound and picture."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, they actually opened the project."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep. And across three rounds testing seventeen combinations of models and the software that runs them, the top performer, Claude Opus five point six, averaged just over sixty-two out of a hundred."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. That's a score, not a claim that it finished sixty-two percent of the jobs. What happened when it got nothing?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across the tests, missing deliverables and failed verification checks together accounted for seventy point five percent of the zero scores. But the authors also say perception and understanding were the leading source of errors. Those findings are answering different questions: how did the work go wrong, and what caused the grader to give it no credit?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "Picture two edits. One cuts away before the speaker finishes the sentence. The other nails the cut, but you can't open the exported file. As a customer, I'm sending both back. As an engineer, I'm not filing the same bug twice."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. And a missing file doesn't prove the agent understood the edit and just forgot to export. It might have misunderstood the job and never gotten that far."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Which is why I'm not buying 'we added a retry' as a plan for quality. Congratulations, you've exported the wrong cut twice."
+    },
+    {
+      "speaker": "Maya",
+      "text": "But I love that delivery is something you can test without asking the agent how it thinks it did."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Start with one check before your product says 'done': take the exact file the customer would download, open it outside the agent's session, and check that both the audio and video play. If that fails, show 'export failed.' If it passes, you've verified delivery. Whether it's the right cut is a separate review."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yutao Sun, the first author of a new preprint on editing model weights, and his colleagues put coding agents to work on the numbers inside a model. Could an agent change those numbers directly, without gradients—the usual signals that tell you which way to nudge the weights?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "And could it make the model better at math, or just stop it doing something silly while it answers?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That distinction is the story. The team found that fixing a repetition bug accounted for much of a previously reported gain on Math Five Hundred. The score went up, but that didn't give them much evidence that the model had learned to reason better."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Still a good bug fix."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Absolutely. In a model with eight hundred million weights, editing about a thousand of them nearly stopped it from starting over after it had already answered."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd settle for that in a meeting."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And the authors report that G P T six point three averaged ninety-five point six percent compliance across five output rules. So if the job is getting replies to follow a specified format, there's a result you can actually point to."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, but I'll take the training repairs over the tidy replies. What happened there?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Across twelve damaged reinforcement learning runs, that agent recovered seventy-eight point two percent of the score that had been lost. A fixed repair script recovered twenty-three point five percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh. That's a real gap."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And an earlier frontier model, G P T five point six, failed almost completely without gradients. The authors see direct edits as a possible third lever for steering training, alongside changing the data or changing the training algorithm. Their bigger idea is that agents might spot and repair faults while a model is still learning."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd want to see that work on fresh faults, with checks for what else the repair changes. If the lost score comes back but another behavior breaks, you've just moved the bug."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And for the math claim, put the edited model up against one with the repetition bug already fixed. Does it solve more problems then? That's the comparison I'd get excited about."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Suhwan Choi and his coauthors have a new robotics preprint with a twist: when they show a robot how to do a task, they don’t just record the moves. They record what the expert sees, what it remembers after a clue disappears, and what it decides to do with that information."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that’s clever."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Imagine you see which bin a part goes in, then the lid hides the label. A recording shows you putting the part in the right bin. But unless the demonstration marks that earlier glimpse as important, the robot has to work out why you picked that bin in the first place."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And if the right bin happens to be on the left every time, congratulations. You’ve invented left."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right. They trained a compact, nine-billion-parameter vision-language model called WoRV Zero on twenty-six thousand simulated demonstrations. The examples teach it to carry forward evidence it can’t see anymore and to infer rules from what happens after it acts. And it issues moves as text, including when it wants fresh feedback."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on. It gets to ask for another look?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yeah. The action format lets it say how to move and when to check what happened. So it doesn’t have to treat every instruction as one long move it’s already committed to."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Okay, I like that. How well did it work?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "On the Robo M M E benchmark, they report ninety-three point one percent success after four hundred and one H two hundred GPU-hours of supervised robot training. GPT Six Astra got ninety-two point one percent there zero-shot. The three open-weight robot-control models they evaluated ranged from two point six to eighteen point five percent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That gap with the three robot models gets my attention. The one point over Astra? I’m not clearing a shelf for the trophy. A benchmark score doesn’t tell me what happens when the robot bumps the bin and the clue it remembered stops being useful."
+    },
+    {
+      "speaker": "Maya",
+      "text": "I’d try it on a real robot with two bins. Swap which label it sees from run to run, hide the label, and see if the robot’s choice follows the clue instead of the bin’s position."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And then bump the bin. I want to see when it trusts what it remembers, and when it decides it needs another look."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Simon Willison tried a different way of running Linux in WebAssembly. Instead of emulating a whole computer and booting Linux on it, a project called unkernel runs the Linux kernel itself as WebAssembly."
+    },
+    {
+      "speaker": "Theo",
+      "text": "So what happened to the pretend computer?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "That's the part unkernel skips. Willison had previously tried v eighty-six, which emulates an entire computer. With unkernel, when a program makes a system call — when it asks Linux to do something for it — the kernel running in WebAssembly handles that call directly."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, neat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It's a smaller, faster approach, in Willison's telling. And the test he shows is wonderfully mundane. He uses the Python package to start a little Linux virtual machine, runs the command that asks Linux to identify itself, and gets back Linux seven point three point four."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My favorite genre of demo: the computer tells you what computer it is."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And he does it in one line, with Wasmtime running the WebAssembly underneath. He says unkernel works great in a browser, but he actually found it through a project that runs on the server."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Where, exactly?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Inside Cloudflare's Durable Objects. Steve Faulkner's project, computerplease, uses unkernel to run what Willison describes as extremely cheap full Linux machines there. That's what makes it more interesting to me than just seeing a Linux version string. Someone's already using this setup to put Linux in a place you might not expect to find it."
+    },
+    {
+      "speaker": "Theo",
+      "text": "I'd still want to know what those machines are doing before I get too attached to the word cheap. There's no cost breakdown in the post."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. And the thing Willison's excited about is a separate question: could unkernel be a robust sandbox for server-side code? His Python test shows that he can get a Linux command to run. He doesn't report testing what happens when the code inside tries to do something it shouldn't."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the demo I want to see. Getting Linux to answer a polite question is a nice start. A sandbox earns its name when the code stops asking politely."
+    },
+    {
+      "speaker": "Maya",
+      "text": "LangChain, the company behind two widely used frameworks for building AI agents, looked at its own engineering bill and found that about half its Claude Code spend never lands in a pull request. Most of that no-PR spend goes to investigation, like exploring a repository or answering a question."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's a useful split."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Right? If you only look at merges, a session that answers a question can look just like a session that went nowhere. But say you're deciding whether a feature needs a new service. Finding out the existing one can handle it is a result, even if nobody writes a line."
+    },
+    {
+      "speaker": "Theo",
+      "text": "My favorite new service is the one I don't have to be on call for."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And that's where LangChain's two measures part ways. Cost per merged pull request gives you a handle on what you paid for code that got accepted. Cost per completed task lets you ask what you paid to get an answer, even on a day when the right answer was, don't change anything."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Hold on, though. What counts as a completed investigation? The agent saying 'done' with great confidence?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "No, I'd want the person who asked the question to be able to say what they learned or what they decided. LangChain says it sorts sessions with no pull request activity to distinguish investigation from spend with no return. But a label tells you what kind of work someone tried to do. It doesn't prove they got what they needed."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Exactly. And I'd still keep cost per merge. If I'm looking at bug fixes, I want to know what it costs to get one accepted, including the attempts that fizzled. I just don't want to judge the person figuring out where the bug lives by how many pull requests they opened."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So you might look at the same bill and see that fixes are expensive to land, while investigations are cheap to finish. An overall cost per merge won't tell you which part to improve. And it might send you after the cheaper part just because the work is less visible."
+    },
+    {
+      "speaker": "Theo",
+      "text": "There's a product trap here, too. A cheap answer to a question nobody needed answered is still a bad buy. Neither metric tells you whether the feature was worth building. They tell you where to look, not what to put on the roadmap."
+    },
+    {
+      "speaker": "Maya",
+      "text": "So try a small audit before you change your team's model defaults. Take one week's worth of coding-agent sessions on a single project and separate investigations from code changes."
+    },
+    {
+      "speaker": "Theo",
+      "text": "For each investigation, have the person who ran it mark whether it answered the original question and jot down the answer. Divide the total investigation spend by the number that actually got answered, then look at that beside what you spent per merge on code changes. Now when someone asks what you got for the bill, you've got more to show them than a list of commits."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Swyx helped plan a demo night for fifteen to twenty people. Two hundred signed up. He tells that story in the Latent Space year-end episode, sponsored by GiveDirectly, and the question he puts next to that number is delightful: what would these people put on their résumés?"
+    },
+    {
+      "speaker": "Theo",
+      "text": "First, what would you put on the room booking?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "Fair. But I love the order of events. In his telling, you've already got people raising their hands for a night of demos, and the name for the job hasn't caught on yet. You can get people to show up for a thing before they agree on what to call the thing they do."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Sign up, anyway."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Yep, sign up."
+    },
+    {
+      "speaker": "Theo",
+      "text": "And I'd sign up to see what people are building without thinking, even for a second, that I want to change my job title. A demo night is a pretty low-commitment way to find out if something's interesting. That's part of what makes it a good invitation."
+    },
+    {
+      "speaker": "Maya",
+      "text": "It also makes the turnout interesting, though. They weren't asking people to decide whether AI engineer belonged on a business card. They were offering demos, and what they thought would be a room of maybe twenty drew two hundred sign-ups. That's a big miss in a fun direction."
+    },
+    {
+      "speaker": "Theo",
+      "text": "The best kind of planning error, until you have to plan again."
+    },
+    {
+      "speaker": "Maya",
+      "text": "The recap puts that night alongside a hackathon, a call for demos, and the essay The Rise of the AI Engineer, which had input from Sarah Guo and Alessio. Swyx says he borrowed the title from Maxime Beauchemin's The Rise of the Data Engineer. So even the name had a precedent."
+    },
+    {
+      "speaker": "Theo",
+      "text": "Oh, that's neat."
+    },
+    {
+      "speaker": "Maya",
+      "text": "There's also the forty-thousand-dollar bet on the AI dot engineer domain. That makes for a great headline, but I keep coming back to the smaller thing. You can buy a domain because you're convinced. You can't make two hundred people want an evening of demos just by being convinced."
+    },
+    {
+      "speaker": "Theo",
+      "text": "True. I'd want to know what those people would've said they came for. Were they looking for others doing the same work, or were they curious about work they hadn't tried? Both fill up a signup list. Only one really gets you to that résumé question."
+    },
+    {
+      "speaker": "Maya",
+      "text": "And if you're doing work that doesn't fit neatly under your existing title, seeing somebody else demo something you recognize might be the moment you realize it's not just an odd corner of your job."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That's the part I'd love to hear from the people who signed up. Did they come away thinking, that was a fun night? Or did they hear a name for the work and think, oh, that's what I've been doing?"
+    },
+    {
+      "speaker": "Maya",
+      "text": "One thing to watch this month: Nathan Lambert, who researches open models and writes Interconnects, expects a wave of Chinese model releases in January ahead of Chinese New Year. He points to familiar names like Kimi and Zhipu, and less obvious ones like RedNote and B Y D."
+    },
+    {
+      "speaker": "Theo",
+      "text": "That’s his forecast, not a release calendar. I’m curious whether the most interesting model comes from a team we weren’t watching in the first place."
+    },
+    {
+      "speaker": "Maya",
+      "text": "Happy New Year. We’ll see you Wednesday."
+    }
+  ],
+  "stories": [
+    {
+      "headline": "Grok 5 and River-1-Base",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+      "headline": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-grok-5/"
+    },
+    {
+      "headline": "Omni Agents' Last Exam",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48994"
+    },
+    {
+      "headline": "When Agents Can Rewrite Model Weights",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44245"
+    },
+    {
+      "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47164"
+    },
+    {
+      "headline": "unkernel",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+    },
+    {
+      "headline": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi"
+    },
+    {
+      "headline": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/2026-recap/"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": 0,
+      "links": []
+    },
+    {
+      "title": "Grok Wins on GPU Kernels",
+      "line": 4,
+      "links": [
+        {
+          "headline": "Grok 5 and River-1-Base",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "headline": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        }
+      ]
+    },
+    {
+      "title": "The Agent Forgot the Export",
+      "line": 16,
+      "links": [
+        {
+          "headline": "Omni Agents' Last Exam",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.48994"
+        }
+      ]
+    },
+    {
+      "title": "What Weight Edits Actually Fix",
+      "line": 28,
+      "links": [
+        {
+          "headline": "When Agents Can Rewrite Model Weights",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44245"
+        }
+      ]
+    },
+    {
+      "title": "Teaching Robots What to Remember",
+      "line": 41,
+      "links": [
+        {
+          "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.47164"
+        }
+      ]
+    },
+    {
+      "title": "Linux Without the Whole Computer",
+      "line": 53,
+      "links": [
+        {
+          "headline": "unkernel",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+        }
+      ]
+    },
+    {
+      "title": "The Work Before the Merge",
+      "line": 65,
+      "links": [
+        {
+          "headline": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi"
+        }
+      ]
+    },
+    {
+      "title": "A Demo Night Outgrows Itself",
+      "line": 77,
+      "links": [
+        {
+          "headline": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/2026-recap/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "line": 91,
+      "links": []
+    }
+  ],
+  "word_count": 2919,
+  "date": "2027-01-02",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "writer_models": [
+    "openai/gpt-6.2-sol"
+  ],
+  "fact_check": {
+    "model": "openai/gpt-6.1-sol",
+    "found": 1,
+    "fixed": 1,
+    "changes": [
+      {
+        "line": 48,
+        "problem": "The paper reports 401 H200 GPU-hours, a measure of total compute, not 401 hours of training time on multiple GPUs.",
+        "before": "On the Robo M M E benchmark, they report ninety-three point one percent success after four hundred and one hours of robot training on H two hundred GPUs. GPT Six Astra got ninety-two point one percent there without task-specific training. The three open-weight robot-control models they evaluated ranged from two point six to eighteen point five percent.",
+        "after": "On the Robo M M E benchmark, they report ninety-three point one percent success after four hundred and one H two hundred GPU-hours of supervised robot training. GPT Six Astra got ninety-two point one percent there zero-shot. The three open-weight robot-control models they evaluated ranged from two point six to eighteen point five percent."
+      }
+    ],
+    "scores": [
+      {
+        "story": "Grok Wins on GPU Kernels",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "The Agent Forgot the Export",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "What Weight Edits Actually Fix",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Teaching Robots What to Remember",
+        "accuracy": 4,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "Linux Without the Whole Computer",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 5
+      },
+      {
+        "story": "The Work Before the Merge",
+        "accuracy": 5,
+        "depth": 5,
+        "conversation": 5
+      },
+      {
+        "story": "A Demo Night Outgrows Itself",
+        "accuracy": 5,
+        "depth": 4,
+        "conversation": 4
+      },
+      {
+        "story": "One thing to watch",
+        "accuracy": 5,
+        "depth": 3,
+        "conversation": 4
+      }
+    ],
+    "verdict": "A well-sourced, conversational episode that carefully distinguishes reported results from host interpretation, with one compute-unit correction needed."
+  },
+  "spoken_note": true
+}

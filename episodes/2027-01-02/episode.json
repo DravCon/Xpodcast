@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "version": 1,
+  "title": "Grok’s Comeback and the Missing Export",
+  "summary": "Latent Space breaks down how GPU kernel tasks put Grok Five first on an AI research benchmark, while a new media-agent preprint finds that agents sometimes fail to turn in the work at all. Two other preprints test what agents can fix by editing model weights and what robots can learn from demonstrations that show what to remember. Plus: Linux inside WebAssembly, the coding-agent work that never becomes a pull request, and swyx’s story of a demo night that drew two hundred sign-ups.",
+  "stories": [
+    {
+      "headline": "Grok 5 and River-1-Base",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+      "headline": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/ainews-grok-5/"
+    },
+    {
+      "headline": "Omni Agents' Last Exam",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48994"
+    },
+    {
+      "headline": "When Agents Can Rewrite Model Weights",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.44245"
+    },
+    {
+      "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47164"
+    },
+    {
+      "headline": "unkernel",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+    },
+    {
+      "headline": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "source": "LangChain Blog",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi"
+    },
+    {
+      "headline": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "source": "Latent Space (swyx)",
+      "url": "https://latent.space/p/2026-recap/"
+    }
+  ],
+  "audio_url": "https://github.com/DravCon/Xpodcast/releases/download/ep-2027-01-02/daily-brief-2027-01-02.mp3",
+  "bytes": 8149725,
+  "duration_s": 1017.4,
+  "published_at": "2027-01-02T00:57:09.441971+00:00",
+  "writer": "openrouter:openai/gpt-6.2-sol",
+  "tts": "gemini",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start_s": 0.0,
+      "end_s": 47.79,
+      "links": []
+    },
+    {
+      "title": "Grok Wins on GPU Kernels",
+      "start_s": 47.79,
+      "end_s": 160.95,
+      "links": [
+        {
+          "headline": "Grok 5 and River-1-Base",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "headline": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        }
+      ]
+    },
+    {
+      "title": "The Agent Forgot the Export",
+      "start_s": 160.95,
+      "end_s": 298.81,
+      "links": [
+        {
+          "headline": "Omni Agents' Last Exam",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.48994"
+        }
+      ]
+    },
+    {
+      "title": "What Weight Edits Actually Fix",
+      "start_s": 298.81,
+      "end_s": 431.34,
+      "links": [
+        {
+          "headline": "When Agents Can Rewrite Model Weights",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44245"
+        }
+      ]
+    },
+    {
+      "title": "Teaching Robots What to Remember",
+      "start_s": 431.34,
+      "end_s": 563.88,
+      "links": [
+        {
+          "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.47164"
+        }
+      ]
+    },
+    {
+      "title": "Linux Without the Whole Computer",
+      "start_s": 563.88,
+      "end_s": 683.1,
+      "links": [
+        {
+          "headline": "unkernel",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+        }
+      ]
+    },
+    {
+      "title": "The Work Before the Merge",
+      "start_s": 683.1,
+      "end_s": 841.8,
+      "links": [
+        {
+          "headline": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+          "source": "LangChain Blog",
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi"
+        }
+      ]
+    },
+    {
+      "title": "A Demo Night Outgrows Itself",
+      "start_s": 841.8,
+      "end_s": 987.82,
+      "links": [
+        {
+          "headline": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+          "source": "Latent Space (swyx)",
+          "url": "https://latent.space/p/2026-recap/"
+        }
+      ]
+    },
+    {
+      "title": "One thing to watch",
+      "start_s": 987.82,
+      "end_s": 1017.38,
+      "links": []
+    }
+  ]
+}
